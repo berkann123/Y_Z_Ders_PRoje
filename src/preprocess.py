@@ -1,12 +1,15 @@
-"""Kaggle veri setini temizler, örneklem alır ve arama indekslerini kurar.
+"""Türkçe tarif veri setini indirir, temizler ve arama indekslerini kurar.
 
 Kullanım:
-    python -m src.preprocess              # TF-IDF indeksi
+    python -m src.preprocess              # veri + TF-IDF indeksi
     python -m src.preprocess --embeddings # + anlamsal (embedding) indeks
 """
 import argparse
-import ast
-from pathlib import Path
+import html
+import json
+import re
+import urllib.request
+from collections import Counter
 
 import joblib
 import numpy as np
@@ -14,69 +17,144 @@ import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 from . import config
-from .ingredients import clean_ingredient
+from .ingredients import split_ingredient_line, tr_lower
+
+# ---------------------------------------------------------------------------
+# Kategori grupları: veri setindeki ~275 kategori 13 ana gruba toplanır.
+# Sıra önemlidir: ilk eşleşen grup kazanır ("Şerbetli Tatlı" -> Tatlı, İçecek değil).
+# Önce kategori adına, eşleşmezse tarif başlığına bakılır.
+# ---------------------------------------------------------------------------
+GROUPS: list[tuple[str, list[str]]] = [
+    ("Çorba", ["çorba"]),
+    ("Kek & Kurabiye", ["kek(?!ik)", "kurabiye", "muffin", "brownie"]),
+    ("Tatlı", ["tatlı", "pasta", "cheesecake", "helva", "lokum", "muhallebi", "dondurma",
+               "tart(?!ar)", "çikolata", "donut", "pelte", "irmik", "sütlaç", "baklava", "puding",
+               "revani", "kazandibi", "tiramisu", "trileçe", "şerbetli"]),
+    ("Tavuk", ["tavuk", "hindi"]),
+    ("Balık & Deniz Ürünleri", ["balık", "deniz", "ton balık", "hamsi", "somon", "levrek",
+                                "karides", "midye", "çipura", "palamut"]),
+    ("Et Yemekleri", ["kırmızı et", r"et\b", "etli", "kebap", "köfte", "kıyma", "sakatat", "kavurma",
+                      "kuzu", "dana", "ciğer", "hamburger", "biftek", "pirzola"]),
+    ("Hamur İşi", ["börek", "poğaça", "hamur işi", "pide", "pizza", "ekmek", "çörek", "mantı",
+                   "kiş(?!n)", "pişi", "yufka", "milföy", "tost", "sandviç", "dürüm", "krep",
+                   "pankek", "gözleme", "lahmacun", "simit", "açma"]),
+    ("Pilav & Makarna", ["pilav", "makarna", "erişte", "risotto", "spagetti", "lazanya"]),
+    ("Bakliyat", ["bakliyat", "nohut", "kuru fasulye", "mercimek", "barbunya", "bakla"]),
+    ("Sebze & Zeytinyağlı", ["sebze", "zeytinyağlı", "dolma", "sarma", "patlıcan", "bamya",
+                             "enginar", "lahana", "kereviz", "karnabahar", "taze fasulye",
+                             "mantar", "patates", "semizot", "ıspanak", "pırasa", "kabak",
+                             "türlü", "musakka", "karnıyarık", "mücver"]),
+    ("Salata & Meze", ["salata", "meze", "kanepe", "cacık", "tarator", "humus", "ezme",
+                       "atıştırmalık", "aperatif", "turşu"]),
+    ("Kahvaltılık", ["kahvaltı", "yumurta", "omlet", "menemen", "reçel"]),
+    ("İçecek", ["içecek", "bitki çay", "komposto", "hoşaf", "limonata", "smoothie", "kahve",
+                "ayran", "şerbet", "milkshake"]),
+]
+OTHER = "Diğer"
+# Bebek maması, kalori listeleri gibi genel kullanıcıya uygun olmayan kategoriler
+EXCLUDED_CATEGORY = re.compile(r"bebek|yazarlar|nasıl saklanır|kalori|takviye|zayıflama")
 
 
-def find_csv() -> Path:
-    for path in sorted(config.RAW_DIR.rglob("*.csv")):
-        cols = pd.read_csv(path, nrows=0).columns
-        if {"Title", "Instructions", "Image_Name"} <= set(cols):
-            return path
-    raise SystemExit(f"{config.RAW_DIR} altında tarif CSV'si bulunamadı. Kaggle setini oraya çıkar.")
+# Anahtar kelimeler kelime başında aranır: "kek" -> "Kekli" evet, "sKEK" hayır
+_GROUP_PATTERNS = [(g, re.compile(r"(?<![a-zçğıöşü])(" + "|".join(ks) + ")")) for g, ks in GROUPS]
 
 
-def find_image_dir() -> Path:
-    best, best_count = None, 0
-    for d in [config.RAW_DIR, *[p for p in config.RAW_DIR.rglob("*") if p.is_dir()]]:
-        count = sum(1 for _ in d.glob("*.jpg"))
-        if count > best_count:
-            best, best_count = d, count
-    if best is None:
-        raise SystemExit(f"{config.RAW_DIR} altında .jpg görsel klasörü bulunamadı.")
-    return best
+def assign_group(category: str, title: str) -> str:
+    for text in (tr_lower(category or ""), tr_lower(title or "")):
+        for group, pattern in _GROUP_PATTERNS:
+            if pattern.search(text):
+                return group
+    return OTHER
 
 
-def parse_list(value) -> list[str]:
-    if isinstance(value, str) and value.startswith("["):
-        try:
-            return [str(x) for x in ast.literal_eval(value)]
-        except (ValueError, SyntaxError):
-            pass
-    return []
+def parse_minutes(value) -> float:
+    """'PT1H30M' -> 90.0; okunamazsa NaN."""
+    if not isinstance(value, str):
+        return np.nan
+    m = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?", value.strip())
+    if not m or not any(m.groups()):
+        return np.nan
+    return int(m.group(1) or 0) * 60 + int(m.group(2) or 0)
+
+
+def parse_servings(value) -> float:
+    m = re.search(r"\d+", str(value)) if value is not None else None
+    n = int(m.group()) if m else 0
+    return float(n) if 1 <= n <= 30 else np.nan
+
+
+def clean_text(s) -> str:
+    s = re.sub(r"\s+", " ", html.unescape(str(s))).strip()
+    # Bazı tariflerde tereyağı yerine marka adı geçiyor ("Teremyağlı Pilav")
+    return re.sub(r"Teremyağ", "Tereyağ", re.sub(r"teremyağ", "tereyağ", s))
+
+
+def download_if_missing() -> None:
+    if config.RAW_PATH.exists():
+        return
+    config.RAW_DIR.mkdir(parents=True, exist_ok=True)
+    print(f"Veri seti indiriliyor ({config.DATASET_REPO}, ~290 MB)...")
+    tmp = config.RAW_PATH.with_suffix(".part")
+    urllib.request.urlretrieve(config.DATASET_URL, tmp)
+    tmp.replace(config.RAW_PATH)
 
 
 def load_and_clean() -> pd.DataFrame:
-    csv_path, img_dir = find_csv(), find_image_dir()
-    print(f"CSV     : {csv_path}\nGörseller: {img_dir}")
-    df = pd.read_csv(csv_path)
-    print(f"Ham tarif sayısı: {len(df)}")
+    download_if_missing()
+    df = pd.read_parquet(config.RAW_PATH, columns=[
+        "title", "description", "ingredients", "instructions", "category",
+        "servings", "prep_time", "cook_time", "total_time"])
+    print(f"Ham tarif sayısı      : {len(df):,}")
 
-    df = df.dropna(subset=["Title", "Instructions", "Image_Name"])
-    df["image_path"] = df["Image_Name"].map(lambda n: img_dir / f"{n}.jpg")
-    df = df[df["image_path"].map(Path.exists)]
-    print(f"Görseli olan     : {len(df)}")
+    df = df[df["title"].notna() & df["ingredients"].notna() & df["instructions"].notna()].copy()
+    df["category"] = df["category"].fillna("").map(clean_text)
+    df = df[~df["category"].map(tr_lower).str.contains(EXCLUDED_CATEGORY)]
 
-    raw_col = "Cleaned_Ingredients" if "Cleaned_Ingredients" in df.columns else "Ingredients"
-    df["ingredients"] = df[raw_col].map(parse_list)
+    df["title"] = df["title"].map(clean_text)
+    df["ingredients"] = df["ingredients"].map(lambda xs: [clean_text(x) for x in xs if str(x).strip()])
+    df["steps"] = df["instructions"].map(lambda xs: [clean_text(x) for x in xs if str(x).strip()])
     df["core"] = df["ingredients"].map(
-        lambda items: list(dict.fromkeys(c for c in map(clean_ingredient, items) if c))
-    )
-    df = df[df["core"].map(len) >= 2]
-    print(f"Malzemesi temiz  : {len(df)}")
+        lambda lines: list(dict.fromkeys(c for line in lines for c in split_ingredient_line(line))))
+    df = df[(df["core"].map(len) >= 2) & (df["steps"].map(len) >= 1)]
+    print(f"Malzemesi/adımı temiz : {len(df):,}")
+
+    # Aynı başlıklı tariflerden en eksiksiz olanı tut
+    df["prep_min"] = df["prep_time"].map(parse_minutes)
+    df["cook_min"] = df["cook_time"].map(parse_minutes)
+    total = df["total_time"].map(parse_minutes)
+    df["total_min"] = total.fillna(df["prep_min"].fillna(0) + df["cook_min"].fillna(0)).replace(0, np.nan)
+    df["servings_n"] = df["servings"].map(parse_servings)
+    df["completeness"] = (df["total_min"].notna().astype(int) + df["servings_n"].notna().astype(int)
+                          + df["category"].ne("").astype(int) + df["core"].map(len).clip(upper=15) / 15)
+    df["title_key"] = df["title"].map(lambda t: re.sub(r"[^a-zçğıöşü0-9]", "", tr_lower(t)))
+    df = df.sort_values("completeness", ascending=False).drop_duplicates("title_key")
+    print(f"Tekrarlar atıldıktan  : {len(df):,}")
 
     if len(df) > config.N_RECIPES:
         df = df.sample(config.N_RECIPES, random_state=42)
 
+    df["group"] = [assign_group(c, t) for c, t in zip(df["category"], df["title"])]
     out = pd.DataFrame({
-        "id": df.index.astype(int),
-        "title": df["Title"].str.strip(),
-        "ingredients": df["ingredients"],
-        "instructions": df["Instructions"].str.strip(),
-        "core": df["core"],
-        "image_path": df["image_path"].map(lambda p: str(p.relative_to(config.DATA_DIR))),
-    }).reset_index(drop=True)
+        "id": np.arange(len(df)),
+        "title": df["title"].values,
+        "category": df["category"].values,
+        "group": df["group"].values,
+        "ingredients": df["ingredients"].values,
+        "steps": df["steps"].values,
+        "core": df["core"].values,
+        "total_min": df["total_min"].values,
+        "servings": df["servings_n"].values,
+    })
     out["ing_text"] = out["core"].map(" ".join)
     return out
+
+
+def build_vocab(df: pd.DataFrame, min_count: int = 15) -> None:
+    """Sözlük yedeği için veri setinde sık geçen malzeme adları."""
+    counts = Counter(c for core in df["core"] for c in core)
+    vocab = sorted(c for c, n in counts.items() if n >= min_count)
+    config.VOCAB_PATH.write_text(json.dumps(vocab, ensure_ascii=False), encoding="utf-8")
+    print(f"Sözlük: {len(vocab)} malzeme adı")
 
 
 def build_tfidf(df: pd.DataFrame) -> None:
@@ -87,7 +165,8 @@ def build_tfidf(df: pd.DataFrame) -> None:
 
 
 def embedding_text(title: str, core: list[str]) -> str:
-    return f"{title}. Ingredients: {', '.join(core)}"
+    prefix = f"{title}. " if title else ""
+    return f"{prefix}Malzemeler: {', '.join(core)}"
 
 
 def build_embeddings(df: pd.DataFrame) -> None:
@@ -107,11 +186,16 @@ def main() -> None:
 
     config.PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
     df = load_and_clean()
+    print("Grup dağılımı:\n" + df["group"].value_counts().to_string())
     df.to_pickle(config.RECIPES_PATH)
-    print(f"Kaydedildi: {config.RECIPES_PATH} ({len(df)} tarif)")
+    print(f"Kaydedildi: {config.RECIPES_PATH} ({len(df):,} tarif)")
+    build_vocab(df)
     build_tfidf(df)
     if args.embeddings:
         build_embeddings(df)
+    elif config.EMB_PATH.exists():
+        config.EMB_PATH.unlink()  # eski veriye ait indeks kalmasın
+        print("Eski embedding indeksi silindi; --embeddings ile yeniden kurun.")
 
 
 if __name__ == "__main__":

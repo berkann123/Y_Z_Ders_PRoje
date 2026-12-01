@@ -1,22 +1,39 @@
 # 🍳 Tarif Agent
 
-Elindeki malzemeleri Türkçe yazarsın, 10.000 tariflik veritabanından sana fotoğraflı 5 tarif önerilir.
+Elindeki malzemeleri Türkçe yazarsın, 20.000 Türk mutfağı tarifinden sana en uygun 5 tarif önerilir.
+Tamamen ücretsiz çalışır: embedding modeli bilgisayarında çalışır, Gemini yalnızca ücretsiz kotası
+içinde ve isteğe bağlı olarak malzeme ayıklamak için kullanılır.
 
 ## Akış
 
 ```
 Kullanıcı girdisi (TR)
-  → ① Malzeme ayıklama      (Gemini; yoksa Türkçe sözlük + kök eşleme)   src/llm.py, src/ingredients.py
-  → ② Vektörleştirme        (embedding: all-MiniLM-L6-v2, 384 boyut)     src/recommender.py
-  → ③ Benzerlik + sıralama  (kosinüs + karma skor)                        src/recommender.py
-  → ④ LLM ile çeviri        (Gemini, önbellekli ve paralel)                src/llm.py
-  → ⑤ Arayüz                (Streamlit)                                    app.py
+  → ① Malzeme ayıklama   (Gemini; yoksa veri setinden üretilen sözlük)      src/llm.py, src/ingredients.py
+  → ② Vektörleştirme     (çok dilli embedding: paraphrase-multilingual-MiniLM-L12-v2, 384 boyut)
+  → ③ Hibrit aday seçimi (embedding + TF-IDF adaylarının birleşimi, filtreler)  src/recommender.py
+  → ④ Karma sıralama     (benzerlik + kapsama − eksik malzeme)               src/recommender.py
+  → ⑤ Arayüz             (Streamlit)                                          app.py
 ```
 
 **Karma skor:** `skor = 0.4·benzerlik + 0.35·kapsama − 0.25·eksik_oranı`
-(ağırlıklar arayüzdeki kaydırıcılarla değiştirilebilir)
+(ağırlıklar arayüzdeki "Gelişmiş ayarlar" bölümünden değiştirilebilir)
 
-Embedding indeksi yoksa uygulama otomatik olarak kelime tabanlı TF-IDF yöntemine düşer.
+**Hibrit aday seçimi:** Anlamsal benzerlik bazen malzemesi birebir tutan tarifleri kaçırır
+(ör. "yumurta, domates, biber" → menemen). Bu yüzden embedding'in ve kelime tabanlı TF-IDF'in
+en iyi 300'er adayı birleştirilip birlikte puanlanır.
+
+## Veri seti
+
+[mmkocak/turkish-recipes-175K](https://huggingface.co/datasets/mmkocak/turkish-recipes-175K)
+(Hugging Face, Apache-2.0). Ön işlemede:
+
+- HTML kodları ve yazım farkları temizlenir ("pulbiber" → "pul biber", "sıvıyağ" → "sıvı yağ").
+- Malzeme satırları çekirdek adlara indirgenir ("2 adet orta boy kuru soğan" → "kuru soğan").
+- Aynı başlıklı tekrarlar atılır (154 bin → 101 bin), içlerinden 20.000 tarif seçilir.
+- ~275 dağınık kategori 14 ana gruba toplanır (Çorba, Tatlı, Et Yemekleri…).
+- Bebek maması gibi genel kullanıcıya uygun olmayan kategoriler çıkarılır.
+
+Tarifler Türk yemek sitelerinden derlenmiştir; kaynak sitelerin hakları saklıdır.
 
 ## Kurulum
 
@@ -25,30 +42,27 @@ Embedding indeksi yoksa uygulama otomatik olarak kelime tabanlı TF-IDF yöntemi
    python -m venv .venv
    .\.venv\Scripts\python.exe -m pip install -r requirements-embedding.txt
    ```
-2. **Veri seti:** Kaggle'dan *Food Ingredients and Recipe Dataset with Images* setini indir,
-   zip'i `data/raw/` klasörüne çıkar. (İçinde bir CSV ve `Food Images` klasörü olmalı.)
-3. **Gemini anahtarı:** https://aistudio.google.com/apikey adresinden ücretsiz anahtar al.
+2. **Gemini anahtarı (isteğe bağlı, ücretsiz):** https://aistudio.google.com/apikey adresinden al,
    `.env.example` dosyasını `.env` adıyla kopyala ve `GEMINI_API_KEY=` satırına yapıştır.
-4. Ön işleme ve embedding indeksi (bir kere çalıştırılır, ~2 dakika):
+   Anahtar olmadan da uygulama çalışır; malzemeler yerleşik sözlükle ayıklanır.
+3. Veri setini indir, temizle ve indeksleri kur (bir kere, ~6-8 dakika, ~290 MB indirme):
    ```powershell
    .\.venv\Scripts\python.exe -m src.preprocess --embeddings
    ```
-5. Uygulamayı başlat:
+4. Uygulamayı başlat:
    ```powershell
    .\.venv\Scripts\python.exe -m streamlit run app.py
    ```
 
 ### Yardımcı komutlar
 
+- Demo sorgularıyla sonuçları kontrol et (Gemini kotası harcamaz): `python -m src.check`
+  (kendi sorguların için: `python -m src.check "kıyma, patlıcan" "mercimek, soğan"`)
 - Hesabında kullanılabilen Gemini modellerini listele: `python -m src.llm`
-- Model değiştirmek için `.env` içine `GEMINI_MODEL=...` yaz. Varsayılan: `gemini-3.5-flash-lite`
-  (yoğunlukta sırayla `gemini-3.1-flash-lite` ve `gemini-3.5-flash` denenir).
-- **Sunumdan önce** demo sorgularını önbelleğe al: `python -m src.warmup`
-  (kendi sorguların için: `python -m src.warmup "somon, limon" "kıyma, soğan"`)
+- Tarif sayısını değiştirmek için `.env` içine `N_RECIPES=...` yaz ve 3. adımı tekrarla.
 
 ## Notlar
 
-- Arama süresi: ~0,12 sn (10.000 tarif). Uygulamanın ilk açılışı modeli yüklediği için ~20 sn sürer.
-- Çeviriler `data/cache/translations.json` dosyasında saklanır; aynı tarif ikinci kez anında gelir.
-- Gemini'ye ulaşılamazsa uygulama çökmez: malzemeler sözlükle ayıklanır, tarifler İngilizce gösterilir.
-- Veri seti Epicurious kaynaklıdır (Batı mutfağı ağırlıklı); Türk mutfağına özgü malzemelerde sonuçlar sınırlı olabilir.
+- Arama süresi 0,1 saniyenin altında. Uygulamanın ilk açılışı modeli yüklediği için ~20 sn sürer.
+- Gemini'ye ulaşılamazsa uygulama çökmez: malzemeler sözlükle ayıklanır.
+- Süre filtresi seçildiğinde süresi bilinmeyen tarifler (%3) gösterilmez.

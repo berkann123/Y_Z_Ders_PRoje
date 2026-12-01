@@ -1,179 +1,248 @@
-"""Malzeme metinlerini temizleme, Türkçe sözlük yedeği ve eşleştirme kuralları."""
+"""Türkçe malzeme metinlerini temizleme, eşleştirme ve sözlük yedeği.
+
+Örnek:  "2 adet orta boy kuru soğan (ince doğranmış)"  ->  "kuru soğan"
+        "1 tatlı kaşığı pulbiber"                      ->  "pul biber"
+"""
+import html
 import re
 
-# ---------------------------------------------------------------------------
-# 1) İngilizce tarif malzemelerini sadeleştirme
-#    "2 Tbsp. extra-virgin olive oil, divided" -> "olive oil"
-# ---------------------------------------------------------------------------
-UNITS = {
-    "cup", "cups", "tbsp", "tablespoon", "tablespoons", "tsp", "teaspoon", "teaspoons",
-    "oz", "ounce", "ounces", "lb", "lbs", "pound", "pounds", "g", "gram", "grams", "kg",
-    "ml", "l", "liter", "liters", "quart", "quarts", "pint", "pints", "gallon", "inch",
-    "inches", "clove", "cloves", "can", "cans", "jar", "package", "packages", "pkg",
-    "bunch", "bunches", "sprig", "sprigs", "pinch", "dash", "stick", "sticks", "slice",
-    "slices", "piece", "pieces", "head", "heads", "stalk", "stalks", "handful", "bag",
-    "box", "bottle", "container", "envelope", "qt", "pt", "c", "t", "x",
-}
-DESCRIPTORS = {
-    "large", "small", "medium", "fresh", "freshly", "dried", "chopped", "finely", "coarsely",
-    "roughly", "thinly", "thickly", "sliced", "diced", "minced", "grated", "shredded",
-    "crushed", "ground", "peeled", "seeded", "trimmed", "halved", "quartered", "cubed",
-    "divided", "packed", "softened", "melted", "cold", "warm", "hot", "room", "temperature",
-    "optional", "plus", "more", "extra", "virgin", "boneless", "skinless", "whole", "raw",
-    "cooked", "uncooked", "unsalted", "salted", "toasted", "roasted", "lightly", "very",
-    "thin", "thick", "about", "into", "for", "serving", "garnish", "taste", "to", "and",
-    "or", "of", "the", "a", "an", "with", "without", "such", "as", "each", "cut", "torn",
-    "rinsed", "drained", "patted", "dry", "at", "in", "on", "inch-thick", "store-bought",
-    "good", "quality", "best", "preferably", "if", "needed", "kosher", "flaky", "coarse",
-    "fine", "pure", "organic", "frozen", "thawed", "ripe", "firm", "tender", "leaves",
-    "leaf", "zest", "juice", "juiced", "zested", "few", "some", "other", "your", "favorite",
-    "beaten", "additional", "packaged", "real", "flat", "lukewarm", "chilled", "large",
-    "freshly", "squeezed", "scrubbed", "pitted", "stemmed", "cored", "sifted", "level",
-}
-COLORS = {"red", "green", "yellow", "white", "black", "orange", "purple", "golden", "brown"}
 FRACTIONS = "¼½¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘⅙⅚"
-
-# Malzemenin kendisi değil, ondan yapılan bir ürün olduğunu gösteren kelimeler.
-# "chicken" kullanıcıda varsa "chicken broth" eşleşmiş sayılmamalı.
-DERIVED = {
-    "broth", "stock", "bouillon", "powder", "sauce", "paste", "extract", "soup",
-    "seasoning", "vinegar", "ketchup", "cube", "liqueur", "syrup", "jam", "flake",
-}
-
-# Neredeyse her mutfakta bulunan, "eksik" sayılmayacak malzemeler
-STAPLES = {
-    "pepper", "water", "oil", "sugar", "ice", "cooking spray", "canola", "grapeseed",
-    "nonstick vegetable oil spray", "granulated sugar", "peppercorn", "black peppercorn",
-}
-
-
-def singularize(word: str) -> str:
-    if len(word) <= 3 or word.endswith(("ss", "us", "is")):
-        return word
-    if word.endswith("ies"):
-        return word[:-3] + "y"
-    if word.endswith("oes"):
-        return word[:-2]
-    if word.endswith("s"):
-        return word[:-1]
-    return word
-
-
-def clean_ingredient(text: str) -> str | None:
-    """Ham malzeme satırını çekirdek malzeme adına indirger."""
-    s = text.lower()
-    s = re.sub(r"\([^)]*\)", " ", s)          # parantez içleri
-    s = s.split(",")[0]                        # virgülden sonrası genelde açıklama
-    s = re.split(r"\bor\b", s)[0]             # "butter or margarine" -> "butter"
-    # "ground beef" kıymadır; "ground" kelimesi aşağıda silineceği için korunur
-    s = re.sub(r"\bground (beef|pork|lamb|turkey|chicken|meat|veal)\b", r"mince \1", s)
-    s = re.sub(rf"[\d{FRACTIONS}/.\-–]+", " ", s)
-    words = [w for w in re.findall(r"[a-zà-ÿ]+", s) if w not in UNITS and w not in DESCRIPTORS]
-    words = [singularize(w) for w in words]
-    if all(w in COLORS for w in words):   # sadece "red" kaldıysa anlamsız
-        return None
-    result = " ".join(words).strip()
-    return result or None
-
-
-def word_set(s: str) -> set[str]:
-    return set(s.split())
-
-
-def matches(user_ing: str, recipe_ing: str) -> bool:
-    """'chicken' ~ 'chicken breast' gibi kelime alt kümesi eşleşmesi (iki yönlü).
-
-    Fazladan kelime bir türev ürünü gösteriyorsa eşleşme sayılmaz:
-    'chicken' ~ 'chicken broth' değildir.
-    """
-    u, r = word_set(user_ing), word_set(recipe_ing)
-    if not (u and r):
-        return False
-    if u <= r:
-        return not ((r - u) & DERIVED)
-    if r <= u:
-        return not ((u - r) & DERIVED)
-    return False
-
-
-def is_staple(recipe_ing: str) -> bool:
-    words = word_set(recipe_ing)
-    return (
-        recipe_ing in STAPLES
-        or "salt" in words
-        or recipe_ing.endswith(" oil")
-        or recipe_ing in {"black pepper", "white pepper", "ground pepper"}
-    )
-
-
-# ---------------------------------------------------------------------------
-# 2) Türkçe -> İngilizce sözlük (LLM'e ulaşılamadığında yedek)
-# ---------------------------------------------------------------------------
-TR_EN = {
-    "tavuk göğsü": "chicken breast", "tavuk but": "chicken thigh", "dana eti": "beef",
-    "kuzu eti": "lamb", "zeytin yağı": "olive oil", "zeytinyağı": "olive oil",
-    "tereyağı": "butter", "sıvı yağ": "vegetable oil", "toz şeker": "sugar",
-    "krem peynir": "cream cheese", "beyaz peynir": "feta", "kaşar": "cheddar",
-    "pul biber": "red pepper flakes", "karabiber": "black pepper", "salça": "tomato paste",
-    "soğan": "onion", "sarımsak": "garlic", "tavuk": "chicken", "biber": "bell pepper",
-    "domates": "tomato", "patates": "potato", "havuç": "carrot", "kıyma": "ground beef",
-    "et": "beef", "yumurta": "egg", "süt": "milk", "peynir": "cheese", "yoğurt": "yogurt",
-    "un": "flour", "pirinç": "rice", "makarna": "pasta", "mantar": "mushroom",
-    "ıspanak": "spinach", "patlıcan": "eggplant", "kabak": "zucchini", "limon": "lemon",
-    "maydanoz": "parsley", "nane": "mint", "fasulye": "bean", "nohut": "chickpea",
-    "mercimek": "lentil", "balık": "fish", "somon": "salmon", "karides": "shrimp",
-    "salatalık": "cucumber", "marul": "lettuce", "elma": "apple", "muz": "banana",
-    "çilek": "strawberry", "şeker": "sugar", "bal": "honey", "krema": "cream",
-    "mısır": "corn", "bezelye": "pea", "brokoli": "broccoli", "karnabahar": "cauliflower",
-    "lahana": "cabbage", "hindi": "turkey", "kuzu": "lamb", "sucuk": "sausage",
-    "ceviz": "walnut", "badem": "almond", "çikolata": "chocolate", "fıstık": "peanut",
-    "portakal": "orange", "avokado": "avocado", "zencefil": "ginger", "fesleğen": "basil",
-    "kekik": "thyme", "dereotu": "dill", "pırasa": "leek", "kereviz": "celery",
-    "turp": "radish", "bulgur": "bulgur", "kinoa": "quinoa", "tuz": "salt",
-    "pastırma": "pastrami", "sosis": "sausage", "jambon": "ham", "hamsi": "anchovy",
-    "ton balığı": "tuna", "kişniş": "cilantro", "tarçın": "cinnamon", "kimyon": "cumin",
-    "zeytin": "olive", "armut": "pear", "şeftali": "peach", "kayısı": "apricot",
-    "üzüm": "grape", "kiraz": "cherry", "ananas": "pineapple", "hindistan cevizi": "coconut",
-    "vanilya": "vanilla", "kakao": "cocoa", "ekmek": "bread", "tortilla": "tortilla",
-}
 
 
 def tr_lower(s: str) -> str:
     return s.replace("I", "ı").replace("İ", "i").lower()
 
 
-def dictionary_extract(text: str) -> tuple[list[str], list[str]]:
-    """Türkçe serbest metinden sözlükle malzeme çıkarır.
+# ---------------------------------------------------------------------------
+# 1) Yazım birliği: aynı malzemenin farklı yazımları tek biçime indirilir
+# ---------------------------------------------------------------------------
+ALIASES = [
+    # kısaltılmış ölçüler: "tatlı k.", "y. kaşığı", "çay k" -> silinir
+    (r"\b(su|çay|yemek|tatlı|kahve|çorba|y|t|ç)\.?\s*(bardağı\w*|bardak\w*|kaşığı\w*|kaşık\w*|fincanı\w*|k|b)\b\.?", " "),
+    (r"\b(limonsuyu|limonun suyu)\b", "limon suyu"),
+    (r"\bportakalın suyu\b", "portakal suyu"),
+    (r"\bceviz içi\b", "ceviz"),
+    (r"\byumurta(nın)? (beyazı|akı)\b", "yumurta akı"),
+    (r"\bkabartma ?tozu\b", "kabartma tozu"),
+    (r"\bçörek ?otu\b", "çörek otu"),
+    (r"\bkrem ?[sş]anti\b", "krem şanti"),
+    (r"\b(tereyağ|teremyağ|teremyağı)\b", "tereyağı"),   # Teremyağ: tereyağı markası
+    (r"\bkiyma\b", "kıyma"),
+    (r"\byesil\b", "yeşil"),
+    (r"\bsogan\b", "soğan"),
+    (r"\bsivribiber\b", "sivri biber"),
+    (r"\bkörü\b", "köri"),
+    (r"\b(kırmızı )?pul ?biber\b", "pul biber"),
+    (r"\bkara biber\b", "karabiber"),
+    (r"\b(kırmızı toz biber|toz kırmızı biber|kırmızı biber tozu)\b", "toz biber"),
+    (r"\bsıvı ?yağ(ı)?\b", "sıvı yağ"),
+    (r"\bayçiçe(k|ği) ?yağı\b", "sıvı yağ"),
+    (r"\bzeytin ?yağı?\b", "zeytinyağı"),
+    (r"\btere ?yağı\b", "tereyağı"),
+    (r"\bhindistan ?cevizi(nin)?\b", "hindistancevizi"),
+    (r"\bsarımsak dişi\b", "sarımsak"),
+    (r"\bmaydonoz\b", "maydanoz"),
+    (r"\bsalca\b", "salça"),
+]
 
-    Türkçe ekler için basit bir kök kuralı kullanır: kelime sözlükteki bir
-    anahtarla başlıyorsa ("soğanı", "tavuklu") o anahtara eşlenir.
+# İyelik ekli biçimleri yalın hale getirir ("dana eti" -> "dana et")
+STEMS = {
+    "eti": "et", "sütü": "süt", "göğsü": "göğüs", "butu": "but", "kıyması": "kıyma",
+    "salçası": "salça", "sosu": "sos", "unu": "un", "yağı": "yağ",
+    "ezmesi": "ezme", "pekmezi": "pekmez", "sirkesi": "sirke", "peyniri": "peynir",
+    "yoğurdu": "yoğurt", "cevizi": "ceviz", "fıstığı": "fıstık", "biberi": "biber",
+    "fasulyesi": "fasulye", "nişastası": "nişasta", "reçeli": "reçel", "şurubu": "şurup",
+    "çikolatası": "çikolata", "kreması": "krema", "kabuğu": "kabuk", "yaprağı": "yaprak",
+    "unları": "un", "şekeri": "şeker", "domatesi": "domates", "soğanı": "soğan", "patatesi": "patates",
+}
+
+# ---------------------------------------------------------------------------
+# 2) Atılacak kelimeler: ölçüler, miktarlar, hazırlık sıfatları
+# ---------------------------------------------------------------------------
+UNIT_PHRASES = [  # uzun olanlar önce: "su bardağından" -> "su bardağı" + "ndan" kalmasın
+    "su bardağından", "su bardağının", "çay bardağından", "yemek kaşığından",
+    "tatlı kaşığından", "çay kaşığından", "su bardağı", "çay bardağı", "kahve fincanı", "yemek kaşığı", "tatlı kaşığı",
+    "çay kaşığı", "kahve kaşığı", "orta boy", "büyük boy", "küçük boy", "oda sıcaklığında",
+    "yeteri kadar", "isteğe göre", "isteğe bağlı", "göz kararı", "damak tadına göre",
+    "tadına göre", "tada göre", "küp küp", "ince ince", "iri iri",
+]
+DROP_WORDS = {
+    # ölçü ve kap
+    "bardak", "bardağı", "bardağından", "kaşık", "kaşığı", "kaşı", "fincan", "fincanı",
+    "adet", "tane", "gr", "gram", "g", "kg", "kilo", "kilogram", "ml", "lt", "l", "litre",
+    "cl", "paket", "paketi", "demet", "tutam", "avuç", "dilim", "diş", "baş", "kase",
+    "kutu", "kavanoz", "şişe", "parça", "kalıp", "kare", "y", "t", "ç", "sb", "yk", "tk", "çk",
+    # miktar
+    "silme", "tepeleme", "dolusu", "dolu", "yarım", "çeyrek", "buçuk", "bir", "iki", "üç",
+    "dört", "beş", "altı", "kadar", "biraz", "az", "fazla", "yeteri", "yeterince",
+    "miktar", "miktarda", "boy", "orta", "büyük", "küçük", "ufak", "iri", "çimdik",
+    "parmak", "eksik", "her", "poşet", "aldığı", "alabildiği", "alacak", "aldıkça",
+    "hazırda", "içi", "rendesi", "rende", "dal", "dalı", "civarında", "civarı", "yaklaşık",
+    # hazırlık ve sıcaklık
+    "doğranmış", "kıyılmış", "rendelenmiş", "haşlanmış", "ezilmiş", "dövülmüş",
+    "eritilmiş", "çekilmiş", "öğütülmüş", "süzülmüş", "ıslatılmış", "yıkanmış",
+    "soyulmuş", "dilimlenmiş", "küp", "jülyen", "halka", "ince", "kalın", "kavrulmuş", "kurutulmuş",
+    "sıcak", "ılık", "soğuk", "kaynar", "kaynamış", "oda", "sıcaklığında", "çırpılmış",
+    # dolgu
+    "ve", "ile", "için", "isteğe", "göre", "bağlı", "olarak", "ya", "da", "de", "veya",
+    "yada", "ayrıca", "ekstra", "hazır", "ev", "yapımı", "üzeri", "üzerine", "servis",
+    "süslemek", "taze", "sade",
+}
+
+COLORS = {"yeşil", "kırmızı", "sarı", "siyah", "beyaz", "mor", "turuncu"}
+
+# Bu kelimelerden biri fazladan geçiyorsa ürün, malzemenin kendisi değildir:
+# "tavuk" elinde varsa "tavuk suyu" eşleşmiş sayılmaz.
+DERIVED = {
+    "suyu", "salça", "sos", "ezme", "pekmez", "sirke", "aroması", "esansı", "çorbası",
+    "bulyon", "reçel", "şurup", "likörü", "yağ", "nişasta", "cips", "püresi", "unu",
+}
+FRUITS_WITH_JUICE = {"limon", "portakal", "nar", "greyfurt", "mandalina", "elma"}
+
+# Sadece birebir aynı yazıldığında eşleşen baharatlar ("biber" != "pul biber")
+EXACT_ONLY = {"pul biber", "toz biber", "karabiber", "isot", "kırmızı biber salçası"}
+
+# Neredeyse her evde bulunan, "eksik" sayılmayacak malzemeler
+STAPLES = {
+    "tuz", "karabiber", "pul biber", "toz biber", "kimyon", "nane", "kekik", "su",
+    "sıvı yağ", "zeytinyağı", "yağ", "şeker", "toz şeker", "buz",
+}
+
+# Malzeme değil, açıklama cümlesi olan satırları yakalar
+NOTE_PATTERN = re.compile(r"(abilirsiniz|ebilirsiniz|yabilirsiniz|kullan|tercih|yerine)")
+
+
+def _normalize(s: str) -> str:
+    s = tr_lower(html.unescape(s))
+    for pattern, repl in ALIASES:
+        s = re.sub(pattern, repl, s)
+    return s
+
+
+def _clean_part(s: str) -> str | None:
+    s = re.sub(rf"[\d{FRACTIONS}/.\-–%]+", " ", s)
+    for phrase in UNIT_PHRASES:
+        s = s.replace(phrase, " ")
+    words = re.findall(r"[a-zçğıöşüâîû]+", s)
+    words = [STEMS.get(w, w) for w in words if w not in DROP_WORDS]
+    if not words or len(words) > 4 or all(w in COLORS for w in words):
+        return None   # sadece "yeşil" kaldıysa anlamsız
+    result = " ".join(words)
+    return result if len(result) >= 2 else None
+
+
+def split_ingredient_line(text: str) -> list[str]:
+    """Bir malzeme satırını çekirdek malzeme adlarına ayırır.
+
+    "Tuz, pul biber, nane"  -> ["tuz", "pul biber", "nane"]
+    Açıklama cümleleri ve "Hamuru için:" gibi başlıklar boş liste döner.
     """
-    words = re.findall(r"[a-zçğıöşü]+", tr_lower(text))
-    found_tr, found_en = [], []
+    s = _normalize(text)
+    s = re.sub(r"\([^)]*\)?", " ", s)                 # parantez içleri (kapanmamış olsa da)
+    s = re.sub(r"(\d)\s*[,.]\s*(\d)", r"\1.\2", s)    # "2,5" ve "1. 5" sayıları
+    if NOTE_PATTERN.search(s) or len(s.split()) > 12:
+        return []
+    if s.strip().endswith(":") or (re.search(r"\biçin\b", s) and not re.search(r"\d", s)):
+        return []
+    parts = re.split(r"[,;]|\bve\b|\s(?=\d)", s)
+    out = []
+    for part in parts:
+        part = re.split(r"\b(veya|ya da|yada)\b", part)[0]   # alternatiflerden ilki
+        cleaned = _clean_part(part)
+        if cleaned and cleaned not in out:
+            out.append(cleaned)
+    return out
+
+
+def clean_ingredient(text: str) -> str | None:
+    """Tek bir malzeme adını sadeleştirir (kullanıcı girdisi için)."""
+    parts = split_ingredient_line(text)
+    return parts[0] if parts else None
+
+
+# ---------------------------------------------------------------------------
+# 3) Eşleştirme
+# ---------------------------------------------------------------------------
+def word_set(s: str) -> set[str]:
+    return set(s.split())
+
+
+def _extra_is_derived(base: set[str], extra: set[str]) -> bool:
+    derived = extra & DERIVED
+    if not derived:
+        return False
+    # "limon" elinde varsa "limon suyu" kullanılabilir
+    return not (derived == {"suyu"} and base & FRUITS_WITH_JUICE)
+
+
+def matches(user_ing: str, recipe_ing: str) -> bool:
+    """'tavuk' ~ 'tavuk göğüs', 'soğan' ~ 'kuru soğan' gibi kelime alt kümesi eşleşmesi.
+
+    Fazladan kelime bir türev ürünü gösteriyorsa eşleşme sayılmaz
+    ('domates' ~ 'domates salça' değildir).
+    """
+    if user_ing == recipe_ing:
+        return True
+    if user_ing in EXACT_ONLY or recipe_ing in EXACT_ONLY:
+        return False
+    u, r = word_set(user_ing), word_set(recipe_ing)
+    if not (u and r):
+        return False
+    if u <= r:
+        return not _extra_is_derived(u, r - u)
+    if r <= u:
+        return not _extra_is_derived(r, u - r)
+    return False
+
+
+def is_staple(recipe_ing: str) -> bool:
+    base = " ".join(w for w in recipe_ing.split() if w not in {"kuru", "kırmızı"})
+    return recipe_ing in STAPLES or base in STAPLES or "tuz" in word_set(recipe_ing)
+
+
+# ---------------------------------------------------------------------------
+# 4) Sözlük yedeği: Gemini'ye ulaşılamazsa kullanıcı metninden malzeme çıkarır.
+#    Sözlük, veri setinde sık geçen malzeme adlarından otomatik oluşturulur.
+# ---------------------------------------------------------------------------
+SUFFIXES = sorted([
+    "ları", "leri", "lar", "ler", "lı", "li", "lu", "lü", "sı", "si", "su", "sü",
+    "ım", "im", "um", "üm", "ımız", "imiz", "dan", "den", "tan", "ten", "da", "de",
+    "ta", "te", "yı", "yi", "yu", "yü", "nı", "ni", "ı", "i", "u", "ü",
+], key=len, reverse=True)
+
+
+def _stem_candidates(token: str) -> list[str]:
+    cands = [token, STEMS.get(token, token)]
+    for suf in SUFFIXES:
+        if token.endswith(suf) and len(token) - len(suf) >= 2:
+            cands.append(token[: -len(suf)])
+    return cands
+
+
+def dictionary_extract(text: str, vocab: set[str]) -> list[str]:
+    """Serbest metinden, `vocab` içinde geçen malzemeleri bulur.
+
+    Önce iki kelimelik ifadelere ("tavuk göğüs"), sonra tek kelimelere bakar;
+    "soğanları", "tavuklu" gibi ekli kelimeler kökleriyle denenir.
+    """
+    words = re.findall(r"[a-zçğıöşüâîû]+", _normalize(text))
+    found: list[str] = []
     i = 0
     while i < len(words):
         hit = None
-        # Önce iki kelimelik ifadeler ("tavuk göğsü", "pul biber")
         if i + 1 < len(words):
-            hit = _lookup(words[i] + " " + words[i + 1], multi_word=True)
+            for a in _stem_candidates(words[i]):
+                for b in _stem_candidates(words[i + 1]):
+                    if f"{a} {b}" in vocab:
+                        hit = f"{a} {b}"
+                        break
+                if hit:
+                    break
             if hit:
                 i += 2
         if not hit:
-            hit = _lookup(words[i], multi_word=False)
+            hit = next((c for c in _stem_candidates(words[i]) if c in vocab), None)
             i += 1
-        if hit and hit[0] not in found_tr:
-            found_tr.append(hit[0])
-            found_en.append(hit[1])
-    return found_tr, found_en
-
-
-def _lookup(token: str, multi_word: bool) -> tuple[str, str] | None:
-    keys = [k for k in TR_EN if (" " in k) == multi_word]
-    if token in keys:
-        return token, TR_EN[token]
-    # Kök eşleşmesi: en uzun anahtarı tercih et; çok kısa anahtarlarda yapma
-    candidates = [k for k in keys if len(k) >= 4 and token.startswith(k)]
-    if candidates:
-        k = max(candidates, key=len)
-        return k, TR_EN[k]
-    return None
+        if hit and hit not in found:
+            found.append(hit)
+    return found
