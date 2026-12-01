@@ -1,0 +1,3 @@
+# İsteğe bağlı: anlamsal (embedding) arama için. Kurulumu büyüktür (PyTorch içerir).
+-r requirements.txt
+sentence-transformers
