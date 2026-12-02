@@ -36,6 +36,8 @@ class Weights:
     cov: float = 0.35
     miss: float = 0.25
     div: float = 0.25   # listede henüz kullanılmamış malzemeni kullanan tarife verilen bonus
+    idf: bool = True     # kapsamada nadirlik ağırlığı (kapatılırsa her malzeme eşit sayılır)
+    pantry: bool = True  # soğan, sarımsak gibi eksikler hafif sayılsın mı
 
 
 @dataclass
@@ -129,11 +131,11 @@ class Recommender:
             cand_idx = np.unique(np.concatenate([cand_idx, kw_idx]))
 
         # 1 + idf: nadir malzeme daha değerli, ama yumurta gibi yaygın malzemeler de sıfırlanmasın
-        weight = {u: 1.0 + self.idf(u) for u in user}
+        weight = {u: 1.0 + self.idf(u) if w.idf else 1.0 for u in user}
         total_weight = sum(weight.values()) or 1.0
 
         def miss_weight(r: str) -> float:
-            return PANTRY_WEIGHT if _pantry(r) else 1.0
+            return PANTRY_WEIGHT if w.pantry and _pantry(r) else 1.0
 
         results = []
         for i in cand_idx:

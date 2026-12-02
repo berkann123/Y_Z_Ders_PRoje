@@ -88,8 +88,43 @@ Veri setinde fotoğraf olmadığı için `assets/images/` içinde Wikimedia Comm
 
 - Demo sorgularıyla sonuçları kontrol et (Gemini kotası harcamaz): `python -m src.check`
   (kendi sorguların için: `python -m src.check "kıyma, patlıcan" "mercimek, soğan"`)
+- Sistemi test setiyle değerlendir: `python -m src.evaluate` (sonuç: `reports/degerlendirme.md`)
 - Hesabında kullanılabilen Gemini modellerini listele: `python -m src.llm`
 - Tarif sayısını değiştirmek için `.env` içine `N_RECIPES=...` yaz ve 3. adımı tekrarla.
+
+## Değerlendirme
+
+`src/evaluate.py` içinde 25 sorguluk bir test seti vardır. Her sorgu için beklenen yemekler elle
+tanımlanmıştır (ör. "kıyma, patlıcan, domates, soğan" → karnıyarık, musakka, patlıcan kebabı…).
+Aynı test seti farklı sistem ayarlarıyla çalıştırılır; böylece her iyileştirmenin etkisi ayrı ölçülür:
+
+| Sistem | İsabet@5 | İlk sonuç doğru | Malzeme kapsama@5 | Alınacak eksik (ort.) |
+|---|---|---|---|---|
+| Sadece anlamsal benzerlik | 41% | 40% | 80% | 1,71 |
+| Karma skor (eski sistem) | 95% | 96% | 99% | 0,82 |
+| + nadirlik ağırlığı (IDF) | 96% | 96% | 99% | 0,81 |
+| + yumuşak eksik cezası | 96% | 100% | 99% | 0,49 |
+| + çeşitlilik (**yeni sistem**) | 96% | 100% | 100% | 0,50 |
+| Yeni sistem, TF-IDF ile | 95% | 92% | 100% | 0,78 |
+
+- **İsabet@5:** İlk 5 sonucun kaçı beklenen yemeklerden.
+- **Malzeme kapsama@5:** Yazılan malzemelerin kaçı ilk 5 sonucun en az birinde kullanılıyor.
+- **Alınacak eksik:** Bir sonuç için markete gitmeyi gerektiren ortalama malzeme sayısı.
+
+Çıkarımlar:
+- Yalnızca anlamsal benzerlik yetersiz: "kıyma, patlıcan, domates, soğan" için ilk sonuç
+  "Güveçte Karides". Malzeme kapsamasını ölçen karma skor, isabeti %41'den %95'e çıkarıyor.
+- Yumuşak eksik cezası, alınması gereken malzeme sayısını yaklaşık yarıya indiriyor (0,81 → 0,49)
+  ve ilk sonucun doğruluğunu %100'e çıkarıyor.
+- Çeşitlilik, malzemeleri birbirinden farklı sorgularda (ör. "brokoli, limon, enginar, havuç")
+  tüm malzemelerin ilk 5'te temsil edilmesini sağlıyor.
+- Test seti, "galeta unu" yazan kullanıcıya un içeren mantı tariflerinin önerildiği bir eşleştirme
+  hatasını da ortaya çıkardı (düzeltildi: "galeta un", "mısır un" artık "un" yerine geçmiyor).
+
+Sınırlar: Test seti küçüktür (25 sorgu) ve ilgililik başlıktaki yemek adına göre otomatik
+belirlenir. Etiketler bir kez sonuçlara bakılarak yalnızca yazım farkları için düzeltilmiştir
+("sütlacı", "böreği", "fasülye"). Sonuçlar kesin bir başarı oranı değil, sistem ayarlarını
+birbiriyle karşılaştırmak için kullanılmalıdır.
 
 ## Notlar
 

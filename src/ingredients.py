@@ -99,6 +99,11 @@ DERIVED = {
 }
 FRUITS_WITH_JUICE = {"limon", "portakal", "nar", "greyfurt", "mandalina", "elma"}
 
+# "un" ile birleşince başka bir ürün olan kelimeler: "galeta un" ne "un" yerine
+# kullanılabilir ne de "un" onun yerine
+FLOUR_KINDS = {"galeta", "mısır", "pirinç", "nohut", "badem", "hindistan", "cevizi",
+               "karabuğday", "kestane", "keçiboynuzu", "yulaf", "fındık", "patates"}
+
 # Sadece birebir aynı yazıldığında eşleşen baharatlar ("biber" != "pul biber")
 EXACT_ONLY = {"pul biber", "toz biber", "karabiber", "isot", "kırmızı biber salçası"}
 
@@ -177,6 +182,8 @@ def word_set(s: str) -> set[str]:
 
 
 def _extra_is_derived(base: set[str], extra: set[str]) -> bool:
+    if base == {"un"} and extra & FLOUR_KINDS:
+        return True
     derived = extra & DERIVED
     if not derived:
         return False
