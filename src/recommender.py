@@ -180,6 +180,8 @@ class Recommender:
         chosen = []
         while pool and len(chosen) < k:
             def gain(r: dict) -> float:
+                if not chosen:   # ilk sonuç yalnızca skora göre seçilir
+                    return 0.0
                 return bonus * sum(weight[u] for u in r["matched_user"] if u not in covered) / total
             j = max(range(len(pool)), key=lambda j: pool[j]["score"] + gain(pool[j]))
             r = pool.pop(j)

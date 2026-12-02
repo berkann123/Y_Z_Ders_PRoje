@@ -5,11 +5,14 @@
 """
 import html
 import re
+import unicodedata
 
 FRACTIONS = "¼½¾⅓⅔⅛⅜⅝⅞⅕⅖⅗⅘⅙⅚"
 
 
 def tr_lower(s: str) -> str:
+    # NFC: ayrışık yazılmış harfleri ("g" + işaret) tek harfe ("ğ") birleştirir
+    s = unicodedata.normalize("NFC", s)
     return s.replace("I", "ı").replace("İ", "i").lower()
 
 
@@ -43,7 +46,32 @@ ALIASES = [
     (r"\bsarımsak dişi\b", "sarımsak"),
     (r"\bmaydonoz\b", "maydanoz"),
     (r"\bsalca\b", "salça"),
+    # yazım hataları ve ayrı/bitişik yazımlar
+    (r"\bkas[ıi]ğ", "kaşığ"),                           # "tatlı kasığı" -> kaşığı
+    (r"\b(yarim|yarın)\b", "yarım"),
+    (r"\b(dış|dis|diş)\s+(rendelenmi[sş]\s+)?sarımsak", "sarımsak"),
+    (r"\bay ?çiçe(k|ği)? ?yağ(ı)?\b", "sıvı yağ"),
+    (r"\bkuş ?başı\b", "kuşbaşı"),
+    (r"\bdere ?otu\b", "dereotu"),
+    (r"\bsemiz ?otu\b", "semizotu"),
+    (r"\bkeçi ?boynuzu\b", "keçiboynuzu"),
+    # ölçü olarak kullanılan kaplar: "1 türk kahvesi fincanı sıvı yağ", "1 çay tabağı kaşar"
+    (r"\btürk kahvesi (fincanı\w*)?\s*(?=(un|şeker|toz şeker|pudra şekeri|sıvı yağ|su|süt|"
+     r"yoğurt|krema|tereyağı|zeytinyağı|irmik|nişasta|mısır|ceviz|fındık|kakao|yağ)\b)", " "),
+    (r"\b(türk )?kahve fincanı\w*", " "),
+    (r"\bçay tabağı\w*", " "),
+    (r"\bkibrit kutusu\w*", " "),
+    (r"\b(çorba |sos |salata |küçük |orta )?kase(si|sı)?\w*\b", " "),
+    (r"\b(su|çay) bar\b\.?", " "),
+    # yalnızca miktar bildiren "damla": "birkaç damla limon" (ama "damla çikolata" kalır)
+    (r"\b((bir ?)?kaç |bir )?damla (?=(limon|sıvı yağ|zeytinyağı|vanilya|gıda|sirke))", " "),
+    # malzeme değil kap / araç / marka
+    (r"\b(vestel|sütaş|pınar|içim|torku|ülker|oetker|nestle|knorr|maggi)\b", " "),
 ]
+
+# Malzeme değil, mutfak gereci olan satırlar tamamen atılır
+NON_FOOD = re.compile(r"pişirici|folyo|pişirme kağıd|yağlı kağıt|streç|kürdan|"
+                      r"tencere|mutfak robot|blender|rondo")
 
 # İyelik ekli biçimleri yalın hale getirir ("dana eti" -> "dana et")
 STEMS = {
@@ -65,6 +93,9 @@ UNIT_PHRASES = [  # uzun olanlar önce: "su bardağından" -> "su bardağı" + "
     "çay kaşığı", "kahve kaşığı", "orta boy", "büyük boy", "küçük boy", "oda sıcaklığında",
     "yeteri kadar", "isteğe göre", "isteğe bağlı", "göz kararı", "damak tadına göre",
     "tadına göre", "tada göre", "küp küp", "ince ince", "iri iri",
+    "oda ısısında", "sıcağa yakın", "litreye yakın", "damak tadınıza", "damak zevkinize",
+    "üzerini geçecek", "bıçak ucuyla", "bıçağın ucuyla", "çekirdeği çıkarılmış",
+    "arzuya göre", "arzu eden",
 ]
 DROP_WORDS = {
     # ölçü ve kap
@@ -87,6 +118,22 @@ DROP_WORDS = {
     "ve", "ile", "için", "isteğe", "göre", "bağlı", "olarak", "ya", "da", "de", "veya",
     "yada", "ayrıca", "ekstra", "hazır", "ev", "yapımı", "üzeri", "üzerine", "servis",
     "süslemek", "taze", "sade",
+    # veri incelemesinde bulunan dolgu kelimeleri ("yakın sıvı yağ", "1'er pul biber")
+    "yakın", "birkaç", "kaç", "çok", "bol", "bolca", "birazcık", "şu", "er", "ar", "şer", "şar",
+    "içine", "ayırdığımız", "ayırdığınız", "ayrılmış", "arzuya", "istediğiniz", "dilediğiniz",
+    "tadınıza", "zevkinize", "damak", "mililitre", "mi", "top", "tablet", "pk", "fiske",
+    "bağ", "sap", "ölçü", "olgun", "ucuyla", "kırılmış", "ufalanmış", "didiklenmiş",
+    "sıkılmış", "yumuşamış", "rendelenmis", "ısısında", "yemeklik", "karışımı", "karışımları",
+    "karışık", "file", "kalan", "geri", "kenara", "kontrollü", "ekleyin", "ekleyerek", "dışına",
+    "olsun", "vs", "vb",
+}
+
+# Sık kullanılan tek parça malzemeler: "tuz karabiber pul biber" gibi virgülsüz
+# yazılmış listeler bunlara bölünür
+ATOMIC = {
+    "tuz", "karabiber", "pul biber", "toz biber", "kimyon", "nane", "kekik", "sumak",
+    "zerdeçal", "susam", "çörek otu", "sıvı yağ", "zeytinyağı", "tereyağı", "maydanoz",
+    "dereotu", "isot", "yenibahar", "tarçın", "zencefil", "köri", "su",
 }
 
 COLORS = {"yeşil", "kırmızı", "sarı", "siyah", "beyaz", "mor", "turuncu"}
@@ -133,12 +180,30 @@ def _normalize(s: str) -> str:
     return s
 
 
+def _split_atomic(name: str) -> list[str] | None:
+    """'tuz karabiber pul biber' -> ['tuz', 'karabiber', 'pul biber']; bölünemiyorsa None."""
+    words, out, i = name.split(), [], 0
+    while i < len(words):
+        for n in (2, 1):
+            piece = " ".join(words[i:i + n])
+            if len(words[i:i + n]) == n and piece in ATOMIC:
+                out.append(piece)
+                i += n
+                break
+        else:
+            return None
+    return out if len(out) >= 2 else None
+
+
 def _clean_part(s: str) -> str | None:
+    if NON_FOOD.search(s):
+        return None
     s = re.sub(rf"[\d{FRACTIONS}/.\-–%]+", " ", s)
     for phrase in UNIT_PHRASES:
         s = s.replace(phrase, " ")
     words = re.findall(r"[a-zçğıöşüâîû]+", s)
-    words = [STEMS.get(w, w) for w in words if w not in DROP_WORDS]
+    # tek harfli kalıntılar ("i un", "p vanilya") ve dolgu kelimeleri atılır
+    words = [STEMS.get(w, w) for w in words if w not in DROP_WORDS and len(w) > 1]
     if not words or len(words) > 4 or all(w in COLORS for w in words):
         return None   # sadece "yeşil" kaldıysa anlamsız
     result = " ".join(words)
@@ -163,8 +228,11 @@ def split_ingredient_line(text: str) -> list[str]:
     for part in parts:
         part = re.split(r"\b(veya|ya da|yada)\b", part)[0]   # alternatiflerden ilki
         cleaned = _clean_part(part)
-        if cleaned and cleaned not in out:
-            out.append(cleaned)
+        if not cleaned:
+            continue
+        for name in _split_atomic(cleaned) or [cleaned]:
+            if name not in out:
+                out.append(name)
     return out
 
 

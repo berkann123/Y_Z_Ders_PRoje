@@ -40,7 +40,14 @@ en iyi 300'er adayı birleştirilip birlikte puanlanır.
 (Hugging Face, Apache-2.0). Ön işlemede:
 
 - HTML kodları ve yazım farkları temizlenir ("pulbiber" → "pul biber", "sıvıyağ" → "sıvı yağ").
+- Veri setinde bazı Türkçe harfler ayrışık (Unicode NFD) saklanmıştır: "ğ" harfi "g" + ayrı bir
+  işaret olarak durur ve kelimeler bölünür ("bardag ı", "kas ar"). Tüm metinler NFC'ye çevrilir.
 - Malzeme satırları çekirdek adlara indirgenir ("2 adet orta boy kuru soğan" → "kuru soğan").
+  Ölçü olarak kullanılan kaplar ("1 türk kahvesi fincanı sıvı yağ", "1 çay tabağı kaşar"),
+  dolgu kelimeleri ("yakın", "birkaç damla", "1'er"), mutfak gereçleri ("pişirme kağıdı") atılır;
+  virgülsüz listeler ayrılır ("tuz karabiber pul biber" → tuz, karabiber, pul biber).
+  Aynı 19.566 tarifte bozuk görünen malzeme adı sayısı 1.791'den 20'ye, farklı malzeme adı
+  sayısı 10.888'den 9.440'a indi.
 - Aynı başlıklı tekrarlar atılır (154 bin → 101 bin), içlerinden 20.000 tarif seçilir.
 - ~275 dağınık kategori 14 ana gruba toplanır (Çorba, Tatlı, Et Yemekleri…).
 - Bebek maması gibi genel kullanıcıya uygun olmayan kategoriler çıkarılır.
@@ -100,12 +107,12 @@ Aynı test seti farklı sistem ayarlarıyla çalıştırılır; böylece her iyi
 
 | Sistem | İsabet@5 | İlk sonuç doğru | Malzeme kapsama@5 | Alınacak eksik (ort.) |
 |---|---|---|---|---|
-| Sadece anlamsal benzerlik | 41% | 40% | 80% | 1,71 |
-| Karma skor (eski sistem) | 95% | 96% | 99% | 0,82 |
-| + nadirlik ağırlığı (IDF) | 96% | 96% | 99% | 0,81 |
-| + yumuşak eksik cezası | 96% | 100% | 99% | 0,49 |
-| + çeşitlilik (**yeni sistem**) | 96% | 100% | 100% | 0,50 |
-| Yeni sistem, TF-IDF ile | 95% | 92% | 100% | 0,78 |
+| Sadece anlamsal benzerlik | 40% | 40% | 79% | 1,57 |
+| Karma skor (eski sistem) | 87% | 84% | 99% | 0,82 |
+| + nadirlik ağırlığı (IDF) | 89% | 84% | 99% | 0,84 |
+| + yumuşak eksik cezası | 91% | 84% | 99% | 0,50 |
+| + çeşitlilik (**yeni sistem**) | 91% | 84% | 100% | 0,50 |
+| Yeni sistem, TF-IDF ile | 92% | 100% | 100% | 0,78 |
 
 - **İsabet@5:** İlk 5 sonucun kaçı beklenen yemeklerden.
 - **Malzeme kapsama@5:** Yazılan malzemelerin kaçı ilk 5 sonucun en az birinde kullanılıyor.
@@ -113,21 +120,28 @@ Aynı test seti farklı sistem ayarlarıyla çalıştırılır; böylece her iyi
 
 Çıkarımlar:
 - Yalnızca anlamsal benzerlik yetersiz: "kıyma, patlıcan, domates, soğan" için ilk sonuç
-  "Güveçte Karides". Malzeme kapsamasını ölçen karma skor, isabeti %41'den %95'e çıkarıyor.
-- Yumuşak eksik cezası, alınması gereken malzeme sayısını yaklaşık yarıya indiriyor (0,81 → 0,49)
-  ve ilk sonucun doğruluğunu %100'e çıkarıyor.
+  "Güveçte Karides". Malzeme kapsamasını ölçen karma skor, isabeti %40'tan %87'ye çıkarıyor.
+- Nadirlik ağırlığı ve yumuşak eksik cezası isabeti %87'den %91'e çıkarıyor; yumuşak eksik
+  cezası alınması gereken malzeme sayısını da yaklaşık yarıya indiriyor (0,84 → 0,50).
 - Çeşitlilik, malzemeleri birbirinden farklı sorgularda (ör. "brokoli, limon, enginar, havuç")
-  tüm malzemelerin ilk 5'te temsil edilmesini sağlıyor.
-- Test seti, "galeta unu" yazan kullanıcıya un içeren mantı tariflerinin önerildiği bir eşleştirme
-  hatasını da ortaya çıkardı (düzeltildi: "galeta un", "mısır un" artık "un" yerine geçmiyor).
+  tüm malzemelerin ilk 5'te temsil edilmesini sağlıyor; ilk sonucu değiştirmiyor.
+- Bu test setinde kelime tabanlı TF-IDF, embedding'den biraz daha iyi sonuç veriyor (ilk sonuç
+  %100'e %84) ve 2-3 kat hızlı. Malzeme adları kısa ve kesin olduğu için kelime eşleşmesi güçlü;
+  embedding'in avantajı yazım farklarında ve anlamca yakın girdilerde ortaya çıkar.
+- Test seti iki gerçek hatayı da ortaya çıkardı ve ikisi de düzeltildi: "galeta unu" yazan
+  kullanıcıya mantı öneriliyordu ("galeta un" artık "un" yerine geçmiyor); çeşitlilik bonusu ilk
+  sonuca da uygulanıyordu.
 
 Sınırlar: Test seti küçüktür (25 sorgu) ve ilgililik başlıktaki yemek adına göre otomatik
-belirlenir. Etiketler bir kez sonuçlara bakılarak yalnızca yazım farkları için düzeltilmiştir
-("sütlacı", "böreği", "fasülye"). Sonuçlar kesin bir başarı oranı değil, sistem ayarlarını
-birbiriyle karşılaştırmak için kullanılmalıdır.
+belirlenir. Bu yüzden bazı doğru sonuçlar yanlış sayılır (ör. elma, tarçın, un, şeker için
+"Turta"). Etiketler bir kez sonuçlara bakılarak yalnızca yazım farkları için düzeltilmiştir
+("sütlacı", "böreği", "fasülye"); sonuçlara göre ayarlanmamıştır. Veri temizliği değiştiğinde
+seçilen 20.000 tarif de biraz değişir; bu yüzden yalnızca aynı veri üzerinde alınmış sonuçlar
+karşılaştırılmalıdır. Sonuçlar kesin bir başarı oranı değil, sistem ayarlarını birbiriyle
+karşılaştırmak için kullanılmalıdır.
 
 ## Notlar
 
-- Arama süresi 0,1 saniyenin altında. Uygulamanın ilk açılışı modeli yüklediği için ~20 sn sürer.
+- Arama süresi ~0,1 saniye. Uygulamanın ilk açılışı modeli yüklediği için ~20 sn sürer.
 - Gemini'ye ulaşılamazsa uygulama çökmez: malzemeler sözlükle ayıklanır.
 - Süre filtresi seçildiğinde süresi bilinmeyen tarifler (%3) gösterilmez.

@@ -8,6 +8,7 @@ import argparse
 import html
 import json
 import re
+import unicodedata
 import urllib.request
 from collections import Counter
 
@@ -84,7 +85,10 @@ def parse_servings(value) -> float:
 
 
 def clean_text(s) -> str:
-    s = re.sub(r"\s+", " ", html.unescape(str(s))).strip()
+    # Veri setinde bazı Türkçe harfler ayrışık (NFD) saklanmış: "ğ" = "g" + ayrı işaret.
+    # Birleştirilmezse kelimeler bölünür ("bardag ı", "kas ar").
+    s = unicodedata.normalize("NFC", html.unescape(str(s)))
+    s = re.sub(r"\s+", " ", s).strip()
     # Bazı tariflerde tereyağı yerine marka adı geçiyor ("Teremyağlı Pilav")
     return re.sub(r"Teremyağ", "Tereyağ", re.sub(r"teremyağ", "tereyağ", s))
 
