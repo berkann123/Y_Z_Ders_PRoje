@@ -35,6 +35,19 @@ en iyi 300'er adayı birleştirilip birlikte puanlanır.
 
 Tarifler Türk yemek sitelerinden derlenmiştir; kaynak sitelerin hakları saklıdır.
 
+## Fotoğraflar
+
+Veri setinde fotoğraf olmadığı için `assets/images/` içinde Wikimedia Commons'tan alınmış
+82 ücretsiz lisanslı fotoğraf (CC BY, CC BY-SA, CC0, kamu malı) bulunur (`src/images.py`):
+
+- **Yemeğe özel fotoğraf (~%37 tarif):** Başlık bilinen bir yemekle eşleşirse (menemen, mantı,
+  karnıyarık…) o yemeğin fotoğrafı gösterilir. Türkçede asıl yemek adı sonda olduğu ve "-lı/-li"
+  eki malzeme bildirdiği için "Sucuklu Makarna" makarna, "Tavuklu Sarma Börek" börek fotoğrafı alır.
+- **Kategori fotoğrafı (geri kalanlar):** Eşleşme yoksa kategorinin fotoğrafı "temsili görsel"
+  notuyla gösterilir.
+- Her fotoğrafın altında sahibi ve lisansı bağlantılı olarak yazar; bilgiler
+  `assets/images/credits.json` dosyasındadır. Fotoğrafları yeniden indirmek için: `python -m src.images`
+
 ## Kurulum
 
 1. Sanal ortam ve paketler (PyTorch dahil, birkaç yüz MB):

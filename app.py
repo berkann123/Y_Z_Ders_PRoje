@@ -5,6 +5,7 @@ import pandas as pd
 import streamlit as st
 
 from src import config, llm
+from src.images import image_for
 from src.recommender import Filters, Recommender, Weights
 
 st.set_page_config(page_title="Tarif Agent", page_icon="🍳", layout="wide")
@@ -94,14 +95,21 @@ top = ranked[: config.TOP_K]
 def render_card(rank: int, r: dict) -> None:
     matched = [query_to_display.get(m, m) for m in r["matched_user"]]
     with st.container(border=True):
-        img_col, txt_col = st.columns([1, 4])
+        img_col, txt_col = st.columns([1, 2])
         with img_col:
-            # Aşama 3'te yerini kategori görseli alacak
-            st.markdown(
-                f"<div style='font-size:4.5rem;text-align:center;line-height:1.4'>"
-                f"{GROUP_EMOJI.get(r['group'], '🍽️')}</div>",
-                unsafe_allow_html=True,
-            )
+            img = image_for(r["title"], r["group"])
+            if img:
+                st.image(img["path"], width="stretch")
+                author = img["author"] if len(img["author"]) <= 40 else img["author"][:37] + "…"
+                note = " · temsili görsel" if img["kind"] == "kategori" else ""
+                st.caption(f"📷 [{author}]({img['source']}) · "
+                           f"[{img['license']}]({img['license_url'] or img['source']}){note}")
+            else:  # fotoğraflar indirilmemişse kategori simgesi
+                st.markdown(
+                    f"<div style='font-size:4.5rem;text-align:center;line-height:1.4'>"
+                    f"{GROUP_EMOJI.get(r['group'], '🍽️')}</div>",
+                    unsafe_allow_html=True,
+                )
         with txt_col:
             st.subheader(f"{rank}. {r['title']}")
             meta = [f"🏷️ {r['group']}"]
