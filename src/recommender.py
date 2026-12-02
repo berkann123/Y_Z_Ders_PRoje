@@ -28,6 +28,8 @@ def _pantry(name: str) -> bool:
     return is_pantry(name)
 
 METHODS = {"tfidf": "TF-IDF (kelime tabanlı)", "embedding": "Embedding (anlamsal, çok dilli)"}
+# Test setinde TF-IDF daha isabetli ve hızlı çıktı (bkz. reports/degerlendirme.md)
+DEFAULT_METHOD = "tfidf"
 
 
 @dataclass
@@ -72,11 +74,7 @@ class Recommender:
             for name in core:
                 self._recipes_by_name[name].add(i)
         self._idf_cache: dict[str, float] = {}
-        self._embedder = None
-        if self.embeddings is not None:
-            # Modeli uygulama açılırken bir kere yükle; ilk sorgu beklemesin
-            from sentence_transformers import SentenceTransformer
-            self._embedder = SentenceTransformer(config.EMBED_MODEL)
+        self._embedder = None   # embedding modeli yalnızca o yöntem seçilince yüklenir (~20 sn)
 
     @property
     def methods(self) -> dict[str, str]:
@@ -100,6 +98,9 @@ class Recommender:
     # -- Vektörleştirme + benzerlik -------------------------------------------
     def _similarities(self, ingredients: list[str], method: str) -> np.ndarray:
         if method == "embedding":
+            if self._embedder is None:
+                from sentence_transformers import SentenceTransformer
+                self._embedder = SentenceTransformer(config.EMBED_MODEL)
             q = self._embedder.encode([embedding_text("", ingredients)], normalize_embeddings=True)
             return self.embeddings @ q[0]
         q = self.vectorizer.transform([" ".join(ingredients)])
@@ -111,7 +112,7 @@ class Recommender:
                filters: Filters | None = None, top_k: int = config.TOP_K,
                n_candidates: int = 300) -> list[dict]:
         w = weights or Weights()
-        method = method or ("embedding" if self.embeddings is not None else "tfidf")
+        method = method or DEFAULT_METHOD
         user = list(dict.fromkeys(u for u in user if u))
         if not user:
             return []

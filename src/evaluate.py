@@ -80,8 +80,8 @@ CONFIGS: list[tuple[str, str, Weights]] = [
      Weights(div=0.0, idf=True, pantry=False)),
     ("+ yumuşak eksik cezası", "embedding",
      Weights(div=0.0, idf=True, pantry=True)),
-    ("+ çeşitlilik (yeni sistem)", "embedding", Weights()),
-    ("Yeni sistem, TF-IDF ile", "tfidf", Weights()),
+    ("+ çeşitlilik", "embedding", Weights()),
+    ("Yeni sistem: TF-IDF ile (varsayılan)", "tfidf", Weights()),
 ]
 
 
@@ -147,7 +147,7 @@ def _report(summary: list[dict], details: dict[str, list], rec: Recommender) -> 
         "## Sorgu bazında sonuçlar (yeni sistem)",
         "",
     ]
-    new_name = "+ çeşitlilik (yeni sistem)"
+    new_name = CONFIGS[-1][0]
     old_name = "Karma skor (eski sistem)"
     old_by_query = {tuple(c.ingredients): m for c, _, m in details.get(old_name, [])}
     for case, results, m in details.get(new_name, []):
@@ -171,10 +171,10 @@ def main() -> None:
     if unknown:
         print("Uyarı: veri setinde hiç geçmeyen test malzemeleri:", sorted(set(unknown)))
     summary, details = evaluate(rec)
-    print(f"\n{'Sistem':32s} {'İsabet@5':>9s} {'İlk':>6s} {'Kapsama@5':>10s} "
+    print(f"\n{'Sistem':38s} {'İsabet@5':>9s} {'İlk':>6s} {'Kapsama@5':>10s} "
           f"{'Kullanım':>9s} {'Eksik':>6s} {'ms':>5s}")
     for s in summary:
-        print(f"{s['name']:32s} {s['p5']:9.0%} {s['hit1']:6.0%} {s['ing_cov']:10.0%} "
+        print(f"{s['name']:38s} {s['p5']:9.0%} {s['hit1']:6.0%} {s['ing_cov']:10.0%} "
               f"{s['use']:9.0%} {s['to_buy']:6.2f} {s['ms']:5.0f}")
     out = config.ROOT / "reports" / "degerlendirme.md"
     out.parent.mkdir(exist_ok=True)

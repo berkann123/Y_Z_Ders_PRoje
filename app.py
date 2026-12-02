@@ -6,7 +6,7 @@ import streamlit as st
 
 from src import config, llm
 from src.images import image_for
-from src.recommender import Filters, Recommender, Weights
+from src.recommender import DEFAULT_METHOD, Filters, Recommender, Weights
 
 st.set_page_config(page_title="Tarif Agent", page_icon="🍳", layout="wide")
 
@@ -30,8 +30,6 @@ except (FileNotFoundError, RuntimeError) as e:
     st.error(f"{e}  \nAyrıntılar için README dosyasına bak.")
     st.stop()
 
-# Ana yöntem embedding; indeks yoksa kelime tabanlı TF-IDF yedek olarak kullanılır
-method = "embedding" if "embedding" in rec.methods else "tfidf"
 
 # ---------------------------------------------------------------- Ana sayfa
 st.title("🍳 Tarif Agent")
@@ -63,8 +61,14 @@ with st.form("query"):
         w_div = c4.slider("Çeşitlilik (w₄)", 0.0, 1.0, 0.25, 0.05,
                           help="Sonuçların hep aynı malzemeye (ör. hep brokoli) yığılmasını önler. "
                                "0 yaparsan sıralama yalnızca skora göre olur.")
+        methods = list(rec.methods)
+        method = st.radio("Arama yöntemi", methods, index=methods.index(DEFAULT_METHOD),
+                          format_func=rec.methods.get, horizontal=True,
+                          help="TF-IDF yazdığın kelimelerin birebir aynısını arar; hızlıdır ve test "
+                               "setinde daha isabetli çıktı. Embedding kelimelerin anlamına bakar "
+                               "(yazım farklarında işe yarar); ilk kullanımda model ~20 sn yüklenir.")
         gemini = f"Gemini bağlı ({config.GEMINI_MODEL})" if llm.available() else "Gemini bağlı değil"
-        st.caption(f"Arama yöntemi: {rec.methods[method]} · {gemini} · "
+        st.caption(f"{gemini} · "
                    + f"Veritabanı: {len(rec.df):,} tarif".replace(",", "."))
     submitted = st.form_submit_button("Tarif bul", type="primary")
 
@@ -88,8 +92,9 @@ query_to_display = dict(zip(extracted["query"], extracted["display"]))
 
 filters = Filters(group=None if group == "Hepsi" else group, max_minutes=TIME_OPTIONS[time_label])
 t0 = time.perf_counter()
-ranked = rec.search(extracted["query"], method=method, weights=Weights(w_sim, w_cov, w_miss, w_div),
-                    filters=filters, top_k=20)
+with st.spinner("Tarifler aranıyor..."):
+    ranked = rec.search(extracted["query"], method=method,
+                        weights=Weights(w_sim, w_cov, w_miss, w_div), filters=filters, top_k=20)
 timings["2-3. Vektörleştirme + benzerlik + sıralama"] = time.perf_counter() - t0
 if not ranked:
     st.warning("Bu filtrelerle uygun tarif bulunamadı. Yemek türünü ya da süreyi genişletmeyi dene.")

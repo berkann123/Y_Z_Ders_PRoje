@@ -1,7 +1,7 @@
 # 🍳 Tarif Agent
 
 Elindeki malzemeleri Türkçe yazarsın, 20.000 Türk mutfağı tarifinden sana en uygun 5 tarif önerilir.
-Tamamen ücretsiz çalışır: embedding modeli bilgisayarında çalışır, Gemini yalnızca ücretsiz kotası
+Tamamen ücretsiz çalışır: arama bilgisayarında yapılır, Gemini yalnızca ücretsiz kotası
 içinde ve isteğe bağlı olarak malzeme ayıklamak için kullanılır.
 
 ## Akış
@@ -9,8 +9,8 @@ içinde ve isteğe bağlı olarak malzeme ayıklamak için kullanılır.
 ```
 Kullanıcı girdisi (TR)
   → ① Malzeme ayıklama   (Gemini; yoksa veri setinden üretilen sözlük)      src/llm.py, src/ingredients.py
-  → ② Vektörleştirme     (çok dilli embedding: paraphrase-multilingual-MiniLM-L12-v2, 384 boyut)
-  → ③ Hibrit aday seçimi (embedding + TF-IDF adaylarının birleşimi, filtreler)  src/recommender.py
+  → ② Vektörleştirme     (varsayılan TF-IDF; isteğe bağlı çok dilli embedding)  src/preprocess.py
+  → ③ Aday seçimi        (en benzer 300 tarif + filtreler)                    src/recommender.py
   → ④ Karma sıralama     (benzerlik + kapsama − eksik malzeme)               src/recommender.py
   → ⑤ Çeşitlendirme      (sonuçlar tek malzemeye yığılmasın)                 src/recommender.py
   → ⑥ Arayüz             (Streamlit)                                          app.py
@@ -30,9 +30,18 @@ Kullanıcı girdisi (TR)
   tarif de öne çıkar ve kartta neden öne alındığı yazar. Tüm malzemeleri kullanan tarifler
   varsa sıralama değişmez.
 
-**Hibrit aday seçimi:** Anlamsal benzerlik bazen malzemesi birebir tutan tarifleri kaçırır
-(ör. "yumurta, domates, biber" → menemen). Bu yüzden embedding'in ve kelime tabanlı TF-IDF'in
-en iyi 300'er adayı birleştirilip birlikte puanlanır.
+**Arama yöntemi:** Varsayılan yöntem **TF-IDF**'tir. Her tarifin malzeme listesi kelimelerden
+oluşan bir vektöre çevrilir; her kelime, tarifte geçmesi (TF) ve nadirliği (IDF) oranında ağırlık
+alır. "tuz" gibi her yerde geçen kelimeler az, "enginar" gibi nadir kelimeler çok sayılır.
+Kullanıcının malzemeleri de aynı şekilde vektöre çevrilir ve tariflerle kosinüs benzerliği
+hesaplanır. Test setinde embedding'den daha isabetli ve hızlı çıktığı için varsayılan yapıldı
+(bkz. Değerlendirme).
+
+"Gelişmiş ayarlar"dan **embedding** de seçilebilir (paraphrase-multilingual-MiniLM-L12-v2, 384
+boyut). Bu yöntem kelimelerin anlamına bakar ve yazım farklarında işe yarar. Anlamsal benzerlik
+bazen malzemesi birebir tutan tarifleri kaçırdığı için (ör. "yumurta, domates, biber" → menemen),
+bu yöntemde embedding'in ve TF-IDF'in en iyi 300'er adayı birleştirilip birlikte puanlanır.
+Model ilk kullanımda yüklenir (~20 sn).
 
 ## Veri seti
 
@@ -103,7 +112,8 @@ Veri setinde fotoğraf olmadığı için `assets/images/` içinde Wikimedia Comm
 
 `src/evaluate.py` içinde 25 sorguluk bir test seti vardır. Her sorgu için beklenen yemekler elle
 tanımlanmıştır (ör. "kıyma, patlıcan, domates, soğan" → karnıyarık, musakka, patlıcan kebabı…).
-Aynı test seti farklı sistem ayarlarıyla çalıştırılır; böylece her iyileştirmenin etkisi ayrı ölçülür:
+Aynı test seti farklı sistem ayarlarıyla çalıştırılır; böylece her iyileştirmenin etkisi ayrı ölçülür
+(ilk beş satır embedding ile):
 
 | Sistem | İsabet@5 | İlk sonuç doğru | Malzeme kapsama@5 | Alınacak eksik (ort.) |
 |---|---|---|---|---|
@@ -111,8 +121,8 @@ Aynı test seti farklı sistem ayarlarıyla çalıştırılır; böylece her iyi
 | Karma skor (eski sistem) | 87% | 84% | 99% | 0,82 |
 | + nadirlik ağırlığı (IDF) | 89% | 84% | 99% | 0,84 |
 | + yumuşak eksik cezası | 91% | 84% | 99% | 0,50 |
-| + çeşitlilik (**yeni sistem**) | 91% | 84% | 100% | 0,50 |
-| Yeni sistem, TF-IDF ile | 92% | 100% | 100% | 0,78 |
+| + çeşitlilik | 91% | 84% | 100% | 0,50 |
+| **Yeni sistem: TF-IDF ile (varsayılan)** | 92% | 100% | 100% | 0,78 |
 
 - **İsabet@5:** İlk 5 sonucun kaçı beklenen yemeklerden.
 - **Malzeme kapsama@5:** Yazılan malzemelerin kaçı ilk 5 sonucun en az birinde kullanılıyor.
@@ -125,9 +135,12 @@ Aynı test seti farklı sistem ayarlarıyla çalıştırılır; böylece her iyi
   cezası alınması gereken malzeme sayısını da yaklaşık yarıya indiriyor (0,84 → 0,50).
 - Çeşitlilik, malzemeleri birbirinden farklı sorgularda (ör. "brokoli, limon, enginar, havuç")
   tüm malzemelerin ilk 5'te temsil edilmesini sağlıyor; ilk sonucu değiştirmiyor.
-- Bu test setinde kelime tabanlı TF-IDF, embedding'den biraz daha iyi sonuç veriyor (ilk sonuç
-  %100'e %84) ve 2-3 kat hızlı. Malzeme adları kısa ve kesin olduğu için kelime eşleşmesi güçlü;
-  embedding'in avantajı yazım farklarında ve anlamca yakın girdilerde ortaya çıkar.
+- Bu test setinde kelime tabanlı TF-IDF, embedding'den daha iyi sonuç veriyor (ilk sonuç
+  %100'e %84) ve 2 kat hızlı; bu yüzden varsayılan yöntem yapıldı. Malzeme adları kısa ve kesin
+  olduğu için kelime eşleşmesi güçlü. Embedding ise bazen anlamca yakın ama yanlış tarif getiriyor;
+  avantajı yazım farklarında ve farklı kelimeyle yazılan girdilerde ortaya çıkar.
+  TF-IDF ile ortalama eksik malzeme biraz daha fazla (0,78'e 0,50); bunun nedeni, ilk sonuca
+  kullanıcının tüm malzemelerini kullanan ama daha uzun malzeme listesi olan tarifleri getirmesi.
 - Test seti iki gerçek hatayı da ortaya çıkardı ve ikisi de düzeltildi: "galeta unu" yazan
   kullanıcıya mantı öneriliyordu ("galeta un" artık "un" yerine geçmiyor); çeşitlilik bonusu ilk
   sonuca da uygulanıyordu.
@@ -142,6 +155,7 @@ karşılaştırmak için kullanılmalıdır.
 
 ## Notlar
 
-- Arama süresi ~0,1 saniye. Uygulamanın ilk açılışı modeli yüklediği için ~20 sn sürer.
+- Arama süresi ~0,05 saniye, uygulamanın ilk açılışı ~2 saniye. Embedding seçilirse model ilk
+  kullanımda yüklenir (~20 sn).
 - Gemini'ye ulaşılamazsa uygulama çökmez: malzemeler sözlükle ayıklanır.
 - Süre filtresi seçildiğinde süresi bilinmeyen tarifler (%3) gösterilmez.
