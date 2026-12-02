@@ -12,11 +12,23 @@ Kullanıcı girdisi (TR)
   → ② Vektörleştirme     (çok dilli embedding: paraphrase-multilingual-MiniLM-L12-v2, 384 boyut)
   → ③ Hibrit aday seçimi (embedding + TF-IDF adaylarının birleşimi, filtreler)  src/recommender.py
   → ④ Karma sıralama     (benzerlik + kapsama − eksik malzeme)               src/recommender.py
-  → ⑤ Arayüz             (Streamlit)                                          app.py
+  → ⑤ Çeşitlendirme      (sonuçlar tek malzemeye yığılmasın)                 src/recommender.py
+  → ⑥ Arayüz             (Streamlit)                                          app.py
 ```
 
 **Karma skor:** `skor = 0.4·benzerlik + 0.35·kapsama − 0.25·eksik_oranı`
 (ağırlıklar arayüzdeki "Gelişmiş ayarlar" bölümünden değiştirilebilir)
+
+- **Kapsama nadirlikle ağırlıklıdır (IDF):** Her malzeme `1 + log(N / içinde geçtiği tarif sayısı)`
+  kadar değerlidir. Her tarifte geçen limon (~2,9) az, nadir enginar (~6,4) çok puan getirir.
+  Böylece "brokoli, limon, havuç" kullanan tarif, enginarı hiç kullanmadığı halde "%75 uyumlu" görünmez.
+- **Evde genelde bulunan malzemeler hafif ceza verir:** Soğan, sarımsak, salça, un, yumurta gibi
+  malzemeler eksik oranında 0,3 malzeme sayılır ve kartta "evde olabilir" diye ayrı gösterilir.
+- **Çeşitlendirme:** Sonuçlar sırayla seçilir. Listede henüz hiçbir tarifin kullanmadığı bir
+  malzemeni kullanan tarife bonus verilir (`0.25 · o malzemelerin ağırlık payı`). Örneğin
+  "brokoli, limon, enginar, havuç" aramasında ilk 5 sonuç hep brokoli tarifi olmaz; enginarlı bir
+  tarif de öne çıkar ve kartta neden öne alındığı yazar. Tüm malzemeleri kullanan tarifler
+  varsa sıralama değişmez.
 
 **Hibrit aday seçimi:** Anlamsal benzerlik bazen malzemesi birebir tutan tarifleri kaçırır
 (ör. "yumurta, domates, biber" → menemen). Bu yüzden embedding'in ve kelime tabanlı TF-IDF'in

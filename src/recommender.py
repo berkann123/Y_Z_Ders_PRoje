@@ -2,18 +2,30 @@
 
 Skor = w_sim * benzerlik + w_cov * kapsama - w_miss * eksik_oranı
   benzerlik   : sorgu ile tarif vektörü arasındaki kosinüs benzerliği
-  kapsama     : kullanıcının malzemelerinden kaçı tarifte geçiyor (0-1)
-  eksik_oranı : tarifin temel malzemelerinden kaçı kullanıcıda yok (0-1)
+  kapsama     : kullanıcının malzemelerinden tarifte geçenlerin ağırlıklı oranı (0-1).
+                Ağırlık = nadirlik (IDF): az tarifte geçen "enginar", her yerde geçen
+                "limon"dan daha çok puan getirir.
+  eksik_oranı : tarifin temel malzemelerinden kullanıcıda olmayanların oranı (0-1).
+                Soğan, sarımsak gibi evde genelde bulunanlar 0.3 malzeme sayılır.
+Sıralama: skorlar hesaplandıktan sonra listede henüz kullanılmamış bir malzemeni
+kullanan tariflere w_div oranında bonus verilerek sonuçlar çeşitlendirilir.
 """
+from collections import defaultdict
 from dataclasses import dataclass
+from functools import lru_cache
 
 import joblib
 import numpy as np
 import pandas as pd
 
 from . import config
-from .ingredients import is_staple, matches
+from .ingredients import PANTRY_WEIGHT, is_pantry, is_staple, matches
 from .preprocess import embedding_text
+
+
+@lru_cache(maxsize=20000)
+def _pantry(name: str) -> bool:
+    return is_pantry(name)
 
 METHODS = {"tfidf": "TF-IDF (kelime tabanlı)", "embedding": "Embedding (anlamsal, çok dilli)"}
 
@@ -23,6 +35,7 @@ class Weights:
     sim: float = 0.4
     cov: float = 0.35
     miss: float = 0.25
+    div: float = 0.25   # listede henüz kullanılmamış malzemeni kullanan tarife verilen bonus
 
 
 @dataclass
@@ -51,6 +64,12 @@ class Recommender:
         if self.embeddings is not None and len(self.embeddings) != len(self.df):
             raise RuntimeError("Embedding indeksi tarif verisiyle uyuşmuyor; "
                                "`python -m src.preprocess --embeddings` ile yeniden kurun.")
+        # Nadirlik ağırlığı için: malzeme adı -> içinde geçtiği tarifler
+        self._recipes_by_name: dict[str, set[int]] = defaultdict(set)
+        for i, core in enumerate(self.df["core"]):
+            for name in core:
+                self._recipes_by_name[name].add(i)
+        self._idf_cache: dict[str, float] = {}
         self._embedder = None
         if self.embeddings is not None:
             # Modeli uygulama açılırken bir kere yükle; ilk sorgu beklemesin
@@ -64,6 +83,17 @@ class Recommender:
     @property
     def groups(self) -> list[str]:
         return self.df["group"].value_counts().index.tolist()
+
+    def idf(self, ingredient: str) -> float:
+        """Nadirlik ağırlığı: log(N / malzemeyi içeren tarif sayısı).
+        Örn. limon ~2, enginar ~5. Hiç geçmeyen malzeme en yüksek ağırlığı alır."""
+        if ingredient not in self._idf_cache:
+            recipes = set()
+            for name, idx in self._recipes_by_name.items():
+                if matches(ingredient, name):
+                    recipes |= idx
+            self._idf_cache[ingredient] = float(np.log((len(self.df) + 1) / (len(recipes) + 1)))
+        return self._idf_cache[ingredient]
 
     # -- Vektörleştirme + benzerlik -------------------------------------------
     def _similarities(self, ingredients: list[str], method: str) -> np.ndarray:
@@ -98,6 +128,13 @@ class Recommender:
             kw_idx = top_n(self._similarities(user, "tfidf"))
             cand_idx = np.unique(np.concatenate([cand_idx, kw_idx]))
 
+        # 1 + idf: nadir malzeme daha değerli, ama yumurta gibi yaygın malzemeler de sıfırlanmasın
+        weight = {u: 1.0 + self.idf(u) for u in user}
+        total_weight = sum(weight.values()) or 1.0
+
+        def miss_weight(r: str) -> float:
+            return PANTRY_WEIGHT if _pantry(r) else 1.0
+
         results = []
         for i in cand_idx:
             row = self.df.iloc[i]
@@ -108,9 +145,12 @@ class Recommender:
             missing = [r for r in core
                        if not is_staple(r) and not any(matches(u, r) for u in user)]
             essential = [r for r in core if not is_staple(r)] or core
-            coverage = len(matched_user) / len(user)
-            miss_ratio = len(missing) / len(essential)
+            coverage = sum(weight[u] for u in matched_user) / total_weight
+            miss_ratio = (sum(miss_weight(r) for r in missing)
+                          / sum(miss_weight(r) for r in essential))
             score = w.sim * float(sims[i]) + w.cov * coverage - w.miss * miss_ratio
+            # Eksik listesinde önce gerçekten alınması gerekenler, sonra evde olabilecekler
+            missing.sort(key=_pantry)
             results.append({
                 "id": int(row["id"]), "title": row["title"], "group": row["group"],
                 "category": row["category"], "ingredients": row["ingredients"],
@@ -119,7 +159,31 @@ class Recommender:
                 "servings": None if pd.isna(row["servings"]) else int(row["servings"]),
                 "similarity": float(sims[i]), "coverage": coverage,
                 "missing_ratio": miss_ratio, "matched_user": matched_user,
-                "missing": missing, "score": score,
+                "missing": missing, "missing_pantry": [r for r in missing if _pantry(r)],
+                "score": score,
             })
         results.sort(key=lambda r: r["score"], reverse=True)
-        return results[:top_k] if top_k else results
+        return self._diversify(results, weight, w.div, top_k or len(results))
+
+    @staticmethod
+    def _diversify(results: list[dict], weight: dict[str, float], bonus: float,
+                   k: int) -> list[dict]:
+        """Sonuçları sırayla seçer; listede henüz hiçbir tarifin kullanmadığı bir
+        malzemeni kullanan tarife (malzemenin ağırlığı oranında) bonus verir.
+        Örn. "brokoli, limon, enginar, havuç": ilk sıralar brokoliyle dolunca, enginarlı
+        bir tarif öne çıkar. Tüm malzemeleri kullanan tarifler varsa sıra değişmez."""
+        total = sum(weight.values()) or 1.0
+        pool = results[: max(k * 5, 50)]   # yalnızca en iyi adaylar arasında
+        covered: set[str] = set()
+        chosen = []
+        while pool and len(chosen) < k:
+            def gain(r: dict) -> float:
+                return bonus * sum(weight[u] for u in r["matched_user"] if u not in covered) / total
+            j = max(range(len(pool)), key=lambda j: pool[j]["score"] + gain(pool[j]))
+            r = pool.pop(j)
+            r["rank_score"] = r["score"] + gain(r)
+            # Önceki tariflerde olmayan, bu tarifle listeye giren malzemeler (arayüzde gösterilir)
+            r["new_ingredients"] = [u for u in r["matched_user"] if u not in covered] if chosen else []
+            covered.update(r["matched_user"])
+            chosen.append(r)
+        return chosen

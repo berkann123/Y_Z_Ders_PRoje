@@ -108,6 +108,15 @@ STAPLES = {
     "sıvı yağ", "zeytinyağı", "yağ", "şeker", "toz şeker", "buz",
 }
 
+# Çoğu evde bulunan ama yine de "eksik" listesinde gösterilen malzemeler.
+# Eksik malzeme cezasında tam malzeme yerine PANTRY_WEIGHT kadar sayılırlar.
+PANTRY = {
+    "soğan", "kuru soğan", "sarımsak", "limon suyu", "salça", "domates salça", "biber salça",
+    "un", "tereyağı", "sirke", "maydanoz", "baharat", "defne yaprak", "nişasta",
+    "kabartma tozu", "vanilya", "tarçın", "yumurta", "süt",
+}
+PANTRY_WEIGHT = 0.3
+
 # Malzeme değil, açıklama cümlesi olan satırları yakalar
 NOTE_PATTERN = re.compile(r"(abilirsiniz|ebilirsiniz|yabilirsiniz|kullan|tercih|yerine)")
 
@@ -198,6 +207,11 @@ def matches(user_ing: str, recipe_ing: str) -> bool:
 def is_staple(recipe_ing: str) -> bool:
     base = " ".join(w for w in recipe_ing.split() if w not in {"kuru", "kırmızı"})
     return recipe_ing in STAPLES or base in STAPLES or "tuz" in word_set(recipe_ing)
+
+
+def is_pantry(recipe_ing: str) -> bool:
+    """Evde genelde bulunan malzeme mi? ('kuru soğan', 'dış sarımsak', 'domates salça')"""
+    return recipe_ing in PANTRY or any(matches(p, recipe_ing) for p in PANTRY)
 
 
 # ---------------------------------------------------------------------------
