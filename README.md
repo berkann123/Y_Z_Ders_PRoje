@@ -38,11 +38,16 @@ Tarifler Türk yemek sitelerinden derlenmiştir; kaynak sitelerin hakları sakl�
 ## Fotoğraflar
 
 Veri setinde fotoğraf olmadığı için `assets/images/` içinde Wikimedia Commons'tan alınmış
-82 ücretsiz lisanslı fotoğraf (CC BY, CC BY-SA, CC0, kamu malı) bulunur (`src/images.py`):
+123 ücretsiz lisanslı fotoğraf (CC BY, CC BY-SA, CC0, kamu malı) bulunur (`src/images.py`):
 
-- **Yemeğe özel fotoğraf (~%37 tarif):** Başlık bilinen bir yemekle eşleşirse (menemen, mantı,
-  karnıyarık…) o yemeğin fotoğrafı gösterilir. Türkçede asıl yemek adı sonda olduğu ve "-lı/-li"
-  eki malzeme bildirdiği için "Sucuklu Makarna" makarna, "Tavuklu Sarma Börek" börek fotoğrafı alır.
+- **Yemeğe özel fotoğraf (~%66 tarif):** Başlık bilinen bir yemekle eşleşirse (menemen, mantı,
+  karnıyarık, pasta, pide…) o yemeğin fotoğrafı gösterilir. Eşleştirme Türkçe başlık yapısına göre çalışır:
+  - Asıl yemek adı sondadır, "-lı/-li" eki malzeme bildirir: "Sucuklu Makarna" → makarna.
+  - Hâl ekleri ve benzetmeler yemek adı sayılmaz: "Menemenden Çorba", "Lokum Gibi Et Kavurma",
+    "Brownie Tadında Kek" kendi asıl yemeğinin fotoğrafını alır.
+  - Kelime içinde arama yapılmaz ("Garnitürlü" türlü, "Hayran" ayran sayılmaz).
+  - Aynı kelime kategoriye göre ayrılır ("Sultan Sarması" tatlıdır, yaprak sarma fotoğrafı almaz).
+  - Başlık "Çorbası", "Sosu", "Tatlısı" gibi genel bir kelimeyle bitiyorsa kategori fotoğrafı kullanılır.
 - **Kategori fotoğrafı (geri kalanlar):** Eşleşme yoksa kategorinin fotoğrafı "temsili görsel"
   notuyla gösterilir.
 - Her fotoğrafın altında sahibi ve lisansı bağlantılı olarak yazar; bilgiler

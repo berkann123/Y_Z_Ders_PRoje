@@ -623,14 +623,6 @@
   "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Sour_Cream_Bundt_Cake,_March_2008.jpg",
   "commons_file": "Chocolate_Sour_Cream_Bundt_Cake,_March_2008.jpg"
  },
- "balik": {
-  "file": "balik.jpg",
-  "author": "User:Mattes",
-  "license": "Public domain",
-  "license_url": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Fish_stuffed_with_Thai_herbs.jpg",
-  "commons_file": "Fish_stuffed_with_Thai_herbs.jpg"
- },
  "kahvalti": {
   "file": "kahvalti.jpg",
   "author": "MustafaERTAN",
@@ -654,5 +646,341 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Menemen_in_pan.jpg"
+ },
+ "domates_corba": {
+  "file": "domates_corba.jpg",
+  "commons_file": "Tomato_soup,_Turkish_style.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup,_Turkish_style.jpg"
+ },
+ "mercimek_kofte": {
+  "file": "mercimek_kofte.jpg",
+  "commons_file": "Mercimek_köftesi.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercimek_k%C3%B6ftesi.jpg"
+ },
+ "kavurma": {
+  "file": "kavurma.jpg",
+  "commons_file": "Kavurma_(veal).jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kavurma_(veal).jpg"
+ },
+ "hamburger": {
+  "file": "hamburger.jpg",
+  "commons_file": "Hamburger_gn14.jpg",
+  "author": "Gnangcomapp",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hamburger_gn14.jpg"
+ },
+ "ciger": {
+  "file": "ciger.jpg",
+  "commons_file": "Arnavut_ciğeri.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arnavut_ci%C4%9Feri.jpg"
+ },
+ "pirzola": {
+  "file": "pirzola.jpg",
+  "commons_file": "Lamb_chops_with_mash.JPG",
+  "author": "Bilinmiyor",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamb_chops_with_mash.JPG"
+ },
+ "kanat": {
+  "file": "kanat.jpg",
+  "commons_file": "Chicken_Wings_with_Montreal_Seasoning.jpg",
+  "author": "Rusty Clark ~ 100K Photos",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chicken_Wings_with_Montreal_Seasoning.jpg"
+ },
+ "firin_tavuk": {
+  "file": "firin_tavuk.jpg",
+  "commons_file": "Roasted_Chicken_with_Potato.jpg",
+  "author": "Onny Nagathan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Roasted_Chicken_with_Potato.jpg"
+ },
+ "tavuk_yemek": {
+  "file": "tavuk_yemek.jpg",
+  "commons_file": "Chicken_stew_(Turkey).jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chicken_stew_(Turkey).jpg"
+ },
+ "hamsi": {
+  "file": "hamsi.jpg",
+  "commons_file": "Hamsi_tava.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hamsi_tava.jpg"
+ },
+ "somon": {
+  "file": "somon.jpg",
+  "commons_file": "Grilled_plated_salmon_fillet.jpg",
+  "author": "DanaTentis",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Grilled_plated_salmon_fillet.jpg"
+ },
+ "balik": {
+  "file": "balik.jpg",
+  "commons_file": "Levrek_ızgara.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Levrek_%C4%B1zgara.jpg"
+ },
+ "taze_fasulye": {
+  "file": "taze_fasulye.jpg",
+  "commons_file": "Zeytinyağlı_taze_fasulye_from_Turkey.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_taze_fasulye_from_Turkey.jpg"
+ },
+ "ispanak": {
+  "file": "ispanak.jpg",
+  "commons_file": "Ispanak_yemeği.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ispanak_yeme%C4%9Fi.jpg"
+ },
+ "nohut": {
+  "file": "nohut.jpg",
+  "commons_file": "Nohut_yahnisi.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nohut_yahnisi.jpg"
+ },
+ "falafel": {
+  "file": "falafel.jpg",
+  "commons_file": "Falafel_1.JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Falafel_1.JPG"
+ },
+ "keskek": {
+  "file": "keskek.jpg",
+  "commons_file": "Tokat_keshkek.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tokat_keshkek.jpg"
+ },
+ "patates_kizartma": {
+  "file": "patates_kizartma.jpg",
+  "commons_file": "French_Fries.JPG",
+  "author": "StockSnap",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG"
+ },
+ "salata": {
+  "file": "salata.jpg",
+  "commons_file": "Mixed_salad_in_Ankara.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mixed_salad_in_Ankara.jpg"
+ },
+ "meze": {
+  "file": "meze.jpg",
+  "commons_file": "Cold_platter_from_Turkey.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cold_platter_from_Turkey.jpg"
+ },
+ "recel": {
+  "file": "recel.jpg",
+  "commons_file": "Jam_jar,_Kazakhstan.jpg",
+  "author": "Nurken",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jam_jar,_Kazakhstan.jpg"
+ },
+ "pankek": {
+  "file": "pankek.jpg",
+  "commons_file": "Pancakes_on_table_2.jpg",
+  "author": "Shisma",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pancakes_on_table_2.jpg"
+ },
+ "ekmek": {
+  "file": "ekmek.jpg",
+  "commons_file": "Turkish_bread_somun.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turkish_bread_somun.jpg"
+ },
+ "pide": {
+  "file": "pide.jpg",
+  "commons_file": "Pide_in_Turkey.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pide_in_Turkey.jpg"
+ },
+ "corek": {
+  "file": "corek.jpg",
+  "commons_file": "Çörek_in_a_plate.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%C3%87%C3%B6rek_in_a_plate.jpg"
+ },
+ "pisi": {
+  "file": "pisi.jpg",
+  "commons_file": "İkrama_hazır_pişi.jpg",
+  "author": "Honacan at Turkish Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%C4%B0krama_haz%C4%B1r_pi%C5%9Fi.jpg"
+ },
+ "tost": {
+  "file": "tost.jpg",
+  "commons_file": "Ayvalık_tostu.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ayval%C4%B1k_tostu.jpg"
+ },
+ "kis": {
+  "file": "kis.jpg",
+  "commons_file": "Spinach_Quiche_-_Julien_Plumart_2025-10-14.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Spinach_Quiche_-_Julien_Plumart_2025-10-14.jpg"
+ },
+ "kadayif": {
+  "file": "kadayif.jpg",
+  "commons_file": "Tel_kadayif.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel_kadayif.jpg"
+ },
+ "profiterol": {
+  "file": "profiterol.jpg",
+  "commons_file": "Choux_à_la_crème_(19387655069).jpg",
+  "author": "俊哉 佐伯 (la-fontaine)",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Choux_%C3%A0_la_cr%C3%A8me_(19387655069).jpg"
+ },
+ "tart": {
+  "file": "tart.jpg",
+  "commons_file": "Fruit_tart_3.jpg",
+  "author": "Tiia Monto",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fruit_tart_3.jpg"
+ },
+ "muffin": {
+  "file": "muffin.jpg",
+  "commons_file": "Plain_vanilla_muffin_in_Tuntorp.jpg",
+  "author": "W.carter",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Plain_vanilla_muffin_in_Tuntorp.jpg"
+ },
+ "pasta": {
+  "file": "pasta.jpg",
+  "commons_file": "Chocolate_layer_cake_slice_with_ice_cream.jpg",
+  "author": "Wiki.cullin",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Chocolate_layer_cake_slice_with_ice_cream.jpg"
+ },
+ "kahve": {
+  "file": "kahve.jpg",
+  "commons_file": "Caffe_Latte_cup.jpg",
+  "author": "Maksym Kozlenko",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Caffe_Latte_cup.jpg"
+ },
+ "bitki_cayi": {
+  "file": "bitki_cayi.jpg",
+  "commons_file": "Herbal_Tea_01.jpg",
+  "author": "PagesAndPathsPH",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Herbal_Tea_01.jpg"
+ },
+ "smoothie": {
+  "file": "smoothie.jpg",
+  "commons_file": "Kiwi_Smoothie.jpg",
+  "author": "rawpixel.com",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Kiwi_Smoothie.jpg"
+ },
+ "hosaf": {
+  "file": "hosaf.jpg",
+  "commons_file": "Turkish_hoşaf.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turkish_ho%C5%9Faf.jpg"
+ },
+ "meyve_suyu": {
+  "file": "meyve_suyu.jpg",
+  "commons_file": "Orange_juice_1_edit1.jpg",
+  "author": "Agency of the United States Department of Agriculture Edited Version by: Arad",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg"
+ },
+ "tatli_cesit": {
+  "file": "tatli_cesit.jpg",
+  "commons_file": "Turkish_desserts_at_a_food_market_in_Ankara.jpg",
+  "author": "E4024",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turkish_desserts_at_a_food_market_in_Ankara.jpg"
+ },
+ "tursu": {
+  "file": "tursu.jpg",
+  "commons_file": "Torshi_from_Turkey_(Turşu).jpg",
+  "author": "Gürkan Sengün",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Torshi_from_Turkey_(Tur%C5%9Fu).jpg"
+ },
+ "lazanya": {
+  "file": "lazanya.jpg",
+  "commons_file": "Lasagna_3.jpg",
+  "author": "HutheMeow",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lasagna_3.jpg"
+ },
+ "dondurma": {
+  "file": "dondurma.jpg",
+  "commons_file": "Ice_cream_with_garnish.jpg",
+  "author": "Izak.50",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ice_cream_with_garnish.jpg"
  }
 }
