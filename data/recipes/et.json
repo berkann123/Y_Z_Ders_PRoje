@@ -1,0 +1,3265 @@
+[
+  {
+    "id": "et-001",
+    "baslik": "İçli Köfte",
+    "porsiyon": 6,
+    "sure_dk": 80,
+    "malzemeler": [
+      "İçli köfte hamuru için:",
+      "2 su bardağı köftelik bulgur",
+      "1 çay bardağı irmik",
+      "3 su bardağı sıcak su",
+      "1 çay bardağı un",
+      "1 adet yumurta",
+      "1 tatlı kaşığı biber salçası",
+      "Pul biber",
+      "Karabiber",
+      "Tuz",
+      "İç harcı için:",
+      "Yarım çay bardağı sıvı yağ",
+      "2 adet kuru soğan",
+      "250 gram kıyma",
+      "1 tatlı kaşığı biber salçası",
+      "Yarım su bardağı çekilmiş ceviz içi",
+      "1 tutam maydanoz",
+      "Kimyon",
+      "Karabiber",
+      "Pul biber",
+      "Tuz",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Öncelikle iç harcı hazırlayıp soğumaya bırakalım. Bunun için geniş bir tavaya sıvı yağı alıp küçük küçük doğradığımız soğanları hafif pembeleşinceye kadar kavuralım.",
+      "Kıymayı ilave edip yaklaşık 5 dakika kavuralım.",
+      "Baharatları ve biber salçasını ekleyelim. Güzelce karıştırıp 2-3 dakika daha pişirelim.",
+      "Ocağı kapatalım, ceviz ve maydanozu ilave edip karıştıralım.",
+      "İç harcı ocaktan alıp soğumaya bırakalım.",
+      "Hamur için derince bir kaba bulgur ve irmiği alalım.",
+      "Üzerine kaynar suyu döküp kabın üzerini streç film ile kapatalım. Bulgurlar şişene kadar yaklaşık 10 dakika bekleyelim.",
+      "Yumuşayan bulgura un, yumurta, biber salçası ve baharatları ekleyip güzelce yoğuralım.",
+      "Yoğururken hamur elinize yapışabilir; yanınızda bir miktar su bulundurup elinizi ıslatabilirsiniz.",
+      "Hamur hazır olunca şekillendirmeye geçelim. Tezgaha yaklaşık 20 cm uzunluğunda streç film serelim.",
+      "Üzerine mandalina büyüklüğünde hamur koyup üzerini tekrar streç film ile kapatalım.",
+      "Merdane yardımıyla hamuru ince bir şekilde açalım.",
+      "Üstteki streç filmi alıp hamuru yuvarlak bir kaseyle daire şeklinde keselim.",
+      "Hamurun ortasına bolca iç harç koyalım ve alttaki streç filmle iki yanından kapatalım.",
+      "Köfteyi D şeklinde katlayıp kenarlarını birbirine yapıştıralım.",
+      "Bütün köfteleri bu şekilde hazırlayıp kızgın bol yağda kızartalım. Yağın iyice kızgın olması önemli: köfteler pişerken hafifçe şişip yağın yüzeyine çıkar. Rengi kızarınca yağdan alabilirsiniz.",
+      "Köfteleri sıcak sıcak servis edelim. Afiyet olsun!"
+    ],
+    "not": "Bu ölçülerle yaklaşık 22 adet köfte çıkar."
+  },
+  {
+    "id": "et-002",
+    "baslik": "İzmir Köfte",
+    "porsiyon": 4,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "500 gr az yağlı kıyma",
+      "1 adet kuru soğan",
+      "1 adet yumurta",
+      "Yarım demet maydanoz",
+      "1,5 su bardağı bayat ekmek içi",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kekik",
+      "1 tatlı kaşığı tuz",
+      "Sosu için:",
+      "3 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı salça",
+      "3 adet domates",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı kekik",
+      "1,5 su bardağı sıcak su (300 ml)",
+      "Diğer malzemeler:",
+      "1 adet domates",
+      "4 adet patates (küçükse 5 adet)",
+      "3 adet çarliston biber",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Yoğurma kabına kıyma, rondodan geçirilmiş ekmek içi, yumurta, soğan, maydanoz, kekik, pul biber, karabiber ve tuzu alalım. Tüm malzemeler birbirine iyice karışana kadar yoğuralım.",
+      "Harçtan parçalar koparıp avuç içinde parmak uzunluğunda, ince uzun köfteler şeklinde yuvarlayalım.",
+      "Harç bitene kadar köfteleri bu şekilde hazırlayıp bir tabağa dizelim ve dinlenmeye bırakalım.",
+      "Bu sırada patateslerin kabuğunu soyup elma dilimi şeklinde doğrayalım.",
+      "Tavada sıvı yağı kızdıralım. Patatesleri hafifçe kızartıp kağıt havlu serili bir tabağa alalım. Ardından köfteleri de renkleri hafifçe değişene kadar kızartalım.",
+      "Fırın kabına bir patates bir köfte olacak şekilde yan yana dizelim.",
+      "Domatesi ve çarliston biberleri dilimleyip aralara yerleştirelim.",
+      "Sos için bir tavaya sıvı yağı alıp salçayı ekleyerek kavuralım.",
+      "Kabuğunu soyup rendelediğimiz domatesleri, sıcak suyu, tuzu ve kekiği ekleyip 10 dakika pişirelim. Sosu ocaktan alıp yemeğin her yerine güzelce yayalım.",
+      "Önceden ısıtılmış fırında yaklaşık 40 dakika pişirelim.",
+      "Fırından aldığımız yemeğin üzerine maydanoz serpip servis edelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-003",
+    "baslik": "Beyti Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1-2 adet yufka",
+      "Köftesi için:",
+      "400 gr kıyma",
+      "1 adet yumurta",
+      "1 adet soğan",
+      "1 diş sarımsak",
+      "Yarım çay bardağı galeta unu",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Yufkalara ve üzerine sürmek için:",
+      "2-3 yemek kaşığı tereyağı",
+      "Domates sosu için:",
+      "1 su bardağı domates rendesi",
+      "1 yemek kaşığı tereyağı",
+      "Karabiber",
+      "Tuz",
+      "Yanında servis etmek için:",
+      "Yoğurt"
+    ],
+    "yapilis": [
+      "Soğan, sarımsak ve yumurtayı rondoda çekelim. Rondo kullanmak istemezseniz soğanı ve sarımsağı rendeleyebilirsiniz.",
+      "Rondoda çektiğimiz malzemeleri, kıymayı, galeta ununu ve baharatları derince bir kaba alıp köfte harcını güzelce yoğuralım.",
+      "Harçtan bir miktar alıp elimizde uzun ve yassı bir şekil verelim. Köfteler pişerken kısalıp kalınlaşır; daha fazla köfte çıkarmak isterseniz ince yapabilirsiniz.",
+      "Köfteleri pişirme kağıdı serili fırın tepsisine yerleştirelim.",
+      "Önceden ısıtılmış 190 derece fırında 15 dakika pişirelim.",
+      "Köftelerin pişmesine yakın tereyağını eritelim.",
+      "Yufkalardan birini ikiye keselim. Tek kat olacak şekilde bir parçasının üzerine tereyağı sürelim.",
+      "Fırından aldığımız köfteleri yufkanın geniş kısmına, aralarında boşluk bırakmadan tek sıra halinde dizelim. Yufkanın kenarlarını katlayıp rulo şeklinde saralım.",
+      "Tüm köfteleri sardıktan sonra ruloları verev şekilde dilimleyip tekrar tepsiye dizelim.",
+      "Üzerlerine tereyağı sürüp fırına verelim.",
+      "Kebap fırında kızarırken domates sosunu hazırlayalım: Tereyağını tavada eritip domates rendesini ekleyelim. Birkaç dakika kaynadıktan sonra karabiber ve tuz ilave edelim. Kıvamı koyu olursa bir miktar su ekleyebilirsiniz.",
+      "Yufkaların üzeri hafifçe kızarınca fırından alalım.",
+      "Beyti kebabını servis tabağına alıp üzerine domates sosu gezdirelim, yanına birkaç kaşık yoğurt koyalım ve sıcak sıcak servis edelim."
+    ]
+  },
+  {
+    "id": "et-004",
+    "baslik": "Kadınbudu Köfte",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "malzemeler": [
+      "Köfte harcı için:",
+      "500 gr yağsız dana kıyması",
+      "1 çay bardağı pirinç",
+      "1 adet yumurta",
+      "1 adet soğan",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "2 yemek kaşığı zeytinyağı",
+      "Kızartmak için:",
+      "Un",
+      "3 adet yumurta",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Pirinci bir tencereye alalım. Üzerini geçecek kadar su ekleyip yumuşayana kadar yaklaşık 10 dakika haşlayalım.",
+      "Tavada zeytinyağını ısıtıp yemeklik doğradığımız soğanı ekleyelim ve rengi dönene kadar birkaç dakika kavuralım.",
+      "Kıymanın yarısını ekleyip orta ateşte rengi değişene kadar kavuralım.",
+      "Kavrulan kıymayı geniş bir karıştırma kabına alalım.",
+      "Üzerine haşlanmış pirinci, kalan kıymayı, yumurtayı, karabiberi ve tuzu ekleyip elimizle yoğuralım. Malzemelerin birbirine iyice karışması önemli.",
+      "Köfte harcının üzerini streç filmle kapatıp buzdolabında en az yarım saat dinlendirelim.",
+      "Harçtan büyük parçalar koparıp elimizle yuvarlayarak köfte şekli verelim.",
+      "Köftelerin iki yüzünü de una bulayalım, ardından bir kasede çırptığımız yumurtaya batıralım.",
+      "Tavada iyice kızdırdığımız sıvı yağda köftelerin iki yüzünü de güzelce kızartalım.",
+      "Kızaran köfteleri kağıt havlu üzerine alıp fazla yağını süzdürelim ve servis edelim. Afiyet olsun!"
+    ],
+    "not": "Bol saçaklı olması için köfteleri kızartmadan önce yalnızca yumurta akına batırabilirsiniz."
+  },
+  {
+    "id": "et-005",
+    "baslik": "Beşamel Soslu Mantarlı Patatesli Oturtma",
+    "porsiyon": 4,
+    "sure_dk": 95,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "5 adet orta boy patates",
+      "400 gr kıyma",
+      "2 adet kuru soğan",
+      "400 gr mantar",
+      "1 yemek kaşığı domates salçası",
+      "Yarım çay bardağı zeytinyağı (60 ml)",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "Yarım demet maydanoz",
+      "1 çay bardağı sıcak su (125 ml)",
+      "Fırın kabı için sıvı yağ",
+      "Beşamel sosu için:",
+      "2 su bardağı süt (400 ml)",
+      "1 yemek kaşığı tereyağı",
+      "1,5 yemek kaşığı un",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı tuz",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Mantarların kabuklarını soyarak temizleyelim ve iri iri doğrayalım.",
+      "Bir tencereye zeytinyağını alıp yemeklik doğradığımız soğanları kavuralım.",
+      "Soğanlar diriliğini kaybedince kıymayı ekleyelim ve rengi dönene kadar tahta kaşıkla karıştırarak kavuralım.",
+      "Domates salçasını ekleyip birkaç dakika daha kavuralım.",
+      "Mantarları ekleyip diriliğini kaybedene kadar karıştırarak pişirelim.",
+      "Tuz, karabiber ve ince kıyılmış maydanozu ekleyip 1-2 tur daha karıştıralım.",
+      "Sıcak suyu ekleyip birkaç dakika daha pişirelim ve ocaktan alalım.",
+      "Patateslerin kabuğunu soyup ne ince ne kalın olacak şekilde dilimleyelim.",
+      "Fırın kabını sıvı yağla yağlayıp patates dilimlerini kenarları üst üste gelecek şekilde dizelim.",
+      "Mantarlı harcı patateslerin üzerine yayalım. Kabın üzerini alüminyum folyoyla kapatıp önceden ısıtılmış 200 °C fırında 40 dakika pişirelim.",
+      "Beşamel sos için küçük bir sos tenceresinde tereyağını eritelim.",
+      "Unu ekleyip karıştırarak kavuralım.",
+      "Unun kokusu çıkıp rengi biraz koyulaşınca sütü yavaşça ekleyerek karıştıralım.",
+      "Sos kaynamaya başlayınca tuz ve karabiberi ekleyip karıştırarak ocaktan alalım.",
+      "Fırından aldığımız yemeğin üzerine beşamel sosu gezdirip bir kaşıkla güzelce yayalım.",
+      "Üzerine rendelenmiş kaşar peyniri serpelim.",
+      "Üzeri açık olarak fırına geri verip 10 dakika daha pişirelim.",
+      "Peynirler eriyip kızarınca fırından alalım. İlk sıcaklığı çıktıktan sonra dilimleyerek servis edebilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-006",
+    "baslik": "Patates Köftesi (Kıbrıs Köftesi)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "malzemeler": [
+      "1 kg patates (yaklaşık 4-5 adet)",
+      "250 gr kıyma",
+      "1 adet soğan",
+      "1 adet yumurta",
+      "5 yemek kaşığı ekmek içi",
+      "Çeyrek demet maydanoz",
+      "1 tatlı kaşığı tuz",
+      "Yarım tatlı kaşığı kuru nane",
+      "1 çay kaşığı kimyon",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Patateslerin kabuğunu soyup rendenin ince tarafıyla rendeleyelim.",
+      "Rendelenmiş patatesleri avucumuzda sıkarak suyunu çıkaralım ve bir karıştırma kabına alalım.",
+      "Üzerine kıymayı, yumurtayı, ufalanmış ekmek içini, rendelenmiş soğanı, baharatları, tuzu ve ince kıyılmış maydanozu ekleyip elimizle güzelce yoğuralım.",
+      "Harcın kıvamı patatesin miktarına göre değişebilir; gerekirse biraz galeta unu ekleyebilirsiniz.",
+      "Harçtan parçalar alıp elimizle yuvarlayarak şekil verelim. Ellerinizi hafifçe nemlendirirseniz köfteler yapışmadan kolayca şekillenir.",
+      "Derince bir tava ya da tencereye bolca sıvı yağ alıp kızdıralım.",
+      "Yağın iyice kızdığından emin olduktan sonra köfteleri kızartalım.",
+      "Pişen köfteleri fazla yağını çekmesi için kağıt havlu serili bir tabağa alalım. Tüm köfteleri bu şekilde kızartıp sıcak sıcak servis edelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-007",
+    "baslik": "Karnıyarık",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "6 adet küçük boy patlıcan (büyükse ikiye bölebilirsiniz)",
+      "3 adet sivri biber",
+      "Kıymalı harç için:",
+      "200 gr kıyma",
+      "2 adet orta boy soğan",
+      "2 adet domates",
+      "2 adet sivri biber",
+      "2 diş sarımsak",
+      "Sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "1 çay bardağı sıcak su",
+      "Üzeri için:",
+      "1 adet domates (ya da birkaç çeri domates)",
+      "Sosu için:",
+      "1 yemek kaşığı salça",
+      "1 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyun ve yağ çekmemeleri için yarım saat tuzlu suda bekletin.",
+      "Patlıcanları iyice yıkayıp havluyla kurulayın ve az yağda kızartın. 3 sivri biberi de yağda kızartın.",
+      "Aynı tavada doğranmış soğanları kavurun. Kıymayı ekleyip bir süre daha kavurun, ardından biberleri ve sarımsağı ekleyip 2 dakika daha kavurun.",
+      "Küp küp doğradığınız 2 domatesi, tuzu ve baharatları ekleyip karıştırın.",
+      "Bir çay bardağı sıcak suyu ekleyip 5 dakika kaynatın.",
+      "Patlıcanları tepsiye yerleştirin, ortalarından uzunlamasına kesin ve kesikten içe bastırarak harca yer açın. Patlıcanları kıymalı harçla doldurun.",
+      "Doldurduğunuz patlıcanların üzerine ikiye kestiğiniz çeri domatesleri ya da dilimlediğiniz domatesi eşit paylaştırın ve her birine kızarttığınız biberlerden bir tane koyun.",
+      "Salçayı 1 su bardağı sıcak suda ezip patlıcanların aralarına dökün. Kıymalar dağılmasın diye üzerlerine dökmeyin.",
+      "170 derecede ısıttığınız fırında 20-25 dakika pişirin. Dilerseniz fırın yerine geniş bir tencerede ocakta da aynı sürede pişirebilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-008",
+    "baslik": "Köfteli İslim Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet patlıcan",
+      "Yeşil biber",
+      "Çeri domates",
+      "Köftesi için:",
+      "400 gr kıyma",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "1 adet yumurta",
+      "3 yemek kaşığı ekmek içi",
+      "1 tutam maydanoz",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı pul biber",
+      "1 çay kaşığı kimyon",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "1 çay kaşığı tuz",
+      "2 su bardağı sıcak su",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Köfte için bir yoğurma kabına kıymayı, rendelenmiş soğanı ve sarımsağı alalım.",
+      "Yumurta, ekmek içi, ince kıyılmış maydanoz, tuz, karabiber, pul biber ve kimyonu ekleyip yoğuralım.",
+      "Malzemeler iyice karışınca ceviz büyüklüğünde parçalar koparıp elimizde yuvarlayalım ve üzerine bastırarak yassılaştıralım.",
+      "Köftelerin üzerini streç filmle kapatıp bir kenarda bekletelim.",
+      "Patlıcanları alacalı soyup uzunlamasına şeritler halinde keselim ve tuzlu suda 15-20 dakika bekletelim.",
+      "Patlıcanları yıkayıp kurulayalım ve tavada kızdırdığımız sıvı yağda kızartalım.",
+      "Kızaran patlıcanları kağıt havlu serili bir tabağa alalım. Aynı yağda köfteleri de hafifçe kızartalım.",
+      "İki patlıcan şeridini artı şeklinde üst üste koyup ortasına 2 köfte yerleştirelim. Köfteler iriyse bir tane de yeterli olur.",
+      "Patlıcanın uçlarını köftenin üzerinde birleştirip bohça gibi kapatalım.",
+      "Üzerine biber ve dilimlenmiş ya da çeri domates koyup açılmaması için kürdanla tutturalım.",
+      "Tüm bohçaları aynı şekilde hazırlayıp fırın tepsisine dizelim.",
+      "Ayrı bir kapta salçayı, tuzu ve suyu karıştırıp sosu yemeğin üzerine gezdirelim.",
+      "Önceden ısıtılmış 180 derece fırında, domateslerin üzeri kızarana kadar yaklaşık 35 dakika pişirelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-009",
+    "baslik": "Püreli Tepsi Kebabı",
+    "porsiyon": 5,
+    "sure_dk": 100,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "600 gr kıyma",
+      "1 adet kuru soğan",
+      "1 avuç maydanoz",
+      "1 adet yumurta",
+      "2-3 diş sarımsak",
+      "2,5 yemek kaşığı galeta unu",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı karabiber",
+      "Püresi için:",
+      "5-6 adet patates",
+      "1,5 su bardağı süt (300 ml)",
+      "2 yemek kaşığı tereyağı",
+      "1 su bardağı rendelenmiş kaşar peyniri",
+      "1 tatlı kaşığı tuz",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı sıcak su (200 ml)",
+      "Üzeri için:",
+      "Domates",
+      "Yeşil biber"
+    ],
+    "yapilis": [
+      "Köfte için soğanı, yumurtayı, sarımsakları ve maydanozu rondoya alıp sos kıvamına gelene kadar çekin.",
+      "Bir karıştırma kabına kıymayı, rondodan geçirdiğiniz malzemeleri, galeta ununu ve baharatları alıp güzelce yoğurun.",
+      "Köfte harcını fırın kabına elinizle bastırarak yayın.",
+      "Salçayı bir kasede sıcak suyla inceltip kıymanın üzerine gezdirin.",
+      "180 derece fırında üzeri kızarana kadar yaklaşık 30 dakika pişirin. Bu arada püreyi hazırlayın.",
+      "Patateslerin kabuğunu soyup küp küp doğrayın ve tencereye alın. Üzerini geçecek kadar su ekleyip haşlayın.",
+      "Haşlanan patateslerin suyunu süzüp ayrı bir kaba aktarın.",
+      "Tereyağını ve tuzu ekleyip patates eziciyle ezin. Ezerken sütü yavaş yavaş ekleyerek püre kıvamına getirin.",
+      "Püre krema gibi olunca kaşar peynirini ekleyip tahta kaşıkla biraz karıştırın.",
+      "Fırından aldığınız sıcak köftenin üzerine püreyi yayın. Üzerini dilimlenmiş domates ve biberlerle süsleyip tekrar fırına verin.",
+      "Domatesler yumuşayana kadar yaklaşık 30 dakika daha pişirin. Fırından alıp dilimleyerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-010",
+    "baslik": "Ali Nazik Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 85,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet kemer patlıcan",
+      "400 gr süzme yoğurt",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı tuz",
+      "2 adet kırmızı biber (servis için, isteğe bağlı)",
+      "2 adet yeşil biber (servis için, isteğe bağlı)",
+      "Et sote için:",
+      "500 gr dana kuşbaşı",
+      "1 yemek kaşığı tereyağı",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kekik",
+      "Yarım çay kaşığı karabiber",
+      "Yarım su bardağı sıcak su (100 ml)",
+      "2 yemek kaşığı domates sosu (ya da 1 tatlı kaşığı salça)"
+    ],
+    "yapilis": [
+      "Patlıcanları yıkayıp kurulayalım ve bıçakla üzerlerine delikler açalım. Tepsiye yerleştirelim; isterseniz servis için yanlarına kırmızı ve yeşil biber de koyabilirsiniz.",
+      "Tepsiyi önceden ısıtılmış 220 °C fırına verip patlıcanları 50 dakika közleyelim.",
+      "Bu arada etleri tencereye alalım. Orta ateşte, ara ara karıştırarak etler suyunu salıp çekene kadar pişirelim.",
+      "Tereyağını ekleyip etleri birkaç dakika kavuralım.",
+      "Tuzu, baharatları, domates sosunu ve sıcak suyu ekleyip karıştıralım. Su mutlaka sıcak olmalı. Sulu değil, koyu kıvamlı bir sos olacak.",
+      "Tencerenin kapağını kapatıp kısık ateşte, etler yumuşayana kadar yaklaşık 40 dakika pişirelim. Dibi tutmaması için ara ara kontrol edip gerekirse az az sıcak su ekleyelim.",
+      "Pişen etleri ocaktan alıp dinlenmeye bırakalım.",
+      "Közlenen patlıcanların kabuklarını soyup ince ince doğrayalım.",
+      "Patlıcanlar soğuyunca ezilmiş sarımsak ve süzme yoğurtla iyice karıştırıp tuzunu ayarlayalım.",
+      "Servis tabağına önce patlıcanlı yoğurdu yayalım, üzerine etleri koyalım. İsteğe göre süsleyip servis edelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-011",
+    "baslik": "Kıymalı Rulo Patates",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "3 adet patates",
+      "1,5 su bardağı rendelenmiş kaşar peyniri",
+      "1 tutam maydanoz",
+      "2 adet yumurta",
+      "1 çay kaşığı tuz",
+      "Karabiber",
+      "Kıymalı harç için:",
+      "350-400 gr kıyma",
+      "2 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "2 adet kırmızı biber",
+      "1 tepeleme yemek kaşığı domates salçası",
+      "1 su bardağı sıcak su",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "Karabiber",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi",
+      "Süslemek için:",
+      "Maydanoz (isteğe bağlı)",
+      "Kırmızı biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Patatesleri soyup yıkayalım ve rendenin iri tarafıyla rendeleyelim.",
+      "Rendelenmiş patateslerin suyunu sıkıp bir kaba alalım.",
+      "Üzerine rendelenmiş kaşar peynirini, doğranmış maydanozu, yumurtaları, tuzu ve karabiberi ekleyip güzelce karıştıralım.",
+      "Patatesli harcı pişirme kağıdı serili fırın tepsisine boşaltalım ve 1 cm kalınlığında dikdörtgen olacak şekilde yayalım.",
+      "Tepsiyi fırının alt rafına yerleştirip 180 °C fırında üzeri kızarmaya başlayana kadar pişirelim.",
+      "Bu sırada kıymalı harcı hazırlayalım: Bir tavaya sıvı yağı ve kıymayı alıp kavuralım.",
+      "Doğradığımız soğanı, yeşil ve kırmızı biberleri ekleyip kavurmaya devam edelim.",
+      "Domates salçasını ekleyip güzelce karıştıralım.",
+      "Sıcak suyu, tuzu, toz kırmızı biberi ve karabiberi ekleyip karıştıralım. Kıymalar suyunu çekene kadar pişirelim.",
+      "Altı ve üstü kızaran patatesi fırından alalım. Üzerine kıymalı harcı her yere eşit olacak şekilde yayalım.",
+      "Pişirme kağıdı yardımıyla patatesi uzun kenarından başlayarak rulo şeklinde saralım.",
+      "Rulonun üzerine kaşar peyniri rendesi serpip 180 °C fırında üzeri kızarana kadar pişirelim.",
+      "Ruloyu servis tabağına alıp isteğe göre maydanoz ve kırmızı biberle süsleyelim. Dilimleyerek servis edelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-012",
+    "baslik": "Çökertme Kebabı",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "malzemeler": [
+      "Marine için:",
+      "400 gr biftek veya bonfile",
+      "4 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı rendelenmiş soğan",
+      "1 yemek kaşığı yoğurt",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı pul biber",
+      "½ çay kaşığı karabiber",
+      "Pişirmek için:",
+      "1 çay bardağı sıcak su",
+      "Tuz",
+      "Servis için:",
+      "500 gr patates",
+      "Kızartmak için sıvı yağ",
+      "Süzme yoğurt",
+      "Sarımsak",
+      "Sosu için:",
+      "Sıvı yağ",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Etleri ince jülyen doğrayın. Marine malzemelerini derin bir kaba alıp etlerle harmanlayın ve buzdolabında en az 2 saat bekletin.",
+      "Marine edilmiş etleri geniş ve derin bir tavaya alın. 1 çay bardağı sıcak su ekleyip yüksek ateşte hızlıca pişirin. Etler pişmeye yakın tuzunu ayarlayın.",
+      "Etler pişerken patatesleri kibrit çöpünden biraz kalın doğrayıp kızartın.",
+      "Süzme yoğurdu ezilmiş sarımsakla karıştırın.",
+      "Patatesleri porsiyonluk tabaklara alın, etleri ortaya koyun ve sarımsaklı yoğurdu etrafına gezdirin.",
+      "Sıvı yağı kızdırıp pul biberi ekleyin ve yemeğin üzerine gezdirin. Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Bodrum'da iri rendelenmiş patates kızartmasıyla sunulur; ancak bu şekilde patatesler yağlı ve yapışık olabilir, tercih sizin."
+  },
+  {
+    "id": "et-013",
+    "baslik": "Şehzade Kebabı",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg kuşbaşı dana eti",
+      "5 adet patlıcan",
+      "3 yemek kaşığı sıvı yağ",
+      "2 adet kuru soğan",
+      "4-5 adet yeşil biber",
+      "4-5 diş sarımsak",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "Tuz",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "2 su bardağı et suyu (etlerin haşlama suyu)",
+      "Üzeri için:",
+      "2 adet domates",
+      "1 adet soğan (dilimlenmiş)",
+      "Biber"
+    ],
+    "yapilis": [
+      "Kuşbaşı etleri düdüklü tencereye alın ve üzerini geçecek kadar su ekleyin. Kapağı kapatmadan bir süre kaynatıp üzerinde biriken köpükleri kaşıkla alın.",
+      "Kapağı kapatıp orta ateşte buhar çıkana kadar pişirin. Buhar çıkmaya başlayınca ateşi kısıp 10 dakika daha pişirin.",
+      "Bu sırada patlıcanları alacalı soyup küp küp doğrayın ve 20 dakika tuzlu suda bekletin.",
+      "Düdüklünün buharı tamamen çıkınca kapağını açın. Etlerin suyunu süzüp ayırın; sos için 2 su bardağı et suyu kullanılacak.",
+      "Patlıcanları süzüp kağıt havluyla kurulayın ve bol kızgın yağda kızartın.",
+      "Ayrı bir tencerede 3 yemek kaşığı sıvı yağı ısıtıp yemeklik doğranmış soğanları pembeleşene kadar kavurun.",
+      "Doğranmış yeşil biberleri ve sarımsakları ekleyip kavurmaya devam edin.",
+      "Karabiber, pul biber ve tuzu ekleyip karıştırın.",
+      "Haşlanmış etleri ekleyip karıştırın ve ocaktan alın.",
+      "Kızarmış patlıcanları toprak kaba ya da fırın kabına alın, etli karışımı ekleyip her yere eşit dağılacak şekilde karıştırın.",
+      "Üzerini domates dilimleri, soğan dilimleri ve biberle süsleyin.",
+      "Salçayı 2 su bardağı et suyunda ezip yemeğin üzerine gezdirin.",
+      "180 derece fırında domates ve biberler pişene kadar yaklaşık 20 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-014",
+    "baslik": "Fırında Patlıcan Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet orta boy patlıcan",
+      "Köftesi için:",
+      "500 gr orta yağlı kıyma",
+      "1 adet rendelenmiş soğan",
+      "2 diş rendelenmiş sarımsak",
+      "1 adet yumurta",
+      "Maydanoz",
+      "1 çay bardağı galeta unu",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "Kimyon",
+      "Tuz",
+      "Sosu için:",
+      "2 yemek kaşığı sıvı yağ",
+      "1 diş sarımsak",
+      "1 adet rendelenmiş domates",
+      "1 tatlı kaşığı salça",
+      "1,5 su bardağı sıcak su",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Sivri biber",
+      "Domates"
+    ],
+    "yapilis": [
+      "Patlıcanları dilimleyip yarım saat tuzlu suda bekletelim.",
+      "Bu sırada yoğurma kabına kıymayı, soğanı, sarımsağı, yumurtayı, maydanozu, galeta ununu ve baharatları alıp güzelce yoğuralım.",
+      "Malzemeler iyice karışınca harçtan parçalar koparıp köftelere şekil verelim.",
+      "Köftelerin üzerini streç filmle örtüp 15-20 dakika buzdolabında dinlendirelim.",
+      "Köfteler dinlenirken sosu hazırlayalım: Tavada sıvı yağı ısıtıp doğradığımız sarımsağı kavuralım.",
+      "Rendelenmiş domatesi, salçayı, tuzu ve karabiberi ekleyip karıştıralım.",
+      "Sıcak suyu ekleyip 5 dakika kadar pişirelim ve ocaktan alalım.",
+      "Patlıcanların suyunu süzüp bol suyla yıkayalım. Şişlere bir patlıcan bir köfte olacak şekilde dizelim. Dilerseniz şiş kullanmadan doğrudan tepsiye de dizebilirsiniz.",
+      "Şişleri fırın kabına alalım. Aralarına domates ve biberleri yerleştirip üzerine salçalı sosu gezdirelim. Su yeterli gelmezse tepsinin büyüklüğüne göre biraz daha sıcak su ekleyebilirsiniz.",
+      "Kabın üzerini fırın torbasıyla kapatıp önceden ısıtılmış 200 derece fırında yaklaşık 35 dakika pişirelim.",
+      "Patlıcan ve köfteler yumuşadıysa fırın torbasını alıp üzerleri kızarana kadar pişirmeye devam edelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-015",
+    "baslik": "Fırında Köfte Patates",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "500 gr kıyma",
+      "1 adet kuru soğan",
+      "2-3 diş sarımsak",
+      "1 adet yumurta",
+      "Yarım su bardağı ufalanmış bayat ekmek içi veya galeta unu",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Diğer malzemeler:",
+      "2-3 adet patates",
+      "2-3 adet yeşil biber",
+      "2 adet domates",
+      "1,5 yemek kaşığı domates salçası",
+      "Sıcak su",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Soğanı birkaç parçaya bölüp sarımsak ve yumurtayla birlikte mutfak robotunda çekin ve kıymaya ekleyin.",
+      "Bayat ekmek içini, baharatları ve tuzu ekleyip köfte harcını yoğurun. Malzemeler iyice karışınca küçük parçalar koparıp köfteleri şekillendirin.",
+      "Patatesleri dilimleyin. Tavada sıvı yağı kızdırıp köfteleri ve patatesleri hafifçe kızartın; patateslerin tam pişmesine gerek yok.",
+      "Kızaran köfte ve patatesleri fırın kabına dizin. Salçayı sıcak suda açıp üzerlerine gezdirin.",
+      "Üzerini domates dilimleri ve biberlerle süsleyin. Fırında düşük ısıda, domatesler pişene kadar yaklaşık 25 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-016",
+    "baslik": "Patatesli Sulu Köfte",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "malzemeler": [
+      "Köftesi için:",
+      "200 gr kıyma",
+      "2 yemek kaşığı kısırlık bulgur",
+      "2-3 diş ezilmiş sarımsak",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Toz kırmızı biber",
+      "2 yemek kaşığı un (köfteleri bulamak için)",
+      "Yemeği için:",
+      "3 adet orta boy patates",
+      "1 adet soğan",
+      "2 yemek kaşığı domates salçası",
+      "2 yemek kaşığı sıvı yağ",
+      "Sıcak su"
+    ],
+    "yapilis": [
+      "Kıymaya bulguru, sarımsağı, baharatları ve biraz tuz ekleyip iyice yoğurun. Vaktiniz varsa üzerini streç filmle kapatıp 15 dakika buzdolabında bekletin.",
+      "Harçtan küçük köfteler yuvarlayın ve un serpilmiş bir kapta una bulayın.",
+      "Soğanı doğrayıp sıvı yağda pembeleşene kadar kavurun.",
+      "Domates salçasını ekleyip kavurun.",
+      "Küp küp doğradığınız patatesleri ekleyip 1-2 dakika daha kavurun.",
+      "Patateslerin üzerini 2 parmak geçecek kadar sıcak su ekleyin.",
+      "Yemek kaynayınca köfteleri, tuzu ve baharatları ekleyin.",
+      "Tekrar kaynayınca ateşi kısıp pişmeye bırakın. Yemek pişene kadar arada suyunu kontrol edip gerekirse sıcak su ekleyin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-017",
+    "baslik": "Beşamel Soslu Garnitürlü Köfte",
+    "porsiyon": 4,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "400 gr kıyma",
+      "1 adet kuru soğan",
+      "3-4 diş sarımsak",
+      "Maydanoz",
+      "1 adet yumurta",
+      "3-4 dilim bayat ekmek içi",
+      "Kimyon",
+      "Karabiber",
+      "Pul biber",
+      "Toz kırmızı biber",
+      "Tuz",
+      "Fırın kabı için sıvı yağ",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "2 su bardağı sıcak su",
+      "Tuz",
+      "Üzeri için:",
+      "Beşamel sos",
+      "1 su bardağı garnitür",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Soğanı, sarımsağı, maydanozu ve yumurtayı rondoda küçük parçalar halinde çekin. İsterseniz rendeyle ya da bıçakla da doğrayabilirsiniz.",
+      "Kıymayı derince bir kaba alın, rondodan geçirdiğiniz malzemeleri ekleyin.",
+      "Baharatları, tuzu ve bayat ekmek içini ekleyip köfte harcını yoğurun.",
+      "Harçtan parçalar alıp hamburger köftesi büyüklüğünde yuvarlak köfteler yapın. Köftelerin yarısını düz, yarısını çanak şeklinde hazırlayıp yağlanmış fırın kabına dizin.",
+      "Önceden ısıtılmış 190 °C fırında köftelerin üzeri hafifçe kızarana kadar pişirip fırından alın.",
+      "Garnitürü beşamel sosla karıştırıp köftelerin üzerine paylaştırın.",
+      "Salçayı 2 su bardağı sıcak suda ezip tuzunu ekleyin ve fırın kabına dökün. Köftelerin üzerine kaşar peyniri koyup fırına verin.",
+      "Domates sosu kaynayıp kaşar peyniri kızarınca fırından alın. Afiyet olsun!"
+    ],
+    "not": "Beşamel sos tereyağı, un ve sütle hazırlanır; kaynak tarifte ölçüleri ayrı bir tarifte verilmiştir."
+  },
+  {
+    "id": "et-018",
+    "baslik": "Fırında Patates Püreli Patlıcan Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 100,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet büyük patlıcan",
+      "Kızartmak için sıvı yağ",
+      "Kıymalı harç için:",
+      "200 gr kıyma",
+      "3 adet orta boy soğan",
+      "3 adet orta boy yeşil biber",
+      "3 adet orta boy domates",
+      "2 yemek kaşığı domates salçası",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "3-4 yemek kaşığı sıvı yağ",
+      "Patates püresi için:",
+      "3 adet patates",
+      "3 yemek kaşığı süt",
+      "1 çay kaşığı tuz",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "Yarım su bardağı sıcak su (100 ml)",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Püre için patatesleri soyup irice doğrayın, tencereye alıp üzerini geçecek kadar su ekleyerek haşlayın.",
+      "Soğan, biber ve domatesi küçük küçük doğrayın.",
+      "Patlıcanları alacalı soyup ortadan ikiye kesin ve tuzlu suda bekletin.",
+      "Kıymalı harç için tencerede sıvı yağı ısıtıp kıymayı rengi dönene kadar kavurun.",
+      "Soğanı ve yeşil biberi ekleyip karıştırın. Sebzeler diriliğini kaybedince salçayı ekleyip kavurmaya devam edin.",
+      "Domatesleri, tuzu ve karabiberi ekleyin. Domatesler suyunu salıp çekene kadar pişirin.",
+      "Haşlanan patatesleri bir kaba alın, süt ve tuzu ekleyip pürüzsüz bir püre olana kadar ezin.",
+      "Tuzlu suda bekleyen patlıcanları iyice kurulayıp iki yüzünü de kızartın.",
+      "Patlıcanları fırın kabına hafif aralıklı dizin. Üzerlerine kıymalı harcı paylaştırın ve patates püresiyle kaplayın.",
+      "Salçayı sıcak suyla karıştırıp fırın kabının tabanına dökün.",
+      "Üzerlerine rendelenmiş kaşar peyniri koyun. Önceden ısıtılmış 180 °C fırında, alt-üst fansız ayarda 30 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Pilav ve közlenmiş sebzelerle servis edebilirsiniz."
+  },
+  {
+    "id": "et-019",
+    "baslik": "Hünkar Beğendi",
+    "porsiyon": 3,
+    "sure_dk": 100,
+    "malzemeler": [
+      "Eti için:",
+      "200 gr kuşbaşı et",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 adet biber",
+      "1 adet domates",
+      "1 yemek kaşığı salça",
+      "1,5-2 su bardağı sıcak su",
+      "Tuz",
+      "Karabiber",
+      "Beğendi için:",
+      "3 adet patlıcan",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı un",
+      "1 çay bardağı süt (az gelirse ekleyebilirsiniz)",
+      "Yarım su bardağı kaşar rendesi",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları fırında ya da ocakta közleyin. Kabuklarını soyup doğrayın.",
+      "Beğendi için tavada tereyağını eritip unu ekleyin ve kavurun.",
+      "Patlıcanları tavaya ekleyip iyice ezerek karıştırın.",
+      "Ocağı iyice kısın ve sütü yavaş yavaş ekleyerek karıştırın.",
+      "Tuzu ve kaşar rendesini ekleyip kaşar tamamen eriyene kadar karıştırın, ocağı kapatın.",
+      "Ayrı bir tavada sıvı yağı ısıtıp etleri ekleyin. Etler suyunu bırakıp çekene kadar kavurun.",
+      "İnce doğranmış soğanı ve biberi ekleyip kavurmaya devam edin.",
+      "Salçayı ekleyip karıştırın, ardından çekirdekleri alınıp doğranmış domatesi ekleyin.",
+      "1,5-2 su bardağı sıcak suyu göz kararı ekleyin, kapağı kapatıp etler pişene kadar pişirin.",
+      "Etler pişince tuzu ve karabiberi ekleyip karıştırın, ocağı kapatın.",
+      "Servis tabağına önce beğendiyi, üzerine eti koyarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Mümkünse çekirdeksiz patlıcan kullanın; kemer patlıcan beğendiyi çekirdekli yapar. Geç pişen bir et kullanıyorsanız eti düdüklüde haşlayıp su yerine haşlama suyunu ekleyebilirsiniz."
+  },
+  {
+    "id": "et-020",
+    "baslik": "Fırında Soslu Köfte",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "500 gr kıyma",
+      "1 adet yumurta",
+      "4 yemek kaşığı bayat ekmek içi",
+      "1 tutam maydanoz",
+      "3-4 diş sarımsak",
+      "1 adet kuru soğan",
+      "Karabiber",
+      "Kimyon",
+      "Tuz",
+      "Sosu için:",
+      "2 adet büyük boy domates",
+      "1 yemek kaşığı tereyağı",
+      "Kekik",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Yumurtayı, soğanı, sarımsağı ve maydanozu rondoda çekin.",
+      "Kıymayı, ekmek içini ve baharatları ekleyip köfte harcını güzelce yoğurun. Vaktiniz varsa kapaklı bir kapta 1-2 saat buzdolabında dinlendirin.",
+      "Köfteleri şekillendirip fırın kabına dizin. 180 derece ısıtılmış fırında hafifçe kızarana kadar yaklaşık 40 dakika pişirin.",
+      "Köfteler pişerken sosu hazırlayın: Domatesleri soyup küçük küçük doğrayın, tereyağı, kekik, tuz ve karabiberle birlikte 10-15 dakika kaynatın.",
+      "Pişen köftelerin üzerine domates sosunu gezdirip fırına geri verin.",
+      "Sos kaynayıp koyulaşınca üzerine kaşar peyniri serpin. Peynirler eriyince fırından alın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-021",
+    "baslik": "Soslu Biftek",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "malzemeler": [
+      "8 dilim biftek",
+      "Sıvı yağ",
+      "3 adet orta boy domates (rendelenmiş)",
+      "2 yemek kaşığı salça",
+      "1 su bardağı sıcak su",
+      "Kekik",
+      "Karabiber",
+      "Pul biber",
+      "Tuz",
+      "10-15 adet arpacık soğan (isteğe bağlı)",
+      "3-4 diş sarımsak (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavada az miktarda sıvı yağı kızdırın. Bifteklerin iki yüzünü de renkleri dönene kadar çevirin.",
+      "Biftekleri düdüklü tencerenin tabanına, altına bir şey koymadan dizin. Etin miktarına göre üst üste iki sıra olabilir.",
+      "Rendelenmiş domatesi, salçayı ve suyu iyice karıştırıp etlerin üzerine döküp yayın. Sos etlerin üzerini örtmezse biraz daha sıcak su ekleyin.",
+      "İsterseniz arpacık soğanları ve ikiye kesilmiş sarımsakları ekleyin. Baharatları en üste serpin.",
+      "Düdüklünün kapağını kapatın, kaynama sesi gelince ateşi kısın.",
+      "20-25 dakika pişirin. 20 dakika sonunda kontrol edin; etler yumuşamadıysa 6-7 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Taze domates yerine yarım kavanoz kışlık domates de kullanabilirsiniz; taze domatesler kırmızı ve kokulu olmalı. Hazır domates sosunuz varsa salça ve suya gerek kalmaz, etlerin üzerini sosla kaplamanız yeterli. Patatesle servis edebilirsiniz."
+  },
+  {
+    "id": "et-022",
+    "baslik": "Patlıcan Kapama",
+    "porsiyon": 4,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr kuşbaşı et",
+      "4-5 yemek kaşığı sıvı yağ",
+      "2 adet kırmızı biber",
+      "2 adet yeşil biber",
+      "1 adet soğan",
+      "1 diş sarımsak",
+      "1 tatlı kaşığı biber salçası",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "4 adet patlıcan",
+      "2 adet patates",
+      "2 adet domates",
+      "1 su bardağı sıcak su",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Kuşbaşı etleri bir tencereye alıp suyunu salıp tekrar çekene kadar kavuralım.",
+      "Sıvı yağı, doğranmış kırmızı ve yeşil biberleri, yemeklik doğranmış soğanı, sarımsağı ve biber salçasını ekleyip karıştıralım.",
+      "Baharatları ekleyelim. Tencerenin kapağını kapatıp biber ve soğanlar yumuşayana kadar pişirelim, ardından ocağı kapatalım.",
+      "Bu sırada patlıcanları alacalı soyup ince uzun dilimleyelim. Kızgın sıvı yağda iki yüzünü de kızartıp kağıt havlu üzerine alalım.",
+      "Patlıcan dilimlerini bir kek kalıbının içine, kenarlardan biraz dışarı sarkacak şekilde sıkıca dizelim.",
+      "Patatesleri çok kalın olmayan halkalar halinde dilimleyelim, domatesleri rendeleyelim.",
+      "Kalıbın tabanını patates dilimleriyle kaplayıp üzerine etli harcı dökelim.",
+      "Rendelenmiş domatesi ekleyip üzerini yine patates dilimleriyle kaplayalım ve 1 su bardağı sıcak suyu ekleyelim.",
+      "Sarkan patlıcanları üzerine kapatıp 200 °C fırında üzeri kızarana kadar pişirelim.",
+      "Fırından aldığımız kalıbı servis tabağına ters çevirip kalıbı çıkaralım. Dilediğiniz gibi süsleyip servis edelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-023",
+    "baslik": "Kağıt Kebabı",
+    "porsiyon": 5,
+    "sure_dk": 120,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "600 gr kuşbaşı dana eti (kuzu eti de olabilir)",
+      "Yaklaşık 20 adet arpacık soğan",
+      "Yarım çay bardağı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı sıcak su",
+      "2 adet orta boy patates",
+      "2 adet orta boy havuç",
+      "2 adet domates",
+      "1 su bardağı bezelye (konserve olabilir)",
+      "1 çay kaşığı karabiber",
+      "1 tatlı kaşığı kekik",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Sıvı yağı tencerede kızdırın. Soyup temizlediğiniz arpacık soğanları ve kuşbaşı etleri ekleyin, tencerenin kapağını kapatın.",
+      "Etler suyunu salınca salçayı ve 1 su bardağı sıcak suyu ekleyin. Karıştırıp kapağı kapalı olarak etler yumuşayana kadar pişirin.",
+      "Bu arada patatesleri ve kabuğu soyulmuş domatesleri küp küp, havuçları minik küpler halinde doğrayın.",
+      "Patates, domates ve havucu etlere ekleyip karıştırın. Kapağı kapalı olarak sebzeler yumuşayana kadar pişirin.",
+      "Patatesler yumuşamaya başlayınca süzülmüş bezelyeyi, karabiberi, kekiği ve tuzu ekleyip 3-4 dakika daha kaynatın ve ocaktan alın.",
+      "Yaklaşık 30x30 cm boyutundaki yağlı kağıtlara birer kişilik porsiyon koyun. Önce uzun kenarları üst üste getirin, ardından kenarları katlayın.",
+      "Paketleri kat yerleri alta gelecek şekilde tepsiye dizin ve 190 derece ısıtılmış fırında 20-25 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-024",
+    "baslik": "Arap Tava",
+    "porsiyon": 5,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "600 gr kıyma",
+      "4-5 adet patates",
+      "1 adet soğan",
+      "3 adet kırmızı biber",
+      "6 adet yeşil biber",
+      "2 adet domates",
+      "5 diş sarımsak",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı biber salçası",
+      "1 çay bardağı zeytinyağı",
+      "2 tatlı kaşığı tuz",
+      "1,5 tatlı kaşığı acı pul biber",
+      "1 tatlı kaşığı kimyon",
+      "1 çay kaşığı karabiber",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "2 su bardağı soğuk su"
+    ],
+    "yapilis": [
+      "Kırmızı ve yeşil biberleri küçük küçük, soğanı yemeklik doğrayıp fırın tepsisine alın.",
+      "Patatesleri soyup küp küp doğrayın; domateslerin kabuklarını soyup küçük küçük doğrayın ve tepsiye ekleyin.",
+      "Doğranmış sarımsağı ve kıymayı tepsiye alın, üzerine baharatları ekleyin.",
+      "Domates salçası, biber salçası, zeytinyağı ve soğuk suyu da ekleyip tüm malzemeleri güzelce karıştırın, üzerine bastırarak düzeltin.",
+      "180 derece fırında yaklaşık 1 saat pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-025",
+    "baslik": "Sebzeli Kuşbaşı Etli Güveç",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr kuşbaşı et",
+      "2 adet soğan",
+      "2 adet patates",
+      "2 adet patlıcan",
+      "4 adet yeşil biber",
+      "3 adet domates",
+      "4-5 diş sarımsak",
+      "1 yemek kaşığı salça",
+      "5 yemek kaşığı sıvı yağ",
+      "Tuz",
+      "Pul biber",
+      "Karabiber",
+      "1,5 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Kuşbaşı etleri tavaya alın, suyunu salıp çekene kadar pişirin. Sıvı yağı ekleyip kavurun.",
+      "Yemeklik doğranmış soğanları, biberleri ve sarımsakları ekleyip kavurun.",
+      "Kabuğu soyulmuş domatesleri doğrayın; patates ve patlıcanı küp küp doğrayıp domatesle birlikte etlerin üzerine ekleyin.",
+      "Baharatları ve 1 su bardağı sıcak suyu ekleyip 3-5 dakika pişirin. İyice karıştırıp küçük güveç kaplarına paylaştırın.",
+      "Salçayı kalan sıcak suda ezip sebzelerin üzerine gelecek kadar dökün.",
+      "Güveçlerin üzerini alüminyum folyoyla kapatıp fırın tepsisine dizin ve 160 derece fırında yaklaşık yarım saat pişirin. Kenarından kontrol edip gerekirse süreyi uzatın. Afiyet olsun!"
+    ],
+    "not": "Sebzeleri kavurmadan, çiğ olarak harmanlayıp kaplara doldurarak da pişirebilirsiniz."
+  },
+  {
+    "id": "et-026",
+    "baslik": "Köfteli Patlıcan Sarması",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet büyük bostan patlıcan",
+      "Kızartmak için sıvı yağ",
+      "Köftesi için:",
+      "500 gr kıyma",
+      "1 adet orta boy soğan",
+      "1 diş sarımsak",
+      "1 tepeleme tatlı kaşığı biber salçası",
+      "Bir tutam maydanoz",
+      "Tuz",
+      "Kimyon",
+      "Karabiber",
+      "Pul biber",
+      "Üzeri için:",
+      "3 adet domates",
+      "3 adet sivri biber",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı su"
+    ],
+    "yapilis": [
+      "Patlıcanları yıkayıp kurulayın ve uzunlamasına ince ince dilimleyin.",
+      "Acı suyu çıksın diye üzerlerine tuz serpip biraz bekletin, ardından kağıt havluyla kurulayın. Tavada az sıvı yağla önlü arkalı hafifçe kızartıp fazla yağı süzülsün diye kağıt havluya alın.",
+      "Kıymayı bir kaba alın, soğanı ve sarımsağı içine rendeleyin. İnce kıyılmış maydanozu, salçayı ve baharatları ekleyip tuzunu ayarlayın ve iyice yoğurun.",
+      "Harçtan ceviz büyüklüğünde parçalar alıp uzunlamasına köfte şekli verin, patlıcan dilimlerine sarıp tepsiye dizin.",
+      "Üzerine ve aralarına domates ve biber dilimlerini yerleştirin. Tepsinin üzerini folyoyla kapatıp fırının en yüksek ısısında 30 dakika pişirin.",
+      "Salçayı suyla karıştırıp sosu hazırlayın. Tepsiyi fırından çıkarıp sosu üzerine dökün ve folyosuz olarak 200 derece fırında yaklaşık 30 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-027",
+    "baslik": "Arnavut Ciğeri",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "malzemeler": [
+      "600 gr ciğer (kuzu veya dana)",
+      "2 adet patates",
+      "1 su bardağı un",
+      "Kızartmak için sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Kekik",
+      "Kimyon",
+      "Soğan salatası için:",
+      "2 adet kuru soğan",
+      "1 tutam maydanoz",
+      "Tuz",
+      "Sumak (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Zarı temizlenmiş ciğeri küp küp doğrayın ve fazla kanı aksın diye süzgeçte bekletin.",
+      "Patatesleri soyup küp küp doğrayın. Kızgın yağda kızartıp kağıt havluya alın.",
+      "Unu kilitli bir poşete alın, ciğerleri ekleyip poşeti kapatın ve sallayarak ciğerlerin una bulanmasını sağlayın.",
+      "Fazla unu eleyip ciğerleri bol kızgın yağa bırakın. Yaklaşık 1 dakika sonra kevgirle bir tur karıştırıp 1-2 dakika daha kızartın ve bir kaba alın.",
+      "Soğanları ince piyazlık doğrayın. Tuz ekleyip elinizle birkaç dakika ovun; diriliği gidince kıyılmış maydanozu (isteğe göre biraz sumağı) ekleyin.",
+      "Patatesleri ve ciğerleri tuz ve baharatlarla karıştırın. Soğan salatasını da ekleyip karıştırın ve servis tabağına alın. Afiyet olsun!"
+    ],
+    "not": "Soğan salatasını karıştırmadan, ciğerin yanında ayrı da servis edebilirsiniz; ayrı servis ederken biraz zeytinyağı ekleyebilirsiniz."
+  },
+  {
+    "id": "et-028",
+    "baslik": "Tepsi Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet patates",
+      "Domates",
+      "Yeşil biber",
+      "Kıymalı harç için:",
+      "500 gr kıyma",
+      "Yarım demet maydanoz",
+      "1 adet kapya biber",
+      "1-2 adet yeşil biber",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı tuz",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı su",
+      "1 çay kaşığı tuz",
+      "2 yemek kaşığı sıvı yağ"
+    ],
+    "yapilis": [
+      "Kıymalı harç için maydanozu, biberleri, soğanı ve sarımsağı ince doğrayın. Kıyma, baharatlar ve tuzla birlikte bir kapta iyice yoğurun.",
+      "Harcı fırın tepsisine alıp elinizle her yeri eşit, yaklaşık 1 cm kalınlığında olacak şekilde yayın.",
+      "Patatesleri yuvarlak dilimleyin ve harcın üzerine ortası boş kalacak şekilde dizin. Ortadaki boşluğa dilimlenmiş domates ve yeşil biberleri yerleştirin.",
+      "Sos için salçayı su ve tuzla eriyene kadar karıştırın, sıvı yağı ekleyip tekrar karıştırın. Sosu yemeğin her yerine gelecek şekilde gezdirin.",
+      "Tepsinin üzerini folyoyla kapatın; yemek kendi buharında pişsin. Önceden ısıtılmış 180 derece fırında yaklaşık 30 dakika pişirin.",
+      "Folyoyu alıp 30 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-029",
+    "baslik": "Et Sote",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "malzemeler": [
+      "500 gr kuşbaşı et",
+      "5 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "2 adet domates",
+      "4 adet sivri biber",
+      "Pul biber",
+      "Karabiber",
+      "Kekik",
+      "Tuz",
+      "Sıcak su (üzerini geçecek kadar)"
+    ],
+    "yapilis": [
+      "Sıvı yağı ve tereyağını tencereye alın. Tereyağı eriyince doğranmış soğanı ekleyip kavurun.",
+      "Kuşbaşı eti ekleyin. Kapağı kapalı olarak, ara ara karıştırarak etler suyunu salıp çekene kadar pişirin.",
+      "Doğranmış domatesi ve sivri biberi ekleyin. Kapağı kapatıp domatesler suyunu salana kadar pişirin.",
+      "Pul biber, karabiber ve kekiği ekleyip karıştırın. Etlerin üzerini geçecek kadar sıcak su ekleyin, kapağı kapatıp etler iyice yumuşayana kadar pişirin.",
+      "Tuzunu ayarlayıp 5 dakika daha pişirin ve ocağı kapatın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-030",
+    "baslik": "Belen Tava",
+    "porsiyon": 4,
+    "sure_dk": 95,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr dana kuşbaşı",
+      "3 adet domates",
+      "1 adet orta boy soğan",
+      "1 adet kırmızı biber",
+      "1 adet yeşil biber",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı pul biber",
+      "1 tatlı kaşığı kekik",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı sıcak su",
+      "100 gr tereyağı"
+    ],
+    "yapilis": [
+      "Kabuğu soyulmuş domatesleri küp küp, soğanı yemeklik doğrayın. Biberleri küçük küçük doğrayın, sarımsağı ince kıyın.",
+      "Kuşbaşı eti ve doğranmış sebzeleri toprak fırın kabına (yaklaşık 28 cm) alın. Pul biber, kekik, karabiber ve tuzu ekleyip elinizle güzelce karıştırın.",
+      "Salçayı sıcak suda eritip yemeğin üzerine gezdirin. Küp küp kesilmiş tereyağını aralıklı olarak üzerine yerleştirin.",
+      "200 derece fırında 1 saat 20 dakika pişirin. Kurumaması için ara ara kapağını açıp kaşıkla alt üst edin. Afiyet olsun!"
+    ],
+    "not": "Lavaş ekmeği ile servis edebilirsiniz."
+  },
+  {
+    "id": "et-031",
+    "baslik": "Kuru Köfte",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "malzemeler": [
+      "500 gr köftelik kıyma (az yağlı)",
+      "1 su bardağı dövülmüş kuru ekmek",
+      "1 adet yumurta",
+      "2 adet orta boy soğan",
+      "Yarım çay kaşığı kimyon",
+      "Yarım çay kaşığı karabiber",
+      "Tuz",
+      "Kızartmak için:",
+      "2-3 su bardağı sıvı yağ",
+      "Servis için:",
+      "Parmak doğranmış patates (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Soğanları rendeleyip fazla suyunu sıkın. Kuru ekmek, yumurta, soğan ve baharatları yoğurma kabında elinizle karıştırın.",
+      "Kıymayı ekleyip 10-15 dakika iyice yoğurun; iyi yoğurmak köftenin püf noktasıdır. Harcı en az 2 saat buzdolabında dinlendirin.",
+      "Elinizi suya batırarak harçtan çok yassı olmayan oval köfteler şekillendirin; bu şekil kızarırken kurumalarını önler. İsterseniz ceviz büyüklüğünde top şeklinde de yapabilirsiniz.",
+      "Servis için patatesleri parmak doğrayın. Bol kızgın yağda önce patatesleri, ardından köfteleri kızartın; köfteler yağı kararttığı için patatesleri önce kızartmak gerekir. Afiyet olsun!"
+    ],
+    "not": "Kızartma yağı yumurtalı köfteden sonra tekrar kullanılamaz. Yanında yeşil salata ile servis edebilirsiniz."
+  },
+  {
+    "id": "et-032",
+    "baslik": "Rosto Köfte",
+    "porsiyon": 4,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr az yağlı dana kıyma",
+      "1 adet rendelenmiş soğan",
+      "1 adet yumurta",
+      "1 çay bardağı galeta unu (110 ml)",
+      "1,5 çay bardağı su",
+      "1,5 çay kaşığı kimyon",
+      "1 çay kaşığı pul biber",
+      "1 silme çay kaşığı karabiber",
+      "1,5 çay kaşığı tuz",
+      "Sosu için:",
+      "1,5 yemek kaşığı domates salçası",
+      "2 su bardağı sıcak su",
+      "Tuz",
+      "Patates püresi için:",
+      "5 adet büyük patates",
+      "1,5 yemek kaşığı tereyağı",
+      "1 çay bardağı süt (125 ml)",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Kıymayı ve köfte malzemelerinin tamamını bir kaba alıp çiğ köfte yoğurur gibi 6-7 dakika yoğurun. Harç pürüzsüz bir kıvam almalı; böylece rosto dağılmaz.",
+      "Elinizi hafifçe nemlendirip harca rulo şekli verin. Pişirme kağıdına sarıp 30 dakika buzdolabında dinlendirin.",
+      "Kağıda sarılı ruloyu fırın tepsisine alın. Kağıt yanmasın diye üzerini hafifçe nemlendirin ve önceden ısıtılmış 180 derece fırında yaklaşık 30 dakika pişirin.",
+      "Rostoyu fırından çıkarıp kağıdından ayırın ve 15 dakika dinlendirin. Keskin bir bıçakla bir parmak kalınlığında dilimleyin ve fırın kabına dizin.",
+      "Salçayı sıcak su ve tuzla karıştırıp sosu hazırlayın, rostonun üzerine gezdirin. Üzeri fazla kızarmasın diye bir tepsiyle kapatıp 180 derece fırında 25 dakika pişirin.",
+      "Püre için patatesleri soyup küp doğrayın ve tuzlu suda yumuşayana kadar haşlayın. Suyunu süzüp tereyağıyla ezin; sütü, tuzu ve karabiberi ekleyip pürüzsüz bir kıvam elde edin.",
+      "Tabağa önce patates püresini koyun, üzerine rosto köfteleri yerleştirip sosunu gezdirin. Afiyet olsun!"
+    ],
+    "not": "Yanında pirinç pilavı veya makarna ile servis edebilirsiniz."
+  },
+  {
+    "id": "et-033",
+    "baslik": "Patlıcan Musakka",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet patlıcan",
+      "Kızartmak için sıvı yağ",
+      "750 gr kuşbaşı et (ya da kıyma)",
+      "1 adet soğan",
+      "1 adet domates",
+      "1,5 yemek kaşığı domates salçası",
+      "2-3 diş sarımsak",
+      "2-3 yemek kaşığı sıvı yağ",
+      "Pul biber",
+      "Karabiber",
+      "Tuz",
+      "Sıcak su",
+      "Üzeri için:",
+      "Domates dilimleri (isteğe bağlı)",
+      "Yeşil biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup dilimleyin. Kızgın sıvı yağda kızartıp fazla yağını çeksin diye kağıt havluya alın.",
+      "Tencerede sıvı yağı ısıtıp yemeklik doğranmış soğanı pembeleşene kadar kavurun. Kuşbaşı eti ekleyip kapağı kapatın.",
+      "Etler suyunu salıp çekince küçük doğranmış domatesi, salçayı, baharatları ve 3-4 parçaya bölünmüş sarımsakları ekleyin. Suyu çok azaldıysa bir çay bardağı sıcak su ekleyin ve etler pişene kadar kısık ateşte pişirin.",
+      "Patlıcanları fırın kabının tabanına dizip üzerine soslu etleri yayın. Suyu etlerin hizasına gelmiyorsa biraz sıcak su ekleyin.",
+      "İsterseniz üzerine domates dilimleri ve biber dizin. Fırında yaklaşık 15 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-034",
+    "baslik": "Patlıcanlı Ekmek Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "malzemeler": [
+      "300 gr kıyma",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "1 adet kırmızı biber",
+      "1 adet domates",
+      "Tuz",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "3 adet patlıcan",
+      "Kızartmak için sıvı yağ",
+      "4-5 dilim ekmek",
+      "Üzeri için:",
+      "1 kase yoğurt",
+      "1-2 diş sarımsak",
+      "Sosu için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Kıymayı tavada kavurun. Sıvı yağı, küp doğranmış soğanı ve küçük doğranmış biberleri ekleyip kavurmaya devam edin.",
+      "Küp doğranmış domatesi ekleyip suyunu çekene kadar pişirin. Tuz ve baharatları ekleyip karıştırın.",
+      "Patlıcanları küp küp doğrayıp kızartın. Ekmekleri doğrayıp fırında kızartın.",
+      "Servis kabına ekmekleri yerleştirin, üzerine kızarmış patlıcanları ve kıymalı harcı yayın.",
+      "Ezilmiş sarımsağı yoğurtla karıştırıp üzerine dökün. Tereyağını eritip pul biberi kızdırın, yoğurdun üzerine gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Bayat ekmek ya da pideleri değerlendirmek için güzel bir tarif."
+  },
+  {
+    "id": "et-035",
+    "baslik": "Fırında Kıymalı Patates Dizmesi",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "2-3 adet patates",
+      "500 gr kıyma",
+      "1 adet soğan",
+      "2-3 yemek kaşığı sıvı yağ",
+      "2-3 diş sarımsak",
+      "1 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı biber salçası",
+      "2 adet domates (rendelenmiş)",
+      "1 çay kaşığı toz kırmızı biber",
+      "Yarım çay kaşığı karabiber",
+      "1 tatlı kaşığı tuz",
+      "Maydanoz",
+      "1 su bardağı su"
+    ],
+    "yapilis": [
+      "Tavada sıvı yağı ısıtıp doğranmış soğanı hafifçe kavurun. Kıymayı ekleyip kavurmaya devam edin.",
+      "Kıyma kavrulunca sarımsağı, salçaları, rendelenmiş domatesi, baharatları ve tuzu ekleyip karıştırın. Doğranmış maydanozu ve suyu ekleyip 1-2 dakika pişirin ve ocaktan alın.",
+      "Fırın kabının tabanına dilimlenmiş patatesleri dizin. Kıymalı harcın suyunu süzerek üzerine yerleştirin.",
+      "Yarım ay şeklinde kesilmiş patatesleri harcın üzerine dik olarak dizin, harçtan kalan suyu patateslerin üzerine gezdirin.",
+      "Kabın üzerini folyoyla kapatın; yemek kendi buharında pişsin. 200 derece fırında yaklaşık yarım saat pişirin.",
+      "Folyoyu alıp üzeri kızarsın diye 10 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-036",
+    "baslik": "Patates Püreli Köfte",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "500 gr kıyma",
+      "1 adet orta boy soğan",
+      "2 diş sarımsak",
+      "3 dilim bayat ekmek içi (robotta çekilmiş)",
+      "1 adet yumurta",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "Kimyon",
+      "Tuz",
+      "Patates püresi için:",
+      "2 adet orta boy patates",
+      "Yarım su bardağı süt",
+      "1 yemek kaşığı tereyağı",
+      "Yarım çay bardağı kaşar peyniri rendesi",
+      "1 çay kaşığı tuz",
+      "Sosu için:",
+      "1 yemek kaşığı salça",
+      "1 su bardağı sıcak su",
+      "Üzeri için:",
+      "1 çay bardağı kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Kıymayı rendelenmiş soğan, ezilmiş sarımsak, ekmek içi, yumurta ve baharatlarla iyice yoğurun.",
+      "Harçtan iri ceviz büyüklüğünde parçalar alıp ortası çukur, bardak şeklinde köfteler yapın ve tepsiye dizin. 190 derece ısıtılmış fırında hafifçe kızarana kadar pişirin.",
+      "Bu arada püreyi hazırlayın: Haşlanmış patatesleri soyup derince bir kapta ezin. Süt, tereyağı, tuz ve kaşarı ekleyip iyice harmanlayın.",
+      "Köfteleri fırından alıp ortalarını patates püresiyle doldurun.",
+      "Salçayı sıcak suda ezip tepsiye dökün. Köftelerin üzerine kaşar rendesi serpip fırına geri verin; kaşar eriyip kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Pilavla servis edebilirsiniz."
+  },
+  {
+    "id": "et-037",
+    "baslik": "Kiremitte Soslu Köfte",
+    "porsiyon": 5,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "600 gr kıyma",
+      "1 adet soğan",
+      "2-3 diş sarımsak",
+      "1 adet yumurta",
+      "Bayat ekmek içi (kurutulmuş ekmek içi de olur)",
+      "Maydanoz",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "2 adet orta boy domates",
+      "1 diş sarımsak",
+      "1 yemek kaşığı salça",
+      "1-2 yemek kaşığı sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "Az miktar su",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Soğanı, sarımsağı, maydanozu ve yumurtayı rondoda çekin. Kıymayı, bu karışımı, bayat ekmek içini, tuzu ve baharatları iyice yoğurun.",
+      "Köfteleri şekillendirin. Vaktiniz varsa üzerini streç filmle kapatıp 2 saat buzdolabında dinlendirin.",
+      "Sos için domatesleri rendeleyin, az sıvı yağda biraz pişirin. Salçayı, sarımsağı ve baharatları ekleyip karıştırın, çok az su ekleyerek biraz daha pişirin.",
+      "Köfteleri tavada sıvı yağda iki taraflı kızartın; fırında da pişeceği için tam pişmeleri gerekmez.",
+      "Köfteleri güveç kaplarına alıp domates sosunu üzerine dökün. 180 derece ısıtılmış fırında suyunu çekip üzerleri kızarmaya başlayana kadar pişirin.",
+      "Kaşar rendesini serpip peynir eriyene kadar fırında tutun. Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Bu ölçüyle yaklaşık 28 köfte çıkar, 5 kişiye yeter. Sos için hazır (kışlık) domates sosu da kullanabilirsiniz; acı seviyorsanız sosu acılı yapabilirsiniz. Pirinç pilavı ve ayranla servis edebilirsiniz."
+  },
+  {
+    "id": "et-038",
+    "baslik": "Sacda Et Sote",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "malzemeler": [
+      "1 kg dana kuşbaşı",
+      "2 yemek kaşığı iç yağı",
+      "2 yemek kaşığı sıvı yağ",
+      "3 adet soğan",
+      "4 adet yeşil biber",
+      "3 adet domates",
+      "Yarım yemek kaşığı salça",
+      "1 su bardağı sıcak su",
+      "Pul biber",
+      "Kekik",
+      "Tuz",
+      "1 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "İç yağını ve sıvı yağı sacda eritin. Kuşbaşı eti ekleyin.",
+      "Etler suyunu salıp çekince piyazlık doğranmış soğanları ve biberleri ekleyip 2-3 dakika soteleyin.",
+      "Kabuğu soyulup doğranmış domatesleri ekleyip pişirin.",
+      "Sebzeler suyunu çekince salçayı, sıcak suyu ve baharatları ekleyin. Etler pişene kadar pişirin; gerekirse biraz daha sıcak su ekleyin.",
+      "Ocaktan almadan önce tereyağını ekleyip 1-2 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Yaz domatesi kullanıyorsanız salça eklemeyebilirsiniz."
+  },
+  {
+    "id": "et-039",
+    "baslik": "Ekşili Köfte",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "malzemeler": [
+      "Köftesi için:",
+      "300 gr kıyma",
+      "1 kahve fincanı ince bulgur",
+      "Tuz",
+      "Karabiber",
+      "Köfteleri bulamak için un",
+      "Yemeği için:",
+      "3 yemek kaşığı sıvı yağ",
+      "3 adet patates",
+      "1 adet havuç",
+      "1 diş sarımsak",
+      "1 yemek kaşığı salça (isteğe bağlı)",
+      "7 su bardağı su",
+      "Tuz",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt",
+      "1 adet yumurta sarısı",
+      "Yarım kahve fincanı un",
+      "1 adet limonun suyu",
+      "Üzeri için:",
+      "Tereyağı",
+      "Toz kırmızı biber",
+      "Kimyon",
+      "Nane"
+    ],
+    "yapilis": [
+      "Kıyma, bulgur, tuz ve karabiberi iyice yoğurun. Harçtan küçük köfteler yapıp unlu bir tepsiye atın; hepsi bitince tepsiyi sallayarak köfteleri una bulayın.",
+      "Patatesi, havucu ve sarımsağı doğrayıp az sıvı yağda 3-4 dakika çevirin. Kullanacaksanız salçayı ekleyip karıştırın.",
+      "Suyu ekleyip kaynatın. Su kaynayınca köfteleri ekleyin ve köfteler ile patatesler pişene kadar pişirin; tuzunu ayarlayın.",
+      "Terbiye için yoğurt, un ve yumurta sarısını iyice çırpın, limon suyunu ekleyin. Yemeğin suyundan birkaç kepçe ekleyerek ılıştırın, sonra karıştırarak yemeğe ekleyin.",
+      "Tereyağını eritip kırmızı biber, kimyon ve naneyi ekleyin. Biraz kızdırıp yemeğin üzerine dökün. Afiyet olsun!"
+    ],
+    "not": "Köfte harcına bulgur yerine ya da bulgurla birlikte pirinç de koyabilirsiniz."
+  },
+  {
+    "id": "et-040",
+    "baslik": "Fırında Rulo Köfte",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "1 kg kıyma",
+      "3 adet orta boy soğan",
+      "2 dilim bayat ekmek",
+      "1 tatlı kaşığı kimyon",
+      "Karabiber",
+      "Tuz",
+      "İç malzemesi için:",
+      "3 adet patates",
+      "2 adet haşlanmış yumurta",
+      "1 küçük kutu konserve havuçlu bezelye",
+      "Yarım su bardağı rendelenmiş kaşar peyniri",
+      "Tuz",
+      "Sosu için:",
+      "1 yemek kaşığı salça",
+      "1 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı kekik",
+      "2 su bardağı kaynar su"
+    ],
+    "yapilis": [
+      "Kıymayı, rendelenmiş soğanı, robottan geçirilmiş bayat ekmeği, kimyon, karabiber ve tuzu geniş bir kapta iyice yoğurun.",
+      "Harcı yağlı kağıt üzerine yaklaşık 1 cm kalınlığında yayın.",
+      "Patatesleri küp küp doğrayıp haşlayın ve süzün. Doğranmış haşlanmış yumurtayı, suyu süzülmüş havuçlu bezelyeyi (havuçlar iriyse ufaltın), kaşarı ve tuzu ekleyin.",
+      "Patatesler ezilmesin diye kaşıkla değil, kaseyi alttan tutup sallayarak karıştırın.",
+      "İç malzemeyi köfte harcının üzerine yayıp elinizle düzeltin. Yağlı kağıttan yardım alarak rulo şeklinde sarın; elinizi ıslatırsanız daha kolay olur.",
+      "Ruloyu arada ıslattığınız bir bıçakla 2-3 parmak kalınlığında dilimleyip fırın kabına dizin.",
+      "Sos için salçayı tavada sıvı yağla kavurun, kekiği ekleyin. Kaynar suyu ekleyip bir taşım kaynatın.",
+      "Sosu köftelerin her yerine gelecek şekilde dökün ve 180 derece ısıtılmış fırında 30 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-041",
+    "baslik": "Terbiyeli Et Haşlama",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "malzemeler": [
+      "500 gr kuşbaşı et",
+      "2 yemek kaşığı sıvı yağ",
+      "Kaynar su (etlerin üzerini 1 parmak geçecek kadar)",
+      "4-5 adet orta boy patates",
+      "2 adet büyük boy havuç",
+      "1 adet soğan",
+      "Tuz",
+      "Terbiyesi için:",
+      "1 adet yumurta sarısı",
+      "Yarım limonun suyu",
+      "1 yemek kaşığı un",
+      "Servis için:",
+      "Maydanoz (isteğe bağlı)",
+      "Karabiber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Düdüklü tencerede sıvı yağı ısıtıp etleri ekleyin ve hafifçe kızartın.",
+      "Etlerin üzerini 1 parmak geçecek kadar kaynar su ekleyin. Kapağı kapatıp yarım saat pişirin.",
+      "Ocağı kapatıp tencereyi soğuk suyun altında tutun, buharı çıkınca kapağı açın.",
+      "İri doğranmış patatesleri, halka doğranmış havuçları, bütün soğanı ve tuzu ekleyip sebzeler yumuşayana kadar pişirin.",
+      "Terbiye için yumurta sarısı, un ve limon suyunu ayrı bir kapta karıştırın. Kaynayan yemeğin suyundan birkaç kaşık ekleyerek ılıştırın, sonra yavaş yavaş yemeğe dökün.",
+      "2-3 dakika daha kaynatın. İsterseniz maydanoz ve karabiber serperek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-042",
+    "baslik": "İnegöl Köfte",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "malzemeler": [
+      "600 gr kıyma",
+      "Yarım çay bardağı galeta unu",
+      "1 adet soğan (rendelenip suyu sıkılmış)",
+      "3 yemek kaşığı sıvı yağ",
+      "1,5 tatlı kaşığı tuz",
+      "1 tatlı kaşığı karbonat",
+      "1 tatlı kaşığı limon suyu",
+      "1 küçük çay bardağı su",
+      "Kızartmak için:",
+      "4-5 yemek kaşığı sıvı yağ"
+    ],
+    "yapilis": [
+      "Kıymayı karıştırma kabına alın. Galeta ununu, rendelenip suyu sıkılmış soğanı, sıvı yağı, tuzu, karbonatı ve limon suyunu ekleyip yoğurun.",
+      "Suyu azar azar ekleyerek 5 dakika kadar yoğurmaya devam edin.",
+      "Harcın üzerini streç filmle kapatıp bir gece buzdolabında dinlendirin.",
+      "Harcı iki yağlı kağıt arasına alıp merdaneyle çok ince olmayacak şekilde açın. Bıçakla uzun dikdörtgenler halinde kesin.",
+      "Tavada sıvı yağı ısıtın. Köfteleri çevire çevire iki tarafını da pişirin. Afiyet olsun!"
+    ],
+    "not": "Dana ve kuzu kıymasını karışık kullanırsanız daha lezzetli olur. Pirinç pilavı ve ayranla servis edebilirsiniz. Süreye harcın bir gece buzdolabında dinlendirilmesi dahil değildir."
+  },
+  {
+    "id": "et-043",
+    "baslik": "Fırında Misket Köfteli Türlü",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "700 gr kıyma",
+      "1 adet kuru soğan",
+      "2 diş sarımsak",
+      "1 adet yumurta",
+      "1 küçük çay bardağı galeta unu",
+      "Bir tutam maydanoz",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı kimyon",
+      "Yarım çay kaşığı karabiber",
+      "Sebzeleri için:",
+      "4 adet patates",
+      "3 adet patlıcan",
+      "2 adet kabak",
+      "3 adet yeşil biber",
+      "2 adet kırmızı biber",
+      "10-15 adet çeri domates",
+      "Sosu için:",
+      "1 yemek kaşığı salça",
+      "1,5 su bardağı sıcak su",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı karabiber",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Kıymayı yumurta, rendelenmiş soğan ve sarımsak, galeta unu ve baharatlarla yoğurun. İnce kıyılmış maydanozu ekleyip tekrar yoğurun, streçleyip buzdolabında 1 saat dinlendirin.",
+      "Patlıcanları alacalı soyup küp doğrayın, 15-20 dakika tuzlu suda bekletip süzün. Patates ve kabakları da küp doğrayın.",
+      "Kızgın sıvı yağda sırasıyla patatesleri, patlıcanları ve kabakları kızartıp kağıt havlu serili tepsiye alın.",
+      "Elinizi hafifçe ıslatarak harçtan biraz iri misket köfteler yuvarlayın ve kızgın yağda hafifçe kızartın.",
+      "Biberleri sebzelerle aynı boyda doğrayın. Köfteleri, kızarmış sebzeleri ve biberleri fırın tepsisinde karıştırıp yayın, üzerine çeri domatesleri yerleştirin.",
+      "Salçayı sıcak suda eritip baharatları ekleyin ve yemeğin üzerine dökün.",
+      "Üzerine yağlı kağıt örtüp önceden ısıtılmış 190 derece fırında 20 dakika pişirin. Kağıdı alıp üzeri hafifçe kızarana kadar 10-15 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-044",
+    "baslik": "Naneli Soslu Beyti Kebabı",
+    "porsiyon": 3,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "300 gr kıyma",
+      "1 diş sarımsak",
+      "1 adet yumurta",
+      "2 adet soğan",
+      "Bir tutam maydanoz",
+      "Yarım su bardağı galeta unu",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı kekik",
+      "1 çay kaşığı toz kırmızı biber",
+      "Kimyon",
+      "Karabiber",
+      "1 yemek kaşığı zeytinyağı",
+      "Sarmak için:",
+      "3 adet yufka",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "Sosu için:",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı biber salçası",
+      "1 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı kuru nane",
+      "1 su bardağı su",
+      "Servis için:",
+      "Yoğurt"
+    ],
+    "yapilis": [
+      "Sarımsağı, soğanı ve maydanozu rondoda ya da rendeyle küçültün. Kıyma, yumurta, galeta unu, baharatlar ve zeytinyağıyla köfte harcını yoğurun.",
+      "Harçtan parmak kalınlığında uzun köfteler yapıp 180 derece fırında 10 dakika pişirin.",
+      "Yufkaları ortadan ikiye kesin. Tereyağı ve zeytinyağını eritip yufkalara gezdirin.",
+      "Köfteleri yufkalara yerleştirin, kenarları içe katlayıp sıkıca sarın. Ruloları verev olarak üç parmak kalınlığında kesin.",
+      "Yufkalar hafifçe kızarana kadar fırında 10 dakika daha pişirin.",
+      "Sos için tereyağını eritin, salçaları ekleyip kısa süre kavurun. Suyu ve naneyi ekleyip bir taşım kaynatın.",
+      "Kebapları servis tabağına dizin, ortasına yoğurt koyun ve sosu yufkaların üzerine gezdirerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-045",
+    "baslik": "Et Kavurma",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "malzemeler": [
+      "500 gr kuşbaşı dana eti",
+      "2 yemek kaşığı yoğurt",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan (rendelenip suyu sıkılmış)",
+      "1 çay kaşığı tuz",
+      "Yarım su bardağı su",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kekik"
+    ],
+    "yapilis": [
+      "Soğanı rendeleyip suyunu sıkın. Soğan suyunu yoğurt, sıvı yağ ve tuzla bir kapta karıştırın.",
+      "Etleri yıkayıp süzün, hazırladığınız karışıma ekleyip iyice karıştırın. Vaktiniz varsa birkaç saat buzdolabında marine edin.",
+      "İyice ısınmış tencereye etleri alıp mühürleyin ve suyunu salıp çekene kadar kavurun.",
+      "Suyu ekleyip kapağı kapatın. Etler suyunu çekip yumuşayana kadar pişirin.",
+      "Pul biber ve kekiği ekleyip karıştırın ve ocaktan alın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-046",
+    "baslik": "Orman Kebabı",
+    "porsiyon": 3,
+    "sure_dk": 60,
+    "malzemeler": [
+      "150 gr kuzu kuşbaşı",
+      "1 yemek kaşığı un",
+      "2 yemek kaşığı zeytinyağı",
+      "1 adet büyük boy soğan",
+      "1 adet orta boy havuç",
+      "1 adet orta boy patates",
+      "Yarım tatlı kaşığı salça",
+      "3 tatlı kaşığı tereyağı",
+      "Sıcak su (üzerini geçecek kadar)",
+      "Tuz",
+      "1 küçük kase bezelye (dondurulmuş ya da konserve)",
+      "Kekik"
+    ],
+    "yapilis": [
+      "Kuşbaşı etleri 1 yemek kaşığı zeytinyağı ve unla harmanlayın.",
+      "Tencerede kalan zeytinyağını kızdırıp etleri ekleyin. Suyunu salıp çekince etleri tencereden alın.",
+      "Aynı tencerede iri doğranmış soğanları 1 tatlı kaşığı tereyağıyla hafifçe kavurun. Küp doğranmış havucu ekleyip biraz kavurun, ardından küp doğranmış patatesi ekleyin.",
+      "Biraz kavurduktan sonra etleri, salçayı ve 1 tatlı kaşığı tereyağını ekleyip kavurmaya devam edin.",
+      "Üzerini geçecek kadar sıcak su ve tuzu ekleyin. Kapağı kapalı olarak orta ateşte, malzemeler yumuşayana kadar yaklaşık 30 dakika pişirin. Yemek pişince bezelyeyi ekleyin.",
+      "Kalan tereyağını eritip bolca kekiği kısa süre kızdırın, yemeğin üzerine gezdirin ve ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Salça renk vermeyecek kadar az olmalı. Vaktiniz varsa yemeği biraz dinlendirin, daha lezzetli olur."
+  },
+  {
+    "id": "et-047",
+    "baslik": "Köfteli Bezelye Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "malzemeler": [
+      "Köftesi için:",
+      "200 gr kıyma",
+      "2 yemek kaşığı ince bulgur",
+      "1 diş rendelenmiş sarımsak",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kekik",
+      "Tuz",
+      "Köfteleri bulamak için un",
+      "Yemeği için:",
+      "1 adet soğan",
+      "1 diş sarımsak",
+      "1 adet kırmızı biber",
+      "3 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı domates salçası",
+      "2 adet büyük boy patates",
+      "1 kase haşlanmış bezelye",
+      "1 litre sıcak su (üzerini geçecek kadar)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Kıymayı bulgur, rendelenmiş sarımsak ve baharatlarla yoğurun.",
+      "Harçtan misket büyüklüğünde parçalar alıp yuvarlayın. Unlu bir kaba alıp birkaç kez sallayarak köfteleri una bulayın.",
+      "Tencerede sıvı yağı ısıtıp doğranmış soğanı, sarımsağı ve kırmızı biberi kavurun. Salçayı ekleyip karıştırın.",
+      "Küçük doğranmış patatesleri, ardından haşlanmış bezelyeyi ekleyip karıştırın.",
+      "Üzerini geçecek kadar (yaklaşık 1 litre) sıcak su ekleyin, kapağı kapatıp kaynatın.",
+      "Kaynayınca köfteleri ekleyin, tuzunu ayarlayın ve patatesler yumuşayana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-048",
+    "baslik": "Çoban Kavurma",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "malzemeler": [
+      "1 kg kuşbaşı et",
+      "5 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "5 adet sivri biber",
+      "1 tatlı kaşığı domates salçası",
+      "4 adet domates",
+      "Tuz",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "Kekik",
+      "Kimyon",
+      "1 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Kuşbaşı etleri tencereye alın. Kapağı kapalı olarak kısık ateşte suyunu salıp çekene kadar pişirin.",
+      "Sıvı yağı ve tereyağını ekleyin. Tereyağı eriyince etleri 2-3 dakika kavurun.",
+      "Doğranmış soğanı, sarımsağı ve sivri biberi ekleyip kavurmaya devam edin.",
+      "Salçayı ve baharatları ekleyip karıştırın. Kabuğu soyulup küp doğranmış domatesleri ekleyin.",
+      "Sıcak suyu ekleyip kapağı kapatın ve etler yumuşayana kadar yaklaşık 30 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-049",
+    "baslik": "Derin Dondurucuda Köfte",
+    "porsiyon": 6,
+    "sure_dk": 35,
+    "malzemeler": [
+      "800 gr kıyma",
+      "1 adet soğan",
+      "Yarım demet maydanoz",
+      "2 diş sarımsak",
+      "3 yemek kaşığı galeta unu",
+      "1 adet yumurta",
+      "1,5 tatlı kaşığı tuz",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı karabiber"
+    ],
+    "yapilis": [
+      "Soğanı rendeleyin, maydanozu ince kıyın, sarımsakları ezin.",
+      "Tüm malzemeleri yoğurma kabına alın, tuzunu ve baharatlarını ayarlayıp elinizle iyice yoğurun.",
+      "Harçtan parçalar alıp köfteleri şekillendirin. Ağzı kilitli poşetlere yerleştirip derin dondurucuya kaldırın.",
+      "Kullanacağınız zaman köfteleri dondurucudan çıkarıp buzdolabının normal bölmesinde bekletin.",
+      "Köfteler yumuşayıp birbirinden ayrılınca istediğiniz gibi (tavada, ızgarada ya da fırında) pişirebilirsiniz. Afiyet olsun!"
+    ],
+    "not": "Dondurucuya çok miktarda yiyecek koyacaksanız önce buzdolabında birkaç saat soğutun ve parça parça yerleştirin; böylece dondurucudaki diğer yiyecekler çözülmez."
+  },
+  {
+    "id": "et-050",
+    "baslik": "Kızartmasız Kıymalı Patlıcan Musakka",
+    "porsiyon": 4,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet patlıcan",
+      "1 adet patates",
+      "Yaklaşık yarım çay bardağı sıvı yağ",
+      "Tuz",
+      "Harcı için:",
+      "150 gr kıyma",
+      "1 adet kuru soğan",
+      "2 diş sarımsak",
+      "2 adet yeşil biber",
+      "1 adet domates",
+      "1 yemek kaşığı salça",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "1 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Patlıcanları ve patatesi küp küp doğrayıp fırın kabına alın. Üzerine sıvı yağ gezdirip tuz serpin.",
+      "Isınmış 180 derece fırında kızarana kadar pişirin.",
+      "Harç için kıymayı tavaya alıp suyunu salıp çekene kadar pişirin. Doğranmış soğanı ve sarımsağı, ardından salçayı ekleyin.",
+      "Doğranmış biberleri ve domatesi, baharatları ve suyu ekleyip kaynatın.",
+      "Harcı fırından aldığınız patlıcanların üzerine dökün ve fırına geri verip iyice pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-051",
+    "baslik": "Patlıcanlı Beyti Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 100,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet yufka",
+      "4 adet patlıcan",
+      "3 yemek kaşığı zeytinyağı",
+      "Tuz",
+      "Köftesi için:",
+      "400 gr kıyma",
+      "1 adet soğan",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Kimyon",
+      "Yufkaya sürmek için:",
+      "Yarım çay bardağı su",
+      "Yarım çay bardağı sıvı yağ",
+      "Üzeri için:",
+      "Sarımsaklı yoğurt",
+      "Tereyağı",
+      "Nane",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup ince uzun dilimleyin ve pişirme kağıdı serili fırın tepsisine dizin.",
+      "Üzerlerine zeytinyağı sürüp tuz serpin. Önceden ısıtılmış 180 derece fırında hafifçe kızarana kadar yaklaşık 30 dakika pişirin.",
+      "Kıymayı rendelenmiş soğan, tuz ve baharatlarla güzelce yoğurun.",
+      "Bir yufkayı tezgaha serip su ve sıvı yağ karışımından sürün. Bir kenarını 15 cm kadar katlayıp katlanan kısma da sürün.",
+      "Katlanan bölüme patlıcanları yan yana dizin, üzerine kıymalı harcı uzun bir şerit halinde yerleştirin. Kenarları az katlayıp rulo şeklinde sarın. Diğer yufkalarla da aynısını yapın.",
+      "Ruloları 3 parmak genişliğinde dilimleyin ve pişirme kağıdı serili fırın kabına dik olarak yan yana dizin.",
+      "Önceden ısıtılmış 180 derece fırında yaklaşık 40-45 dakika pişirin.",
+      "Servis tabağına alıp üzerine sarımsaklı yoğurt dökün. Tereyağında nane ve pul biberi kızdırıp üzerine gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-052",
+    "baslik": "Güveçte Soslu Köfte",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "500 gr köftelik kıyma",
+      "2 dilim bayat ekmek",
+      "1 adet rendelenmiş kuru soğan",
+      "Kuru nane",
+      "Kimyon",
+      "Karabiber",
+      "Pul biber",
+      "Tuz",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "3 adet büyük domates",
+      "Yarım yemek kaşığı domates salçası",
+      "3 diş sarımsak",
+      "Tereyağı",
+      "Kekik",
+      "Tuz",
+      "Üzeri için:",
+      "Rendelenmiş kaşar peyniri"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini yoğurma kabına alıp birbirine karışana kadar iyice yoğurun.",
+      "Ceviz büyüklüğünde parçalar alıp yuvarlayın ve buzdolabında yarım saat dinlendirin.",
+      "Köfteleri kızgın yağda önlü arkalı kızartıp güveç kaplarına eşit şekilde paylaştırın.",
+      "Kabuğu soyulup küçük doğranmış domatesleri tereyağı ve kızartma yağından 1-2 kaşıkla birlikte küçük bir tencerede biraz pişirin.",
+      "Salça, ezilmiş sarımsak, tuz ve kekiği ekleyip domatesler yumuşayana kadar pişirin. Sosu köftelerin üzerine eşit şekilde paylaştırın.",
+      "250 derece fırında yaklaşık 20 dakika pişirin. Üzerine kaşar rendesini serpip kızarana kadar fırında tutun. Sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-053",
+    "baslik": "Patates Püresi Yatağında Et Sote",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "malzemeler": [
+      "Et sote için:",
+      "500 gr kuşbaşı dana eti",
+      "2 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "2 adet büyük yeşil biber",
+      "1 adet kapya biber (isteğe bağlı)",
+      "1 yemek kaşığı salça",
+      "1 adet büyük domates (rendelenmiş)",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kekik",
+      "2 su bardağı sıcak su",
+      "Patates püresi için:",
+      "5 adet orta boy patates",
+      "Patatesleri haşlamak için su",
+      "1 çay kaşığı tuz (haşlarken)",
+      "1 yemek kaşığı tereyağı (oda sıcaklığında)",
+      "Yarım çay bardağı süt",
+      "1 su bardağı kaşar rendesi",
+      "1 tatlı kaşığı tuz"
+    ],
+    "yapilis": [
+      "Isıttığınız tencereye eti alın, orta ateşte suyunu salıp çekene kadar pişirin. Tereyağını ekleyip eriyene kadar kavurun.",
+      "Doğranmış biberleri ve soğanı ekleyip 5 dakika kavurun. Salçayı ekleyip 1-2 dakika daha kavurun.",
+      "Domates rendesini, baharatları, tuzu ve sıcak suyu ekleyip karıştırın. Etler yumuşayıp sos kıvam alana kadar yaklaşık 50 dakika pişirin.",
+      "Püre için patatesleri soyup küp doğrayın. Üzerini geçecek kadar su ve biraz tuzla haşlayın, suyunu süzün.",
+      "Kaşar rendesini, tereyağını, sütü ve tuzu ekleyip güzelce ezin; pürüzsüz olsun isterseniz robottan geçirin.",
+      "Servis tabağına önce püreyi, üzerine et soteyi koyun. Afiyet olsun!"
+    ],
+    "not": "Etiniz sertse önceden düdüklüde pişirebilirsiniz; pişme süresi etin cinsine göre değişir."
+  },
+  {
+    "id": "et-054",
+    "baslik": "Evde Döner",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "500 gr dana döş kıyma",
+      "1 adet soğan",
+      "1 diş sarımsak",
+      "2 yemek kaşığı yoğurt",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 silme tatlı kaşığı tuz",
+      "Pişirmek için az sıvı yağ"
+    ],
+    "yapilis": [
+      "Soğanı, sarımsağı ve yoğurdu rondoda güzelce çekin.",
+      "Kıymayı, yoğurtlu karışımı, tuzu ve baharatları yoğurma kabına alıp en az 5 dakika iyice yoğurun.",
+      "Harcı streç filmin üzerine alıp sıkıca rulo şeklinde sarın ve bir gece dondurucuda bekletin.",
+      "Donan harcı dondurucudan çıkarıp 15-30 dakika hafifçe çözülmeye bırakın. Büyük ve keskin bir bıçakla ince ince dilimleyin.",
+      "Dilimler hızla çözüleceği için bekletmeden az yağda pişirin; ince oldukları için çabuk pişerler. Afiyet olsun!"
+    ],
+    "not": "Dürüm ya da pilav üstü döner olarak servis edebilirsiniz. Süreye harcın bir gece dondurucuda bekletilmesi dahil değildir."
+  },
+  {
+    "id": "et-055",
+    "baslik": "Kıymalı Tirit",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "malzemeler": [
+      "400 gr kıyma",
+      "1 adet soğan",
+      "2-3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça",
+      "Tuz",
+      "Karabiber",
+      "Yarım çay kaşığı toz kırmızı biber",
+      "1-1,5 su bardağı et suyu ya da sıcak su",
+      "2 adet bayat ekmek ya da pide",
+      "Kemik suyu (ekmekleri ıslatacak kadar)",
+      "1 su bardağı yoğurt",
+      "3-4 diş sarımsak (isteğe bağlı)",
+      "1 tutam maydanoz"
+    ],
+    "yapilis": [
+      "Tavada sıvı yağı ısıtıp ince doğranmış soğanı ekleyin. Kıymayı ekleyip tahta kaşıkla bastırarak rengi dönene kadar kavurun.",
+      "Salçayı ekleyip kavurmaya devam edin. Baharatları ve et suyunu ekleyip 15-20 dakika pişirin.",
+      "Bu sırada pideleri küp küp kesin, pişirme kağıdı serili tepsiye yayıp 180-190 derece fırında kıtırlaşana kadar kızartın.",
+      "Kızaran ekmekleri servis tabağına alın. Kemik suyunu kaynayana kadar ısıtıp sıcak sıcak ekmeklerin üzerine dökün.",
+      "Yoğurdu tuzla (isterseniz ezilmiş sarımsakla) çırpıp ekmeklerin üzerine dökün. Kıymayı yoğurdun üzerine yayıp maydanoz serpin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-056",
+    "baslik": "Köfteli Hünkar Beğendi",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "malzemeler": [
+      "Köftesi için:",
+      "300 gr kıyma",
+      "1 adet soğan (rendelenmiş)",
+      "1 diş sarımsak",
+      "1 adet yumurta",
+      "2 yemek kaşığı galeta unu",
+      "Yarım çay kaşığı karbonat",
+      "Kimyon",
+      "Kekik",
+      "Toz kırmızı biber",
+      "Karabiber",
+      "Tuz",
+      "Kızartmak için az sıvı yağ",
+      "Sosu için:",
+      "1 yemek kaşığı salça",
+      "1 su bardağı su",
+      "Beğendisi için:",
+      "3 adet patlıcan",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "1,5 su bardağı süt",
+      "Yarım çay bardağı kaşar rendesi",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini güzelce yoğurun ve buzdolabında 20 dakika dinlendirin.",
+      "Köftelere şekil verip az yağda önlü arkalı kızartın.",
+      "Aynı tavaya salçayı alıp 2-3 dakika kavurun. Suyu ekleyin, kaynayınca köfteleri ekleyip karıştırın.",
+      "Beğendi için patlıcanları közleyip kabuklarını soyun ve doğrayın.",
+      "Tavada tereyağını eritip unu ekleyin, kokusu çıkana kadar kavurun. Patlıcanları ekleyip kavurmaya devam edin.",
+      "Sütü, baharatları ve kaşarı ekleyip koyulaşana kadar karıştırarak pişirin.",
+      "Servis tabağına önce beğendiyi, üzerine köfteleri koyun ve köftenin sosunu gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-057",
+    "baslik": "Marine Dana Antrikot",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "ızgara"
+    ],
+    "malzemeler": [
+      "Dana antrikot (kişi sayısına göre)",
+      "Marine için:",
+      "Yarım su bardağı zeytinyağı",
+      "1 çay kaşığı balsamik sirke",
+      "2 diş sarımsak",
+      "Taze biberiye",
+      "Karabiber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Marine malzemelerini bir kapta karıştırın.",
+      "Antrikotları karışıma güzelce bulayın. Vaktiniz varsa üzerini streç filmle kapatıp birkaç saat buzdolabında dinlendirin.",
+      "Pişirmeden önce etleri oda sıcaklığına getirin.",
+      "Döküm tavayı ya da ızgarayı iyice ısıtın; elinizi üzerinde 3-4 saniyeden fazla tutamayacağınız kadar sıcak olmalı.",
+      "Etleri istediğiniz pişkinliğe gelene kadar önlü arkalı pişirin. Afiyet olsun!"
+    ],
+    "not": "Antrikot yerine bonfile de kullanabilirsiniz. Balsamik sirke yerine soya sosu kullanabilir ya da hiç koymayabilirsiniz."
+  },
+  {
+    "id": "et-058",
+    "baslik": "Tantuni ve Lavaş",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "malzemeler": [
+      "Tantuni için:",
+      "1 kg dana eti",
+      "Haşlamak için su",
+      "Yarım çay bardağından biraz fazla sıvı yağ",
+      "1,5 su bardağı haşlama suyu ya da sıcak su",
+      "Toz kırmızı biber",
+      "Tuz",
+      "Lavaş için:",
+      "1 kg un",
+      "2 su bardağı ılık su (400 ml)",
+      "1 su bardağı ılık süt (200 ml)",
+      "1 paket yaş maya (ya da 1 yemek kaşığı kuru maya)",
+      "2 tatlı kaşığı tuz",
+      "1 yemek kaşığı şeker",
+      "2 yemek kaşığı zeytinyağı",
+      "Soğan salatası için:",
+      "3 adet soğan",
+      "Yarım demet maydanoz",
+      "Sumak",
+      "Tuz",
+      "Birkaç damla limon suyu",
+      "Servis için:",
+      "Domates",
+      "Acı biber turşusu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Lavaş için mayayı, şekeri, ılık suyu ve sütü karıştırın. Maya eriyince tuzu ve unu azar azar ekleyip yumuşak bir hamur yoğurun; en son zeytinyağıyla toparlayın.",
+      "Hamurun üzerini streçleyip iki katına çıkana kadar yaklaşık 1 saat mayalandırın. Havasını alıp yumurtadan büyük 20 beze yapın; kurumasınlar diye üzerlerini bezle örtün.",
+      "Bezeleri hafif unlanmış tezgahta tavanızın büyüklüğünde, ne çok kalın ne çok ince açın. Tavada ya da sacda önlü arkalı pişirin; göz göz olup renk değiştirince çevirin. Pişen lavaşları nemli bir bezle örtün.",
+      "Tantuni için eti küçük küpler halinde doğrayın. Üzerini 2 parmak geçecek kadar su ekleyip etler yumuşayana kadar haşlayın; haşlama suyunu dökmeyin.",
+      "Sacı ya da tavayı iyice kızdırın. Sıvı yağı döküp haşlanmış etleri ekleyin ve 1-2 dakika kavurun. Kırmızı biber ve tuzu ekleyin, haşlama suyunu azar azar ekleyerek kavurmaya devam edin.",
+      "Soğan salatası için soğanı yarım ay doğrayın, ince kıyılmış maydanoz, sumak, tuz ve limon suyuyla harmanlayın. Domatesleri küp doğrayın.",
+      "Lavaşı tavadaki biberli yağa batırın. Üzerine eti, soğan salatası ve domatesi dizip rulo şeklinde sarın. Turşu ve ayranla servis edin. Afiyet olsun!"
+    ],
+    "not": "Artan lavaşları poşetlere paylaştırıp dondurucuda saklayabilirsiniz."
+  },
+  {
+    "id": "et-059",
+    "baslik": "Geleli Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Et sotesi için:",
+      "400 gr dana kuşbaşı",
+      "3-4 yemek kaşığı sıvı yağ",
+      "1 adet kuru soğan",
+      "1 diş sarımsak",
+      "1 adet kırmızı biber",
+      "3 adet yeşil biber",
+      "2 adet domates",
+      "1 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "1 su bardağı sıcak su (200 ml)",
+      "Patlıcanları için:",
+      "6 adet patlıcan",
+      "1 yemek kaşığı sıvı yağ",
+      "Yarım çay kaşığı tuz"
+    ],
+    "yapilis": [
+      "Patlıcanların üzerine bıçakla delikler açıp fırında ya da ocakta iyice yumuşayana kadar közleyin. Bir tabağa alıp üzerini streçle kapatın; böylece kabukları kolay soyulur.",
+      "Soğuyan patlıcanların kabuklarını soyup saplarını kesin.",
+      "Tavada sıvı yağı kızdırıp kuşbaşı etleri ekleyin. Kapağı kapalı olarak suyunu salıp çekene kadar kavurun.",
+      "Yemeklik doğranmış soğanı ve sarımsağı ekleyip kavurun. Doğranmış biberleri ekleyip diriliği gidene kadar kavurun.",
+      "Salçayı ve küp doğranmış domatesleri ekleyip karıştırın. Tuz, karabiber ve sıcak suyu ekleyin, kapağı kapatıp pişirin.",
+      "Közlenmiş patlıcanları küp küp doğrayıp fırın kabına alın. Tuz ve sıvı yağ gezdirip karıştırın ve kabın tabanına yayın.",
+      "Et soteyi patlıcanların üzerine aktarın. Önceden ısıtılmış 200 derece fırında 20-25 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Közlenmiş patlıcanları dondurucu poşetinde saklayıp daha sonra çözdürerek kullanabilirsiniz."
+  },
+  {
+    "id": "et-060",
+    "baslik": "Köfteli Patlıcan Dizme",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet büyük boy patlıcan",
+      "3-4 adet patates",
+      "2 adet domates",
+      "2-3 adet yeşil biber",
+      "Kızartmak için sıvı yağ",
+      "Köftesi için:",
+      "250 gr kıyma",
+      "1 adet yumurta",
+      "1 adet büyük boy soğan",
+      "1 diş sarımsak",
+      "1 tutam maydanoz",
+      "1-2 yemek kaşığı sıvı yağ",
+      "Yarım çay bardağı galeta unu",
+      "1 su bardağı ekmek içi",
+      "Tuz",
+      "Toz kırmızı biber",
+      "Karabiber",
+      "Kimyon",
+      "Salçalı sos için:",
+      "Yarım çay bardağı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı salça",
+      "3 su bardağı su"
+    ],
+    "yapilis": [
+      "Patlıcanları, patatesleri, domatesleri ve biberleri halka şeklinde kesip sıvı yağda hafifçe kızartın.",
+      "Soğanı rendeleyip suyunu sıkın. Yumurta, kıyma, ezilmiş sarımsak, doğranmış maydanoz ve baharatlarla karıştırın.",
+      "Sıvı yağı, galeta ununu ve ekmek içini yavaş yavaş ekleyerek harcı yoğurun ve köfteleri şekillendirin.",
+      "Fırın kabına önce patatesleri, üzerine patlıcanları ve köfteleri dizin; domates ve biberleri aralarına yerleştirin. İsterseniz hepsini yan yana sıralayarak da dizebilirsiniz.",
+      "Sos için tereyağı ve sıvı yağı eritip salçayı ekleyin. Suyu ekleyip biraz kaynatın.",
+      "Sosu yemeğin üzerine gezdirin ve önceden ısıtılmış 180 derece fırında pişirin; su azalırsa biraz ekleyin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-061",
+    "baslik": "Kızartmasız Fırında Köfte Patates",
+    "porsiyon": 5,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "600 gr kıyma",
+      "1 kase ufalanmış ekmek içi",
+      "1 adet yumurta",
+      "1 adet kuru soğan",
+      "4-5 diş sarımsak",
+      "1 demet maydanoz",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Diğer malzemeler:",
+      "3-4 adet patates",
+      "2 yemek kaşığı domates salçası",
+      "Sıcak su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Ayıklanmış maydanozu, birkaç parçaya bölünmüş soğanı, sarımsakları ve yumurtayı mutfak robotunda iyice küçülene kadar çekin.",
+      "Kıymayı yoğurma kabına alın; robottaki karışımı, tuzu, baharatları ve ekmek içini ekleyip yoğurun. Harçtan küçük köfteler hazırlayın.",
+      "Patatesleri çok kalın olmayacak şekilde dilimleyin. Fırın kabına bir köfte bir patates olacak şekilde çiğ olarak dizin.",
+      "Salçayı sıcak suda çözüp biraz tuz ekleyin ve yemeğin üzerine gezdirin.",
+      "Önceden ısıtılmış fırında üzeri kızarıp patatesler yumuşayana kadar pişirin. Üzeri kızardığı halde patatesler pişmediyse tepsinin üzerine folyo örtüp biraz daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Köfteleri akşamdan hazırlayıp buzdolabında saklarsanız ertesi gün hızlıca dizip pişirebilirsiniz. İsterseniz köfte ve patatesleri önce hafifçe kızartabilirsiniz. Pirinç pilavıyla servis edebilirsiniz."
+  },
+  {
+    "id": "et-062",
+    "baslik": "Kuzu Tandır",
+    "porsiyon": 6,
+    "sure_dk": 105,
+    "malzemeler": [
+      "1 kg kuzu eti (kemiksiz, biraz yağlı but)",
+      "Yarım çay bardağı sıvı yağ",
+      "Kekik",
+      "Tuz",
+      "Yarım su bardağı su",
+      "Kızartmak için az sıvı yağ"
+    ],
+    "yapilis": [
+      "Sıvı yağı ve kekiği bir kapta karıştırıp eti bu sosa bulayın. Mümkünse üzerini kapatıp bir gece buzdolabında bekletin.",
+      "Eti sosuyla birlikte düdüklü tencereye alın, tuzu ve suyu ekleyin. Buhar çıkana kadar orta ateşte ısıtın.",
+      "Düdüğü kapatıp en küçük ocağın en kısık ateşinde 1,5 saat pişirin.",
+      "Basıncın çıkmasını bekleyip kapağı açın, kalan suyu süzün.",
+      "Tavada az yağ ısıtıp etin üzerini hafifçe kızartın. Afiyet olsun!"
+    ],
+    "not": "Bulgur pilavı ve patates püresiyle servis edebilirsiniz."
+  },
+  {
+    "id": "et-063",
+    "baslik": "Etli Fajita",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "malzemeler": [
+      "600 gr jülyen doğranmış sinirsiz dana eti",
+      "1 adet kırmızı Kaliforniya biberi",
+      "1 adet sarı Kaliforniya biberi",
+      "1 adet yeşil biber",
+      "1 adet kırmızı soğan",
+      "Sotelemek için zeytinyağı",
+      "1 yemek kaşığı soya sosu",
+      "Marine için:",
+      "3 yemek kaşığı sirke",
+      "1 çay bardağı zeytinyağı",
+      "Yarım çay bardağı soya sosu (isteğe bağlı)",
+      "2 diş sarımsak",
+      "1 çay kaşığı karabiber",
+      "1 tatlı kaşığı kekik",
+      "1 tatlı kaşığı tatlı toz biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Marine malzemelerini karıştırın. Etleri bu sosla ovun ve mümkünse bir gece, vaktiniz yoksa 3-4 saat buzdolabında bekletin.",
+      "Pişirmeden yarım saat önce etleri buzdolabından çıkarıp oda sıcaklığına gelmesini bekleyin.",
+      "Döküm tavayı çok iyi ısıtın. Etleri birkaç seferde tavaya alıp mühürleyin ve yüksek ateşte ara ara çevirerek kurutmadan pişirin; hepsini birden koyarsanız tava soğur ve etler suyunu salar. Pişen etleri bir tabağa alın.",
+      "Aynı tavaya zeytinyağı ekleyip piyazlık doğranmış soğanı 1-2 dakika soteleyin. Jülyen doğranmış biberleri ekleyip diri kalacak şekilde pişirin.",
+      "Soya sosunu ve gerekirse tuzu ekleyip bir iki kez çevirin. Etleri ekleyip 2-3 tur karıştırın, ocağı kapatıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Soya sosu kullanmazsanız marineye tuz ekleyin."
+  },
+  {
+    "id": "et-064",
+    "baslik": "Tas Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "malzemeler": [
+      "500 gr kuşbaşı dana eti",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı un",
+      "1 adet küçük boy kuru soğan",
+      "1 diş sarımsak",
+      "1 tatlı kaşığı domates salçası",
+      "1 tatlı kaşığı biber salçası",
+      "3 su bardağı sıcak su",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Kekik",
+      "Üzeri için:",
+      "2 adet orta boy patates",
+      "1 adet havuç",
+      "Kızartmak için sıvı yağ",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Kuşbaşı etleri yıkayıp süzün. Sıvı yağla birlikte tencereye (ya da düdüklüye) alıp ocağa koyun; kaynamaya başlayınca üstte biriken köpüğü alın.",
+      "Çok harlı olmayan ateşte etler kendi suyunu çekene kadar pişirin.",
+      "Tereyağını ve unu ekleyip tereyağı eriyene kadar 1-2 dakika karıştırın.",
+      "Salçaları, doğranmış soğanı, 3-4 parçaya bölünmüş sarımsağı ve sıcak suyu ekleyip karıştırın. Et yumuşayana kadar pişirin (düdüklüde kısık ateşte yaklaşık 25 dakika); suyu çok azalırsa biraz sıcak su ekleyin.",
+      "Tuz, karabiber ve pul biberi ekleyip 1-2 dakika daha kaynatın ve ocaktan alın. Kekiği ekleyip kapağı kapalı olarak en az 15 dakika dinlendirin.",
+      "Bu sırada patates ve havucu küp doğrayın. Kızgın yağda önce patatesi, sonra havucu kızartıp kağıt havluya alın ve az tuz serpin.",
+      "Eti servis tabaklarına alın, kızarmış patates ve havucu üzerine koyarak sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Un, sosa daha güzel bir kıvam verir; isterseniz kullanmadan da yapabilirsiniz. Kekiği ocaktan aldıktan sonra eklemek yemeğin kararmasını önler."
+  },
+  {
+    "id": "et-065",
+    "baslik": "Beef Stroganoff",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "malzemeler": [
+      "700 gr ince şerit doğranmış dana eti",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet büyük boy soğan",
+      "1 diş sarımsak",
+      "Tuz",
+      "1 çay kaşığı karabiber",
+      "1 yemek kaşığı hardal",
+      "1 su bardağı sıcak su",
+      "400 gr mantar",
+      "1 yemek kaşığı tereyağı",
+      "150 ml sıvı krema",
+      "1 yemek kaşığı un"
+    ],
+    "yapilis": [
+      "Sıvı yağı tencerede ısıtıp ince şerit doğranmış etleri ekleyin ve kavurun. Etler suyunu salıp tekrar çekmeye başlayınca (yaklaşık 20-25 dakika) ince kıyılmış soğanı ve sarımsağı ekleyin.",
+      "Tuz ve karabiberi ekleyip karıştırın, kapağı kapatın. Soğanlar yumuşayınca hardalı ve sıcak suyu ekleyip karıştırın.",
+      "Kapağı kapalı olarak kısık ateşte etler yumuşayana kadar pişirin.",
+      "Yıkayıp doğradığınız mantarları ve bir çay kaşığı kadar daha tuz ekleyin, kapağı kapatın. Mantarlar suyunu salıp pişince tereyağını ekleyin.",
+      "Kremayı unla pürüzsüz olana kadar çırpıp yemeğe ekleyin ve karıştırın. Kısık ateşte 10 dakika daha pişirip ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Biraz rendelenmiş muskat ekleyebilirsiniz."
+  },
+  {
+    "id": "et-066",
+    "baslik": "Bostan Kebabı",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet bostan patlıcanı",
+      "Kızartmak için sıvı yağ",
+      "750 gr kuşbaşı dana eti",
+      "2-3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "3-4 diş sarımsak",
+      "2 yemek kaşığı domates salçası",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "2 su bardağı sıcak su",
+      "Üzeri için:",
+      "Domates"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup ortadan ikiye kesin ve 20 dakika tuzlu suda bekletin.",
+      "Bu arada etleri kızdırdığınız tavaya alın, kapağı kapalı olarak suyunu salıp çekene kadar pişirin. Sıvı yağı ekleyip 1-2 dakika kavurun.",
+      "Yemeklik doğranmış soğanı ve sarımsağı ekleyip soğanlar diriliğini kaybedene kadar kavurun.",
+      "1 yemek kaşığı salçayı, karabiberi ve pul biberi ekleyin. 1 çay bardağı sıcak suyu ekleyip etler yumuşayana kadar pişirin; ocaktan almadan önce tuzunu ekleyin.",
+      "Patlıcanları yıkayıp kurulayın, bol yağda arkalı önlü kızartıp fırın kabına dizin. Ortalarını çatal ya da kaşıkla bastırarak çukurlaştırın.",
+      "Çukurlara etleri bolca yerleştirin, üzerlerine domates dilimleri koyun.",
+      "Kalan salçayı 1 su bardağı sıcak suda çözüp biraz tuz ekleyin ve fırın kabına dökün. 190 derece fırında domatesler yumuşayana kadar yaklaşık yarım saat pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-067",
+    "baslik": "Antep Tava",
+    "porsiyon": 6,
+    "sure_dk": 105,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg kuzu eti ya da süt danası (iri kuşbaşı)",
+      "2 adet iri patlıcan",
+      "4 adet iri patates",
+      "15 adet sivri biber",
+      "2-3 adet kapya biber",
+      "3-4 adet iri domates",
+      "5 adet iri soğan",
+      "7-8 diş sarımsak",
+      "Sosu için:",
+      "1 yemek kaşığı tatlı biber salçası",
+      "Yarım yemek kaşığı domates salçası",
+      "1 çay bardağı zeytinyağı",
+      "5 diş ezilmiş sarımsak",
+      "2 tatlı kaşığı kekik",
+      "1 tatlı kaşığı acı pul biber",
+      "Yarım tatlı kaşığı karabiber",
+      "1 çay kaşığı kimyon",
+      "1 dolu tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup kalın dilimler halinde doğrayın, yarım saat tuzlu suda bekletip yıkayın ve kurulayın.",
+      "Patatesleri soyup kalın kareler halinde doğrayın. Diğer sebzeleri de eşit büyüklükte doğrayın; sarımsakları bütün bırakın.",
+      "Sebzeleri ve iri kuşbaşı doğranmış eti fırın tepsisine alın. Sos malzemelerini bir kasede karıştırıp üzerine dökün ve elinizle iyice harmanlayın.",
+      "Yağlı kağıdı ıslatıp sıkın ve tepsinin üzerine kapak gibi örtün. Önceden ısıtılmış 215 derece fırının alttan ikinci rafında yaklaşık 1 saat 10 dakika pişirin.",
+      "Tepsiyi çıkarıp et ve sebzelerin yumuşaklığını çatalla kontrol edin ve alt üst edin. Pişmediyse kağıdı örtüp biraz daha pişirin.",
+      "Pişince kağıdı alıp üzeri kızarana kadar 15 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Bu ölçüler 6-7 kişiliktir. Normal dana eti yerine kuzu, koyun eti ya da süt danası kullanın; çabuk pişer ve yumuşak olur. İsterseniz tavuk göğsüyle de yapabilirsiniz."
+  },
+  {
+    "id": "et-068",
+    "baslik": "Güveçte Et Sote",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr kuşbaşı et",
+      "Etleri haşlamak için su",
+      "1-2 yemek kaşığı sıvı yağ",
+      "1 adet kuru soğan",
+      "1 adet yeşil biber",
+      "1 adet domates",
+      "Yarım tatlı kaşığı salça",
+      "Kekik",
+      "Pul biber",
+      "Karabiber",
+      "Tuz",
+      "Biraz et suyu (etlerin haşlama suyu)"
+    ],
+    "yapilis": [
+      "Kuşbaşı etleri düdüklü tencereye alın, üzerini geçecek kadar su ekleyip 10 dakika haşlayın. Haşlama suyunu dökmeyin.",
+      "Tavada az sıvı yağı ısıtıp yemeklik doğranmış soğanı ve yeşil biberi 2-3 dakika kavurun.",
+      "Haşlanmış etleri ekleyip kapağı kapalı olarak 5 dakika kavurun.",
+      "Doğranmış domatesi, salçayı ve baharatları ekleyip 2 dakika daha kavurun ve ocaktan alın.",
+      "Etleri güveç kaplarına paylaştırıp üzerlerine biraz haşlama suyu dökün. 200 derece fırında yaklaşık 10 dakika pişirip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-069",
+    "baslik": "Kıymalı Ali Nazik",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "malzemeler": [
+      "Beğendisi için:",
+      "600 gr patlıcan (3-4 adet orta boy)",
+      "1 su bardağı süzme yoğurt",
+      "2 diş sarımsak",
+      "Tuz",
+      "Karabiber",
+      "Kıyması için:",
+      "250 gr orta yağlı kıyma",
+      "3-4 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "1 adet domates",
+      "1 silme tatlı kaşığı biber salçası",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Tereyağı (isteğe bağlı)",
+      "Pul biber (isteğe bağlı)",
+      "Domates ve yeşil biber (süslemek için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kıymayı sıvı yağla tavaya alıp yemeklik doğranmış soğanla hafifçe kavurun. Doğranmış yeşil biberi ve küp doğranmış domatesi ekleyin.",
+      "Domatesler suyunu salınca biber salçasını ekleyin, tuz ve karabiberi ayarlayın.",
+      "Patlıcanları közleyip kabuklarını soyun ve küçük küpler halinde doğrayın. Yanmaz bir tavaya alıp ılıtın.",
+      "Süzme yoğurdu ezilmiş sarımsakla karıştırın. Ilınan patlıcanlara ekleyip iyice harmanlayın, tuz ve karabiber ekleyin.",
+      "Beğendiyi servis tabağına alın, üzerine sıcak kıymayı koyun. Kıymanız yağsızsa tereyağında pul biber kızdırıp üzerine gezdirin. İsterseniz domates ve yeşil biberle süsleyin. Afiyet olsun!"
+    ],
+    "not": "Tarif 3-4 kişiliktir. Kıyma yerine domates ve biberle sotelenmiş kuşbaşı etle de yapabilirsiniz."
+  },
+  {
+    "id": "et-070",
+    "baslik": "Fırında Patatesli Top Köfte",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "500 gr dana kıyma",
+      "1 paket hazır köfte harcı",
+      "1,5 çay bardağı su",
+      "Diğer malzemeler:",
+      "4 adet patates",
+      "8-10 adet arpacık soğan",
+      "1 çay bardağı sıvı yağ (kızartmak için)",
+      "2 yemek kaşığı salça",
+      "2 su bardağı sıcak su",
+      "Tuz",
+      "Üzeri için:",
+      "Domates",
+      "Yeşil biber"
+    ],
+    "yapilis": [
+      "Kıymaya hazır köfte harcını ve suyu ekleyip güzelce yoğurun. Harçtan iri misket büyüklüğünde top köfteler yuvarlayın.",
+      "Patatesleri soyup küp küp doğrayın. Tavada sıvı yağı kızdırıp önce patatesleri, sonra köfteleri hafifçe kızartın; tam pişmeleri gerekmez.",
+      "Köfteleri ve patatesleri fırın kabına alın, kabuğu soyulmuş arpacık soğanları ekleyin.",
+      "Salçayı sıcak suda ezip tuzunu ayarlayın ve yemeğin üzerine gezdirin; yemeğin üst seviyesine gelecek kadar sıcak su ekleyin.",
+      "Domates ve biber dilimlerini yerleştirip 200 derece fırında patatesler yumuşayıp köfteler pişene kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Hazır köfte harcında tuz olduğu için sosun tuzunu buna göre ayarlayın."
+  },
+  {
+    "id": "et-071",
+    "baslik": "Spiral Patlıcan Kebabı",
+    "porsiyon": 5,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "5 adet küçük boy patlıcan",
+      "1 yemek kaşığı tuz",
+      "Soğuk su (üzerini geçecek kadar)",
+      "Köftesi için:",
+      "600 gr kıyma",
+      "1 adet yumurta",
+      "2 yemek kaşığı galeta unu",
+      "1 yemek kaşığı köfte baharatı",
+      "1 tutam maydanoz",
+      "Tuz",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Patlıcanları yıkayıp kurulayın, baş ve uç kısımlarını kesin.",
+      "Her patlıcanın ortasından boydan boya bir çöp şiş geçirin. Bıçağı verev tutup patlıcanı çevirerek, her turda bir parmak ilerleyecek şekilde şişe kadar spiral kesin.",
+      "Patlıcanları geniş bir kaba alın, tuz serpip üzerini geçecek kadar soğuk su ekleyin. Su üstüne çıkmasınlar diye üzerlerine bir kapak koyup 20 dakika bekletin.",
+      "Kıymayı yumurta, galeta unu, tuz, köfte baharatı ve doğranmış maydanozla yoğurun.",
+      "Patlıcanları sudan alıp kurulayın ve spiral kesiklerin arasını köfte harcıyla doldurun.",
+      "Kızgın sıvı yağda patlıcanları çevirerek birkaç dakika kızartın.",
+      "Folyo serili fırın tepsisine dizip üzerini de folyoyla kapatın, kenarlarını katlayın. 200 derece fırında yaklaşık 30 dakika pişirin.",
+      "Folyoyu açıp üzeri kızarsın diye 5 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Bu tarif için çöp şiş gerekir. Patlıcanların küçük ve aynı boyda olması işinizi kolaylaştırır."
+  },
+  {
+    "id": "et-072",
+    "baslik": "Şişte Milföylü Köfte",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Milföy hamuru",
+      "Köftesi için:",
+      "300 gr kıyma",
+      "1 adet soğan",
+      "1 adet yumurta",
+      "1 çay bardağı galeta unu",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Kimyon",
+      "Milföylere sürmek için:",
+      "2 yemek kaşığı tereyağı",
+      "Domates sosu için:",
+      "4 adet domates",
+      "2 yemek kaşığı tereyağı",
+      "Tuz",
+      "Karabiber",
+      "Servis için:",
+      "1 kase yoğurt",
+      "Tuz",
+      "Kekik"
+    ],
+    "yapilis": [
+      "Milföy hamurunu önceden dolaptan çıkarıp çözülmeye bırakın.",
+      "Soğanı rendeleyin. Kıyma, soğan, yumurta, galeta unu, tuz ve baharatları güzelce yoğurun. Harçtan ceviz büyüklüğünde toplar yapın.",
+      "Milföy karelerini ortadan ikiye, sonra 4 eşit şeride bölün. Köfteleri şeritlerle sarıp çöp şişlere dizin.",
+      "Şişleri yağlı kağıt serili fırın tepsisine dizin, üzerlerine eritilmiş tereyağı sürün ve 190 derece fırında üzerleri kızarana kadar pişirin.",
+      "Fırından almaya yakın domates sosunu hazırlayın: Tereyağını eritip rendelenmiş domatesleri ekleyin, birkaç dakika kaynatıp tuz ve karabiberi ekleyin. Koyu olursa biraz sıcak su ekleyin.",
+      "Servis tabağına tuzla çırpılmış yoğurdu alın, üzerine şişleri yerleştirin. Domates sosuyla süsleyip üzerine kekik serpin. Afiyet olsun!"
+    ],
+    "not": "Bu ölçülerle yaklaşık 8 şiş çıkar. İsterseniz köfteye ve yoğurda sarımsak, üzerine ince kıyılmış maydanoz ekleyebilirsiniz."
+  },
+  {
+    "id": "et-073",
+    "baslik": "Soğanlı Sarımsaklı Et Kavurma",
+    "porsiyon": 6,
+    "sure_dk": 55,
+    "malzemeler": [
+      "1 kg dana kuşbaşı",
+      "Sıvı yağ",
+      "1 adet kuru soğan",
+      "3-4 diş sarımsak",
+      "Tuz",
+      "Yarım çay bardağı sıcak su (gerekirse)"
+    ],
+    "yapilis": [
+      "Kuşbaşı eti tavaya alıp yüksek ateşte sürekli karıştırın.",
+      "Etin rengi dönüp suyunu salınca sıvı yağı ekleyin, ateşi kısıp arada karıştırın.",
+      "Dörde böldüğünüz soğanı ve bütün sarımsakları ekleyin. Et suyunu çekene kadar yaklaşık 40 dakika pişirin; et pişmediyse yarım çay bardağı sıcak su ekleyip biraz daha pişirin.",
+      "En son tuzunu ekleyip karıştırın ve ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Pilav ile servis edebilirsiniz."
+  },
+  {
+    "id": "et-074",
+    "baslik": "Fırında Çanak Köfte",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "500 gr kıyma",
+      "1 adet soğan",
+      "1 adet yumurta sarısı",
+      "2 yemek kaşığı galeta unu",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı toz kırmızı biber",
+      "Yarım çay kaşığı karabiber",
+      "İçi ve üzeri için:",
+      "1 kavanoz konserve garnitür (550 gr)",
+      "1 kase kaşar peyniri rendesi",
+      "Sosu için:",
+      "1,5 su bardağı sıcak su",
+      "1 tatlı kaşığı biber salçası",
+      "1 tatlı kaşığı domates salçası",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Kıymayı soğan, yumurta sarısı, galeta unu, tuz ve baharatlarla iyice yoğurun.",
+      "Harçtan mandalina büyüklüğünde parçalar alıp yuvarlayın. Düz bir zeminde parmak uçlarınızla ortasına bastırarak çanak şekli verin ve fırın kabına dizin.",
+      "Köftelerin içine garnitürü doldurun.",
+      "Salçaları, tuzu ve baharatları sıcak suda karıştırıp köftelerin üzerinden gezdirerek kaba dökün.",
+      "Üzerlerine kaşar rendesi serpip önceden ısıtılmış 180 derece fırında köfteler pişene kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Şekil verilen köfteleri streçle örtüp dondurabilir, sonra fermuarlı poşette saklayabilirsiniz. Donmuş köfteler yaklaşık 60 dakikada pişer; dondurulmamışlar daha kısa sürer."
+  },
+  {
+    "id": "et-075",
+    "baslik": "Köfteli Sebze Sarması",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "400 gr kıyma",
+      "1 adet yumurta",
+      "1 çay bardağı galeta unu",
+      "2 diş rendelenmiş sarımsak",
+      "1 adet orta boy soğan (rendelenmiş)",
+      "Kimyon",
+      "Karabiber",
+      "Pul biber",
+      "Tuz",
+      "Sebzeleri için:",
+      "4 adet kabak",
+      "5 adet patlıcan",
+      "3 adet kapya biber",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "1 yemek kaşığı salça",
+      "1,5 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini derin bir kapta yoğurun ve buzdolabında en az 20 dakika dinlendirin.",
+      "Patlıcanları alacalı soyup uzunlamasına ince dilimleyin ve acısı çıksın diye tuzlu suda bekletin. Kabak ve biberleri de ince uzun dilimleyin.",
+      "Patlıcanları süzün. Bütün sebzeleri sıvı yağda önlü arkalı hafifçe kızartıp kağıt havluya alın.",
+      "Sebze dilimlerine köfte harcından koyup sarın ve tepsiye düzenli şekilde dizin.",
+      "Salçayı sıcak suda karıştırıp üzerine gezdirin. Islattığınız yağlı kağıdı üzerine örtün ve 190 derece fırında pişirin.",
+      "Pişmeye yakın kağıdı alıp üzeri kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-076",
+    "baslik": "Köfteli Kağıt Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "400 gr kıyma",
+      "1 adet küçük soğan",
+      "2 diş sarımsak",
+      "1 adet yumurta",
+      "3 yemek kaşığı galeta unu",
+      "Tuz",
+      "Yarım çay kaşığı kimyon",
+      "Yarım çay kaşığı karabiber",
+      "Sebzeleri için:",
+      "4-5 adet patates",
+      "2 adet kırmızı biber",
+      "2 adet yeşil biber",
+      "1 çay bardağı sıvı yağ",
+      "Sosu için:",
+      "1 yemek kaşığı sıvı yağ",
+      "1,5 yemek kaşığı domates salçası",
+      "1 su bardağı sıcak su",
+      "1 tatlı kaşığı kekik",
+      "Tuz",
+      "10-12 adet arpacık soğan"
+    ],
+    "yapilis": [
+      "Kıymaya rendelenmiş soğan, sarımsak, yumurta, galeta unu, tuz ve baharatları ekleyip yoğurun. Harçtan küçük köfteler yuvarlayın.",
+      "Tavada sıvı yağı kızdırıp küp doğranmış patatesleri renkleri dönene kadar kızartın; içlerinin pişmesi gerekmez. Biberleri ekleyip 1-2 dakika çevirin ve sebzeleri bir tabağa alın.",
+      "Aynı tavada köfteleri hafifçe kızarana kadar çevirerek pişirin ve tabağa alın.",
+      "Sos için tavada sıvı yağ ve salçayı biraz çevirin. Tuz ve sıcak suyu ekleyin; kaynayınca kekiği, sebzeleri, köfteleri ve arpacık soğanları ekleyip karıştırın ve ocaktan alın.",
+      "Fırın tepsisine folyo serip yemeği üzerine aktarın ve eşit şekilde yayın. Üzerini de folyoyla kapatın.",
+      "Önceden ısıtılmış 180 derece fırında yaklaşık 25-30 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-077",
+    "baslik": "Kaşarlı Tas Kebabı",
+    "porsiyon": 9,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg kuşbaşı dana eti",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "2 adet yeşil biber",
+      "4 diş sarımsak",
+      "2 adet orta boy patates",
+      "2 adet orta boy havuç",
+      "1,5 yemek kaşığı karışık salça",
+      "2 su bardağı sıcak su",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı kekik",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "1 çay kaşığı karabiber",
+      "Üzeri için:",
+      "Bol kaşar rendesi"
+    ],
+    "yapilis": [
+      "Eti küp küp, patates ve havuçları aynı büyüklükte doğrayın. Soğanı ve yeşil biberi küçük doğrayın.",
+      "Düdüklü tencerede sıvı yağı ve tereyağını ısıtıp eti orta ateşte 3 dakika kavurun. Soğanı, biberi ve sarımsağı ekleyip 5 dakika daha kavurun.",
+      "Patatesi, havucu, salçayı, baharatları ve tuzu ekleyip 3 dakika soteleyin. Sıcak suyu ekleyin, düdüklünün kapağını kapatıp 10 dakika pişirin.",
+      "Buharı çıkınca kapağı açın. Yemeği suyuyla birlikte güveç kaplarına paylaştırın, üzerlerine bol kaşar serpin.",
+      "Güveçleri fırın tepsisine dizin, kurumasınlar diye tepsiye bir bardak su ekleyin. Önceden ısıtılmış 235 derece fırında kaşarların üzeri kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Bulgur pilavıyla ya da sade servis edebilirsiniz."
+  },
+  {
+    "id": "et-078",
+    "baslik": "Yelpaze Patlıcan Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet bostan patlıcan",
+      "Kararmaması için tuzlu su",
+      "Kızartmak için sıvı yağ",
+      "Köftesi için:",
+      "500 gr kıyma",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "Yarım çay kaşığı toz kırmızı biber",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı pul biber",
+      "Yarım çay kaşığı kimyon",
+      "1 çay kaşığı kekik",
+      "1,5 çay kaşığı tuz",
+      "Salçalı sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "Yarım yemek kaşığı biber salçası",
+      "Yarım çay bardağı zeytinyağı",
+      "1,5 su bardağı sıcak su",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı pul biber",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı tuz"
+    ],
+    "yapilis": [
+      "Patlıcanların saplarını kesip ortadan ikiye bölün. Yanlarına çöp şiş koyarak tabanına inmeden ince dilimler halinde kesin; şişler bıçağın dibe kadar inmesini engeller.",
+      "Dilimli patlıcanları 7-8 dilimlik parçalara ayırıp kararmasınlar diye tuzlu suya alın.",
+      "Kıymayı rendelenmiş soğan, sarımsak, baharatlar ve tuzla güzelce yoğurun.",
+      "Patlıcanları sudan alıp kurulayın ve dilimlerin arasına köfte harcı yerleştirin.",
+      "Kızgın sıvı yağda patlıcanları çevirerek kızartın ve fırın kabına dizin.",
+      "Salçaları, baharatları, tuzu, zeytinyağını ve sıcak suyu karıştırıp yemeğin üzerine gezdirin. Önceden ısıtılmış 200 derece fırında üzeri kızarana kadar yaklaşık 40 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-079",
+    "baslik": "Köfteli Patlıcan Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "5 adet patlıcan",
+      "4 adet patates",
+      "8 adet yeşil biber",
+      "2 adet domates",
+      "4 diş sarımsak",
+      "Kızartmak için sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "Köftesi için:",
+      "300 gr kıyma",
+      "1 adet soğan",
+      "1 diş sarımsak",
+      "3 dilim bayat ekmek içi",
+      "Tuz",
+      "Karabiber",
+      "Kimyon",
+      "Sosu için:",
+      "1 yemek kaşığı biber salçası",
+      "1 yemek kaşığı domates salçası",
+      "2 su bardağı su"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup doğrayın ve acısı çıksın diye tuzlu suda bekletin.",
+      "Soğanı ve sarımsağı rendeleyin. Kıyma, ekmek içi ve baharatlarla yoğurup köfteleri hazırlayın.",
+      "Patlıcanları, doğranmış patatesleri ve biberleri yıkayıp kurulayın, bol kızgın yağda hafifçe kızartıp fırın kabına alın.",
+      "Köfteleri tavada hafifçe kızartıp sebzelerin üzerine yerleştirin. Küçük doğranmış sarımsak ve domatesleri aralara koyun, tuz ve karabiber serpin.",
+      "Salçaları suyla karıştırıp üzerine dökün ve 200 derece fırında 15-20 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-080",
+    "baslik": "Dana Ciğer Sote",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "malzemeler": [
+      "1 kg ciğer (dana ya da kuzu)",
+      "3-4 yemek kaşığı sıvı yağ",
+      "2 adet soğan",
+      "2 yemek kaşığı domates salçası",
+      "Tuz",
+      "Pul biber",
+      "1 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Ciğerin zarını soyup iri küpler halinde doğrayın. Kanı süzülsün diye biraz süzgeçte bekletin.",
+      "Ciğerleri tencereye alın. Kapağı kapalı olarak orta ateşte suyunu salıp çekene kadar pişirin.",
+      "Sıvı yağı ve yemeklik doğranmış soğanları ekleyin, soğanlar diriliğini kaybedene kadar kavurun.",
+      "Salçayı ve baharatları ekleyip karıştırın. Sıcak suyu ekleyip kısık ateşte 8-10 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-081",
+    "baslik": "Tepside İçli Köfte",
+    "porsiyon": 8,
+    "sure_dk": 80,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı ince bulgur",
+      "3 su bardağı su (bulguru ıslatmak için)",
+      "2 su bardağı un",
+      "3-4 adet haşlanmış patates",
+      "1 yemek kaşığı biber salçası",
+      "2 tatlı kaşığı tuz",
+      "1 su bardağı su (yoğurmak için)",
+      "İç harcı için:",
+      "4-5 adet büyük boy soğan",
+      "400 gr yağlı kıyma",
+      "4-5 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça (biber ve domates karışık)",
+      "Yarım demet maydanoz",
+      "Karabiber",
+      "Yenibahar",
+      "Kimyon",
+      "Pul biber",
+      "Dövülmüş ceviz (isteğe bağlı)",
+      "Üzeri için:",
+      "50 gr tereyağı (ya da zeytinyağı)",
+      "Sıvı yağ (tepsiyi yağlamak için)"
+    ],
+    "yapilis": [
+      "Bulguru suyla ıslatın. Bu sırada iç harcını hazırlayın: ince doğranmış soğanı sıvı yağda kavurun, kıymayı ekleyip suyunu çekene kadar pişirin. Salça ve baharatları ekleyin; ocaktan alıp maydanoz ve isteğe göre cevizi karıştırın.",
+      "Islanan bulgura un, salça, rendelenmiş patates ve tuzu ekleyin. Azar azar yaklaşık 1 su bardağı su ekleyerek macun kıvamında yumuşak bir hamur yoğurun.",
+      "Hamurdan yumurta büyüklüğünde parçalar alıp yassılaştırın. Yağlanmış tepsiye dizip elinizle bastırarak boşlukları kapatın. Üzerine iç harcını yayın.",
+      "Hamurun kalanıyla aynı şekilde üstünü kapatın. Kek dilimler gibi dilimleyip her dilimin üzerine bir parça tereyağı koyun.",
+      "200°C fırında yaklaşık 30-40 dakika pişirin. Sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-082",
+    "baslik": "Kuzu Etli Keşkek",
+    "porsiyon": 8,
+    "sure_dk": 105,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "3 su bardağı aşurelik buğday",
+      "500 gr kemikli kuzu eti",
+      "9 su bardağı su",
+      "1,5 tatlı kaşığı tuz",
+      "Üzeri için:",
+      "Tereyağı",
+      "Toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Eti ve buğdayı güzelce yıkayıp düdüklü tencereye alın. Suyu ve tuzu ekleyip ocağa alın.",
+      "Tencere fıslamaya başlayınca orta ateşte yaklaşık 1 saat 20 dakika pişirin.",
+      "Buharı tamamen çıkınca tencereyi açın. Etleri kemiklerinden ayırın.",
+      "Tahta kaşıkla ezerek macun kıvamına gelene kadar karıştırın; isterseniz blenderla 2-3 dakikada ezebilirsiniz.",
+      "Servis sırasında tereyağında toz kırmızı biberi yakıp üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Kuzu yerine istediğiniz başka bir et de kullanabilirsiniz."
+  },
+  {
+    "id": "et-083",
+    "baslik": "Kitel",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Dışı için:",
+      "Yarım kg ince bulgur",
+      "1 çay bardağı irmik",
+      "Tuz",
+      "Ilık su",
+      "1 tatlı kaşığı toz kırmızı biber (isteğe bağlı)",
+      "İç harcı için:",
+      "3 yemek kaşığı sıvı yağ (ya da margarin)",
+      "2 adet soğan",
+      "300 gr orta yağlı kıyma",
+      "Birkaç dal maydanoz",
+      "1 tatlı kaşığı reyhan",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Ceviz (isteğe bağlı)",
+      "Haşlamak için:",
+      "Su",
+      "2 parça limon tuzu",
+      "Tuz",
+      "Üzeri için:",
+      "Eritilmiş tereyağı (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Bulgur, irmik ve tuzu derin bir kaba alın. Azar azar ılık su ekleyerek bulgur sertliğini kaybedip yumuşayana kadar 15-20 dakika yoğurun.",
+      "İç harcı için ince kıyılmış soğanı yağda kavurun. Kıymayı ekleyip kısık ateşte suyunu çekene kadar pişirin. Baharatları, tuzu, kıyılmış maydanozu ve isteğe göre cevizi ekleyip karıştırın.",
+      "Bulgurlu harçtan limon büyüklüğünde parçalar koparın, başparmağınızla açıp içli köfte gibi inceltin.",
+      "İçine 1 yemek kaşığı iç harcı koyup kapatın. Üçgen ya da yuvarlak şekil verip yassılaştırın.",
+      "Tencerede suyu limon tuzu ve tuzla kaynatın. Kitelleri 4-5'er 4-5'er atıp suyun üzerine çıkana kadar haşlayın. İsterseniz üzerine eritilmiş tereyağı dökerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Siirt içli köftesi olarak da bilinir; içli köfteden farkı kızartılmayıp haşlanmasıdır."
+  },
+  {
+    "id": "et-084",
+    "baslik": "Analı Kızlı",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Dış harcı için:",
+      "500 gr köftelik bulgur (esmer)",
+      "2,5 su bardağı sıcak su",
+      "2,5 su bardağı un",
+      "1 adet yumurta",
+      "Tuz",
+      "1,5 su bardağı ılık su (yoğurmak için)",
+      "Un (tepsiye serpmek için)",
+      "İç harcı için:",
+      "500 gr kıyma",
+      "125 gr tereyağı",
+      "Yarım çay bardağı sıvı yağ",
+      "4 adet soğan",
+      "Karabiber",
+      "Tuz",
+      "Çorbası için:",
+      "1 yemek kaşığı sumak",
+      "Yarım su bardağı su (sumağı ıslatmak için)",
+      "Yarım çay bardağından az sıvı yağ",
+      "1 dolu yemek kaşığı salça",
+      "Su",
+      "Tuz",
+      "Yarım su bardağı haşlanmış nohut",
+      "Kuru nane",
+      "Karabiber",
+      "Çeyrek limon"
+    ],
+    "yapilis": [
+      "Bulguru sıcak suyla ıslatıp kapağını kapatın. İç harcı için kıymayı suyunu çekene kadar kavurun; yağları ve doğranmış soğanı ekleyip iyice kavurun. Tuz ve karabiber ekleyip soğumaya bırakın.",
+      "Bulgura un, yumurta ve tuzu ekleyin. Ilık suyu yavaş yavaş ekleyerek özleşene kadar yoğurun.",
+      "Hamurdan cevizden küçük parçalar alın, elinizi suya batırarak açıp içine iç harcı koyun ve kapatın (analar). Kalan hamurdan iç koymadan minik toplar yuvarlayın (kızlar). Hepsini unlu tepsiye dizin.",
+      "Sumağı yarım su bardağı suda ıslatın. Tencerede yağda salçayı kavurun; tencerenin yarısından az su ve tuz ekleyip kaynatın. Nohudu ve kızları ekleyip 15 dakika kaynatın.",
+      "Süzdüğünüz sumak suyunu ekleyin, anaları ekleyip 5 dakika pişirin. Kuru nane, karabiber ve limon suyunu ekleyip servis edin. Afiyet olsun!"
+    ],
+    "not": "Haşlamalı bir içli köfte yemeğidir: iç doldurulan büyük köftelere 'ana', içsiz küçük köftelere 'kız' denir."
+  },
+  {
+    "id": "et-085",
+    "baslik": "Antep Yuvalaması",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "500 gr kemikli et (dana ya da kuzu)",
+      "1 su bardağı nohut (geceden ıslatılmış)",
+      "6-7 su bardağı su",
+      "Köftesi için:",
+      "250 gr çiğ köftelik et",
+      "2 su bardağı pirinç unu",
+      "Tuz",
+      "Karabiber",
+      "Sıvı yağ (yuvarlarken eli yağlamak için)",
+      "Yoğurdu için:",
+      "4 su bardağı süzme yoğurt",
+      "1 adet yumurta",
+      "3 yemek kaşığı zeytinyağı",
+      "Üzeri için:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Yıkanmış kemikli eti ve ıslatılmış nohudu düdüklü tencereye alın, üzerini kapatacak kadar 6-7 su bardağı suyla 45 dakika pişirin.",
+      "Bu sırada çiğ köftelik eti tuz, karabiber ve pirinç unuyla sakız kıvamında hamur olana kadar iyice yoğurun. Elinizi yağlayarak küçük parçalar koparıp avucunuzda yuvarlayın.",
+      "Yuvalamaları süzgece dizin, süzgeci kaynayan su dolu bir tencerenin üzerine yerleştirin. Kapağını kapatıp 20-25 dakika buharda pişirin.",
+      "Süzme yoğurdu yumurta ve zeytinyağıyla çırpın, kesilmemesi için sürekli karıştırarak pişirin ve pişen et ile nohudun üzerine ekleyin.",
+      "Buharda pişen yuvalamaları da yemeğe katın. Tereyağında naneyi kızdırıp üzerinde gezdirin. Afiyet olsun!"
+    ],
+    "not": "Antep usulüdür. Yuvalama çorbasından (corba-081) farkı köftenin pirinç unuyla yapılıp buharda pişirilmesidir."
+  },
+  {
+    "id": "et-086",
+    "baslik": "Oruk Kebabı",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et",
+      "ızgara"
+    ],
+    "malzemeler": [
+      "1 kg yağlı kıyma",
+      "250 gr iç yağı",
+      "1 su bardağı ince bulgur (kısırlık)",
+      "Su (bulguru ıslatmak için)",
+      "1 adet kuru soğan",
+      "Birkaç diş sarımsak",
+      "Bol kuru nane",
+      "Pul biber",
+      "Karabiber",
+      "Birkaç adet taze kırmızı biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Bulguru ıslatın. Soğanı ve sarımsağı rendeleyin.",
+      "Kıymaya iç yağı, bulgur, soğan, sarımsak ve baharatları ekleyip iyice yoğurun. Et parça hâlindeyse bulgurla birlikte makineden çekin.",
+      "Harçtan ceviz büyüklüğünde parçalar alıp şişe geçirin ve kebap şeklinde uzatın; isterseniz köfte şeklinde de yapabilirsiniz.",
+      "Mangalda ya da ev fırınında, tost makinesinde ızgara şeklinde pişirin. Afiyet olsun!"
+    ],
+    "not": "Bulgura bazı yörelerde \"simit\" denir. Tarifte tuz geçmez; isterseniz harca tuz ekleyebilirsiniz."
+  },
+  {
+    "id": "et-087",
+    "baslik": "Ali Paşa Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "Pilavı için:",
+      "2 su bardağı pirinç",
+      "Ilık su ve biraz tuz (pirinci bekletmek için)",
+      "2 yemek kaşığı arpa şehriye",
+      "1 adet büyük havuç (rendelenmiş)",
+      "2 yemek kaşığı tereyağı",
+      "3 yemek kaşığı sıvı yağ",
+      "3 su bardağı sıcak su",
+      "Tuz",
+      "Köftesi için:",
+      "250 gr kıyma",
+      "1 adet orta boy kuru soğan (rendelenmiş)",
+      "1 diş sarımsak (ezilmiş)",
+      "1 yemek kaşığı galeta unu",
+      "Tuz",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "Kimyon",
+      "Sıvı yağ (kızartmak için)",
+      "Domates sosu için:",
+      "2 adet büyük domates (rendelenmiş, ya da domates sosu)",
+      "1 diş sarımsak (ezilmiş)",
+      "2-3 yemek kaşığı sıvı yağ",
+      "Tuz",
+      "Servis için:",
+      "Maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini yoğurup buzdolabında en az yarım saat dinlendirin. Pirinci ılık tuzlu suda yarım saat bekletin, sonra hırpalamadan yıkayıp süzün.",
+      "Tavada yağları ısıtıp arpa şehriyeyi hafif pembeleşene kadar kavurun. Havucu ekleyip biraz daha kavurun.",
+      "Pirinci ekleyip şeffaflaşana kadar kavurun. Tuzu ve sıcak suyu ekleyip kısık ateşte suyunu çekene kadar pişirin. Ocaktan alıp kapağın altına kâğıt havlu koyarak demlendirin.",
+      "Sos için sıvı yağda sarımsağı hafifçe çevirip rendelenmiş domatesi ve tuzu ekleyin, koyulaşana kadar pişirin.",
+      "Köfte harcından misket büyüklüğünde köfteler yuvarlayıp sıvı yağda kızartın.",
+      "Pilavı kek kalıbına doldurup kaşığın tersiyle bastırın ve servis tabağına ters çevirin. Üzerine ve kenarlarına köfteleri, onların üzerine domates sosunu ve kıyılmış maydanozu koyarak servis yapın. Afiyet olsun!"
+    ],
+    "not": "Başlı başına bir ana yemektir; iftar sofralarına yakışır."
+  },
+  {
+    "id": "et-088",
+    "baslik": "Fırında Kıymalı Patlıcan",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet bostan patlıcan",
+      "Su ve 1 tatlı kaşığı tuz (patlıcanı bekletmek için)",
+      "Sıvı yağ (kızartmak için)",
+      "Kıymalı harcı için:",
+      "300 gr kıyma",
+      "2 adet soğan",
+      "5 diş sarımsak",
+      "4 adet sivri biber",
+      "2 adet domates",
+      "4 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı tuz",
+      "1 silme çay kaşığı karabiber",
+      "1 silme çay kaşığı pul biber",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "2 su bardağı sıcak su",
+      "Üzeri için:",
+      "Domates (dilimlenmiş)",
+      "Yeşil biber"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup parmak kalınlığında dilimleyin. Acılığı çıksın diye 15 dakika tuzlu suda bekletin, sonra kâğıt havluyla kurulayın.",
+      "Patlıcanları kızgın yağda önlü arkalı kızartıp kâğıt havluya alın.",
+      "Tavada sıvı yağda küçük doğranmış soğanı pembeleşene kadar kavurun. Kıymayı ekleyip rengi dönene kadar kavurun.",
+      "Sarımsak, küçük doğranmış biber ve domatesi ekleyip 2-3 dakika kavurun. Baharatları ekleyip domatesler suyunu salıp çekene kadar pişirin.",
+      "Patlıcanları fırın kabına dizin, üzerlerine kaşıkla bastırıp ortalarını çukurlaştırın. Her birine 2-3 kaşık harç koyun.",
+      "Salçayı sıcak suda ezip kabın içine gezdirin. Üzerlerini domates dilimleri ve biberle süsleyin. Önceden ısıtılmış 180 derece fırında biber ve domatesler kızarana kadar yaklaşık 15 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-089",
+    "baslik": "Beşamel Soslu Patlıcan Musakka",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "3 adet patlıcan",
+      "Su ve biraz tuz (patlıcanı bekletmek için)",
+      "Sıvı yağ (kızartmak için)",
+      "Kıymalı harcı için:",
+      "250 gr kıyma",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "2 adet sivri biber",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı karabiber",
+      "Beşamel sos için:",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "1,5 yemek kaşığı un",
+      "2 su bardağı süt (400 ml)",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Üzeri için:",
+      "200 gr kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup dilimleyin, tuzlu suda yarım saat bekletin; üste çıkmasınlar diye üzerlerine tabak koyabilirsiniz.",
+      "Tavada sıvı yağda yemeklik doğranmış soğan ve sarımsağı kavurun. Pembeleşince doğranmış biberleri ekleyip 1-2 dakika kavurun. Kıymayı ekleyip ezerek rengi dönene kadar kavurun.",
+      "Salçayı ekleyin (domates sosu da kullanabilirsiniz). Baharatları ve tuzu ekleyip harcı pişirin.",
+      "Patlıcanları kurulayıp kızgın yağda arkalı önlü kızartın ve kâğıt havluya alın.",
+      "Beşamel için tencerede tereyağı ve sıvı yağı eritin, unu kokusu çıkana kadar kavurun. Sütü ekleyip topak kalmayacak şekilde çırparak pişirin. Koyulaşınca tuz ve karabiberi ekleyin.",
+      "Fırın kabına patlıcanları dizin, üzerine kıymalı harcı yayın ve beşamel sosu eşit şekilde dökün. Önceden ısıtılmış 190 derece fırında 20 dakika pişirin.",
+      "Üzerine kaşar rendesi serpip 15 dakika daha, üzeri kızarana kadar pişirin. Birkaç dakika dinlendirip servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "et-090",
+    "baslik": "Etli Bamya Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "300 gr dondurulmuş bamya (mevsiminde taze bamya)",
+      "250 gr kuşbaşı et",
+      "2 yemek kaşığı sıvı yağ",
+      "1 adet kuru soğan",
+      "2 adet yeşil biber",
+      "2 adet domates",
+      "1 yemek kaşığı domates salçası",
+      "Yarım limonun suyu",
+      "Sıcak su (üzerini geçecek kadar)",
+      "Tuz",
+      "Pul biber",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağda yemeklik doğranmış soğanı hafif pembeleşene kadar kavurun. Kuşbaşı etleri ekleyip rengi dönene kadar 4-5 dakika kavurun.",
+      "Doğranmış biberleri ekleyip 1-2 dakika soteleyin. Kabukları soyulup doğranmış domatesleri ekleyip 1-2 dakika daha pişirin.",
+      "Salçayı, pul biberi ve karabiberi ekleyip karıştırın. Sıcak suyu ekleyip 4-5 dakika kaynatın, ardından limon suyunu ekleyin.",
+      "Dondurulmuş bamyaları çözdürmeden tencereye alın, tuzu ekleyip karıştırın. Kapağı yarı kapalı, kısık ateşte etler ve bamyalar yumuşayana kadar pişirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "et-091",
+    "baslik": "Marata (Arapsaçı)",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "1 kg marata (arapsaçı)",
+      "500 gr kuşbaşı dana eti (aslı kuzu eti)",
+      "1 çay bardağı zeytinyağı",
+      "1 adet limonun suyu",
+      "1 yemek kaşığı un",
+      "Sıcak su",
+      "1 adet kuru soğan",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Maratanın kuru ve sarı kısımlarını atın. Taze dallarını işaret parmağı boyunda tek tek koparın ve bol suda birkaç kez iyice yıkayın.",
+      "Yıkadığınız etleri düdüklü tencereye alın ve suyunu çekene kadar pişirin.",
+      "Zeytinyağını ve doğranmış soğanı ekleyip biraz kavurun.",
+      "Maratayı ekleyin. Limon suyuyla unu çırpıp terbiye hazırlayın; terbiyeyi ve göz kararı sıcak suyu tencereye gezdirin, tuzunu ekleyin.",
+      "Düdüklü tencerenin kapağını kapatıp 20-25 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Marata, dereotuna benzeyen ince bir ottur; tek tek ayıklandığı için hazırlığı uzun sürer. Narin görünse de geç pişer, bu yüzden etle birlikte pişirilmelidir. Salça ya da domates kullanılmaz; beyaz, sulu bir yemektir ve hafif anason kokar."
+  }
+]

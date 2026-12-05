@@ -1,0 +1,969 @@
+[
+  {
+    "id": "balik-001",
+    "baslik": "Fırında Soslu Levrek",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1,5 kg levrek balığı (temizlenmiş)",
+      "Sosu için:",
+      "Yarım çay bardağı sıvı yağ",
+      "1 adet büyük boy soğan",
+      "4-5 adet kırmızı biber",
+      "4-5 adet yeşil biber",
+      "1 adet domates",
+      "1 tepeleme yemek kaşığı domates salçası",
+      "1 çay bardağı su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Geniş bir tavada sıvı yağı ısıtın, yemeklik doğranmış soğanı ekleyin. İri doğranmış kırmızı ve yeşil biberleri ekleyin; küçük doğranırsa erirler.",
+      "Kabuğu soyulup doğranmış domatesi ekleyip bir iki karıştırın. Salçayı ekleyip kavurun. Tuzu ve suyu ekleyip 1-2 dakika kaynatın.",
+      "Sosu fırın kabına boşaltın. Balıkları, üstte kalacak yüzlerini de sosa batırarak yerleştirin.",
+      "200 °C fırında balıkların üzeri kızarana kadar pişirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-002",
+    "baslik": "Fırında Patatesli ve Soslu Somon",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr somon balığı (3 dilim fileto)",
+      "3 adet büyük patates",
+      "Su ve tuz (patatesleri haşlamak için)",
+      "Marinesi için:",
+      "2 diş sarımsak (rendelenmiş)",
+      "Yarım limonun suyu",
+      "Yarım çay bardağı zeytinyağı",
+      "Tuz",
+      "Karabiber",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "1 diş sarımsak (rendelenmiş)",
+      "1 yemek kaşığı un",
+      "250 ml süt",
+      "2 yemek kaşığı limon suyu",
+      "Yarım demet dereotu",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Patatesleri soyup tuzlu suda kaynatın; su kaynadıktan sonra 20 dakika pişirip süzün.",
+      "Sarımsak, limon suyu, zeytinyağı, tuz ve karabiberi karıştırıp balığa sürün. Kalanını uzunlamasına dörde bölünmüş patateslere sürün.",
+      "Pişirme kağıdı serili tepsiye balık ve patatesleri yerleştirin. Önceden ısıtılmış 190 °C fırında (alt-üst ayarda) 25 dakika pişirin; balığı fazla kurutmayın.",
+      "Sos için tereyağını eritip sarımsağı yarım dakika soteleyin. Unu ekleyip kokusu çıkana kadar kavurun, sütü ekleyip karıştırın. Kaynayınca limon suyu, ince kıyılmış dereotu, tuz ve karabiberi ekleyin; en kısık ateşte 1 dakika pişirin.",
+      "Balığı ve patatesleri servis tabağına alıp sosu balığın üzerine gezdirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-003",
+    "baslik": "Fırında Patatesli Çipura",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet çipura balığı (temizlenmiş)",
+      "3 adet orta boy patates",
+      "2 adet orta boy soğan",
+      "2 adet domates",
+      "2 adet limon",
+      "4 adet defne yaprağı",
+      "4 diş sarımsak (karın içine)",
+      "Sosu için:",
+      "Yarım çay bardağı zeytinyağı",
+      "3 diş sarımsak (rendelenmiş)",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı tuz"
+    ],
+    "yapilis": [
+      "Balıkları yıkayıp kurulayın, üzerlerine bıçakla üçer çizik atın. Patates ve soğanı halka halka kesin, domatesleri dörde bölün.",
+      "Zeytinyağı, rendelenmiş sarımsak, bir limonun suyu, karabiber, toz biber ve tuzu karıştırın. Sosu fırçayla balıkların her yerine, çiziklerin ve karınlarının içine bolca sürün. Çiziklere limon dilimleri yerleştirin.",
+      "Her balığın karnına bir diş soyulmuş sarımsak ve bir defne yaprağı koyun.",
+      "Tepsiye önce patatesleri, sonra soğanları dizin. Balıkları ve domatesleri üzerine yerleştirip kalan sosu gezdirin.",
+      "Üzerini önce ıslatılmış yağlı kağıtla, sonra alüminyum folyoyla kapatın. Önceden ısıtılmış 200 °C fırında yarım saat pişirin, son 15 dakika üzerini açıp pişirmeye devam edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-004",
+    "baslik": "Fırında Palamut",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet palamut balığı (temizlenip doğranmış)",
+      "2 adet soğan",
+      "3 adet domates",
+      "3-4 adet yeşil biber",
+      "5-6 dal maydanoz sapı",
+      "1 tatlı kaşığı tereyağı",
+      "Tuz",
+      "Baharat (isteğe bağlı)",
+      "1 küçük çay bardağı su",
+      "Sosu için:",
+      "Yarım çay bardağı zeytinyağı",
+      "2 tatlı kaşığı limon suyu",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kekik"
+    ],
+    "yapilis": [
+      "Palamutları yıkayıp süzün. Bir kaseye alıp sos malzemelerini ekleyin, ezmeden karıştırın ve diğer malzemeleri hazırlarken bekletin.",
+      "Soğan ve domatesleri halka halka doğrayıp fırın tepsisinin tabanına dizin. Biraz tuz ve dilediğiniz baharatları serpin, balıkları üzerine dizin.",
+      "Aralara yeşil biberleri, maydanoz saplarını ve küçük parçalar halinde tereyağını yerleştirin. Kalan sosu ve suyu ekleyin.",
+      "Üzerini yağlı kağıt ya da folyoyla kapatıp önceden ısıtılmış 200 °C fırında 15 dakika pişirin. Üzerini açıp kızarana kadar 15-20 dakika daha pişirin. Afiyet olsun."
+    ],
+    "not": "Su yerine domates suyu da kullanabilirsiniz."
+  },
+  {
+    "id": "balik-005",
+    "baslik": "Fırında Hamsi",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg hamsi balığı (ayıklanmış)",
+      "Yarım su bardağı mısır unu",
+      "1 silme tatlı kaşığı tuz",
+      "Sıvı yağ (üzerine sürmek için)",
+      "3-4 adet defne yaprağı (isteğe bağlı)",
+      "Limon dilimleri (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Ayıklanmış hamsileri yıkayıp süzgeçte suyunu süzdürün ve tuzlayın; isterseniz tuzu mısır ununa da karıştırabilirsiniz.",
+      "Hamsileri mısır ununa bulayıp yağlı kağıt serili tepsiye aralarında boşluk kalmayacak şekilde dizin. Balıklar rahat çıksın diye kağıda az yağ sürebilirsiniz.",
+      "Balıkların üzerine fırçayla biraz yağ sürün; daha çıtır olurlar. İsterseniz tepsiye defne yaprağı yerleştirin.",
+      "Önceden ısıtılmış 180 °C fırında kontrol ederek yaklaşık 30-35 dakika pişirin. Limon dilimleriyle servis edin. Afiyet olsun."
+    ],
+    "not": "Mısır ununa biraz buğday unu da karıştırabilirsiniz. Tavaya göre evi koku yapmaz ve ocak başında beklemeyi gerektirmez."
+  },
+  {
+    "id": "balik-006",
+    "baslik": "Fırında Limonlu Levrek",
+    "porsiyon": 2,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet orta boy levrek balığı (temizlenmiş)",
+      "1 adet kuru soğan",
+      "1-2 adet domates",
+      "1 adet limon",
+      "Yarım çay bardağı zeytinyağı",
+      "Tuz",
+      "Karabiber",
+      "Defne yaprağı (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Temizlenmiş levrekleri yıkayın. Yağlı kağıt serili fırın tepsisine yerleştirin.",
+      "Balıkların içine ve üzerine azar azar zeytinyağı gezdirin, tuz ve karabiber serpin.",
+      "Soğan, domates ve limonu dilimleyip balıkların içine yerleştirin; isterseniz defne yaprağı da ekleyin.",
+      "160 °C fırında 45-50 dakika pişirin. Afiyet olsun."
+    ],
+    "not": "Levrek sayısını kişi sayısına göre ayarlayın; 2 balık için 1 soğan yeter. Daha hızlı pişirmek için balıkları sar-pişir ya da folyoyla kapatıp 180 °C'de 20 dakika pişirin, ardından açıp 10 dakika kızartın."
+  },
+  {
+    "id": "balik-007",
+    "baslik": "Fırında Galeta Unlu Çıtır Uskumru ve Alabalık",
+    "porsiyon": 3,
+    "sure_dk": 35,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "5 adet uskumru balığı (fileto)",
+      "1 adet alabalık balığı (fileto)",
+      "3 yemek kaşığı galeta unu",
+      "2 yemek kaşığı zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Fileto uskumru ve alabalığı yıkayıp süzdürün.",
+      "Tuzlayıp her tarafını zeytinyağıyla yağlayın. Üzerlerine galeta unu serpip balıkları unlayın ve yağlı kağıt serili tepsiye dizin.",
+      "180 °C fırında yaklaşık 20-25 dakika pişirin. Salatayla servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-008",
+    "baslik": "Güveçte Hamsili Pilav",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "1 kg hamsi balığı",
+      "1 su bardağına yakın mısır unu",
+      "3 yemek kaşığı tereyağı",
+      "Tuz",
+      "İç pilavı için:",
+      "2 su bardağı pirinç",
+      "2,5 su bardağı sıcak su",
+      "2 adet kuru soğan",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı kuş üzümü",
+      "5-6 dal maydanoz",
+      "Pul biber",
+      "Karabiber",
+      "Nane",
+      "Tuz",
+      "Dolmalık fıstık ve tarçın (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Hamsileri ayıklayıp bol suyla yıkayın, kılçıklarını çıkarıp tek tek yeniden yıkayın.",
+      "Pilav için tavada sıvı yağda küçük doğranmış soğanı kavurun. Yıkanmış pirinci ekleyip kavurun; baharatları, tuzu ve kuş üzümünü ekleyip kavurmaya devam edin. Suyu ekleyip kapağı kapalı, kısık ateşte suyunu çekene kadar pişirin. Kıyılmış maydanozu ekleyip demlenmeye bırakın.",
+      "Hamsileri tuzlayıp nazikçe karıştırın. Güveçleri tereyağıyla yağlayın. Hamsilerin yalnızca dış yüzünü mısır ununa batırıp önce güveçlerin tabanına, sonra yarısı dışarı sarkacak şekilde kenarlarına sıkıca dizin. Üstünü kapatmak için biraz hamsi ayırın.",
+      "Her güvece 3-3,5 yemek kaşığı pilav koyun, sarkan hamsileri içe doğru kapatın. Açık kalan yerleri mısır ununa bulanmış hamsilerle tamamlayın ve üzerlerine birer tatlı kaşığı tereyağı koyun.",
+      "200 °C fırında üzeri kızarana kadar pişirin. 15 dakika dinlendirip tabağa ters çevirerek servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-009",
+    "baslik": "Fırında Sebzeli Alabalık",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet alabalık balığı (temizlenmiş)",
+      "5 adet salkım domates",
+      "5 adet yeşil biber",
+      "2 adet orta boy kuru soğan",
+      "4 adet defne yaprağı",
+      "Yarım yemek kaşığı tereyağı",
+      "Sosu için:",
+      "2 yemek kaşığı zeytinyağı",
+      "3 tatlı kaşığı limon suyu",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "2 diş sarımsak (ezilmiş)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Balıkları yıkayıp süzdürün. Sos malzemelerini karıştırıp balıklara bulayın, 1-2 saat marine edin.",
+      "Domates ve biberleri ortadan ikiye kesin, soğanları dörde bölün.",
+      "Marine olan balıkları tepsiye dizip içlerine birer defne yaprağı koyun. Etraflarına sebzeleri yerleştirip üzerlerine küçük parçalar halinde tereyağı koyun.",
+      "180 °C fırında sebzeler közlenip balıkların üzeri hafifçe kızarana kadar 30-35 dakika pişirin. Salatayla sıcak servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-010",
+    "baslik": "Fırında Sebzeli Karides Güveç",
+    "porsiyon": 4,
+    "sure_dk": 85,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr orta boy taze karides (23-25 adet)",
+      "Haşlamak için:",
+      "Su (karideslerin üzerini 3-4 parmak geçecek kadar)",
+      "1 yemek kaşığı sirke",
+      "Soğan kabuğu",
+      "Yarım tatlı kaşığı tuz",
+      "Güveç için:",
+      "3-4 adet orta boy domates",
+      "2 adet sivri biber",
+      "5-6 diş sarımsak",
+      "Yarım çay bardağı zeytinyağı",
+      "Yarım çay bardağı ılık su",
+      "Pul biber",
+      "Tuz",
+      "Kaşar peyniri rendesi (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Karidesleri yıkayıp tencereye alın. Üzerini 3-4 parmak geçecek kadar su, tuz, sirke ve soğan kabuklarını ekleyin. Önce harlı, sonra kısık ateşte 20-30 dakika haşlayın; sirke kokuyu alır.",
+      "Bu arada domatesleri soyup küp küp doğrayın. Biberlerin içini çıkarıp sarımsakla birlikte ince kıyın.",
+      "Haşlanan karideslerin önce kafalarını, sonra kuyruklarını, en son gövdelerindeki kabukları temizleyin.",
+      "Karidesleri sebzeler, tuz, pul biber ve zeytinyağıyla güveç kabında harmanlayın, en son ılık suyu ekleyin.",
+      "180-200 °C fırında 40-50 dakika pişirin. İsterseniz çıkarmadan 10 dakika önce üzerine kaşar rendesi serpin. Afiyet olsun."
+    ],
+    "not": "Balık menüsünde ara sıcak olarak ikram edilebilir. Güvece dörde bölünmüş küçük mantarlar da ekleyebilirsiniz; bu durumda su eklemeyin, mantar su salar."
+  },
+  {
+    "id": "balik-011",
+    "baslik": "Ton Balıklı Köfte",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "malzemeler": [
+      "1 kutu konserve ton balığı (yağı süzülmüş)",
+      "1 adet patates (haşlanmış)",
+      "Ekmek içi",
+      "Kaşar peyniri (rendelenmiş)",
+      "Maydanoz",
+      "1 adet yumurta",
+      "Tuz",
+      "Baharat",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Ton balığının yağını süzün.",
+      "Haşlanmış patatesi ezin. Ton balığı, ekmek içi, kaşar, ince kıyılmış maydanoz, yumurta, tuz ve baharatlarla birlikte iyice karıştırın.",
+      "Harçtan parçalar alıp köfte şekli verin, kızgın yağda kızartın. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-012",
+    "baslik": "Evde Sushi",
+    "porsiyon": 3,
+    "sure_dk": 45,
+    "malzemeler": [
+      "1 su bardağı pirinç",
+      "Ilık su (pirinci ıslatmak için)",
+      "1 su bardağı sıcak su",
+      "3 adet nori yaprağı",
+      "Salamura somon füme",
+      "Çeyrek adet avokado",
+      "1 adet küçük havuç",
+      "1 adet badem salatalık",
+      "Sushi sosu için:",
+      "50 ml pirinç sirkesi",
+      "Yarım yemek kaşığı şeker",
+      "Yarım yemek kaşığı tuz",
+      "Servis için:",
+      "Soya sosu (isteğe bağlı)",
+      "Wasabi (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Pirinci ılık suda yarım saat ıslatın, nişastası gidene kadar iyice yıkayın. Sıcak suyla önce yarım dakika en küçük gözde tam ateşte, sonra kısık ateşte suyunu tamamen çekene kadar pişirin. Bir karıştırıp üzerine peçete kapatın ve 15 dakika dinlendirin; ardından cam bir kaba alıp karıştırarak soğutun.",
+      "Küçük bir cezvede pirinç sirkesi, tuz ve şekeri eriyene kadar ısıtın. Hemen pirince ekleyip 1-2 dakika sürekli karıştırın, ara ara karıştırarak soğumaya bırakın.",
+      "Avokado, havuç ve salatalığı kürdan inceliğinde jülyen doğrayın. Bir kaseye su doldurup hazırda bekletin.",
+      "Nori yaprağını parlak yüzü size bakacak şekilde bambu hasırın üzerine açın. Pirincin üçte birini kaşıkla koyup ıslak parmaklarla yaprağa eşit yayın. Bir kenarına sebzeleri ve somonu dizin; hasırla sıkıca bastırarak yavaş yavaş rulo yapın. Diğer yapraklarla tekrarlayın.",
+      "Bıçağı suya batırıp ruloların uçlarını düzeltin ve dilimleyin. Soya sosu ve wasabiyle servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-013",
+    "baslik": "Fırında İstavrit",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg istavrit balığı",
+      "2 diş sarımsak (ezilmiş)",
+      "2 yemek kaşığı mısır unu",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "Karabiber",
+      "1 çay kaşığı tuz",
+      "1 fincan zeytinyağı",
+      "2 adet defne yaprağı"
+    ],
+    "yapilis": [
+      "Balıkları temizleyip suyunu süzdürün. Ezilmiş sarımsak ve tuzla harmanlayın.",
+      "Mısır unu, toz biber, karabiber ve tuzu karıştırın. Fırın tepsisinin tabanını zeytinyağıyla yağlayın.",
+      "Balıkları unlu karışıma bulayıp tepsiye yan yana dizin, defne yapraklarını tepsinin kenarlarına koyun.",
+      "175 °C'ye ısıtılmış fırında balıkların kuyrukları kızarmaya başlayana kadar pişirin. Sıcak servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-014",
+    "baslik": "Fish and Chips Usulü Çıtır Mezgit",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "1,2 kg mezgit balığı (fileto)",
+      "130 gr un",
+      "2 gr tuz",
+      "1 gr karabiber",
+      "Kızartmak için ayçiçek yağı",
+      "Kaplama sosu için:",
+      "150 gr un",
+      "75 gr mısır nişastası",
+      "4 gr kabartma tozu",
+      "1 gr karbonat",
+      "2 gr tuz",
+      "1 gr toz pul biber (isteğe bağlı)",
+      "264 ml su",
+      "2 ml beyaz sirke"
+    ],
+    "yapilis": [
+      "Balıklara tuz ve karabiber serpip una bulayın. Bu sırada ayçiçek yağını tavada ısıtmaya başlayın.",
+      "Başka bir kapta un, mısır nişastası, kabartma tozu, karbonat, tuz ve isteğe göre pul biberi karıştırın. Suyu yavaşça ekleyip pankek kıvamında bir sos elde edin, sirkeyi ekleyin.",
+      "Unlanmış balıkları sosa batırın, ardından son kez una bulayın.",
+      "180 °C'ye ulaşan yağda altın sarısı olana kadar kızartın. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-015",
+    "baslik": "Midye Dolma",
+    "porsiyon": 3,
+    "sure_dk": 80,
+    "malzemeler": [
+      "25 adet iri midye",
+      "1 su bardağı su (midyeleri açmak için)",
+      "İç harcı için:",
+      "1 su bardağı pirinç",
+      "1 adet kuru soğan",
+      "Yarım su bardağı sıvı yağ",
+      "Yarım su bardağı su",
+      "Yarım çay kaşığı tuz",
+      "1 çay kaşığı yenibahar",
+      "2 çay kaşığı karabiber",
+      "Pişirmek için:",
+      "Yarım çay bardağı sıvı yağ",
+      "1 çay bardağı su",
+      "Servis için:",
+      "1 adet limon"
+    ],
+    "yapilis": [
+      "Midyelerin dış yüzeylerini bulaşık teliyle iyice sürterek temizleyin. Geniş bir tencereye tek sıra dizip 1 su bardağı suyla ocağa koyun. İçleri pişmeden, kabukların arasına bıçak ucu girecek kadar aralanınca hemen süzün.",
+      "Midyeleri, kanatlarını birbirine bağlayan siniri keserek dikkatlice açın. Sakal denen yosun parçasını etine zarar vermeden koparın, midyeleri soğuk sudan geçirip süzün.",
+      "İç harcı için ince kıyılmış soğanı sıvı yağda pembeleştirin. Pirinci ve tuzu ekleyip yarım su bardağı suyla pişirin; midyelerle de pişeceği için çok pişirmeyin. Yenibahar ve karabiberi ekleyip harmanlayın.",
+      "Midyelerin bir kanadını aşağı, diğerini yukarı çevirerek aradaki kasları yırtın; böylece pişerken açılmazlar. Her midyeye yarım yemek kaşığı pilav koyup kapatın ve tencereye dikkatlice dizin.",
+      "Üzerine sıvı yağı gezdirip suyu ekleyin, kısık ateşte 20 dakika pişirin. Ilıyınca buzdolabında soğutun, limon sıkarak servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-016",
+    "baslik": "Hollandaise Soslu Somon Fileto",
+    "porsiyon": 5,
+    "sure_dk": 50,
+    "malzemeler": [
+      "4-6 adet somon balığı (fileto)",
+      "Yarım çay bardağı zeytinyağı",
+      "1 yemek kaşığı tereyağı (isteğe bağlı)",
+      "Tuz",
+      "Karabiber",
+      "Hollandaise sos için:",
+      "3 adet yumurta sarısı",
+      "200 gr tereyağı (eritilmiş)",
+      "Yarım limonun suyu",
+      "Tuz",
+      "Karabiber",
+      "Salatası için:",
+      "Marul",
+      "Turp",
+      "1-2 adet havuç",
+      "Tuz ve limon",
+      "Fırın patates için:",
+      "500 gr küçük patates (isteğe bağlı)",
+      "Yarım çay bardağı zeytinyağı (isteğe bağlı)",
+      "Tuz, biberiye, kekik (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavada zeytinyağını ısıtın, somonları koyup tuz ve karabiber serperek kızartın.",
+      "Aynı anda yumurta sarılarını ısıya dayanıklı bir kaba alıp benmari usulü pişirin. Sürekli karıştırarak eritilmiş tereyağını ve limon suyunu ekleyin. Tuz ve karabiberi ekleyip ocaktan alın.",
+      "Fırın patates yapacaksanız patatesleri zeytinyağı, tuz, biberiye ve kekikle karıştırıp tepsiye dizin, 220 °C fırında kızarana kadar pişirin. Salata malzemelerini doğrayıp tuz ve limonla karıştırın.",
+      "Servis tabağına önce salatayı, üzerine somonu koyun, sosu üzerine dökün. Limon dilimleri ve fırın patatesle servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-017",
+    "baslik": "Kalamar Tava",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "malzemeler": [
+      "500 gr dondurulmuş kalamar",
+      "1 çay kaşığı karbonat",
+      "1 çay kaşığı şeker",
+      "1,5 çay kaşığı tuz",
+      "1 su bardağı un",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "3 yemek kaşığı süzme yoğurt",
+      "2 yemek kaşığı mayonez",
+      "3 diş sarımsak",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Kalamarları sudan geçirip çözülmeye bırakın. Çözülünce suyunu süzün.",
+      "Kalamarları bir kaba alıp tuz, şeker ve karbonatı ekleyin, karıştırarak 15 dakika marine edin. Ardından buzdolabında 3 saat bekletin.",
+      "Kalamarları una bulayıp önceden ısıtılmış sıvı yağda yaklaşık 3 dakika kızartın.",
+      "Sos için sarımsağı dövüp yoğurt, mayonez ve tuzla karıştırın. Kalamarları sosla servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-018",
+    "baslik": "Sardalya Tava",
+    "porsiyon": 2,
+    "sure_dk": 45,
+    "malzemeler": [
+      "Yarım kg sardalya balığı",
+      "Kızartmak için sıvı yağ (ya da zeytinyağı)",
+      "Sosu için:",
+      "2/3 su bardağı un",
+      "1 yemek kaşığı mısır unu",
+      "3/4 şişe soda (maden suyu)",
+      "1,5 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Sardalyaları temizleyip kılçıklarını ayırın.",
+      "Un, mısır unu, tuz, soda, karabiber ve pul biberi derin bir kasede çırpma teliyle karıştırın.",
+      "Tavaya 3-4 yemek kaşığı yağ döküp kızdırın. Balıkları sosa batırıp tavaya alın, yüksek ateşte her yüzünü 2-3 dakika kızartın. Tavada yağ kalmazsa yeni balıkları koymadan önce yağ ekleyin. Afiyet olsun."
+    ],
+    "not": "Süzme mercimek çorbası, mevsim salataları, turp, roka ve turşuyla çok yakışır."
+  },
+  {
+    "id": "balik-019",
+    "baslik": "Antakya Usulü Fırında Balık",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet büyük balık (dilediğiniz türden, ör. somon)",
+      "5 adet soğan",
+      "5-6 adet patates",
+      "3 yemek kaşığı biber salçası",
+      "3 yemek kaşığı nar ekşisi",
+      "Yarım su bardağı zeytinyağı",
+      "1 yemek kaşığı kimyon",
+      "1 yemek kaşığı reyhan",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Balığı ayıklayıp dilimleyin.",
+      "Soğanları piyazlık, patatesleri yuvarlak doğrayıp fırın tepsisine alın. Kimyon, reyhan, salça, nar ekşisi, zeytinyağı ve damak tadınıza göre tuz ekleyip harmanlayın.",
+      "Balıkları sebzelerin üzerine dizin. Islatılmış yağlı kağıdı tepsinin üzerine serin.",
+      "180 °C fırında 50 dakika pişirin. Afiyet olsun."
+    ],
+    "not": "Her balıkla yapılabilir; sosu lezzetini verir."
+  },
+  {
+    "id": "balik-020",
+    "baslik": "Ton Balıklı Golden Bowl",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "malzemeler": [
+      "200 gr ton balığı (suda, süzülmüş)",
+      "1 adet kabak (şerit doğranmış)",
+      "1 adet havuç (şerit doğranmış)",
+      "200 gr haşlanmış mısır",
+      "2-3 diş sarımsak",
+      "1 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı karabiber",
+      "1 yemek kaşığı susam",
+      "2 adet ceviz içi"
+    ],
+    "yapilis": [
+      "Kabak ve havucu şerit şeklinde doğrayın, sarımsakları doğrayın.",
+      "Tüm malzemeleri tavaya alıp orta-yüksek ateşte karıştırarak 10 dakika pişirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-021",
+    "baslik": "Mantarlı Ispanak Yatağında Somon",
+    "porsiyon": 1,
+    "sure_dk": 45,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "150-200 gr somon balığı (1 dilim)",
+      "1 adet küçük patates",
+      "100 gr ıspanak",
+      "5 adet kültür mantarı",
+      "5 tane tane karabiber",
+      "Sıvı yağ (tavayı yağlamak için)",
+      "1 tatlı kaşığı tereyağı",
+      "1 yemek kaşığı krema",
+      "Yarım çay bardağı süt (ya da su)",
+      "1 yemek kaşığı limon suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patatesi ince daireler halinde kesin. Ispanak ve mantarları doğrayın. Balığı yıkayıp kurulayın, tane karabiberleri balığa batırın.",
+      "Yağlanmış tavada patatesleri önlü arkalı kızartın. Aynı tavada somonu önlü arkalı kızartıp alın.",
+      "Tavaya ıspanağı alıp 1-2 tur kavurun, mantarları ekleyin. Mantarlar suyunu salıp çekince krema, tereyağı ve sütü ekleyip kıvam alana kadar 1-2 dakika kaynatın. Tuz ve limon suyunu ekleyip karıştırın.",
+      "Borcama önce patatesleri, üzerine kremalı karışımın yarısını, sonra somonu koyun; kalan karışımı balığın üzerine yayın.",
+      "Önceden ısıtılmış 180 °C fırında 15 dakika pişirin. Sıcak ya da ılık servis edin. Afiyet olsun."
+    ],
+    "not": "Ölçüler bir kişiliktir; kişi sayısına göre artırın."
+  },
+  {
+    "id": "balik-022",
+    "baslik": "Levrek Külbastı",
+    "porsiyon": 2,
+    "sure_dk": 40,
+    "malzemeler": [
+      "2 adet levrek balığı (fileto)",
+      "2 adet patates",
+      "Un (bulamak için)",
+      "Kızartmak için sıvı yağ",
+      "Tuz",
+      "Sosu için:",
+      "1 paket krema (%35 yağlı)",
+      "1 diş sarımsak",
+      "1 yemek kaşığı zeytinyağı",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Toz kırmızı biber",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Patatesleri soyup ince dilimleyin, sonra kibrit çöpü inceliğinde şeritler halinde kesip kızartın.",
+      "Levrekleri yıkayıp kağıt havluyla kurulayın, tuzlayıp biraz bekletin. Önlü arkalı una bulayın.",
+      "Tavaya tabanını geçmeyecek kadar sıvı yağ koyup kızdırın, balıkları önlü arkalı kızartın; içi hafif sulu kalsın diye fazla kızartmayın.",
+      "Sos için zeytinyağına sarımsağı rendeleyin, rengi dönünce kremayı ekleyin. Kenarlarda baloncuklar çıkınca tuz ve karabiberi ekleyip karıştırın.",
+      "Servis tabağına önce patatesleri, üzerine levrekleri koyun, kremalı sosu gezdirin. Üzerine toz biber ve karabiber serperek servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "balik-023",
+    "baslik": "Fırında Sebzeli Alaska Balığı",
+    "porsiyon": 4,
+    "sure_dk": 105,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet alaska balığı",
+      "3 adet orta boy soğan",
+      "3 adet büyük boy patates",
+      "1 adet pırasa",
+      "3-4 diş sarımsak",
+      "Kekik",
+      "Sosu için:",
+      "2 adet limonun suyu",
+      "Yarım çay bardağı zeytinyağı",
+      "1 su bardağı su",
+      "1 tatlı kaşığı pul biber",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "1 çay kaşığı karabiber",
+      "Tuz",
+      "Üzeri için:",
+      "1 adet limon (dilimlenmiş, isteğe bağlı)",
+      "Servis için:",
+      "1 adet limon (dilimlenmiş)"
+    ],
+    "yapilis": [
+      "Zeytinyağından biraz alıp toz kırmızı biber ve kekikle karıştırın. Karışımı alaska balıklarının üzerine gezdirip kenarda bekletin.",
+      "Soğan, patates, pırasa ve sarımsağı ince halkalar halinde doğrayın.",
+      "Sos için limon suyunu, kalan zeytinyağını, suyu ve baharatları çırpın. Sebzeleri sosa ekleyip iyice karıştırın.",
+      "Fırın kabına yağlı kağıt serip sebzeleri yayın; dilerseniz üzerine limon dilimleri koyun. Önceden ısıtılmış 200 derece fırında kontrol ederek yaklaşık 1 saat pişirin.",
+      "Sebzeler yumuşayınca balıkları üzerine yerleştirin, üzerine ince limon dilimleri koyup yarım saat daha pişirin. Sıcak servis yapın."
+    ],
+    "not": "Servis ederken pırasaların üzerine de limon sıkabilirsiniz."
+  },
+  {
+    "id": "balik-024",
+    "baslik": "Fırında Sazan Balığı",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4-5 adet sazan balığı",
+      "2 adet büyük boy soğan",
+      "Kekik",
+      "Zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Soğanı, kekiği ve zeytinyağını robottan geçirin. Karışımı süzgece alın; süzülen suyu atmayın.",
+      "Yağlı kağıdı ıslatıp fırın tepsisine serin. Balıkları yıkayıp üzerlerine çizikler atın, tepsiye dizip tuzlayın.",
+      "Soğan karışımını balıkların içine doldurun, süzülen suyu üzerlerine gezdirin.",
+      "Önceden ısıtılmış fırında kontrol ederek yaklaşık 1 saat pişirin."
+    ]
+  },
+  {
+    "id": "balik-025",
+    "baslik": "Uskumru Pilaki",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "malzemeler": [
+      "1 kg uskumru balığı",
+      "Yarım su bardağı un",
+      "Tuz",
+      "Kızartmak için sıvı yağ",
+      "Pilakisi için:",
+      "2 adet soğan",
+      "2 diş sarımsak",
+      "Yarım su bardağı zeytinyağı",
+      "5-6 adet sivri biber",
+      "2-3 adet domates",
+      "Maydanoz",
+      "Taze soğan (isteğe bağlı)",
+      "Üzeri için:",
+      "1 adet limon (dilimlenmiş)"
+    ],
+    "yapilis": [
+      "Balıkları yıkayıp içlerindeki kanı iyice temizleyin ve tuzlayın. Una bulayıp kızgın yağda kızartın.",
+      "Tencereye zeytinyağını, iri doğranmış soğanı ve sarımsağı koyun. Doğranmış biberleri ekleyip biraz pişirin.",
+      "Küp doğranmış domatesleri ekleyip 10 dakika pişirin. Doğranmış maydanozu (varsa taze soğanı da) ekleyin.",
+      "Kızarmış balıkları sosun içine dizip yarım saat pişirin.",
+      "Üzerine limon dilimlerini koyup tuz serperek servis edin."
+    ]
+  },
+  {
+    "id": "balik-026",
+    "baslik": "Tempura Karides",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "malzemeler": [
+      "7-8 adet kuyruklu karides",
+      "Su ve tuz (karidesleri bekletmek için)",
+      "Tempurası için:",
+      "1 su bardağı un",
+      "3 yemek kaşığı mısır nişastası",
+      "1 paket kabartma tozu",
+      "1 tutam tuz",
+      "1 tutam karabiber",
+      "1 şişe sade soda",
+      "Kızartmak için sıvı yağ (2 su bardağı)",
+      "Sosu için:",
+      "Peri peri sos",
+      "Havuç püresi için:",
+      "3 adet havuç",
+      "Su ve tuz (havuçları haşlamak için)",
+      "Üzeri için:",
+      "1 dal taze soğan"
+    ],
+    "yapilis": [
+      "Karideslerin sırtındaki bağırsağı temizleyin. 15 dakika tuzlu suda bekletip kağıt havluyla kurulayın.",
+      "Geniş bir kasede unu, nişastayı, kabartma tozunu, tuzu ve karabiberi karıştırın. Sodayı ekleyip çırpıcıyla çırpın.",
+      "Derin bir tavada yağı kızdırın. Karidesleri tempura harcına batırıp maşayla tek tek yağa bırakın, önlü arkalı 3-4 dakika kızartın.",
+      "Kızaran karidesleri bir kaseye alın, üzerine peri peri sos döküp karıştırın.",
+      "Havuçları tuzlu kaynar suda haşlayıp blenderdan geçirerek püre yapın. Püreyi tabağa yayın, karidesleri üzerine dizin ve ince doğranmış taze soğanı serpin."
+    ]
+  },
+  {
+    "id": "balik-027",
+    "baslik": "Çupralı Alaca Fasulye",
+    "porsiyon": 2,
+    "sure_dk": 50,
+    "malzemeler": [
+      "1 adet çipura balığı (çupra)",
+      "1 adet defne yaprağı",
+      "250 gr alaca fasulye",
+      "Su ve tuz (fasulyeleri haşlamak için)",
+      "Sosu için:",
+      "Yarım adet mor soğan",
+      "Yarım adet beyaz soğan",
+      "4 diş sarımsak",
+      "2 adet pembe domates (rendelenmiş)",
+      "Zeytinyağı",
+      "1 avuç maydanoz",
+      "Tuz",
+      "Karabiber",
+      "Kimyon",
+      "Tatlı toz biber",
+      "Toz şeker",
+      "Servis için:",
+      "Yarım limon"
+    ],
+    "yapilis": [
+      "Çipuranın içine defne yaprağını koyun. Önceden ısıtılmış 180 derece fırında alt-üst ayarda 20 dakika pişirip dinlenmeye bırakın.",
+      "Fasulyeleri yıkayıp boyutlarına göre 2-3 parçaya bölün. Kaynar tuzlu suda yalnızca 10 dakika haşlayın, ardından buzlu suya alarak pişmeyi durdurun.",
+      "Soğanları ve sarımsağı sotelik doğrayıp zeytinyağında kavurun. Rendelenmiş domatesi, tuzu, karabiberi, kimyonu, şekeri ve tatlı toz biberi ekleyip 5 dakika pişirin, ardından maydanozu ekleyin.",
+      "Pişen balığı kılçıklarından ayırıp didikleyin. Balığı ve fasulyeleri tencereye ekleyip çok karıştırmadan 2-3 dakika daha pişirin.",
+      "Servis tabağına alıp üzerine limon sıkın. Dilediğiniz bir salatayla servis edin."
+    ]
+  },
+  {
+    "id": "balik-028",
+    "baslik": "Balık Ekmek",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "malzemeler": [
+      "1 paket uskumru balığı (dondurulmuş)",
+      "Kıvırcık marul (3 yaprak)",
+      "1 adet soğan",
+      "1 adet domates",
+      "Ekmek",
+      "Tuz",
+      "Limon"
+    ],
+    "yapilis": [
+      "Donmuş uskumruları yapışmaz tavaya koyup kapağını kapatın. Kısık ateşte suyunu salıp çekene kadar pişirin, ardından önlü arkalı kızartın. Kılçıklarını kontrol edip ayıklayın.",
+      "Soğanı ikiye bölüp ince doğrayın, kıvırcığı da aynı şekilde doğrayın. Domatesi ikiye bölüp dilimleyin.",
+      "Ekmeği ikiye bölüp içini alın.",
+      "Ekmeğin arasına kıvırcık, soğan, balık ve domatesi koyun. Tuz serpip limon sıkarak servis edin."
+    ]
+  },
+  {
+    "id": "balik-029",
+    "baslik": "Somon Şiş",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "400 gr somon balığı",
+      "26 adet arpacık soğan",
+      "10 adet yeşil biber",
+      "1 çay kaşığı tuz"
+    ],
+    "yapilis": [
+      "Somonun derisini ayırıp bir parmak kalınlığında küpler halinde doğrayın.",
+      "Yeşil biberlerin saplarını ayıklayıp yıkayın, bir parmak kalınlığında doğrayın. Arpacık soğanları soyun.",
+      "Çöp şişlere sırayla arpacık soğan, somon ve yeşil biber dizin. Her şişte 4 dilim somon ve 4 parça biber olsun, iki ucunda da birer arpacık soğan bulunsun.",
+      "Şişleri yağlı kağıt serili fırın tepsisine dizip tuz serpin. Önceden ısıtılmış 180 derece fırında 25 dakika pişirin."
+    ]
+  },
+  {
+    "id": "balik-030",
+    "baslik": "Çıtır Kalamar ve Tarator",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "malzemeler": [
+      "Kalamar",
+      "Marinesi için:",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı karbonat",
+      "1 tatlı kaşığı şeker",
+      "1 adet limonun suyu",
+      "1 şişe maden suyu",
+      "Bulamak için:",
+      "1,5 su bardağı un",
+      "Tuz",
+      "Kızartmak için sıvı yağ",
+      "Taratoru için:",
+      "7-8 adet ceviz",
+      "5 dilim ekmek",
+      "5 diş sarımsak",
+      "1 çay kaşığı tuz",
+      "5-6 yemek kaşığı yoğurt",
+      "1-2 yemek kaşığı mayonez"
+    ],
+    "yapilis": [
+      "Kalamarları orta kalınlıkta doğrayıp bir kaba alın. Marine malzemelerini ekleyip karıştırın. Kabın ağzını kapatıp en az 30 dakika buzdolabında bekletin.",
+      "Unu ve tuzu karıştırın. Kalamarları una bulayıp kızgın yağda kızartın.",
+      "Tarator için cevizi, ekmeği, sarımsağı ve tuzu rondodan geçirin. Yoğurdu ve mayonezi ekleyip iyice karıştırın; yoğurdu kıvama göre azaltıp çoğaltabilirsiniz. Kalamarları taratorla servis edin."
+    ]
+  },
+  {
+    "id": "balik-031",
+    "baslik": "Patatesli Ton Balığı Topları",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "6-7 adet patates (haşlanmış)",
+      "160 gr ton balığı (az yağı kalacak şekilde süzülmüş)",
+      "1 adet kapya biber",
+      "1 adet yeşil biber",
+      "1 adet mor soğan",
+      "2-3 dal yeşil soğan",
+      "1,5-2 su bardağı mısır nişastası",
+      "Yarım su bardağı un",
+      "Tuz",
+      "Karabiber",
+      "Kajun baharatı",
+      "Sarımsak tozu",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Haşlanmış patatesleri püre gibi ezin. İnce doğranmış biberleri, mor soğanı ve yeşil soğanı ekleyip karıştırın, ardından ton balığını ekleyip karıştırın.",
+      "Mısır nişastasını, unu ve baharatları ekleyip iyice karıştırın.",
+      "Karışımdan küçük toplar yuvarlayıp derin yağda kızartın."
+    ],
+    "not": "Mısır nişastasının miktarı patateslerin büyüklüğüne ve ton balığının yağına göre değişir. Önce bir top kızartıp deneyin: nişasta çok olursa içi aşırı yumuşar, az olursa toplar dağılır."
+  },
+  {
+    "id": "balik-032",
+    "baslik": "İnci Kefalli Pilav Çevirme",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Pilavı için:",
+      "1 su bardağı bulgur (şehriyeli)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı tuz",
+      "Kaynar su",
+      "1 yemek kaşığı tereyağı",
+      "Dışı için:",
+      "1 kg inci kefali balığı (van balığı)",
+      "1 çay bardağı mısır unu",
+      "1 tatlı kaşığı tuz",
+      "2 çay kaşığı karabiber",
+      "2 çay kaşığı pul biber",
+      "1 çay kaşığı toz kırmızı biber",
+      "Yarım çay kaşığı kimyon",
+      "1 tatlı kaşığı tereyağı",
+      "2 yemek kaşığı sıvı yağ"
+    ],
+    "yapilis": [
+      "Pilav için tencerede sıvı yağı ısıtıp şehriyeli bulguru biraz kavurun. Tuzu ve kaynar suyu ekleyin, ortasına tereyağını koyup kapağını kapatın. Kısık ateşte pişirip kenara alın.",
+      "Balıkları yıkayıp iyice süzün, kılçıklarını çıkarın.",
+      "Tuzu, baharatları ve mısır ununu karıştırın. Balıkları bu karışıma bulayıp yağlanmış borcama kenarlardan taşacak şekilde dizin.",
+      "Pişen pilavı balıkların üzerine, kabın yarısına gelecek kadar koyun. Kenarlardan taşan balıkları pilavın üzerine kapatın, birkaç parça tereyağı koyup sıvı yağ gezdirin.",
+      "200 derece fırında altı ve üstü kızarana kadar pişirin. Fırından çıkarıp dilimleyerek servis edin."
+    ]
+  },
+  {
+    "id": "balik-033",
+    "baslik": "Köri Soslu Palamut",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet palamut balığı (fileto)",
+      "2 adet mor soğan (kırmızı soğan)",
+      "2 adet orta boy patates",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "Sosu için:",
+      "200 ml krema",
+      "1 çay kaşığı köri",
+      "2-4 diş sarımsak"
+    ],
+    "yapilis": [
+      "Palamudu fileto halinde dilimleyin. Tuzlayıp bir saklama kabında bir gece buzdolabında bekletin.",
+      "Soğanları doğrayıp tepsinin tabanına yerleştirin, üzerine yuvarlak doğranmış patatesleri dizin. Tuz ve karabiber serpin.",
+      "Balıkları sebzelerin üzerine yerleştirin. Kremayı köri, sarımsak, tuz ve karabiberle karıştırıp balıkların üzerine dökün.",
+      "Tepsinin üzerini yağlı kağıtla kapatıp önceden ısıtılmış 200 derece fırında yaklaşık 30-40 dakika pişirin."
+    ],
+    "not": "Süreye balığın buzdolabında bir gece bekletilmesi dahil değildir."
+  },
+  {
+    "id": "balik-034",
+    "baslik": "Karnabahar Püreli Orkinos",
+    "porsiyon": 2,
+    "sure_dk": 45,
+    "malzemeler": [
+      "2 adet orkinos balığı",
+      "Garnitürü için:",
+      "Yarım adet mor lahana",
+      "Su (lahanayı haşlamak için)",
+      "1 adet havuç",
+      "1 diş sarımsak",
+      "10 dal kekik",
+      "1 tutam semizotu",
+      "Püresi için:",
+      "150 gr karnabahar",
+      "50 ml süt",
+      "Pişirmek için:",
+      "50 ml sıvı yağ",
+      "1 tutam tuz",
+      "1 tutam karabiber"
+    ],
+    "yapilis": [
+      "Mor lahanayı julyen doğrayın. 3 dal kekikle birlikte üzerini geçecek kadar suda haşlayın, sonra süzün.",
+      "Karnabaharı sütle iyice yumuşayana kadar haşlayın. Blenderdan geçirip püre yapın, tuz ve karabiber ekleyin.",
+      "Bir tavada sıvı yağın bir kısmını ısıtın. Küp doğranmış havuçları ekleyip çevirin. Sarımsağı ve kalan kekiği ekleyip çevirin; semizotunu ve haşlanmış mor lahanayı ekleyin, tuz ve karabiberle tatlandırıp ocaktan alın.",
+      "Orkinos balıklarının her yanını tuzlayın. Başka bir tavada kalan yağı ısıtıp balıkları rengi değişene kadar pişirin. Karnabahar püresi ve sebzelerle servis edin."
+    ]
+  }
+]

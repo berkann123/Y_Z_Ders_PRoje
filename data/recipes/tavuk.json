@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "tavuk-001",
+    "baslik": "Tavuklu Sultan Kebabı",
+    "porsiyon": 6,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet yufka",
+      "400 gr tavuk göğsü",
+      "400 gr tavuk pirzola",
+      "1 adet kuru soğan",
+      "1 yemek kaşığı domates salçası (isteğe bağlı olarak bir kısmı yerine ketçap)",
+      "1 su bardağı haşlanmış ya da konserve bezelye",
+      "1 adet patlıcan",
+      "Patlıcanı kızartmak için sıvı yağ",
+      "Pul biber",
+      "Kekik",
+      "Karabiber",
+      "Tuz",
+      "Beşamel sos için:",
+      "1,5 yemek kaşığı un",
+      "1,5 su bardağı süt",
+      "2 yemek kaşığı tereyağı",
+      "Tuz",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Patlıcanı alacalı soyup küçük küçük doğrayın ve sıvı yağda kızartın. Süzgece alıp yağının süzülmesini bekleyin.",
+      "Bu arada tavukları kuşbaşı doğrayın, tencereye alıp ara ara karıştırarak soteleyin.",
+      "Tavukların rengi dönüp suyunu saldığında yemeklik doğranmış soğanı ekleyin.",
+      "Soğanlar yumuşayınca salçayı ve kullanacaksanız ketçabı ilave edin.",
+      "Tencerenin kapağını kapatıp 4-5 dakika pişirin.",
+      "Suyunu çekince bezelye ve patlıcanı ekleyin.",
+      "Baharatları da ekleyip 3-4 dakika daha pişirin. Bu aşamada tavuklar pişmiş olur.",
+      "Beşamel sos için tereyağını eritin ve unu kokusu çıkana kadar kavurun.",
+      "Sütü ekleyin ve çırpıcıyla topak kalmayacak şekilde, koyulaşıp göz göz olana kadar karıştırarak pişirin.",
+      "Tuzunu ekleyip ocaktan alın.",
+      "Yufkaları 4'e bölün. Küçük bir kaseye bir parça yufka serin.",
+      "Yufkanın kenarlarından parçalar koparıp çukur kısma bir kat daha serin.",
+      "Kaseye tavuklu harçtan koyun ve kasenin kenarlarından sarkan yufkaları üzerine kapatın.",
+      "Kaseyi yağlanmış fırın kabına ters çevirin.",
+      "Tüm parçaları bu şekilde hazırlayın ve her birinin üzerine eşit miktarda beşamel sos dökün.",
+      "190 derece fırında yufkalar pembeleşene kadar pişirin.",
+      "Üzerine kaşar peyniri rendesi serpip tekrar fırına verin. Peynirler eriyip kızarınca fırından alın."
+    ],
+    "not": "Yalnızca tavuk göğsüyle de yapılabilir; ancak göğüs eti kuru olduğu için pirzolayla karıştırmak yemeği daha sulu yapar."
+  },
+  {
+    "id": "tavuk-002",
+    "baslik": "Tavuk Sote",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "Yarım kg tavuk göğsü",
+      "2 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı domates salçası",
+      "2 adet yeşil biber",
+      "1 adet kırmızı biber",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "2 adet domates",
+      "Karabiber",
+      "Pul biber",
+      "Tuz",
+      "1 su bardağı su"
+    ],
+    "yapilis": [
+      "Tavuk etini kuşbaşı doğrayın.",
+      "Soğanı yemeklik, biberleri julyen, domatesleri küp küp doğrayın.",
+      "Tavukları kısık ateşte ara ara karıştırarak kavurun.",
+      "Tavuklar suyunu biraz çekince soğanı, ince kesilmiş sarımsağı ve sıvı yağı ekleyin.",
+      "1-2 dakika kavurduktan sonra biberleri ilave edin.",
+      "Biberler de sotelenince domatesi, salçayı, baharatları ve tuzu ekleyip pişirmeye devam edin.",
+      "Son olarak suyu ekleyin ve etler pişene kadar tencerenin kapağı kapalı pişirin."
+    ],
+    "not": "Pratik bir yemektir; isterseniz makarnayla servis edebilirsiniz."
+  },
+  {
+    "id": "tavuk-003",
+    "baslik": "Tavuklu Buğu Kebabı",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg kemiksiz tavuk",
+      "3-4 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 adet kırmızı biber",
+      "1 yemek kaşığı salça",
+      "1 su bardağı domates püresi",
+      "1 kavanoz garnitür (bezelye, havuç, patates)",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 su bardağı sıcak su",
+      "Beşamel sosu için:",
+      "3 yemek kaşığı tereyağı",
+      "3 yemek kaşığı un",
+      "3 su bardağı süt",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Bir tencerede sıvı yağı ısıtalım. Yemeklik doğradığımız soğanı ekleyip pembeleşene kadar kavuralım.",
+      "Tavuğu kuşbaşı doğrayıp tencereye ekleyelim ve rengi dönene kadar kavuralım.",
+      "Doğradığımız kırmızı biberi ve salçayı ekleyip karıştıralım.",
+      "Domates püresini ve suyunu süzdüğümüz garnitürü ekleyelim.",
+      "Tuz, karabiber, toz kırmızı biber ve sıcak suyu ekleyip 5 dakika pişirelim ve ocaktan alalım.",
+      "Beşamel sos için tereyağını bir tencerede eritelim. Unu ekleyip birkaç dakika kavuralım.",
+      "Sütü yavaş yavaş ekleyip sürekli karıştıralım.",
+      "Sos kaynayıp koyulaşınca ocaktan alalım, tuzunu ve karabiberini ekleyip karıştıralım.",
+      "Tavuklu harcı fırın kabına alalım, üzerine beşamel sosu döküp düzeltelim.",
+      "Üzerini bolca kaşar peyniri rendesiyle kaplayıp 190 °C fırında peynirler eriyip kızarana kadar pişirelim.",
+      "Fırından aldığımız yemeği 10 dakika dinlendirip dilimleyelim ve servis edelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-004",
+    "baslik": "Fırında Tavuk Şiş",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg kemiksiz tavuk göğsü ya da tavuk pirzola",
+      "Yeşil biber",
+      "Çeri domates",
+      "Marine için:",
+      "3 yemek kaşığı yoğurt",
+      "Yarım su bardağı sıvı yağ",
+      "3 diş sarımsak",
+      "1 yemek kaşığı salça",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı kimyon"
+    ],
+    "yapilis": [
+      "Marine malzemelerini bir karıştırma kabına alıp güzelce çırpalım.",
+      "Tavukları küp küp doğrayıp sosa ekleyelim ve güzelce karıştıralım.",
+      "Kabın üzerini streç filmle kapatıp en az 2 saat buzdolabında bekletelim. Vaktiniz yoksa beklemeden de pişirebilirsiniz; ancak etler ne kadar uzun marine edilirse o kadar lezzetli ve yumuşak olur.",
+      "Tavukları çok sıkıştırmadan çöp şişlere dizelim.",
+      "Çeri domatesleri ve doğradığımız yeşil biberleri de şişlere dizelim. Şişleri pişirme kağıdı serili fırın tepsisine aralıklı olarak yerleştirelim.",
+      "Önceden ısıtılmış 200 °C fırında 30 dakika pişirelim. Afiyet olsun!"
+    ],
+    "not": "Yanında pilavla ya da marul, domates, ketçap ve mayonezle dürüm yaparak servis edebilirsiniz."
+  },
+  {
+    "id": "tavuk-005",
+    "baslik": "Fırında Tavuk But",
+    "porsiyon": 3,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet tavuk but",
+      "Yarım limon (tavukları ovmak için)",
+      "5 adet patates (orta boysa 7-8 adet)",
+      "2 adet kuru soğan",
+      "7 diş sarımsak",
+      "3 adet yeşil sivri biber",
+      "2 adet rendelenmiş domates",
+      "Tuz",
+      "Karabiber",
+      "Üst sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "2 tatlı kaşığı kekik",
+      "3 su bardağı sıcak su (600 ml)"
+    ],
+    "yapilis": [
+      "Yeşil biberleri iri iri doğrayalım. Soğanları ortadan ikiye kesip irice dilimleyelim. Patatesleri küp küp doğrayalım.",
+      "Sos için domates salçasını, sıvı yağı, tuzu, karabiberi, kekiği ve sıcak suyu bir kapta karıştıralım.",
+      "Patatesleri fırın kabına yayalım ve üzerine tuz, karabiber serpelim.",
+      "Soğanları, birkaç parçaya böldüğümüz sarımsakları, yeşil biberleri ve rendelenmiş domatesi patateslerin üzerine yerleştirelim.",
+      "Salçalı sosu sebzelerin üzerine gezdirip tavuk butlarını kaba yerleştirelim.",
+      "Yarım limonu butların üzerine sıkıp tavukları limonla güzelce ovalayalım.",
+      "Önceden ısıtılmış 200 derece fırında, fansız ayarda 50 dakika pişirelim. Süre fırına ve butların büyüklüğüne göre değişebilir, kontrol ederek pişirin.",
+      "Tavuk butları kızarınca servis edelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-006",
+    "baslik": "Çıtır Tavuk Kızartması",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "malzemeler": [
+      "2 parça tavuk göğsü",
+      "Yarım su bardağı süt",
+      "1 adet yumurta",
+      "Tuz",
+      "Çıtır pane harcı (hazır)",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü ince ince dilimleyelim.",
+      "Yumurta, süt ve tuzu çırpıp tavukları bu karışıma ekleyelim.",
+      "Buzdolabında yaklaşık 1 saat bekletelim. Vaktiniz yoksa beklemeden de olur, ama bekletirseniz çok daha lezzetli olur.",
+      "Tavukları pane harcına bulayıp bol kızgın yağda kızartalım.",
+      "Pişen tavukları fazla yağını çekmesi için kağıt havlu üzerine alalım. Afiyet olsun!"
+    ],
+    "not": "Çıtır pane harcı yerine normal pane harcı ya da mısır unu da kullanabilirsiniz."
+  },
+  {
+    "id": "tavuk-007",
+    "baslik": "Mantarlı Tavuk Sote",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "malzemeler": [
+      "600 gr tavuk pirzola",
+      "400 gr mantar",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "3 yemek kaşığı domates sosu (ya da 2 adet rendelenmiş domates)",
+      "3-4 diş sarımsak",
+      "Kekik",
+      "Karabiber",
+      "Pul biber",
+      "Tuz",
+      "Yarım su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Tavukları kuşbaşı doğrayıp tencereye alın. Kapağı kapalı olarak suyunu çekene kadar pişirin.",
+      "Doğranmış mantarları ekleyin, kapağı tekrar kapatıp 5 dakika kadar pişirin.",
+      "Sıvı yağı ve domates salçasını ekleyip 1-2 dakika daha pişirin.",
+      "Domates sosunu, sarımsağı, baharatları ve tuzu ekleyin.",
+      "Sıcak suyu ekleyip 3-4 dakika pişirin ve ocaktan alın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-008",
+    "baslik": "Fırında Tavuklu Kabak",
+    "porsiyon": 5,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet kabak",
+      "600 gr tavuk göğsü",
+      "4-5 yemek kaşığı domates sosu (ya da 1 yemek kaşığı salça ve yarım su bardağı su)",
+      "Toz kırmızı biber",
+      "Karabiber",
+      "Kekik",
+      "Tuz",
+      "Sıvı yağ",
+      "Beşamel sos için:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "1,5 yemek kaşığı un",
+      "1,5 su bardağı süt",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Kaşar peyniri (rendelenmiş ya da dilimlenmiş)"
+    ],
+    "yapilis": [
+      "Kabakları soyup halka halka doğrayın. Yağlanmış fırın kabına dizin, üzerine çok az sıvı yağ gezdirip tuz serpin.",
+      "190 °C fırında yaklaşık 30 dakika pişirin.",
+      "Bu arada tavuk göğsünü kuşbaşı doğrayıp tavaya alın ve suyunu çekene kadar yaklaşık 20 dakika kavurun.",
+      "2 yemek kaşığı sıvı yağ ekleyip 4-5 dakika daha kavurun.",
+      "Baharatları ve domates sosunu ekleyip tuzunu ayarlayın. 2-3 dakika daha pişirip ocaktan alın.",
+      "Beşamel sos için tereyağını ve sıvı yağı küçük bir tencerede ısıtın. Unu ekleyip kokusu çıkana kadar kavurun.",
+      "Sütü ekleyin ve topak kalmaması için çırpıcıyla hızlıca çırpın. Tuz ve karabiberi ekleyip kaynayana kadar karıştırın; 1-2 dakika kaynayınca ocaktan alın.",
+      "Fırından aldığınız kabakların üzerine tavuklu harcı yayın. Üzerine beşamel sosu gezdirip kaşar peyniriyle kaplayın.",
+      "Fırına geri verip peynirler eriyip üzeri kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-009",
+    "baslik": "Beşamel Soslu Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr kemiksiz tavuk eti (göğüs ve but karışık olabilir)",
+      "2 yemek kaşığı sıvı yağ",
+      "1 adet kuru soğan",
+      "1 diş sarımsak",
+      "1 adet kırmızı biber (isteğe bağlı)",
+      "1 yemek kaşığı domates salçası",
+      "1 kavanoz konserve garnitür (bezelye, havuç, patates)",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı tuz",
+      "Yarım çay bardağı sıcak su (60 ml)",
+      "Beşamel sos için:",
+      "1 dolu yemek kaşığı tereyağı",
+      "2,5 yemek kaşığı un",
+      "2 su bardağı süt (400 ml)",
+      "1 çay kaşığı tuz",
+      "Bir tutam karabiber",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Tavukları parmak kalınlığında doğrayıp kızdırdığımız sıvı yağda soteleyelim.",
+      "Rengi dönmeye başlayınca doğranmış kırmızı biberi ve ince doğranmış soğanı ekleyip birkaç dakika daha çevirelim.",
+      "Tavuklar kızarınca salçayı, sarımsağı, tuzu ve baharatları ekleyip 1-2 dakika daha kavuralım.",
+      "Suyunu süzdüğümüz garnitürü ve sıcak suyu ekleyip 1-2 dakika kaynatalım. Ocaktan alıp küçük bir fırın kabının tabanına yayalım.",
+      "Beşamel sos için tereyağını eritip unu ekleyelim ve kokusu çıkana kadar kavuralım. Sütü yavaş yavaş ekleyip topak kalmayacak şekilde çırpalım. Koyulaşınca tuz ve karabiberi ekleyip ocaktan alalım.",
+      "Tavuğun üzerini beşamel sosla kaplayıp kaşar peyniri rendesi serpelim.",
+      "190 derece fırında üzeri kızarıp peynirler eriyene kadar yaklaşık 30 dakika pişirelim. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-010",
+    "baslik": "Tavuk Fajita",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "malzemeler": [
+      "Tavuk için:",
+      "500 gr kemiksiz derisiz tavuk eti",
+      "2 yemek kaşığı soya sosu",
+      "3-4 diş ince dövülmüş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "Toz kırmızı biber",
+      "Karabiber",
+      "Kimyon",
+      "Tuz",
+      "Sebzeler için:",
+      "2 adet orta boy kuru soğan",
+      "3-4 adet yeşil biber",
+      "2 adet kırmızı biber (etli)",
+      "3-4 yemek kaşığı zeytinyağı",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Tavuğu ve sebzeleri jülyen (ince uzun) doğrayın.",
+      "Tavuğa soya sosu, sarımsak, zeytinyağı ve baharatları ekleyip karıştırın. Birkaç saat buzdolabında dinlendirin; zamanınız yoksa hemen de pişirebilirsiniz.",
+      "Sebzelere zeytinyağı, tuz ve karabiberi ekleyip karıştırın.",
+      "İki ayrı tavayı ısıtın; birinde tavukları, diğerinde sebzeleri pişirin. Sebzeler ezilmesin diye çok karıştırmadan spatula ile hafifçe çevirin.",
+      "Pişen tavukları ve sebzeleri aynı tavaya alıp 1-2 dakika birlikte çevirin, ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Baharatları damak zevkinize göre ayarlayabilirsiniz."
+  },
+  {
+    "id": "tavuk-011",
+    "baslik": "Tavuklu Krep Bohçası",
+    "porsiyon": 4,
+    "sure_dk": 80,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Krep için:",
+      "2 su bardağı süt",
+      "2 adet yumurta",
+      "Yarım çay bardağı sıvı yağ",
+      "Tuz",
+      "Bir tutam dereotu",
+      "Krep hamuru kıvamına gelecek kadar un (yaklaşık 9-10 yemek kaşığı)",
+      "İç malzemesi için:",
+      "2 yemek kaşığı sıvı yağ",
+      "2 parça tavuk göğsü (350 gr kadar)",
+      "1 adet soğan",
+      "1 tatlı kaşığı domates salçası",
+      "1 adet orta boy patates",
+      "Patatesi kızartmak için sıvı yağ",
+      "1 su bardağı haşlanmış bezelye",
+      "Tuz",
+      "Pul biber",
+      "Karabiber",
+      "Beşamel sos için:",
+      "1,5 su bardağı süt",
+      "1 yemek kaşığı tereyağı",
+      "1,5 yemek kaşığı un",
+      "Tuz",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Krep için yumurtaları bir kasede çırpın. Sıvı yağı, sütü, unu ve tuzu ekleyip iyice çırpın, ince kıyılmış dereotunu ekleyin.",
+      "Isıttığınız tavaya kepçeyle karışımdan döküp kreplerin iki tarafını da pişirin ve soğumaya bırakın.",
+      "İç malzeme için küp doğranmış patatesi az yağda kızartın.",
+      "Yemeklik doğranmış soğanı sıvı yağda kavurun. Küp doğranmış tavuğu ekleyip suyunu çekene kadar pişirin.",
+      "Salçayı ekleyip 5 dakika daha kavurun. Patatesi, bezelyeyi ve baharatları ekleyip bir süre daha çevirin ve ocaktan alın.",
+      "Krepi bir kasenin üzerine yerleştirin, ortasına iç malzemeden koyup bohça şeklinde katlayın ve kürdanla kapatın. Bohçayı tepsiye ters çevirerek koyun; tüm kreplere aynı işlemi uygulayın.",
+      "Beşamel sos için tereyağı ve unu pembeleşene kadar kavurun. Sütü ve tuzu ekleyip koyulaşana kadar karıştırarak pişirin.",
+      "Beşamel sosu bohçaların üzerine paylaştırın, kaşar rendesini serpin. Peynirler eriyip kızarana kadar fırında yaklaşık 15-20 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "İç malzemeye kırmızı biber, yeşil biber, havuç, patlıcan ya da hazır garnitür ekleyerek çeşitlendirebilirsiniz."
+  },
+  {
+    "id": "tavuk-012",
+    "baslik": "Yoğurtlu Marine Fırında Tavuk But",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet kalçalı tavuk but",
+      "Marine sosu için:",
+      "1 adet küçük boy soğan",
+      "2 diş sarımsak",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı yoğurt",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı pul biber",
+      "Yarım çay kaşığı kekik",
+      "Yarım çay kaşığı kimyon",
+      "Yarım çay kaşığı karabiber"
+    ],
+    "yapilis": [
+      "Soğanı ve sarımsağı rendeleyip bir karıştırma kabına alın.",
+      "Salçayı, sıvı yağı, yoğurdu, tuzu ve baharatları ekleyip karıştırarak marine sosunu hazırlayın.",
+      "Tavuk butlarına bıçakla birkaç çizik atın; böylece sos etin içine daha iyi işler. Sosu butların her yerine sürün.",
+      "Butları fırın kabına yerleştirip önceden ısıtılmış 180 derece fansız alt-üst ayardaki fırında üzerleri kızarana kadar yaklaşık 1 saat pişirin. Afiyet olsun!"
+    ],
+    "not": "Pişme süresi butların büyüklüğüne göre değişebilir. Pilav ve közlenmiş sebzelerle servis edebilirsiniz."
+  },
+  {
+    "id": "tavuk-013",
+    "baslik": "Patates Püresinde Tavuk Sote",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Patates püresi için:",
+      "4 adet orta boy patates",
+      "1 yemek kaşığı tereyağı",
+      "Yarım çay bardağı kaşar peyniri rendesi",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Tavuk sote için:",
+      "500 gr tavuk göğsü",
+      "2 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı haşlanmış bezelye",
+      "1 adet yeşil biber",
+      "1 adet küçük boy kapya biber",
+      "1 adet küçük boy kuru soğan",
+      "1 tatlı kaşığı domates salçası",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı kekik",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı köri",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay bardağı sıcak su (60 ml)",
+      "Üzeri için:",
+      "1 çay bardağı kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Püre için patatesleri soyup küp küp doğrayın ve haşlayın. Suyunu süzüp bir kaba alın.",
+      "Tereyağı, kaşar rendesi, tuz ve karabiberi ekleyip ezerek karıştırın. Püreyi 6 eşit parçaya bölüp top haline getirin.",
+      "Tavada sıvı yağı ısıtıp kuşbaşı doğranmış tavukları kavurun. Tavuklar suyunu salıp çekince doğranmış soğanı, kapya ve yeşil biberi ekleyip kavurmaya devam edin.",
+      "Salçayı, baharatları ve bezelyeyi ekleyip karıştırın. Sıcak suyu ekleyip 1-2 dakika daha pişirin.",
+      "Püre toplarını fırın kabına dizin ve bir bardağın tabanıyla bastırarak ortalarını çukurlaştırın.",
+      "Çukurlara tavuk soteyi paylaştırın, üzerlerine kaşar rendesini serpin. 200 derece fırında üst ızgara ayarında 15 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-014",
+    "baslik": "Patates Lazanya",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet tavuk göğsü",
+      "Yarım çay bardağı sıvı yağ",
+      "1 adet iri soğan",
+      "2-3 diş sarımsak",
+      "1 yemek kaşığı domates salçası",
+      "1 çay kaşığı biber salçası",
+      "Biraz su",
+      "Tuz",
+      "Karabiber",
+      "Kekik",
+      "Yarım demet dereotu",
+      "Yarım demet maydanoz",
+      "Katlar için:",
+      "4-5 adet iri patates",
+      "50 gr tereyağı",
+      "1 paket krema (200 ml)",
+      "100 gr kaşar peyniri rendesi",
+      "Tuz",
+      "Fırın kabını yağlamak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü küçük doğrayın ve geniş bir tavada sıvı yağda soteleyin.",
+      "Tavuklar suyunu salıp çekince ince doğranmış soğanı ve sarımsağı ekleyip arada karıştırarak birkaç dakika kavurun.",
+      "Salçaları bir kasede tuz, baharatlar ve çok az suyla karıştırıp tavuğun üzerine dökün; birkaç dakika daha kavurun. Ocaktan alıp kıyılmış dereotu ve maydanozu ekleyin.",
+      "Derin bir fırın kabını yağlayın. Patatesleri cips rendesinden geçirip dilimler biraz üst üste gelecek şekilde kabın tabanına bir kat dizin, üzerine eritilmiş tereyağı gezdirip hafifçe tuzlayın.",
+      "Bir kat daha dizip bu kez krema gezdirin. Tereyağı ve kremayı sırayla kullanarak, her katı tuzlayarak 4 kat dizin.",
+      "Tavuklu harcı üzerine eşit şekilde yayın ve kaşarın yarısını serpin. Aynı şekilde tereyağı ve kremayla 4 kat daha patates dizin.",
+      "200 derece fırında pişirin. Patatesin piştiğini tepsinin ortasından çatalla kontrol edin (kenarlar pişse de ortası çiğ kalabilir). Pişince kalan kaşarı serpip üzeri kızarana kadar fırında tutun. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-015",
+    "baslik": "Patlıcan Lazanya (Hamursuz)",
+    "porsiyon": 5,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet patlıcan",
+      "Kızartmak için sıvı yağ",
+      "600 gr tavuk göğsü",
+      "Tavuğu haşlamak için su",
+      "2 yemek kaşığı sıvı yağ",
+      "1 adet kuru soğan",
+      "2 adet yeşil biber",
+      "1 adet kırmızı biber",
+      "4-5 yemek kaşığı domates sosu (ya da 3 adet domates rendesi veya 1 yemek kaşığı salça)",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "Pul biber",
+      "Tuz",
+      "Beşamel sos için:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "1,5 yemek kaşığı un",
+      "1,5 su bardağı süt",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü haşlayıp küçük küçük doğrayın.",
+      "Patlıcanları alacalı soyup uzunlamasına ince şeritler halinde dilimleyin. 20 dakika tuzlu suda bekletin, ardından yıkayıp kağıt havluyla kurulayın.",
+      "Patlıcanların iki yüzünü kızgın yağda kızartıp fazla yağı çeksin diye kağıt havluya alın.",
+      "Derin bir tavada 2 yemek kaşığı sıvı yağı ısıtın, yemeklik doğranmış soğanı 2 dakika kavurun. Doğranmış biberleri ekleyip kavurun, ardından tuz ve baharatları ekleyin.",
+      "Domates sosunu ve tavukları ekleyip karıştırın. 2-3 dakika kavurup ocaktan alın.",
+      "Beşamel sos için tereyağı ve sıvı yağı tencerede eritin, unu ekleyip kokusu çıkana kadar kavurun. Sütü ekleyip çırpıcıyla karıştırarak koyulaşıp kaynayana kadar pişirin; tuz ve karabiberi ekleyip ocaktan alın.",
+      "Beşamel sosu tavuklu harca ekleyip karıştırın.",
+      "Fırın kabının tabanına patlıcanların yarısını dizin, üzerine harcın yarısını yayın. Bir kat daha patlıcan dizip kalan harcı yayın ve üzerini düzeltin.",
+      "Üzerini kaşar peyniriyle kaplayın. Malzemeler pişmiş olduğu için peynir eriyip kızarana kadar önceden ısıtılmış 190 derece fırında tutmanız yeterli. Afiyet olsun!"
+    ],
+    "not": "Evde kalan pişmiş tavuk etini de kullanabilirsiniz. Domates sosu yerine salça kullanırsanız yarım su bardağı sıcak su ekleyin. Kaşarı rende yerine dilim olarak da kullanabilirsiniz."
+  },
+  {
+    "id": "tavuk-016",
+    "baslik": "Fırında Bütün Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 105,
+    "etiketler": [
+      "fırın",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (yaklaşık 2 kg)",
+      "1 tatlı kaşığı un",
+      "2-3 adet defne yaprağı",
+      "4 adet patates",
+      "3 adet havuç",
+      "9-10 adet arpacık soğan",
+      "1 yemek kaşığı zeytinyağı",
+      "Tuz",
+      "Kekik",
+      "Sosu için:",
+      "1 yemek kaşığı bal",
+      "1 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı limon suyu",
+      "1 çay kaşığı tuz",
+      "Servis için:",
+      "Dereotu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "İkiye kesilmiş patatesleri, iri doğranmış havuçları ve arpacık soğanları derin bir kaba alın. Tuz, kekik ve zeytinyağını ekleyip harmanlayın.",
+      "Tavuğu yıkayıp kağıt havluyla kurulayın; varsa tüylerini ateşte ütüleyin. Pişerken açılmaması için butlarını çapraz bağlayın, kanatlarını kürdanla sabitleyin.",
+      "Unu fırın torbasına koyup torbanın içine yayın. Tavuğu torbaya alın, etrafındaki boşluklara sebzeleri ve defne yapraklarını yerleştirin.",
+      "Torbanın ağzını klipsle kapatıp üzerine kürdanla birkaç delik açın. 200 derece fırında 70 dakika pişirin; tavuk kendi buharında yumuşacık pişer.",
+      "Tavuk pişerken sos malzemelerini bir kasede karıştırın.",
+      "Tavuğu torbadan çıkarıp sosu fırçayla her yerine sürün. Beklemeden fırına geri verin ve üzeri kızarıp derisi çıtırlaşana kadar 15-20 dakika daha pişirin.",
+      "Birlikte pişen sebzeler ve isterseniz dereotuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Bu tarif için bir fırın torbasına ihtiyacınız var."
+  },
+  {
+    "id": "tavuk-017",
+    "baslik": "Fırında Çıtır Tavuk Çubukları",
+    "porsiyon": 3,
+    "sure_dk": 45,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 parça fileto tavuk göğsü (yaklaşık 350 gr)",
+      "1 yemek kaşığı tereyağı",
+      "2-3 diş sarımsak",
+      "Yarım su bardağına yakın süt",
+      "3 yemek kaşığı kurutulmuş ekmek kırığı",
+      "1 çay bardağı ince rendelenmiş kaşar",
+      "5-6 dal maydanoz (isteğe bağlı)",
+      "Tuz",
+      "Karabiber",
+      "Kekik"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü ince uzun çubuklar halinde kesin.",
+      "Tavada tereyağını eritip ezilmiş sarımsağı ekleyin. Tereyağını yakmadan biraz daha ocakta tutup altını kapatın. Süt, biraz tuz ve biraz kekik ekleyip karıştırın.",
+      "Tavukları sütlü sosa ekleyip harmanlayın.",
+      "Tavuklar sosta beklerken ekmek kırığını, çok ince kıyılmış maydanozu, kaşarı, tuz ve karabiberi karıştırıp yayvan bir tabağa alın.",
+      "Tavukları bu karışıma bulayıp yağlı kağıt serilmiş fırın tepsisine dizin.",
+      "Önceden ısıtılmış 200 derece fırının orta rafında hafifçe kızarana kadar yaklaşık 30 dakika pişirin. Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Sostaki tereyağı bekleyince sarımsakla birlikte donabilir; donan kısımlar kullanılmaz, amaç tadını tavuklara geçirmektir."
+  },
+  {
+    "id": "tavuk-018",
+    "baslik": "Fırında Sebzeli Tavuk",
+    "porsiyon": 5,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "600 gr kemiksiz tavuk pirzola (kuşbaşı doğranmış)",
+      "2 adet kabak",
+      "1 adet patates",
+      "1 su bardağı bezelye",
+      "4 diş sarımsak",
+      "1 adet kuru soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı domates salçası",
+      "2 adet kırmızı biber (isteğe bağlı)",
+      "2 adet yeşil biber",
+      "Kekik",
+      "Karabiber",
+      "Pul biber",
+      "Tuz",
+      "2 su bardağı sıcak su",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Soğanı yemeklik doğrayın, sarımsakları soyup 2-3 parçaya kesin. Sıvı yağda soğanları pembeleşene kadar kavurun.",
+      "Doğranmış biberleri ekleyip biraz daha kavurun. Kuşbaşı tavukları ekleyip suyunu salıp tekrar çekene kadar pişirin.",
+      "Salçayı ekleyip 1-2 dakika kavurun. Soyulup küp doğranmış kabakları ve küp doğranmış patatesi ekleyin.",
+      "Baharatları ve sıcak suyu ekleyin. Kaynayınca bezelyeyi ekleyip 2 dakika daha pişirin ve ocağı kapatın.",
+      "Yemeği fırın kabına alın; su azsa biraz sıcak su ekleyin. 190 derece fırında patatesler yumuşayana kadar pişirin.",
+      "İsterseniz pişmesine yakın üzerine kaşar rendesi serpin. Afiyet olsun!"
+    ],
+    "not": "Konserve bezelyeyi yıkayıp süzmeniz yeterli; dondurulmuş bezelyeyi 10 dakika haşlayın. Mantar da ekleyebilirsiniz. Fırına vermeden ocakta pişirmeye de devam edebilirsiniz."
+  },
+  {
+    "id": "tavuk-019",
+    "baslik": "İç Pilavlı Tavuk Dolması",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "fırın",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk",
+      "1 tatlı kaşığı un",
+      "2-3 adet defne yaprağı",
+      "Limon dilimleri",
+      "Sosu için:",
+      "1 tatlı kaşığı yoğurt",
+      "1 tatlı kaşığı domates salçası",
+      "2 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı toz kırmızı biber",
+      "Yarım tatlı kaşığı tuz",
+      "Pilavı için:",
+      "2 su bardağı pilavlık pirinç",
+      "Pirinci ıslatmak için ılık su ve tuz",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı sıvı yağ",
+      "Yarım çay bardağı dolmalık fıstık",
+      "Yarım çay bardağı kuş üzümü",
+      "2 su bardağı sıcak su (400 ml)",
+      "1 çay bardağı sıcak su (sonradan eklenecek)",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı tarçın",
+      "1 çay kaşığı karabiber",
+      "Garnitür için:",
+      "2 adet patates",
+      "2 adet havuç",
+      "Arpacık soğan"
+    ],
+    "yapilis": [
+      "Pirinci üzerini geçecek kadar ılık tuzlu suda 20 dakika bekletin, sonra bol suyla yıkayıp süzün.",
+      "Pilav tenceresinde tereyağı ve sıvı yağı eritin. Pirinci ekleyip 2-3 dakika kavurun, fıstık ve kuş üzümünü ekleyip birlikte biraz daha kavurun.",
+      "2 su bardağı sıcak suyu ekleyip tuzunu ayarlayın. Kapağı kapalı olarak suyunu çekene kadar pişirin; su bilerek az, pilav biraz diri kalmalı. Ocaktan alıp tarçın ve karabiberi ekleyerek nazikçe karıştırın.",
+      "Tavuğu yıkayın, varsa tüylerini ütüleyin. İçini pilavla, hamur olmasın diye fazla bastırmadan doldurun. Pişerken açılmasın diye bacaklarını derisinden geçirerek sıkıştırın ya da mutfak ipiyle bağlayın.",
+      "Sos malzemelerini karıştırıp fırçayla tavuğun her yerine sürün.",
+      "Unu fırın torbasına koyup sallayarak torbanın içine yayın. Tavuğu torbaya yerleştirin; yanına iri doğranmış patates, havuç, arpacık soğan, ince limon dilimleri ve defne yapraklarını koyun.",
+      "Torbanın ağzını kapatıp kürdanla birkaç delik açın. Önceden ısıtılmış 190 derece fırında 60 dakika pişirin.",
+      "Bu sırada tencerede kalan pilava 1 çay bardağı sıcak su ekleyip suyunu çekene kadar pişirin. Kapağın altına kağıt havlu koyup demlendirin.",
+      "Torbayı açıp tavuğu fanlı ayarda üzeri kızarana kadar 10 dakika daha pişirin.",
+      "Pilavı geniş bir servis tabağına yayın, tavuğu ortasına yerleştirin ve sebzeleri etrafına serpiştirin. Afiyet olsun!"
+    ],
+    "not": "Fırın torbası kullanmazsanız doldurduğunuz tavuğu yağlanmış fırın kabında 185 derecede 60 dakika pişirin, sonra sosu sürün, sebzeleri ekleyip yaklaşık 40 dakika daha pişirin; sosu baştan sürerseniz fazla kızarabilir. Tavuğa batırdığınız kürdan kolayca giriyor ve pembe sıvı çıkmıyorsa tavuk pişmiştir."
+  },
+  {
+    "id": "tavuk-020",
+    "baslik": "Tavuk Sarma",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Fileto kesilmiş tavuk göğsü ya da tavuk but (12-14 sarma için)",
+      "Terbiyesi için:",
+      "1 adet küçük soğan",
+      "2-3 diş sarımsak",
+      "1 tatlı kaşığı limon suyu",
+      "Yarım çay bardağı sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "İçi için:",
+      "Konserve garnitür (bezelye, havuç, patates)",
+      "Beşamel sos",
+      "Kaşar peyniri (küçük küp doğranmış)",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı sıcak su",
+      "Üzeri için:",
+      "Kaşar peyniri rendesi (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Terbiye için soğan, sarımsak, limon suyu, sıvı yağ, tuz ve karabiberi rondoda çekip sos haline getirin.",
+      "Sosu tavuk filetolara sürün. Kapaklı bir kapta 3-4 saat buzdolabında dinlendirin.",
+      "Sarmaya başlamadan önce beşamel sosu hazırlayın.",
+      "Bir tavuk filetoyu tabağa serin. Üzerine bir kaşık garnitür, bir kaşık beşamel sos ve birkaç küp kaşar koyun; tavuğun büyüklüğüne göre harcı azaltıp artırın.",
+      "Tavuğun iki ucunu üst üste getirip açılmaması için kürdanla tutturun ve fırın kabına dizin.",
+      "Salçayı sıcak suyla karıştırıp sarmaların üzerine gezdirin. 190-200 derece fırında üzeri kızarana kadar pişirin.",
+      "İsterseniz kalan beşamel sosu üzerine döküp fırından almadan önce kaşar rendesi serpin. Afiyet olsun!"
+    ],
+    "not": "Tavuk butu (kalça eti) daha yağlı olduğu için daha yumuşak olur."
+  },
+  {
+    "id": "tavuk-021",
+    "baslik": "Fırında Kremalı Salçalı Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet tavuk göğsü",
+      "2 adet patates",
+      "1 paket krema (200 ml)",
+      "1 yemek kaşığı yoğurt",
+      "1 yemek kaşığı salça",
+      "Pul biber",
+      "Kekik",
+      "Karabiber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patatesleri ince halkalar halinde doğrayın. Tavuk göğsünü ince parçalara ayırın.",
+      "Krema, yoğurt, salça ve baharatları bir kasede karıştırın.",
+      "Patatesleri ve tavuğu bir kaba alın, kremalı karışımı üzerine döküp elinizle iyice harmanlayın.",
+      "Fırın tepsisine önce patatesleri boşluk kalmayacak şekilde yayın, üzerine tavukları sıralayın.",
+      "180 derece fırında kızarana kadar pişirin. Patateslerin pişip pişmediğini çatalla kontrol edin. Afiyet olsun!"
+    ],
+    "not": "Tavuklar kızardığı halde patatesler pişmediyse fırını alt ısıtma ayarına alıp biraz daha pişirin."
+  },
+  {
+    "id": "tavuk-022",
+    "baslik": "Patatesli Tavuk Baget",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "malzemeler": [
+      "8-10 adet tavuk baget",
+      "8-10 adet orta boy patates",
+      "1 tatlı kaşığı domates salçası",
+      "Yarım su bardağı su",
+      "Yenibahar",
+      "Kimyon",
+      "Kekik",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Patatesleri soyup ikiye kesin.",
+      "Bagetleri tencereye alın, baharatları serpip karıştırarak bagetleri baharata bulayın.",
+      "Bagetlerin üzerini patateslerle örtün.",
+      "Salçayı yarım su bardağı suda çözüp tavukların üzerine gezdirin.",
+      "Tencerenin kapağını kapatıp kısık ateşte pişirin. Üzeri patatesle örtülü olduğu için tavuklar kendi suyunda yumuşacık pişer. Afiyet olsun!"
+    ],
+    "not": "Yağ kullanılmadığı için hafif bir yemektir. Baget ve patates miktarını kişi sayısına göre ayarlayın."
+  },
+  {
+    "id": "tavuk-023",
+    "baslik": "Terbiyeli Tavuk Haşlama",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "malzemeler": [
+      "1 paket tavuk but",
+      "2-3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "2 adet havuç",
+      "4 diş sarımsak",
+      "1 yemek kaşığı tereyağı",
+      "5 adet patates",
+      "Tuz",
+      "Karabiber",
+      "1 litre sıcak su",
+      "Terbiyesi için:",
+      "Yarım limonun suyu",
+      "1,5 yemek kaşığı un",
+      "1 çay bardağı su"
+    ],
+    "yapilis": [
+      "Tavukların uç kısımlarını kesin. Tencerede sıvı yağı ısıtıp tavukları önlü arkalı 3-4 dakika kızartın ve tabağa alın.",
+      "Aynı yağda küp doğranmış soğanı kavurun. Havuçlardan birini rendeleyip diğerini ince halka doğrayın, tencereye ekleyip kavurun; rendelenmiş havuç yemeğe renk verir.",
+      "Sarımsakları, tereyağını, baharatları ve tavukları ekleyin. Sıcak suyu ekleyip kapağı kapatın, tavuklar yumuşayana kadar yaklaşık 15 dakika pişirin.",
+      "Doğranmış patatesleri ekleyip 20-25 dakika daha pişirin.",
+      "Terbiye için limon suyu, un ve suyu topak kalmayacak şekilde çırpın. Tencereden biraz sıcak su ekleyip ılıştırın, sonra tencereye ekleyip yaklaşık 10 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-024",
+    "baslik": "Fırında Tavuk Kanadı",
+    "porsiyon": 6,
+    "sure_dk": 55,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1,5 kg tavuk kanadı",
+      "Marine için:",
+      "1 çay bardağı zeytinyağı",
+      "2 diş sarımsak",
+      "Yarım tatlı kaşığı karabiber",
+      "Yarım tatlı kaşığı kimyon",
+      "1 tatlı kaşığı kekik",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "Tuz",
+      "Fırın tepsisi için:",
+      "1 su bardağı su"
+    ],
+    "yapilis": [
+      "Tavuk kanatlarını yıkayıp suyunu süzün.",
+      "Ağzı kapalı bir kapta zeytinyağı, ezilmiş sarımsak, baharatlar ve tuzu karıştırın. Kanatları ekleyip iyice bulayın.",
+      "Buzdolabında 1-2 saat marine edin; ne kadar uzun beklerse o kadar lezzetli olur.",
+      "Kanatları fırının ızgarasına dizin. Altına koyacağınız fırın tepsisine 1 su bardağı su ekleyin.",
+      "Önceden ısıtılmış 200 derece fırında yaklaşık 45 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Izgaranın altındaki tepsiye su koymak, damlayan yağın yanıp kötü koku yapmasını önler. Elma dilim patates, patates püresi ya da bir salatayla servis edebilirsiniz."
+  },
+  {
+    "id": "tavuk-025",
+    "baslik": "Tavuklu Türlü",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "malzemeler": [
+      "2 adet tavuk but",
+      "2 yemek kaşığı sıvı yağ",
+      "2 adet orta boy patates",
+      "1 adet orta boy soğan",
+      "4 diş sarımsak",
+      "1 adet patlıcan",
+      "3 adet yeşil biber",
+      "2 adet domates",
+      "Sosu için:",
+      "2 yemek kaşığı salça",
+      "2 yemek kaşığı sıvı yağ",
+      "2 su bardağı sıcak su",
+      "Pul biber",
+      "Karabiber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavuk butlarını kuşbaşı doğrayın. Tencerenin dibine sıvı yağı gezdirip tavukları yerleştirin.",
+      "Tavukların üzerine küp doğranmış patatesleri, onların üzerine halka doğranmış soğanları ve ikiye bölünmüş sarımsakları ekleyin.",
+      "Soyup doğradığınız patlıcanları yayın, biberleri serpin. En üste kabuğu soyulmuş domatesleri dilimleyerek dizin.",
+      "Sos için salça, sıvı yağ, baharatlar ve sıcak suyu ayrı bir kapta karıştırıp tencereye ekleyin.",
+      "Kısık ateşte, karıştırmadan, sebzeler ve tavuklar pişene kadar pişirin. Suyunu ara ara kontrol edin; azalırsa biraz sıcak su ekleyin. Afiyet olsun!"
+    ],
+    "not": "Tavuk göğsü de kullanabilirsiniz, ama but daha lezzetli olur."
+  },
+  {
+    "id": "tavuk-026",
+    "baslik": "Çıtır Tavuk Baget",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "malzemeler": [
+      "1 kg tavuk baget",
+      "Haşlamak için su",
+      "Tuz",
+      "Kaplaması için:",
+      "2 adet yumurta",
+      "1 çay bardağı su",
+      "1 çay bardağı mısır unu",
+      "1 çay bardağı un",
+      "1 su bardağı galeta unu",
+      "1 tatlı kaşığı köri",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 yemek kaşığı tuz",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Bagetleri derin bir tencereye alın, üzerini hafif geçecek kadar su ve tuz ekleyip yumuşayana kadar haşlayın. Çıkarıp soğumaya bırakın.",
+      "Bir kasede un, mısır unu, galeta unu ve baharatları karıştırın. Ayrı bir kasede yumurta ve suyu çırpın.",
+      "Soğuyan bagetleri önce yumurtaya, sonra unlu karışıma bulayın. Üzerlerini kapatıp yarım saat buzdolabında bekletin.",
+      "Bagetleri tekrar önce yumurtaya, sonra unlu karışıma batırın. Bol kızgın yağda her tarafı eşit kızarana kadar ara ara çevirerek kızartın. Afiyet olsun!"
+    ],
+    "not": "Kanatla da yapabilirsiniz. Patates kızartmasıyla servis edebilirsiniz."
+  },
+  {
+    "id": "tavuk-027",
+    "baslik": "Patatesli Bezelyeli Beşamel Soslu Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet tavuk göğsü",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "2 adet yeşil biber",
+      "1 çay bardağı bezelye",
+      "2 adet patates",
+      "1 yemek kaşığı salça",
+      "Kekik",
+      "Pul biber",
+      "Karabiber",
+      "Sıvı yağ (kızartmak için)",
+      "Beşamel sos için:",
+      "2 su bardağı süt",
+      "2 yemek kaşığı un",
+      "1 yemek kaşığı tereyağı",
+      "Tuz",
+      "Üzeri için:",
+      "Rendelenmiş kaşar peyniri"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü kuşbaşı doğrayın. Önce suyunu salıp çekene kadar pişirin, sonra az yağ ekleyip kızarmasını bekleyin.",
+      "Hafif kızaran tavuğa doğranmış soğan, sarımsak ve biberleri ekleyin. Baharatları ve salçayı ekleyip kavurmaya devam edin.",
+      "Küp doğranmış patatesleri kızartın; tekrar pişeceği için tam kızartmayın. Bu sırada bezelyeyi haşlayın.",
+      "Beşamel sos için tereyağında unu kavurun. Rengi hafif dönünce sütü yavaş yavaş, durmadan karıştırarak ekleyin ve kaynatın. Tuzunu ekleyin.",
+      "Fırın kabına tavuklu karışımı yayın, üzerine patatesleri ve haşlanmış bezelyeyi yayıp beşamel sosu dökün.",
+      "Fırında pişirin. Kızarmaya başlayınca rendelenmiş kaşarı serpip erimesini bekleyin. Sıcak servis yapın. Afiyet olsun!"
+    ],
+    "not": "Patatesleri kızartmak yerine yağlayıp fırında da pişirebilirsiniz. Beşamel topaklanırsa blenderdan geçirebilirsiniz."
+  },
+  {
+    "id": "tavuk-028",
+    "baslik": "Tavuklu Wrap",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "malzemeler": [
+      "500 gr tavuk göğsü",
+      "2 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 adet çarliston biber",
+      "1 adet kapya biber",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı karabiber",
+      "1 paket sıvı krema",
+      "1 yemek kaşığı köri",
+      "100 gr kaşar peyniri (rendelenmiş)",
+      "500 gr lavaş",
+      "Arası için:",
+      "Marul",
+      "Domates"
+    ],
+    "yapilis": [
+      "Tavukları küçük doğrayıp tavaya alın. Sıvı yağı ekleyip tavuklar suyunu çekene kadar pişirin.",
+      "Doğranmış soğanı ve jülyen doğranmış biberleri ekleyip karıştırarak soteleyin. Tuz, pul biber ve karabiberi ekleyip sotelemeye devam edin.",
+      "Kremayı ve köriyi ekleyip karıştırın. Son olarak rendelenmiş kaşarı ekleyin ve eriyene kadar karıştırın.",
+      "Lavaşın ortasına tavuklu harcı koyun. Üzerine doğranmış marul ve dilimlenmiş domatesi yerleştirip rulo şeklinde sarın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-029",
+    "baslik": "Tavuklu Patates Kroket",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "malzemeler": [
+      "6 adet patates",
+      "Tavuk göğsü (ya da baget)",
+      "Tuz",
+      "Karabiber",
+      "Köri",
+      "1 adet yumurta",
+      "Galeta unu",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Patatesleri haşlayıp ezin.",
+      "Tavuğu haşlayıp didikleyin. Patatesle karıştırıp tuz, karabiber ve köriyi ekleyin.",
+      "Karışımdan sigara böreği boyutunda kroketler şekillendirin.",
+      "Kroketleri çırpılmış yumurtaya ve galeta ununa bulayıp kızgın yağda önlü arkalı kızartın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-030",
+    "baslik": "Baklavalık Yufkadan Tavuk Sarması",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "12 yaprak baklavalık yufka",
+      "İçi için:",
+      "1 çorba kasesi tavuk eti (haşlanmış ve didiklenmiş)",
+      "Yarım çay bardağı zeytinyağı",
+      "3 adet orta boy soğan",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "Tuz",
+      "Üzeri için:",
+      "1 çorba kasesi yoğurt",
+      "Sıvı yağ (yufkaları yağlamak için)",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Soğanları ince ince doğrayıp zeytinyağında karamelize olana kadar soteleyin.",
+      "Didiklenmiş tavuğu ve baharatları ekleyip kısık ateşte ara ara karıştırarak 5-10 dakika kavurun.",
+      "İki yaprak yufkayı üst üste serin, ucuna biraz tavuklu harç koyup rulo şeklinde sarın ve lokmalık dilimleyin. Tüm yufkaları bu şekilde hazırlayıp fırın tepsisine dizin.",
+      "Üzerlerine fırçayla hafifçe sıvı yağ sürün ve 180 derece fırında pişirin.",
+      "Pişince soğumadan üzerine çırpılmış yoğurdu ve tereyağında kızdırdığınız pul biberi gezdirin. Sıcak servis yapın. Afiyet olsun!"
+    ],
+    "not": "Malzemeleri kişi sayısına göre artırabilirsiniz."
+  },
+  {
+    "id": "tavuk-031",
+    "baslik": "Tavuk Tantuni",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "3 parça tavuk göğsü",
+      "Haşlamak için su",
+      "1 tatlı kaşığı biber salçası",
+      "Kimyon",
+      "Pul biber",
+      "Karabiber",
+      "Tuz",
+      "Sıvı yağ",
+      "Lavaşı için:",
+      "1 yemek kaşığı kuru maya",
+      "1 tatlı kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "2,5 su bardağı un",
+      "1,5 su bardağı ılık su",
+      "Dürümün içine:",
+      "Maydanoz",
+      "Kuru soğan",
+      "Domates",
+      "Salatalık turşusu",
+      "Biber turşusu",
+      "Limon"
+    ],
+    "yapilis": [
+      "Lavaş malzemelerini yoğurup yumuşak, ele yapışmayan bir hamur elde edin ve dinlendirin.",
+      "Hamur dinlenirken tavukları küçük küçük doğrayıp yumuşayana kadar biraz haşlayın.",
+      "Hamurdan küçük bezeler alıp incecik açın. Önceden ısıttığınız tavada hızlıca ters yüz ederek pişirin. Pişen lavaşların kurumaması için üzerini bir bezle örtün.",
+      "Tavaya sıvı yağı, biber salçasını ve baharatları alın. Yağ kızıp baharatlar rengini verince tavukları ekleyin ve baharatı her yerine yemesi için birkaç dakika çevirin.",
+      "Tavukları kenara itip tavanın dibindeki yağla lavaşları yağlayın.",
+      "Lavaşın içine küçük doğranmış domates, turşu, maydanoz ve ince doğranmış soğanı koyun, tavuğu ekleyip üzerine limon sıkarak sarın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-032",
+    "baslik": "Tavuk Saç Tava",
+    "porsiyon": 6,
+    "sure_dk": 20,
+    "malzemeler": [
+      "1 kg tavuk but (derisiz, kemiksiz)",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı karabiber",
+      "1 tatlı kaşığı tuz",
+      "2 yemek kaşığı ayçiçek yağı",
+      "2 adet domates",
+      "5 adet sivri biber",
+      "Ocaktan alınca:",
+      "1 tatlı kaşığı pul biber",
+      "1 tatlı kaşığı kimyon",
+      "1 tatlı kaşığı kekik"
+    ],
+    "yapilis": [
+      "Tavuğu minik kuşbaşı doğrayın; yağlı kısımlarını saçta eritmek için ayırın. Rendelenmiş sarımsak, tuz ve karabiberi tavuklara ekleyin.",
+      "Ayçiçek yağını saça alın, ayırdığınız tavuk yağlarını ekleyip kızdırın.",
+      "Tavukları saça alın ve sulandırmadan yüksek ateşte soteleyin. Hafif kızarmaya başlayınca ortayı açıp ince kıyılmış biberleri ekleyin, 2-3 dakika birlikte soteleyin.",
+      "Minik küp doğranmış domatesleri tavukların üzerine yayın. Birkaç dakika bekleyip karıştırın ve domatesler aşırı pişmeden ocaktan alın.",
+      "Üzerine kimyon, pul biber ve kekik serpip ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Kokoreç tadında bir tavuk saç tava; ekmek banarak yenir. Saç yoksa geniş bir döküm tava kullanabilirsiniz."
+  },
+  {
+    "id": "tavuk-033",
+    "baslik": "Tavuk Butlu Topalak",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "malzemeler": [
+      "Topalak için:",
+      "1 su bardağı ince bulgur",
+      "1 çay bardağı irmik",
+      "1 su bardağı kaynar su (bulguru ıslatmak için)",
+      "1 çay bardağı un",
+      "1 yemek kaşığı salça",
+      "1 adet yumurta",
+      "Tuz",
+      "Karabiber",
+      "Kimyon",
+      "Toz kırmızı biber",
+      "Kuru nane",
+      "Tavuk için:",
+      "1 adet tavuk but",
+      "4-5 su bardağı su (tavuğu haşlamak için)",
+      "Salçalı sosu için:",
+      "1 diş sarımsak",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı salça",
+      "Servis için:",
+      "Limon suyu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavuk butunu üzerini geçecek kadar suyla pişene kadar haşlayın. Haşlama suyunu saklayın; tavuğu soğutup ince ince didikleyin.",
+      "Bulgur ve irmiği kaynar suyla ıslatıp bulgur şişene kadar yaklaşık 20 dakika bekletin.",
+      "Un, salça, yumurta, tuz ve baharatları ekleyip iyice yoğurun. Hamurdan küçük parçalar koparıp yuvarlayın ve unlanmış bir tepsiye dizin.",
+      "Tavada tereyağı ve sıvı yağı kızdırın, salçayı kokusu çıkana kadar kavurun. Didiklenmiş tavuğu ekleyip karıştırın.",
+      "Kaynar tavuk suyunu ve ezilmiş sarımsağı ekleyip kaynatın. Topalakları ekleyin ve kısık ateşte yumuşayana kadar pişirin. Tuzunu kontrol edin; isterseniz karabiber ve pul biber ekleyin.",
+      "Ocağı kapatıp 10 dakika dinlendirin. İsteğe göre limon suyuyla sıcak servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-034",
+    "baslik": "Ev Yapımı Tavuk Burger",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "malzemeler": [
+      "2 adet tavuk göğsü",
+      "2 yemek kaşığı hardal",
+      "3 diş sarımsak",
+      "Yarım çay kaşığı karabiber",
+      "1 tatlı kaşığı tuz",
+      "6 adet hamburger ekmeği",
+      "Kaplaması için:",
+      "Yumurta",
+      "Pane harcı",
+      "Sıvı yağ (kızartmak için)",
+      "Arası için:",
+      "Marul",
+      "Ketçap",
+      "Mayonez",
+      "Salatalık turşusu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü robottan geçirip kıyma kıvamına getirin. Sarımsakları ekleyip robotu tekrar çalıştırın.",
+      "Karışımı yoğurma kabına alın; hardal, tuz ve karabiberi ekleyip yoğurun. Kıvamı köfte kadar sıkı olmayabilir, sorun değil.",
+      "Avuç içi büyüklüğünde, 2 cm kalınlığında köfteler yapın. Önce çırpılmış yumurtaya, sonra pane harcına bulayın.",
+      "Kızgın yağda kızartın; çok çabuk pişer, başından ayrılmayın.",
+      "Hamburger ekmeğine ketçap ve mayonez sürün; marul, isteğe göre turşu ve köfteyi koyup kapatın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-035",
+    "baslik": "Tavuklu Taco",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1,5 su bardağı mısır unu",
+      "1 su bardağı un",
+      "1,5 tatlı kaşığı tuz",
+      "1,5 tatlı kaşığı toz kırmızı biber",
+      "2 yemek kaşığı zerdeçal",
+      "2 yemek kaşığı sıvı yağ",
+      "1,5 su bardağı ılık su",
+      "İç harcı için:",
+      "3 parça tavuk göğsü",
+      "2 adet soğan",
+      "4 adet sivri biber",
+      "3 adet kapya biber",
+      "Sıvı yağ (kavurmak için)",
+      "1 tatlı kaşığı karabiber",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı pul biber",
+      "Avokado sosu için:",
+      "1 adet avokado",
+      "2 diş sarımsak",
+      "Yarım limonun suyu",
+      "3 yemek kaşığı mayonez"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurun, üzerini bezle örtüp bekletin.",
+      "Soğanları küp küp doğrayıp sıvı yağda kavurun. Doğranmış biberleri ekleyip kavurmaya devam edin.",
+      "Jülyen doğranmış tavukları ekleyip birlikte pişirin. Baharatları ekleyip harcı kenara alın.",
+      "Avokadoyu ezip sarımsak, limon suyu ve mayonezle karıştırarak sosu hazırlayın.",
+      "Hamurdan bezeler yapıp açın; bir kasenin ağzını hamura bastırıp bıçakla yuvarlak kesin. Tavada her iki yüzünü ikişer dakika pişirin ve temiz bir bezin içinde bekletin.",
+      "Yağladığınız fırın tepsisini alta koyun. Pişen hamurları fırın telinin aralarına ikişer parmak arayla asın, alttan kürdanla tutturun. Taco şeklini alıp kızarınca fırından çıkarın.",
+      "Tacoların içine tavuklu harcı, üzerine avokado sosunu koyup servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-036",
+    "baslik": "Ev Yapımı Tavuk Nugget",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "malzemeler": [
+      "Tavuk köftesi için:",
+      "1 adet tavuk göğsü",
+      "1 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı sarımsak tozu",
+      "1 çay kaşığı soğan tozu",
+      "Bulamak için:",
+      "1 adet yumurta",
+      "1 su bardağı un",
+      "1 su bardağı panko (ekmek kırıntısı)",
+      "Tuz, karabiber ve toz kırmızı biber (yumurta ve un için)",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü baharatlar ve sıvı yağla birlikte robottan geçirin.",
+      "Karışımdan nugget ya da yuvarlak şekiller verin.",
+      "Yumurtayı biraz tuz, karabiber ve toz biberle çırpın. Unu da aynı baharatlarla ayrı bir kapta karıştırın.",
+      "Nuggetları önce una, sonra yumurtaya, en son pankoya bulayın.",
+      "Önceden kızdırdığınız yağda altın sarısı olana kadar kızartın. Fazla yağını kağıt havluyla alın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-037",
+    "baslik": "Kaşarlı Tavuk Nugget",
+    "porsiyon": 3,
+    "sure_dk": 35,
+    "malzemeler": [
+      "Tavuk harcı için:",
+      "400 gr tavuk göğsü",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı tuz",
+      "Karabiber",
+      "Yarım çay kaşığı kekik",
+      "Yarım çay kaşığı kimyon",
+      "2 yemek kaşığı un",
+      "5 yemek kaşığı zeytinyağı",
+      "İçi için:",
+      "150 gr kaşar peyniri",
+      "Kaplaması için:",
+      "Yarım su bardağı un",
+      "1 adet yumurta",
+      "Yarım çay bardağı süt",
+      "1 su bardağı galeta unu (ya da panko)",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü sarımsak, tuz, karabiber, kekik, kimyon, un ve zeytinyağıyla birlikte robotta 1-2 dakika kıyma kıvamına gelene kadar çekin.",
+      "Geniş bir tavaya yaklaşık yarım parmak yağ döküp ısıtın; yağ nuggetların yarısına gelmeli.",
+      "Üç ayrı tabağa un, sütle çırpılmış yumurta ve galeta unu koyun.",
+      "Tavuk harcından yumurta büyüklüğünde parçalar alıp elinizde açın, ortasına küp kesilmiş kaşar koyup kapatın ve nugget şekli verin.",
+      "Nuggetları sırasıyla una, yumurtaya ve galeta ununa bulayın.",
+      "Kızgın yağda çevirerek altın rengi olana kadar kızartın. Fazla yağını kağıt havluyla alıp sıcak servis yapın. Afiyet olsun!"
+    ],
+    "not": "Kaşarsız da yapabilirsiniz."
+  },
+  {
+    "id": "tavuk-038",
+    "baslik": "Tavuklu Nachos",
+    "porsiyon": 3,
+    "sure_dk": 60,
+    "malzemeler": [
+      "3 adet lavaş",
+      "Sıvı yağ (kızartmak için)",
+      "250 gr tavuk göğsü",
+      "1 adet kapya biber",
+      "4-5 adet mantar",
+      "2 yemek kaşığı soya sosu",
+      "5 dilim cheddar peyniri",
+      "1 diş sarımsak",
+      "Tuz",
+      "Karabiber",
+      "Sosu için:",
+      "1 kutu krema",
+      "2 yemek kaşığı limon suyu",
+      "1 diş sarımsak",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Lavaşları üçgen şeklinde kesip derin yağda kızartın. Yağdan alınca biraz tuz serpin.",
+      "Tavada biraz sıvı yağ ısıtıp jülyen doğranmış biberi ekleyin. Biberler pişmeye başlayınca kuşbaşı doğranmış tavukları ekleyip pişirmeye devam edin.",
+      "Tavuklar pişmeye yakın doğranmış mantarları ekleyin. Hepsi pişince soya sosu, karabiber, ezilmiş sarımsak ve tuzu ekleyin.",
+      "Kızarmış lavaşları bir tabağa dizin, üzerine tavuklu harcı koyun. En üste cheddar dilimlerini yerleştirip peynir eriyene kadar mikrodalgada ya da fırında ısıtın.",
+      "Sos için kremayı, limon suyunu, ezilmiş sarımsağı, tuzu ve karabiberi küçük bir tavada 5 dakika pişirin.",
+      "Nachosu sosla birlikte servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-039",
+    "baslik": "Fırında Kaşarlı Patatesli Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 paket tavuk göğsü (ya da kemiksiz pirzola)",
+      "2-3 adet patates",
+      "2 diş sarımsak",
+      "1-2 adet yeşil biber",
+      "2 adet domates (rendelenmiş)",
+      "1 yemek kaşığı salça",
+      "2 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı yoğurt",
+      "Tuz",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "Kekik",
+      "Üzeri için:",
+      "Kaşar rendesi"
+    ],
+    "yapilis": [
+      "Tavukları kuşbaşı doğrayın. Patatesleri soyup aynı boyutta doğrayın. Sarımsakları ve domatesleri rendeleyin, biberleri doğrayın.",
+      "Hepsini bir kaba alın; yoğurt, zeytinyağı, salça, tuz ve baharatları ekleyip karıştırın.",
+      "Karışımı fırın kabına yayın ve 200 derece fırında 40-45 dakika pişirin. Patates ve tavuğun piştiğini çatalla kontrol edin.",
+      "Üzerine kaşar rendesi serpip kaşar eriyene kadar 5 dakika daha fırında tutun. Sıcak servis yapın. Afiyet olsun!"
+    ],
+    "not": "Tavuk yerine sucukla da yapabilirsiniz; o zaman sarımsak eklemeyin."
+  },
+  {
+    "id": "tavuk-040",
+    "baslik": "Hardallı Panko Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "malzemeler": [
+      "500 gr tavuk göğsü",
+      "4 gr tuz",
+      "25 gr hardal",
+      "2 adet yumurta",
+      "100 gr panko",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Tavuk göğüslerini jülyen doğrayıp tuz ve hardalla karıştırın.",
+      "Yumurtaları çukur bir kapta çırpın, pankoyu düz bir tepsiye serin.",
+      "Tavukları önce yumurtaya, sonra pankoya bulayın.",
+      "Derin yağda kızartın. Yağ çok kızgın olmamalı; tavuklar yağa atıldığında hafifçe fokurdamalı, yoksa dışı yanıp içi çiğ kalır.",
+      "Kızaran tavukları tabağa alıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Sweet chili sos ya da dilediğiniz bir sosla servis edebilirsiniz."
+  },
+  {
+    "id": "tavuk-041",
+    "baslik": "Cips Kaplamalı Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "malzemeler": [
+      "1 parça tavuk bonfile",
+      "2 adet yumurta",
+      "Yarım su bardağı süt",
+      "3/4 su bardağı un",
+      "1 yemek tabağı baharatlı cips",
+      "Tuz",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Tavuğu ince uzun kesin. Tavaya az miktarda yağ koyup ısıtmaya başlayın.",
+      "Cipsleri kırıp ufalayın. Yumurtaları tuz ve sütle çırpın.",
+      "Tavukları sırasıyla yumurtaya, una, tekrar yumurtaya ve en son cipse bulayıp kızgın yağa bırakın.",
+      "Kısık ateşte her parça yaklaşık 9-10 dakikada pişer; daha çıtır olsun isterseniz biraz daha kızartın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-043",
+    "baslik": "Tavuklu Keşkek",
+    "porsiyon": 6,
+    "sure_dk": 55,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 su bardağı aşurelik buğday",
+      "Su (buğdayı kaynatmak için)",
+      "4 adet tavuk pirzola",
+      "4 su bardağı su",
+      "1 yemek kaşığı tuz",
+      "Üzeri için:",
+      "Tereyağı",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Buğdayı az suyla bir kez kaynatıp yarım saat bekletin.",
+      "Düdüklü tencerenin dibine buğdayı koyup üzerine tavukları yerleştirin. 4 su bardağı su ve tuzu ekleyip 40 dakika pişirin.",
+      "Tavukların kemiklerini ayıklayın.",
+      "Buğdayı tavukla birlikte tahta kaşığın tersiyle ya da blenderla ezin; taneli olsun isterseniz kaşıkla ezmeniz yeterli.",
+      "Tereyağında pul biberi kızdırıp üzerine gezdirerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-044",
+    "baslik": "Hatay Usulü Tavuklu Dövme",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı aşurelik buğday (yarma)",
+      "1,5 su bardağı nohut",
+      "Su (buğday ve nohutu ıslatmak için)",
+      "1 adet tavuk göğsü",
+      "1 adet büyük boy soğan",
+      "1 yemek kaşığı biber salçası",
+      "1 silme tatlı kaşığı kimyon",
+      "Yarım tatlı kaşığı karabiber",
+      "Tuz",
+      "6-7 su bardağı kaynar su",
+      "Üzeri için:",
+      "Tereyağı",
+      "Kimyon",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Nohut ve buğdayı akşamdan suya koyun.",
+      "Yıkanmış nohut ve buğdayı düdüklü tencereye alın, üzerine bütün hâlde tavuk göğsünü koyun. Yemeklik doğranmış soğanı, salçayı ve baharatları ekleyin; karıştırmadan üst üste dizin.",
+      "6-7 su bardağı kaynar suyu ekleyin. Düdüklü tencere ötmeye başlayınca 1 saat pişirin.",
+      "Kapağı açın ve sıcakken tahta kaşıkla 10 dakika boyunca döverek karıştırın; nohut ve tavuk iyice ezilsin.",
+      "Tavada tereyağını eritin, kimyon ve pul biberi ekleyip bir iki karıştırın ve ocaktan alın. Dövmeyi tabaklara koyup üzerine bu sostan bir iki kaşık gezdirerek servis yapın. Afiyet olsun!"
+    ],
+    "not": "Hatay usulüdür."
+  },
+  {
+    "id": "tavuk-045",
+    "baslik": "Fırında Tavuklu Açık Biber Dolması",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "6 adet dolmalık biber (büyük boy)",
+      "Biraz tuz ve karabiber (biberlere serpmek için)",
+      "Sıvı yağ (kabı yağlamak için)",
+      "Harcı için:",
+      "4 yemek kaşığı sıvı yağ",
+      "1 adet büyük boy kuru soğan",
+      "4 adet tavuk göğsü",
+      "2 adet yeşil biber (acısız)",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı su",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı karabiber",
+      "1 tatlı kaşığı toz sarımsak",
+      "Üzeri için:",
+      "300 gr kaşar peyniri (rendelenmiş, ya da cheddar)"
+    ],
+    "yapilis": [
+      "Dolmalık biberleri boyuna ikiye kesip içlerini temizleyin. Büyük bir fırın kabını yağlayıp biberleri dizin; içlerine ve üzerlerine biraz tuz ve karabiber serpin.",
+      "Önceden ısıtılmış 180 derece fırında 20-25 dakika pişirin.",
+      "Bu sırada tavada sıvı yağı ısıtın, yemeklik doğranmış soğanı ve küçük doğranmış yeşil biberi soteleyin. Küçük doğranmış tavuğu ekleyip rengi dönene kadar soteleyin.",
+      "Salçayı ekleyip karıştırın; suyu ve baharatları ekleyip iyice karıştırın ve ocaktan alın.",
+      "Fırından aldığınız biberlerin içinde toplanan suyu kaba dökün. Harcı biberlere paylaştırın, üzerlerine rendelenmiş kaşarı koyun.",
+      "Peynir kızarana kadar fırında pişirin (uzun sürmez, kontrol edin). Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-046",
+    "baslik": "Pirinç Banması",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "250 gr tavuk göğsü (küp doğranmış)",
+      "1 su bardağı pirinç",
+      "2 adet orta boy kuru soğan",
+      "1,5 yemek kaşığı domates salçası",
+      "Sıvı yağ",
+      "1 adet tavuk bulyon",
+      "4 su bardağı sıcak su",
+      "Tuz",
+      "Yarım demet taze nane"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağı ısıtıp tavuğu ve doğranmış soğanı kavurun. Salçayı ekleyip kavurmaya devam edin.",
+      "Pirinci ekleyip biraz daha kavurun, sıcak suyu ekleyin.",
+      "Bulyonu ve tuzu ekleyip kısık ateşte pirinç pişene kadar pişirin.",
+      "Ocağı kapatıp kıyılmış naneyi ekleyin. Kıvamı biraz sulu olmalıdır. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-047",
+    "baslik": "Çin Usulü Ekşi Tatlı Tavuk",
+    "porsiyon": 5,
+    "sure_dk": 40,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk göğsü (lokmalık doğranmış)",
+      "1 adet küçük brokoli (yaklaşık 200 gr)",
+      "1 avuç yeşil fasulye",
+      "1 adet havuç",
+      "1 adet kırmızı biber",
+      "1 adet sarı biber",
+      "1 adet soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı nişasta",
+      "Tuz",
+      "Karabiber",
+      "Ekşi tatlı sos için:",
+      "4 yemek kaşığı ketçap",
+      "2 yemek kaşığı soya sosu",
+      "2 yemek kaşığı sirke (pirinç ya da beyaz şarap sirkesi)",
+      "3 yemek kaşığı şeker (ya da bal)",
+      "150 ml su (ya da sebze suyu)",
+      "2 yemek kaşığı nişasta (70 ml soğuk suda çözülmüş)",
+      "Servis için:",
+      "Basmati pirinç pilavı ya da erişte (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Brokoliyi küçük parçalara ayırın. Havucu ince dilimleyin, biberleri ve soğanı küp doğrayın.",
+      "Geniş bir tavada ya da wokta yağı ısıtın. Tavukları tuz ve karabiberle altın rengi olana kadar kızartıp kenara alın.",
+      "Aynı tavada sebzeleri diri kalacak şekilde yaklaşık 10 dakika soteleyin.",
+      "Ketçap, soya sosu, sirke, şeker ve suyu karıştırın. Nişastayı ayrı bir kapta soğuk suyla çözün.",
+      "Tavukları tavaya geri alın, sosu ekleyip kaynatın. Nişastayı ekleyerek sosu koyulaştırın.",
+      "Tuz ve karabiberle tadını ayarlayın; isterseniz biraz daha sirke ya da şeker ekleyin. Basmati pilav ya da erişteyle servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-048",
+    "baslik": "Tavuklu Arpa Şehriye Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "3 parça tavuk pirzola (kemiksiz, 350 gr)",
+      "1 adet kuru soğan",
+      "3 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "1,5 su bardağı arpa şehriye",
+      "2,5 su bardağı sıcak su (500 ml)",
+      "1 tatlı kaşığı tuz",
+      "Maydanoz (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Soğanı ve tavuğu doğrayın. Tencereyi kızdırıp tavukları ekleyin, çevirerek her iki tarafı kızarana kadar pişirin. Tencerenize göre biraz yağ ekleyebilirsiniz.",
+      "Soğan, sarımsak ve sıvı yağı ekleyip soğanlar pembeleşene kadar kavurun.",
+      "Tavukları tencerenin bir kenarına toplayın, öbür yarısında tereyağını eritin. Arpa şehriyeyi ekleyip tavuklarla birlikte renk alana kadar kavurun.",
+      "Sıcak suyu ve tuzu ekleyip karıştırın. Kapağı kapalı, kısık ateşte suyunu tamamen çekene kadar pişirin.",
+      "Ocağı kapatıp birkaç dakika demlendirin. Üzerini maydanozla süsleyerek servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-049",
+    "baslik": "Tavuklu Ankara Tava",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet tavuk göğsü (kuşbaşı, 250-300 gr)",
+      "5-6 yemek kaşığı sıvı yağ",
+      "1 adet orta boy kuru soğan",
+      "4 adet sivri biber",
+      "1 adet kapya biber",
+      "1 yemek kaşığı salça",
+      "2 adet orta boy domates (rendelenmiş)",
+      "1 küçük diş sarımsak (rendelenmiş)",
+      "1 su bardağı arpa şehriye (300 ml'lik bardakla)",
+      "2 su bardağı sıcak su (300 ml'lik bardakla)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavuğu çok iri olmayacak şekilde kuşbaşı doğrayın. Tencerede 3 yemek kaşığı sıvı yağda rengi dönene kadar kavurun.",
+      "Yemeklik doğranmış soğan, sivri biber ve kapya biberi ekleyip soğanlar yumuşayana kadar kavurun.",
+      "Salçayı ekleyip 1 dakika kavurun. Rendelenmiş domatesi ve sarımsağı ekleyin, kapağı kapalı kısık ateşte 5 dakika pişirin.",
+      "Bu sırada ayrı bir tavada 2-3 yemek kaşığı sıvı yağda şehriyeyi rengi dönene kadar kavurun ve domatesli harca ekleyin.",
+      "Sıcak suyu ve tuzu ekleyin. Kaynayınca kapağı kapatıp kısık ateşte suyunu çekene kadar pişirin.",
+      "Tencereyi bir beze sarıp en az 30 dakika demlendirip servis yapın. Afiyet olsun!"
+    ],
+    "not": "Şehriyeler biraz diri olsun isterseniz suyu yarım bardak az koyun."
+  },
+  {
+    "id": "tavuk-050",
+    "baslik": "Tavuklu Mantarlı Arpa Şehriye Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 paket kemiksiz tavuk but",
+      "Marinasyonu için:",
+      "Çeyrek çay bardağı zeytinyağı",
+      "1 silme tatlı kaşığı toz kırmızı biber",
+      "1 silme tatlı kaşığı kekik",
+      "1 silme tatlı kaşığı köri",
+      "1 silme tatlı kaşığı tuz",
+      "Pilavı için:",
+      "1,5 su bardağı arpa şehriye",
+      "200 gr mantar",
+      "1 adet soğan",
+      "2 adet küçük havuç (rendelenmiş)",
+      "1 yemek kaşığı tereyağı",
+      "3 su bardağı su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavukları marinasyon malzemeleriyle harmanlayıp buzdolabında en az 2 saat dinlendirin.",
+      "Tavukları tencerede arkalı önlü kızartıp alın.",
+      "Aynı tencerede tereyağını eritip soğanı ve rendelenmiş havucu soteleyin. Mantarları ekleyip sotelemeye devam edin.",
+      "Şehriyeyi ekleyip kavurun. Tavukları üzerine dizin.",
+      "Suyu ve tuzu ekleyip kısık ateşte suyunu çekene kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-051",
+    "baslik": "Tavuklu Bezelye Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr tavuk eti",
+      "2 su bardağı taze bezelye",
+      "2 adet patates",
+      "1 adet soğan",
+      "4 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "5 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağda yemeklik doğranmış soğanı pembeleşene kadar kavurun.",
+      "Doğranmış tavuğu ekleyip suyunu salıp çekene kadar kavurun. Salçayı ve tuzu ekleyip tavukları ezmeden karıştırın.",
+      "Küp doğranmış patatesi ekleyip karıştırın. Bezelyeyi ve baharatları ekleyip tekrar karıştırın.",
+      "Yemeğin üzerine çıkacak kadar sıcak su ekleyin. Kaynayana kadar orta, sonra kısık ateşte ara ara kontrol ederek pişirin; gerekirse biraz su ekleyin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-052",
+    "baslik": "Tavuklu Kabak Sandal",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet kabak",
+      "Su (kabakları haşlamak için)",
+      "İç harcı için:",
+      "400 gr tavuk göğsü (ince kuşbaşı doğranmış)",
+      "Sıvı yağ",
+      "1 adet soğan",
+      "3 adet yeşil biber",
+      "3 adet kırmızı biber",
+      "1 tatlı kaşığı tuz",
+      "Beşamel sos için:",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "1 su bardağı süt",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Sosu için:",
+      "1 tatlı kaşığı domates salçası",
+      "1 su bardağı su",
+      "Üzeri için:",
+      "50 gr kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Kabakları alacalı soyup ortadan ikiye kesin, içlerini oyun. Su dolu tencerede orta sertlikte kalacak şekilde haşlayın.",
+      "Tavada sıvı yağda tavukları pişirin. Doğranmış soğan, biberler ve tuzu ekleyip 4 dakika daha pişirin, soğumaya bırakın.",
+      "Beşamel için tereyağında unu kavurun. Sütü, tuzu ve karabiberi ekleyip karıştırarak 3 dakika pişirin. Sosu tavuklu harçla birleştirin.",
+      "Kabakları fırın tepsisine dizip içlerini harçla doldurun, üzerlerine kaşar serpin. Salçayı suyla karıştırıp üzerlerine gezdirin. Önceden ısıtılmış 180 °C fırında üzeri kızarana kadar pişirin. Afiyet olsun."
+    ]
+  }
+]

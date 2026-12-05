@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "makarna-001",
+    "baslik": "Ekşi Kremalı Karidesli Linguine",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "200 gr linguine makarna",
+      "Su ve tuz (makarnayı haşlamak için)",
+      "200 gr küçük karides",
+      "150 gr ekşi krema",
+      "1 adet limon (kabuğu rendesi ve 1-2 tatlı kaşığı suyu)",
+      "2 diş sarımsak (ince doğranmış)",
+      "2 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı tereyağı",
+      "3-4 yemek kaşığı rendelenmiş parmesan peyniri",
+      "Tuz",
+      "Karabiber",
+      "Maydanoz (ince doğranmış)"
+    ],
+    "yapilis": [
+      "Makarnayı bol tuzlu suda al dente kıvamında haşlayın. Süzmeden önce 1 çay bardağı makarna suyunu ayırın.",
+      "Tavada zeytinyağı ve tereyağını ısıtın. Karidesleri ekleyip yüksek ateşte 1 dakika çevirin, tuz ve karabiber ekleyip tavadan alın.",
+      "Aynı tavada sarımsağı kısa süre çevirin. Ateşi kısıp ekşi kremayı ekleyin, kıvam için biraz makarna suyu katın.",
+      "Limon kabuğu rendesini ve parmesanı ekleyip karıştırın. Sosu kaynatmadan ısıtın.",
+      "Karidesleri ve makarnayı sosa alıp nazikçe karıştırın. Limon suyunu en son ekleyin, üzerine maydanoz serpip servis edin."
+    ],
+    "not": "Ekşi krema yerine normal krema da kullanılabilir."
+  },
+  {
+    "id": "makarna-002",
+    "baslik": "Beşamel Soslu Fırında Tavuklu Makarna",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna",
+      "2 adet patates",
+      "Kızartmak için sıvı yağ",
+      "Tavuklu harç için:",
+      "600 gr tavuk göğsü",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "1 adet kırmızı biber",
+      "1 yemek kaşığı salça",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Beşamel sos için:",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "2,5 su bardağı süt",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Rendelenmiş kaşar peyniri"
+    ],
+    "yapilis": [
+      "Makarnayı haşlayıp süzün. Patatesleri küçük küp doğrayıp kızartın.",
+      "Küçük doğranmış tavuk göğsünü tencerede suyunu salıp çekene kadar pişirin. Sıvı yağı ekleyip hafifçe kavurun.",
+      "Doğranmış soğanı ve biberleri ekleyip kavurmaya devam edin. Salçayı, tuzu ve baharatları ekleyip karıştırın ve ocaktan alın.",
+      "Beşamel sos için tereyağını eritin, unu ekleyip kokusu çıkana kadar kavurun. Sütü ekleyip sürekli karıştırarak koyulaşana kadar pişirin; tuz ve karabiberi ekleyip ocaktan alın.",
+      "Haşlanmış makarnayı, kızarmış patatesi ve beşamel sosu geniş bir kapta karıştırıp fırın kabına yayın. Üzerine tavuklu harcı yayın.",
+      "Kaşar rendesini serpip önceden ısıtılmış 180 derece fırında yaklaşık 15 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Tavuk yerine kıymalı harç ya da kuşbaşı et ile de yapabilirsiniz."
+  },
+  {
+    "id": "makarna-003",
+    "baslik": "Ahtapotlu Spagetti",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "300 gr ahtapot kolu (marine)",
+      "Spagetti (mürekkep balıklı)",
+      "Su ve 1 yemek kaşığı tuz (spagettiyi haşlamak için)",
+      "1 yemek kaşığı tereyağı",
+      "1 diş sarımsak (ezilmiş)",
+      "Yarım çay kaşığı karabiber",
+      "Sosu için:",
+      "Yarım paket krema",
+      "4 yemek kaşığı pancar suyu"
+    ],
+    "yapilis": [
+      "Kaynar suya tuz ekleyip spagettiyi haşlayın ve süzün.",
+      "Ayrı bir tavada tereyağını ve ezilmiş sarımsağı ısıtın. Ahtapot kollarını ekleyip yüksek ateşte 3-4 dakika her yanını çevirerek kızartın, üzerine karabiber serpin.",
+      "Krema ve pancar suyunu ayrı bir sos tenceresinde kıvam alana kadar ısıtın.",
+      "Sosu yumurta fırçasıyla tabağa şerit halinde çizin. Üzerine spagettiyi ve ahtapot kollarını dizip servis edin."
+    ]
+  },
+  {
+    "id": "makarna-004",
+    "baslik": "Karidesli Mürekkep Balıklı Spagetti",
+    "porsiyon": 2,
+    "sure_dk": 35,
+    "etiketler": [
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "Spagetti (mürekkep balıklı)",
+      "Su (spagettiyi haşlamak için)",
+      "200 gr karides",
+      "9-10 adet cherry domates (kırmızı)",
+      "7-8 adet cherry domates (turuncu)",
+      "4 adet arpacık soğan",
+      "1 adet kırmızı acı biber",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım su bardağı sıcak su",
+      "3 yemek kaşığı krema",
+      "1 tutam taze fesleğen",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber"
+    ],
+    "yapilis": [
+      "Spagettiyi sıcak suda haşlayıp süzün.",
+      "Tavada zeytinyağını ısıtın. Kırmızı cherry domatesleri ve arpacık soğanları ekleyip yarım su bardağı sıcak suyla 10 dakika pişirin. Domatesler yumuşamaya başlayınca ezin.",
+      "Karidesleri, turuncu cherry domatesleri ve ince doğranmış acı biberi ekleyip 5-10 dakika pişirin. Kremayı, tuzu, karabiberi ve fesleğeni ekleyip karıştırın.",
+      "Karidesleri ve turuncu domatesleri ayrı bir tabağa alın. Tavada kalan harcı blenderdan geçirip sos yapın.",
+      "Sosu servis tabağına yayın, üzerine spagettiyi koyun. Karidesleri ve turuncu domatesleri makarnanın üzerine ve çevresine dizip servis edin."
+    ]
+  },
+  {
+    "id": "makarna-005",
+    "baslik": "Lazanya",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Lazanya (12 yaprak)",
+      "İç harcı için:",
+      "400 gr kıyma",
+      "3 yemek kaşığı sıvı yağ",
+      "2 adet kuru soğan",
+      "2 adet domates",
+      "2 yemek kaşığı domates salçası",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı sıcak su (300 ml)",
+      "Beşamel sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "Yarım su bardağı un",
+      "3 su bardağı süt (600 ml)",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Üzeri için:",
+      "1 su bardağı kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Başlamadan önce lazanya paketinin üzerini okuyun; bazı lazanya yaprakları önceden haşlanmalıdır.",
+      "İç harç için geniş bir tavada sıvı yağı ısıtın. Küçük doğranmış soğanları biraz kavurun, kıymayı ekleyip kavurmaya devam edin.",
+      "Kıyma kavrulunca doğranmış sarımsağı ve kabuğu soyulup doğranmış domatesleri ekleyin, orta ateşte 5 dakika soteleyin. Salçayı ve tuzu ekleyip kavurun.",
+      "Sıcak suyu ekleyip harcı suyunu çekene kadar kısık ateşte pişirin.",
+      "Beşamel sos için küçük bir tencerede tereyağı ve unu orta ateşte kavurun. Sütü azar azar ekleyip topaklanmaması için sürekli çırpın. Kaynamaya başlayınca tuz ve karabiberi ekleyin, muhallebi kıvamına gelince ocaktan alın.",
+      "Isıya dayanıklı bir fırın kabına (ör. 23x23 cm) önce biraz iç harç yayın, üzerine çok az beşamel gezdirip lazanya yapraklarını dizin.",
+      "Yaprakların üzerine iç harç ve beşamel sos yayın. Malzemeler bitene kadar lazanya, iç harç ve beşamel katlarını tekrarlayın. En üste iç harç ve beşamel döküp kaşar peyniri serpin.",
+      "Önceden ısıtılmış 190 derece fırında üzeri kızarana kadar 20-25 dakika pişirin. 15 dakika dinlendirip dilimleyerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-006",
+    "baslik": "Fırında Beşamel Soslu Makarna",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Makarna (1 paket, fırın makarnası)",
+      "Su ve 1 tatlı kaşığı tuz (makarnayı haşlamak için)",
+      "Beşamel sos için:",
+      "1 çay bardağı sıvı yağ (ya da 2 yemek kaşığı tereyağı)",
+      "2 yemek kaşığı un (tepeleme)",
+      "4 su bardağı süt",
+      "Yarım yemek kaşığı tuz (silme)",
+      "Üzeri için:",
+      "Kaşar peyniri (rendelenmiş)",
+      "Tereyağı (6-7 küçük parça, ya da margarin)"
+    ],
+    "yapilis": [
+      "Makarnayı tuzlu suda haşlayın.",
+      "Bu sırada beşamel sosun tüm malzemelerini küçük bir tencereye alın. Un ve yağı kavurmadan, karıştırarak muhallebi kıvamına gelip fokurdayana kadar pişirin.",
+      "Makarnayı süzüp fırın kabına yerleştirin. Beşamel sosu kuru yer kalmayacak şekilde üzerine gezdirin, rendelenmiş kaşarı serpin.",
+      "Tereyağını bıçak ucuyla küçük parçalar halinde kesip kenarlara ve ortaya aralıklarla yerleştirin.",
+      "Önceden ısıtılmış 180 derece fırında yaklaşık yarım saat pişirin. Fırından çıkınca içini çekmesi için 15-20 dakika bekletip dilimleyerek servis edin. İsterseniz içine beyaz peynir ya da tavuk da ekleyebilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-007",
+    "baslik": "Kekikli Tavuk ve Kremalı Erişte",
+    "porsiyon": 2,
+    "sure_dk": 40,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet tavuk göğsü",
+      "Krema (1 kutudan yarım çay bardağı eksik)",
+      "Tuz",
+      "Marinesi için:",
+      "1 tatlı kaşığı kekik",
+      "3 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı pul biber",
+      "1 adet küçük soğan",
+      "Eriştesi için:",
+      "Yarım paket erişte",
+      "Su, 1 çay kaşığı tuz ve az zeytinyağı (erişteyi haşlamak için)",
+      "2 yemek kaşığı zeytinyağı",
+      "Yarım çay bardağı krema",
+      "1 çay kaşığı tavuk baharatı",
+      "1 yemek kaşığı parmesan peyniri (isteğe bağlı)",
+      "Servis için:",
+      "Yeşillik (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü küp doğrayıp kilitli poşete alın. Kekik, zeytinyağı, pul biber ve rendelenmiş soğanı ekleyin, poşeti kapatıp iyice karıştırın.",
+      "Buzdolabında en az 2 saat marine edin. Vaktiniz yoksa bekletmeden de pişirebilirsiniz ama dinlenince çok daha lezzetli olur.",
+      "Bol suyu kaynatıp az zeytinyağı ve tuz ekleyin. Erişteleri ara sıra karıştırarak haşlayıp süzün.",
+      "Bir tavada 2 yemek kaşığı zeytinyağı ile yarım çay bardağı kremayı ısıtın, tavuk baharatını ekleyip karıştırın. Erişteleri sosa ekleyip karıştırın; isterseniz parmesan ekleyin.",
+      "Başka bir tavayı ısıtıp marine tavukları ekleyin. Birbirine yapışmayacak şekilde çevirerek her yanını mühürleyin, sonra karıştırıp 6-7 dakika daha pişirin.",
+      "Kalan kremayı ve tuzu ekleyin, tavuklar kremayı çekene kadar birkaç dakika daha pişirin. Yeşillik, erişte ve tavukla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-008",
+    "baslik": "Kendi Sosunda Pişen Kremalı Domatesli Makarna",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "250 gr makarna",
+      "2 adet domates",
+      "Yarım yemek kaşığı domates salçası",
+      "1 yemek kaşığı biber salçası (tatlı)",
+      "1 yemek kaşığı zeytinyağı",
+      "100 ml krema (sıvı)",
+      "1 tatlı kaşığı tereyağı",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 diş sarımsak",
+      "2,5 su bardağı su",
+      "Maydanoz (taze ya da kuru, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Domatesleri rondodan geçirin. Tavada zeytinyağı, domates ve salçaları karıştırarak 2-3 dakika kavurun.",
+      "Kremayı ve tereyağını ekleyip tereyağı eriyene kadar karıştırın.",
+      "Makarnayı ekleyip karıştırın, suyu ilave edin. Su kaynayınca sarımsağı, tuzu ve baharatları ekleyip karıştırın.",
+      "Orta ateşte, kapağı kapalı şekilde makarna suyunu çekene kadar pişirin. Pişme süresi makarnaya göre değişebilir, kontrol ederek pişirin.",
+      "İsterseniz taze ya da kuru maydanoz ekleyip karıştırın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-009",
+    "baslik": "Kendini Kremalı Sanan Mantarlı Biberli Makarna",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "500 gr makarna",
+      "Su ve tuz (makarnayı haşlamak için)",
+      "10 adet mantar",
+      "2 adet sivri biber (yeşil)",
+      "1 adet kapya biber",
+      "1 adet kuru soğan",
+      "1 adet havuç",
+      "2 diş sarımsak",
+      "1 yemek kaşığı domates salçası",
+      "4 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı tereyağı",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı kekik",
+      "Sosu için:",
+      "2 su bardağı süt",
+      "1 yemek kaşığı nişasta",
+      "Maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Makarnayı tuzlu suda haşlayıp süzün, kenara alın.",
+      "Mantarı iri; soğanı, sarımsağı, biberleri ve havucu küçük doğrayın.",
+      "Tavada zeytinyağını ısıtıp havucu 1 dakika soteleyin. Mantarı ekleyip yüksek ateşte, suyunu salmadan soteleyin; böylece mantar diri ve lezzetli kalır.",
+      "Mantarın rengi değişince soğanı ve sarımsağı ekleyin. 1 dakika sonra biberleri ekleyip 2 dakika daha soteleyin.",
+      "Tereyağını ekleyin. Eriyince salçayı, tuzu, karabiberi ve kekiği ekleyip 1 dakika kavurun.",
+      "Bir kasede sütü nişastayla çırpıp sebzelerin üzerine dökün. Kısık ateşte sos hafifçe koyulaşana kadar pişirin; fazla koyulaşırsa biraz süt ekleyin.",
+      "Makarnayı ekleyip 1 dakika daha pişirin. İsterseniz üzerine maydanoz serpip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-010",
+    "baslik": "Fırında Peynirli Makarna",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna (fırın makarnası)",
+      "Su ve tuz (makarnayı haşlamak için)",
+      "Sosu için:",
+      "300 gr yoğurt",
+      "1 paket krema (200 ml, sıvı)",
+      "1 kase beyaz peynir",
+      "1 tatlı kaşığı tuz",
+      "1 adet yumurta",
+      "1 demet maydanoz",
+      "Sıvı yağ (fırın kabını yağlamak için)",
+      "Üzeri için:",
+      "Kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Makarnayı tuzlu suda hafif diri kalacak şekilde haşlayıp süzün.",
+      "Bu sırada geniş bir kapta yoğurdu, kremayı, beyaz peyniri, tuzu, yumurtayı ve kıyılmış maydanozu karıştırın.",
+      "Makarnayı sosa ekleyip güzelce karıştırın ve yağlanmış fırın kabına boşaltın.",
+      "190 derece fırında üzeri kızarmaya başlayana kadar pişirin. Fırından alıp üzerine kaşar serpin; peynir eriyip kızarana kadar tekrar fırına verin.",
+      "15-20 dakika dinlendirip servis edin. İsterseniz içine de kaşar ya da doğranmış dereotu ekleyebilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-011",
+    "baslik": "Kremalı Mantarlı Tavuklu Makarna",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "200 gr makarna (fettuccine ya da başka çeşit)",
+      "Sıcak su ve 1 çay kaşığı tuz (makarnayı haşlamak için)",
+      "500 gr tavuk göğsü",
+      "1 kase mantar (konserve ya da taze)",
+      "1 adet kuru soğan",
+      "2-3 yemek kaşığı zeytinyağı",
+      "200 ml krema (sıvı)",
+      "1 yemek kaşığı parmesan peyniri (toz, isteğe bağlı)",
+      "Yarım çay kaşığı karabiber",
+      "1 tatlı kaşığı kekik",
+      "1 çay kaşığı tuz"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü julyen ya da küp doğrayın. Soğanı piyazlık doğrayın, mantarları da doğrayın.",
+      "Bol suyu kaynatıp tuzu ekleyin, makarnayı haşlayıp süzün.",
+      "Tavada zeytinyağını ısıtın. Tavukları yüksek ateşte sürekli karıştırarak hızlıca soteleyin; böylece suyunu kaybetmeden pişer.",
+      "Tavukların rengi dönüp kızarmaya başlayınca soğanı ve mantarları ekleyip kavurun. Taze mantar kullanıyorsanız saldığı suyu çekene kadar kavurun.",
+      "Kremayı ekleyip karıştırın. Karabiber, kekik, tuz ve parmesanı ekleyip kısık ateşte 1-2 dakika pişirin, ocağı kapatın.",
+      "Haşlanmış makarnayı ekleyip nazikçe karıştırın ve sıcak servis edin. Kremanız yoksa 1 tatlı kaşığı nişastayı 1 su bardağı sütte çözüp kullanabilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-012",
+    "baslik": "Kıymalı Makarna",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna (mini burgu ya da mini boru)",
+      "Su (makarnayı haşlamak için)",
+      "200 gr kıyma",
+      "1 su bardağı domates (rendelenmiş)",
+      "1 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı biber salçası",
+      "3 diş sarımsak",
+      "3 yemek kaşığı sıvı yağ",
+      "Pul biber",
+      "Karabiber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Makarnayı kaynar suda haşlamaya bırakın.",
+      "Derin bir tencerede sıvı yağı ısıtıp kıymayı kavurun. Sarımsakları birkaç parçaya bölüp ekleyin.",
+      "Kıyma kavrulunca rendelenmiş domatesi ve salçaları ekleyin. Tuzu ve baharatları ayarlayın.",
+      "Makarnanın haşlama suyundan 1 kepçe alıp sosa ekleyerek kıvamını ayarlayın ve ocağı kapatın.",
+      "Pişen makarnanın fazla suyunu süzüp kıymalı sosa ekleyin. Karıştırıp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-013",
+    "baslik": "Mac and Cheese",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "700 ml süt",
+      "250 gr makarna (bukle)",
+      "100 gr cheddar peyniri",
+      "100 gr mozzarella peyniri (ya da kaşar peyniri)",
+      "1 yemek kaşığı tereyağı",
+      "Tuz",
+      "Karabiber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Derin bir tencerede sütü kaynatıp makarnayı ekleyin.",
+      "Orta ateşte, makarna sütün tamamını çekip yumuşayana kadar pişirin; süzmenize gerek yok.",
+      "Rendelenmiş peynirleri ve tereyağını ekleyin. Tuzu ve isterseniz karabiberi ekleyip güzelce karıştırın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-014",
+    "baslik": "Su Böreği Lezzetinde Fırında Makarna",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 paket makarna (kelebek ya da fiyonk)",
+      "Su (makarnayı haşlamak için)",
+      "1 yemek kaşığı tereyağı (tepeleme)",
+      "Yarım çay bardağı zeytinyağı",
+      "1 su bardağı tulum peyniri (ufalanmış)",
+      "Yarım su bardağı kaşar peyniri (rendelenmiş)",
+      "Yarım su bardağı beyaz peynir",
+      "3-4 avuç maydanoz",
+      "Sıvı yağ (fırın kabını yağlamak için)",
+      "Üzeri için:",
+      "4 adet yumurta",
+      "1 yemek kaşığı un",
+      "1 su bardağı kaşar peyniri (rendelenmiş)",
+      "1 çay kaşığı karabiber"
+    ],
+    "yapilis": [
+      "Makarnayı haşlayın, yumuşayınca süzün. Sıcakken tereyağı ve zeytinyağını ekleyip iyice karıştırın.",
+      "Peynirleri ve ince kıyılmış maydanozu ekleyip karıştırmaya devam edin.",
+      "Karışımı yağlanmış bir borcama ya da benzer boyutta bir tepsiye döküp kaşıkla yayın.",
+      "Üst sos için yumurtaları bir kasede karıştırın. Unu ve karabiberi ekleyip tel çırpıcıyla çırpın, kaşar rendesini ekleyip karıştırın.",
+      "Sosu makarnanın üzerine kaşıkla azar azar dökerek yayın. Önceden ısıtılmış 200 derece fırının orta rafında üzeri kızarana kadar pişirin. Dilimleyip sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-015",
+    "baslik": "Bolonez Soslu Spagetti",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Yarım paket spagetti",
+      "Sıcak su (spagettiyi haşlamak ve sos için)",
+      "Bolonez sosu için:",
+      "3-4 yemek kaşığı zeytinyağı",
+      "1 adet soğan",
+      "1 adet havuç",
+      "2 diş sarımsak",
+      "250-300 gr kıyma",
+      "1,5 yemek kaşığı domates salçası",
+      "1 su bardağı domates (rendelenmiş)",
+      "1,5 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 tatlı kaşığı kekik (taze)",
+      "Biber salçası (isteğe bağlı)",
+      "Toz kırmızı biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Spagettiyi sıcak suda haşlayıp süzün.",
+      "Tavada zeytinyağını ısıtıp ince doğranmış soğanı, sarımsağı ve havucu kavurun.",
+      "Kıymayı ekleyip kavurmaya devam edin. Domates rendesini, salçayı, tuzu ve karabiberi ekleyip kavurun. İsterseniz renk için biber salçası ve toz kırmızı biber de ekleyebilirsiniz.",
+      "Bir miktar su ekleyip suyunu çekene kadar kaynatın. Taze kekiği ekleyip karıştırın.",
+      "Haşlanmış spagettiyi sosa ekleyip güzelce karıştırın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-016",
+    "baslik": "Pesto Soslu Makarna",
+    "porsiyon": 2,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna (penne)",
+      "Su ve tuz (makarnayı haşlamak için)",
+      "3 yemek kaşığı pesto sos",
+      "3 yemek kaşığı krema",
+      "2 yemek kaşığı zeytinyağı"
+    ],
+    "yapilis": [
+      "Tuzlu suyu kaynatıp makarnayı ekleyin, 8-10 dakika haşlayın.",
+      "Sos için tavada zeytinyağı ve pesto sosu ısıtın. Kremayı ekleyip çok kaynatmadan ocaktan alın.",
+      "Makarnayı süzün. Sosun kıvamını ayarlamak için makarnanın haşlama suyundan biraz ekleyebilirsiniz.",
+      "Makarnayı sosla iyice harmanlayıp sıcak servis edin. Tek başına ya da tavuk yemeklerinin yanında servis edebilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-017",
+    "baslik": "Tavuklu Lazanya",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Lazanya (9 yaprak)",
+      "İç harcı için:",
+      "500 gr tavuk göğsü",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet kuru soğan",
+      "2 adet domates",
+      "2 yemek kaşığı domates salçası",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı sıcak su (300 ml)",
+      "Beşamel sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "Yarım su bardağı un",
+      "3 su bardağı süt (600 ml)",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Üzeri için:",
+      "2 su bardağı kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü küçük küçük doğrayın. Tavada suyunu salıp çekene kadar kavurun.",
+      "Tavukların rengi dönünce sıvı yağı ekleyin. Doğranmış soğanı ve sarımsağı ekleyip 2-3 dakika daha kavurun.",
+      "Doğranmış domatesi, salçayı ve tuzu ekleyip kavurmaya devam edin. Sıcak suyu ekleyip suyunu çekene kadar orta ateşte pişirin.",
+      "Beşamel sos için tereyağını kısık ateşte eritin, unu ekleyip kokusu çıkana kadar kavurun. Sütü yavaş yavaş ekleyip sürekli karıştırın. Kaynayıp koyulaşınca tuz ve karabiberi ekleyin.",
+      "Borcama iç harcın bir kısmını yayın, üzerine biraz beşamel gezdirip lazanya yapraklarını dizin. İkinci kat için aynı sırayla harç, beşamel ve lazanya yerleştirin.",
+      "En üste harç ve beşamel koyup kaşar rendesiyle kaplayın. Önceden ısıtılmış 190 derece fırında 20-25 dakika pişirin. İlk sıcaklığı çıkınca dilimleyip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-018",
+    "baslik": "Mantı Makarna",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Makarna (1 paket, mantı makarnası)",
+      "Su (haşlamak için)",
+      "İç harcı için:",
+      "250-300 gr kıyma",
+      "1 adet soğan",
+      "2-3 diş sarımsak",
+      "1 adet yumurta",
+      "Pul biber",
+      "Karabiber",
+      "Tuz",
+      "Üzeri için:",
+      "Yoğurt",
+      "Sarımsak (yoğurt için, isteğe bağlı)",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "Nane",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Rendelenmiş soğanı, dövülmüş sarımsağı, yumurtayı, kıymayı ve baharatları yoğurarak iç harcı hazırlayın.",
+      "Mantı makarnalarının içini kıymalı harçla doldurun.",
+      "Doldurulmuş makarnaları kaynar suda haşlayıp süzün ve servis tabağına alın.",
+      "Üzerine sarımsaklı ya da sarımsaksız yoğurt gezdirin.",
+      "İsterseniz tereyağında nane ve pul biberi kızdırıp yoğurdun üzerine dökerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-019",
+    "baslik": "Alfredo Soslu Fettuccine",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 paket erişte (yumurtalı, uzun)",
+      "Su (erişteyi haşlamak için)",
+      "250 gr kültür mantarı",
+      "Yarım adet tavuk göğsü",
+      "4 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 kutu krema",
+      "Tuz",
+      "Karabiber",
+      "Fesleğen ya da kekik",
+      "Parmesan peyniri (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "İnce doğranmış mantarları ve dövülmüş sarımsakları sıvı yağda kavurun.",
+      "Mantarlar suyunu salınca minik doğranmış tavuk göğsünü ekleyin. Tuz, karabiber ve fesleğen serpin.",
+      "Tavuk tamamen pişince kremayı ekleyip 2 dakika kısık ateşte tutun ve ocağı kapatın.",
+      "Bu sırada erişteyi bol suda 10 dakika haşlayıp süzün. Sosu ekleyip iyice karıştırın.",
+      "Servis ederken isterseniz üzerine parmesan rendeleyin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-020",
+    "baslik": "Ton Balıklı Makarna",
+    "porsiyon": 3,
+    "sure_dk": 20,
+    "etiketler": [
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna",
+      "Su (makarnayı haşlamak için)",
+      "1 kutu ton balığı (160 gr, yağı süzülmüş)",
+      "2 adet küçük boy kuru soğan (ya da 1 büyük)",
+      "2 yemek kaşığı soya sosu",
+      "Sıvı yağ",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Makarnayı kaynar suda haşlayıp süzün.",
+      "Bu sırada soğanları ince piyazlık doğrayıp sıvı yağda öldürün.",
+      "Yağı süzülmüş ton balığını ekleyip bir iki dakika çevirin. Soya sosunu ve az tuzu ekleyip iyice karıştırın.",
+      "Makarnayı tavaya ekleyip karıştırın ve sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-021",
+    "baslik": "Köri Soslu Erişte",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [],
+    "malzemeler": [
+      "2 su bardağı erişte",
+      "2 yemek kaşığı zeytinyağı",
+      "4 su bardağı su",
+      "1 adet et bulyon",
+      "2 tatlı kaşığı köri",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı (dolu)",
+      "2 yemek kaşığı köri sos",
+      "1 çay bardağı krema",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Erişteyi zeytinyağıyla tencerede kavurun.",
+      "Suya köriyi ve bulyonu ekleyip eritin. Bu suyu erişteye ekleyip pilav pişirir gibi suyunu çekene kadar pişirin. İsterseniz erişteyi makarna gibi haşlayabilirsiniz ama pilav gibi demlemek daha lezzetli olur.",
+      "Sos için tereyağını eritip köri sosu ekleyin. Tuzu ve kremayı ekleyip bir iki kez fokurdayınca ocağı kapatın.",
+      "Sosu erişteyle karıştırıp servis edin. Tavuk yemeklerinin yanına garnitür olarak da uygundur. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-022",
+    "baslik": "Kırmızı Biberli Makarna",
+    "porsiyon": 5,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 paket makarna",
+      "Su, tuz ve biraz sıvı yağ (makarnayı haşlamak için)",
+      "1 adet kapya biber",
+      "4 diş sarımsak",
+      "2 adet domates",
+      "1 yemek kaşığı domates salçası",
+      "Sıvı yağ (sos için)",
+      "Tuz",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "Kekik"
+    ],
+    "yapilis": [
+      "Suyu iyice kaynatıp biraz tuz ve sıvı yağ ekleyin. Makarnayı ara sıra karıştırarak haşlayıp süzün. Haşlama suyunu çorbalarda kullanmak için saklayabilirsiniz.",
+      "Sos için tencerede sıvı yağı ısıtıp küçük doğranmış kapya biberi iyice kavurun. Rendelenmiş sarımsağı ekleyip 1 dakika daha kavurun.",
+      "Rendelenmiş domatesleri ekleyip kıvam alana kadar pişirin. Salçayı ve baharatları ekleyip biraz daha pişirin, ocağı kapatın.",
+      "Haşlanmış makarnayı sosa ekleyip karıştırın. Makarnayı sosla birlikte ocakta pişirmeyin, sosun sıcaklığı yeterlidir. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-023",
+    "baslik": "Penne Arrabbiata",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna (penne)",
+      "Su ve 1 yemek kaşığı sıvı yağ (makarnayı haşlamak için)",
+      "Sosu için:",
+      "1 su bardağı domates (rendelenmiş)",
+      "1 yemek kaşığı acı sos (ya da acı biber salçası)",
+      "4 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "2 diş sarımsak (ya da 2 dal taze sarımsak)",
+      "1 tatlı kaşığı tuz",
+      "Bir fiske karabiber",
+      "Bir avuç maydanoz",
+      "Üzeri için:",
+      "Parmesan peyniri (ya da kaşar, rendelenmiş)",
+      "Taze nane (2 dal, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Suyu kaynatın; sosa yeterince tuz ekleneceği için haşlama suyuna sadece sıvı yağ ekleyin. Makarnayı yaklaşık 10 dakika haşlayın, bu sırada sosu hazırlayın.",
+      "Tavada sıvı yağ ve tereyağını eritip rendelenmiş domatesi ekleyin. Biraz suyunu çekince acı sosu ekleyin. Acı sos yoksa acı biber salçası, acı sevmiyorsanız tatlı salça kullanabilirsiniz.",
+      "Domatesler suyunu çekince rendelenmiş sarımsağı, tuzu ve karabiberi ekleyin. Bir iki tur çevirip ocağı kapatın; biraz soğuyunca kıyılmış maydanozu karıştırın.",
+      "Makarnanın suyunu süzüp tencereye alın, sosu ekleyip karıştırın.",
+      "Servis tabağına alıp isterseniz kıyılmış nane serpin. Üzerine parmesan ya da kaşar rendeleyip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-024",
+    "baslik": "Naneli Salçalı Makarna",
+    "porsiyon": 3,
+    "sure_dk": 20,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna (burgu)",
+      "Sıcak su, 1 çay kaşığı tuz ve biraz sıvı yağ (makarnayı haşlamak için)",
+      "Sosu için:",
+      "2 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı biber salçası",
+      "1 yemek kaşığı kuru nane",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber"
+    ],
+    "yapilis": [
+      "Makarnayı tuzlu ve sıvı yağlı kaynar suda, paketteki süreye göre (yaklaşık 11 dakika) haşlayın.",
+      "Sos için tavada zeytinyağını ısıtıp domates salçası, biber salçası ve naneyi ekleyerek birkaç dakika kavurun.",
+      "Makarnanın haşlama suyundan 1 çay bardağı kadar sosa ekleyin. Tuzu ve karabiberi ekleyip karıştırın.",
+      "Makarnayı süzüp sıcak sosa ekleyin. İyice harmanlayıp sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-025",
+    "baslik": "Tavuklu Labneli Makarna",
+    "porsiyon": 5,
+    "sure_dk": 30,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 paket makarna",
+      "Su, 1 tatlı kaşığı tuz ve 2 yemek kaşığı sıvı yağ (makarnayı haşlamak için)",
+      "Sosu için:",
+      "1 paket labne (200 gr)",
+      "1 kase tavuk eti (minik kuşbaşı)",
+      "1 adet soğan",
+      "2 adet sivri biber",
+      "2 diş sarımsak (isteğe bağlı)",
+      "4 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı salça",
+      "1 çay kaşığı tuz",
+      "Bir fiske karabiber",
+      "Pul biber",
+      "Köri (bir fiske, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Suyu kaynatıp tuz ve sıvı yağ ekleyin. Makarnayı yaklaşık 10 dakika haşlayın; bu sırada sosu hazırlayın.",
+      "Tavada sıvı yağı ısıtıp yemeklik doğranmış soğanı ve sarımsağı birkaç tur çevirin. Yumuşamaya başlayınca doğranmış biberleri ekleyip yumuşayana kadar kavurun.",
+      "Tavukları ve tuzu ekleyip pişene kadar kavurun. İsterseniz bu aşamada köri ekleyin.",
+      "Tavuk pişince salçayı ekleyip çevirin. Labneyi ekleyip karıştırın; karabiber ve pul biberi ekleyip ocağı kapatın.",
+      "Makarnayı süzüp tencereye geri alın. Sosu ekleyip iyice harmanlayın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-026",
+    "baslik": "Karamelize Mantarlı Sebzeli Makarna",
+    "porsiyon": 3,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "250 gr makarna",
+      "Sıcak su ve 1 tatlı kaşığı tuz (makarnayı haşlamak için)",
+      "500 gr kültür mantarı",
+      "4 yemek kaşığı sıvı yağ",
+      "1 adet kuru soğan",
+      "2 adet yeşil biber",
+      "2 adet kırmızı biber",
+      "1 diş sarımsak",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı toz şeker",
+      "Yarım tatlı kaşığı tuz",
+      "Yarım çay bardağı makarna haşlama suyu (60 ml)"
+    ],
+    "yapilis": [
+      "Makarnayı kaynayan tuzlu suda 8 dakika kadar haşlayın.",
+      "Mantarları kabuklarını soyarak ya da temiz bir bezle silerek temizleyip doğrayın. Tencereye alıp suyunu salıp çekene kadar soteleyin.",
+      "Sıvı yağı, doğranmış soğanı ve toz şekeri ekleyin; mantarlar iyice karamelize olana kadar sotelemeye devam edin.",
+      "Doğranmış yeşil ve kırmızı biberleri ekleyip kavurun. Tuzu, ezilmiş sarımsağı ve karabiberi ekleyin, makarnanın haşlama suyundan ekleyip karıştırın.",
+      "Süzülmüş makarnayı tencereye ekleyip tüm malzemeleri karıştırın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-027",
+    "baslik": "Domates Soslu Gnocchi",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 adet orta boy patates",
+      "Su (patatesleri haşlamak için)",
+      "1 adet yumurta",
+      "2 su bardağı un",
+      "1 çay kaşığı tuz",
+      "Su ve tuz (gnocchileri haşlamak için)",
+      "Domates sosu için:",
+      "1 adet soğan",
+      "2 adet yeşil biber",
+      "4-5 adet orta boy domates",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı salça",
+      "Sıvı yağ (sosu kavurmak için)",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı kekik",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patatesleri bütün olarak haşlayın, sıcakken ezip soğumaya bırakın.",
+      "Sos için soğanı ve biberleri ince doğrayıp biraz sıvı yağda kavurun. Salçayı ve sarımsağı ekleyip kokusu çıkana kadar karıştırın.",
+      "Küp doğranmış domatesleri ekleyip pişirin. Domatesler pişince baharatları ve tuzu ekleyin, sosu kenara alın.",
+      "Soğuyan patatese yumurtayı ve tuzu ekleyip karıştırın. Unu azar azar ekleyerek yumuşak bir hamur yoğurun; fazla un eklemeyin.",
+      "Hamurdan parçalar alıp bol unlu tezgahta uzun şeritler haline getirin. 1 cm aralıklarla kesin; her parçayı çatalın üzerinde hafifçe bastırıp ikiye katlayın. Vaktiniz yoksa minik yuvarlaklar da yapabilirsiniz.",
+      "Kaynayan tuzlu suya gnocchileri tek tek bırakın, tencerenize göre birkaç seferde haşlayın. Suyun yüzüne çıkınca pişmiş demektir.",
+      "Kevgirle süzüp ısıttığınız domates sosuna alın. Hepsi pişince sosla karıştırıp servis edin. Sıcak ya da soğuk yenebilir. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-028",
+    "baslik": "Gnocchi Patates Mantısı",
+    "porsiyon": 5,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 adet büyük patates (yaklaşık 700 gr)",
+      "Su (patatesleri haşlamak için)",
+      "3 su bardağı un",
+      "2 çay kaşığı tuz",
+      "2 litre su ve 2 tatlı kaşığı tuz (haşlamak için)",
+      "Sosu için:",
+      "2 adet orta boy domates",
+      "3 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı biber salçası",
+      "1 tatlı kaşığı toz kırmızı biber (acı)",
+      "Yarım çay kaşığı kekik",
+      "Tuz",
+      "Servis için:",
+      "Yoğurt (isteğe bağlı)",
+      "2 diş sarımsak (yoğurt için, isteğe bağlı)",
+      "Kaşar peyniri (rendelenmiş, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Patatesleri haşlayın, soğuyunca iyice ezin. Tuzu ve unu azar azar ekleyerek ele yapışmayan bir hamur yoğurun; un miktarı değişebilir.",
+      "Tencerede suyu tuzla kaynamaya bırakın.",
+      "Hamurdan limon büyüklüğünde parçalar alıp tezgahta yuvarlayarak işaret parmağı inceliğinde uzun rulolar yapın. 2 cm'lik parçalara kesin; her birini çatalın üzerinde bastırıp aşağı doğru çekerek şekil verin.",
+      "Gnocchileri kaynar suya atıp birkaç seferde haşlayın. Suyun yüzüne çıkınca pişmiş demektir; süzün.",
+      "Sos için tencerede sıvı yağı ısıtıp biber salçasını ekleyin, 1-2 dakika pişirin. Rendelenmiş domatesi, tuzu ve baharatları ekleyip domatesler hafif suyunu çekene kadar pişirin.",
+      "Haşlanmış gnocchileri sosa ekleyip birkaç tur çevirin ve ocaktan alın. İsterseniz sarımsaklı yoğurt ya da rendelenmiş kaşarla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-029",
+    "baslik": "Köfteli Domatesli Makarna",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna",
+      "Su, tuz ve 1-2 tatlı kaşığı sıvı yağ (makarnayı haşlamak için)",
+      "Köftesi için:",
+      "300-350 gr kıyma (orta yağlı)",
+      "1 adet küçük boy soğan (rendelenmiş)",
+      "1-2 diş sarımsak (rendelenmiş)",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı kimyon",
+      "10-15 dal maydanoz",
+      "2 yemek kaşığı ekmek kırıntısı (bayat ekmekten)",
+      "Tuz",
+      "Sıvı yağ (köfteleri kızartmak için)",
+      "Domates sosu için:",
+      "2 su bardağı domates (küp doğranmış)",
+      "2 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kekik",
+      "1 diş sarımsak (rendelenmiş)",
+      "Tuz",
+      "Üzeri için:",
+      "Kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini iyice yoğurun. Top top şekil verip buzdolabında dinlendirin.",
+      "Suyu kaynatıp biraz tuz ve sıvı yağ ekleyin. Makarnayı paketteki süre kadar haşlayın, süzüp bir kez durulayın.",
+      "Domates sosunun malzemelerini bir tencereye alıp orta ateşte 5-10 dakika pişirin.",
+      "Köfteleri kızgın yağda kızartın.",
+      "Fırın kabına makarnanın yarısını, köftelerin ve sosun bir kısmını yerleştirin. Kalan makarnayı ekleyip kalan köfteleri dizin, sosun kalanını üzerine dökün.",
+      "Üzerine bolca kaşar rendesi serpip 180 derece fırında peynir eriyene kadar pişirin. Sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-030",
+    "baslik": "Makarna Böreği",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna",
+      "Su (makarnayı haşlamak için)",
+      "1 su bardağı süt",
+      "Yarım su bardağı sıvı yağ",
+      "3 adet yumurta",
+      "Karabiber",
+      "Tuz",
+      "Tereyağı (tavayı yağlamak ve üzeri için)",
+      "İç malzemesi için:",
+      "Beyaz peynir (ufalanmış)",
+      "Kaşar peyniri (rendelenmiş)",
+      "Maydanoz (ince kıyılmış)"
+    ],
+    "yapilis": [
+      "Makarnayı haşlayıp süzün ve soğumaya bırakın.",
+      "Soğuyan makarnaya süt, sıvı yağ, yumurta, tuz ve karabiberi ekleyip birbirini alana kadar iyice karıştırın.",
+      "Teflon tavayı tereyağıyla yağlayıp makarnanın yarısını yayın. Üzerine peynirleri ve maydanozu düzgünce serpin, kalan makarnayı üste yayın.",
+      "Üzerine küçük tereyağı parçaları koyup kapağı kapatın. Kısık ateşte, tavayı ara ara sağa sola çevirerek pişirin.",
+      "Tavayla aynı büyüklükte bir tabakla ters çevirip diğer tarafını da kızarana kadar pişirin. Dilimleyip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-031",
+    "baslik": "Tavuklu Sebzeli Noodle",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "220 gr noodle (4 parça)",
+      "1 litre sıcak su (noodle'ı haşlamak için)",
+      "400 gr tavuk göğsü",
+      "1 adet kuru soğan",
+      "1 adet kırmızı biber",
+      "1 adet havuç",
+      "1 adet kabak",
+      "Yarım çay bardağı soya sosu (62,5 ml)",
+      "4 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı susam"
+    ],
+    "yapilis": [
+      "Kırmızı biberi küp doğrayın. Kabağı ve soyulmuş havucu ince şeritler halinde, soğanı piyazlık doğrayın. Tavuk göğsünü kuşbaşı doğrayıp ayrı bir tabağa alın.",
+      "Geniş bir tavada zeytinyağının yarısını ısıtıp tavukları kızarana kadar soteleyin ve tabağa alın.",
+      "Tavaya kalan zeytinyağını ekleyip sebzeleri hafifçe diriliğini kaybedene kadar soteleyin. Tavukları ekleyip birkaç tur çevirin.",
+      "Soya sosunu ve susamı ekleyip sebzeleri ezmeden birkaç tur daha karıştırın.",
+      "Ayrı bir tencerede sıcak suyu kaynatıp noodle'ı 5 dakika haşlayın. Süzüp sebzelerin üzerine ekleyin, karıştırarak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-032",
+    "baslik": "Tereyağlı Erişte",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 su bardağı erişte",
+      "3-4 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "Sıcak su",
+      "Tuz",
+      "Servis için:",
+      "Ceviz (çekilmiş, isteğe bağlı)",
+      "Peynir (rendelenmiş, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tereyağı ve sıvı yağı birlikte eritin. Erişteleri ekleyip hafifçe renk değiştirene kadar kavurun.",
+      "Tuzu ve üzerini 1 parmak geçecek kadar sıcak suyu ekleyin. Kapağı kapalı, orta ateşte suyunu çekene kadar pişirin.",
+      "Ocaktan alıp üzerine kağıt havlu örtün, kapağı kapatıp tel tel olana kadar 15-20 dakika dinlendirin.",
+      "İsterseniz üzerine çekilmiş ceviz ya da rendelenmiş peynir serperek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-033",
+    "baslik": "Makarna Cipsi",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "250 gr makarna",
+      "Su (makarnayı haşlamak için)",
+      "200 gr un",
+      "75 gr nişasta",
+      "Kızartmak için sıvı yağ",
+      "Tuz",
+      "Baharat (dilediğiniz)"
+    ],
+    "yapilis": [
+      "Makarnayı suda 5 dakika kadar haşlayın. Süzüp suyu iyice süzülene kadar kenarda bekletin.",
+      "Geniş bir kapta unu ve nişastayı karıştırın. Makarnayı ekleyip elinizle her tarafına unu iyice yedirin.",
+      "Derin bir tencerede sıvı yağı kızdırıp makarnaları kızartın.",
+      "Kızaran makarnaları geniş bir kaba alın. Dilediğiniz baharatları ve tuzu ekleyip iyice karıştırarak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-034",
+    "baslik": "Domatesli Makarna",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "250 gr makarna (yarım paket)",
+      "Su (makarnayı haşlamak için)",
+      "Yarım çay bardağı zeytinyağı",
+      "2 diş sarımsak",
+      "1 yemek kaşığı biber salçası (ya da domates salçası)",
+      "2-3 adet domates (rendelenmiş)",
+      "Yarım çay kaşığı tuz",
+      "Yarım çay kaşığı toz kırmızı biber",
+      "Yarım çay kaşığı karabiber",
+      "Maydanoz (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Suyu kaynatıp makarnayı paketteki süre kadar haşlayın.",
+      "Sos için tavada zeytinyağını ısıtıp sarımsakları kokusu çıkana kadar kavurun. Biber salçasını ekleyip kavurmaya devam edin. Domatesler yeterince lezzetliyse salça şart değil; biber salçası yerine domates salçası da kullanabilirsiniz.",
+      "Rendelenmiş domatesleri ekleyip suyunu çekmeye başlayana kadar kavurun.",
+      "Sosa makarnanın haşlama suyundan 1-2 kepçe ekleyin, tuzu ve baharatları ayarlayın. Bir iki fokurdayınca ocağı kapatın.",
+      "Süzülmüş makarnayı sosa ekleyip karıştırın. İsterseniz kıyılmış maydanozla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-035",
+    "baslik": "Peynir Soslu Makarna",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "250 gr makarna",
+      "Su (makarnayı haşlamak için)",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı un",
+      "2 su bardağı süt (400 ml)",
+      "1 küçük kase kaşar peyniri (rendelenmiş)",
+      "Tuz",
+      "Karabiber",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Makarnayı haşlayıp süzün.",
+      "Geniş bir tavada tereyağını eritip unu kavurun. Sütü ekleyin.",
+      "Tuzu ve baharatları ekleyip dibi tutmaması için karıştırarak kaynatın.",
+      "Kaşar rendesini ekleyip iyice eriyene kadar karıştırın. Sos fazla koyulaşırsa biraz daha süt ekleyin.",
+      "Sos kıvam alınca makarnayı ekleyip karıştırın ve hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-036",
+    "baslik": "Domates Soslu Sosisli Spagetti",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [],
+    "malzemeler": [
+      "Yarım paket spagetti",
+      "Su ve 1 çay kaşığı tuz (spagettiyi haşlamak için)",
+      "250 gr sosis (dana)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "1 çay bardağı domates sosu (ya da 1 adet rendelenmiş domates, isteğe bağlı)",
+      "1 tatlı kaşığı kekik",
+      "1 çay kaşığı pul biber",
+      "1 çay bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Suyu kaynatın, bu sırada sosisleri doğrayın. Kaynayan suya tuzu ve spagettiyi ekleyip 9-10 dakika haşlayın.",
+      "Sos için tavada sıvı yağı ısıtıp sosisleri iki yüzü kızarana kadar soteleyin. Salçayı ekleyip 1-2 dakika karıştırın.",
+      "Varsa domates sosunu ya da rondodan geçirilmiş bir olgun domatesi ekleyin. Kekik ve pul biberi ekleyip karıştırın.",
+      "Sıcak suyu ekleyip 2-3 dakika pişirin. Salça ve haşlama suyu tuzlu olduğundan sosa tuz eklemeden önce tadına bakın.",
+      "Spagettiyi süzüp sosislere ekleyin, karıştırıp sıcak servis edin. Afiyet olsun!"
+    ]
+  }
+]

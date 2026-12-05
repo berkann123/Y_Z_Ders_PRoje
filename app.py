@@ -5,25 +5,22 @@ import pandas as pd
 import streamlit as st
 
 from src import config, llm
-from src.images import image_for
-from src.recommender import DEFAULT_METHOD, Filters, Recommender, Weights
+from src.categories import emoji
+from src.images import photo_for
+from src.recommender import Filters, MethodUnavailable, Recommender, Weights
 
-st.set_page_config(page_title="Tarif Agent", page_icon="🍳", layout="wide")
+st.set_page_config(page_title="Tarif Agent", page_icon="🍳", layout="wide")#tarayıcı sekme ayarı
 
-GROUP_EMOJI = {
-    "Çorba": "🍲", "Kek & Kurabiye": "🍪", "Tatlı": "🍰", "Tavuk": "🍗",
-    "Balık & Deniz Ürünleri": "🐟", "Et Yemekleri": "🥩", "Hamur İşi": "🥐",
-    "Pilav & Makarna": "🍝", "Bakliyat": "🫘", "Sebze & Zeytinyağlı": "🥦",
-    "Salata & Meze": "🥗", "Kahvaltılık": "🍳", "İçecek": "🥤", "Diğer": "🍽️",
-}
-TIME_OPTIONS = {"Fark etmez": None, "15 dk": 15, "30 dk": 30, "45 dk": 45, "60 dk": 60}
+# Süreler aktif yapılış süresidir; "180 dk ve üstü" süre sınırı koymaz
+TIME_OPTIONS = {"Fark etmez": None, "15 dk": 15, "30 dk": 30, "45 dk": 45, "60 dk": 60,
+                "90 dk": 90, "120 dk": 120, "180 dk ve üstü": None}
 
-
+#Fonksiyonun döndürdüğü nesneyi hafızada saklar. Fonksiyon ikinci kez çağrılınca yeniden çalışmaz, aynı nesneyi verir.
 @st.cache_resource(show_spinner="Tarif veritabanı yükleniyor...")
 def get_recommender() -> Recommender:
     return Recommender()
 
-
+#bu blok arama motoru oluşmaz ise çökmesini engeller
 try:
     rec = get_recommender()
 except (FileNotFoundError, RuntimeError) as e:
@@ -31,14 +28,15 @@ except (FileNotFoundError, RuntimeError) as e:
     st.stop()
 
 
-# ---------------------------------------------------------------- Ana sayfa
+#tarif agent başlığı ve malzemeleri girdiğimiz text kısmı
 st.title("🍳 Tarif Agent")
 st.write(f"Elindeki malzemeleri yaz, {len(rec.df):,} Türk mutfağı tarifinden sana en uygun 5 tanesini bulalım."
          .replace(",", "."))
-
+#Bu blok uygulamanın Gemini'ye bağlanıp bağlanamayacağını kontrol ediyor
 if not llm.available():
     st.info("Gemini anahtarı yok: malzemeler yerleşik sözlükle ayıklanacak.")
-
+#kullanıcıdan bilgi aldığın
+#içine yazdığın herşey bekletilir butona bastığında sıralanır
 with st.form("query"):
     text = st.text_input("Malzemeler", placeholder="ör. kıyma, patlıcan, domates, soğan")
     f1, f2 = st.columns(2)
@@ -62,27 +60,33 @@ with st.form("query"):
                           help="Sonuçların hep aynı malzemeye (ör. hep brokoli) yığılmasını önler. "
                                "0 yaparsan sıralama yalnızca skora göre olur.")
         methods = list(rec.methods)
-        method = st.radio("Arama yöntemi", methods, index=methods.index(DEFAULT_METHOD),
+        method = st.radio("Arama yöntemi", methods,
+                          index=methods.index(rec.default_method),
                           format_func=rec.methods.get, horizontal=True,
-                          help="TF-IDF yazdığın kelimelerin birebir aynısını arar; hızlıdır ve test "
-                               "setinde daha isabetli çıktı. Embedding kelimelerin anlamına bakar "
-                               "(yazım farklarında işe yarar); ilk kullanımda model ~20 sn yüklenir.")
+                          help="Gemini embedding kelimelerin anlamına bakar ve test setinde en isabetli "
+                               "yöntem çıktı; her aramada Google'a bir istek gönderir (~0,4 sn). "
+                               "TF-IDF yazdığın kelimelerin birebir aynısını arar, en hızlısıdır. Yerel "
+                               "model bilgisayarında çalışır, ilk kullanımda ~20 sn yüklenir. "
+                               "Karşılaştırma: reports/degerlendirme.md")
         gemini = f"Gemini bağlı ({config.GEMINI_MODEL})" if llm.available() else "Gemini bağlı değil"
         st.caption(f"{gemini} · "
                    + f"Veritabanı: {len(rec.df):,} tarif".replace(",", "."))
     submitted = st.form_submit_button("Tarif bul", type="primary")
-
+#butona basılmadan arama yapmaması
 if not submitted or not text.strip():
     st.stop()
-
+#bekleme simgesinin dönmesi
 timings = {}
 t0 = time.perf_counter()
 with st.spinner("Malzemeler ayıklanıyor..."):
     extracted = llm.extract_ingredients(text)
 timings["1. Malzeme ayıklama"] = time.perf_counter() - t0
 
+#geminiye bağlanmaz ise kullanıcıya not göster sözlük kullanıldı
 if extracted["error"] and llm.available():
     st.caption(f"ℹ️ Gemini'ye ulaşılamadı, yerleşik sözlük kullanıldı. ({extracted['error'][:120]})")
+
+
 if not extracted["query"]:
     st.warning("Metinde tanıdığım bir malzeme bulamadım. Virgülle ayırarak tekrar dener misin?")
     st.stop()
@@ -93,8 +97,13 @@ query_to_display = dict(zip(extracted["query"], extracted["display"]))
 filters = Filters(group=None if group == "Hepsi" else group, max_minutes=TIME_OPTIONS[time_label])
 t0 = time.perf_counter()
 with st.spinner("Tarifler aranıyor..."):
-    ranked = rec.search(extracted["query"], method=method,
-                        weights=Weights(w_sim, w_cov, w_miss, w_div), filters=filters, top_k=20)
+    weights = Weights(w_sim, w_cov, w_miss, w_div)
+    try:
+        ranked = rec.search(extracted["query"], method=method, weights=weights, filters=filters, top_k=20)
+    except MethodUnavailable as e:   # ör. Gemini kotası doldu: arama TF-IDF ile yapılır
+        st.caption(f"ℹ️ {e} TF-IDF ile arandı.")
+        method = "tfidf"
+        ranked = rec.search(extracted["query"], method=method, weights=weights, filters=filters, top_k=20)
 timings["2-3. Vektörleştirme + benzerlik + sıralama"] = time.perf_counter() - t0
 if not ranked:
     st.warning("Bu filtrelerle uygun tarif bulunamadı. Yemek türünü ya da süreyi genişletmeyi dene.")
@@ -114,26 +123,25 @@ def render_card(rank: int, r: dict, prev_score: float | None) -> None:
     with st.container(border=True):
         img_col, txt_col = st.columns([1, 2])
         with img_col:
-            img = image_for(r["title"], r["group"])
-            if img:
-                st.image(img["path"], width="stretch")
-                author = img["author"] if len(img["author"]) <= 40 else img["author"][:37] + "…"
-                note = " · temsili görsel" if img["kind"] == "kategori" else ""
-                st.caption(f"📷 [{author}]({img['source']}) · "
-                           f"[{img['license']}]({img['license_url'] or img['source']}){note}")
-            else:  # fotoğraflar indirilmemişse kategori simgesi
+            photo = photo_for(r["id"])
+            if photo:
+                st.image(str(photo.path), width="stretch")
+                if photo.credit:  # lisans gereği fotoğrafçı ve lisans yazılır
+                    st.caption(photo.credit)
+            else:  # fotoğrafı olmayan tarifte kategori simgesi
                 st.markdown(
                     f"<div style='font-size:4.5rem;text-align:center;line-height:1.4'>"
-                    f"{GROUP_EMOJI.get(r['group'], '🍽️')}</div>",
+                    f"{emoji(r['group'])}</div>",
                     unsafe_allow_html=True,
                 )
         with txt_col:
             st.subheader(f"{rank}. {r['title']}")
-            meta = [f"🏷️ {r['group']}"]
+            meta = [f"{emoji(r['group'])} {r['group']}"]
             if r["total_min"]:
                 meta.append(f"⏱️ {r['total_min']} dk")
             if r["servings"]:
                 meta.append(f"👥 {r['servings']} kişilik")
+            meta += [f"#{t}" for t in r["tags"]]
             st.caption("  ·  ".join(meta))
             st.progress(max(0.0, min(1.0, r["score"])), text=f"Uygunluk skoru: {r['score']:.2f}")
             st.markdown(
@@ -144,8 +152,12 @@ def render_card(rank: int, r: dict, prev_score: float | None) -> None:
                 new = ", ".join(query_to_display.get(m, m) for m in r["new_ingredients"])
                 st.caption(f"🔀 Üstteki tariflerde olmayan **{new}** malzemeni kullandığı için öne alındı.")
             with st.expander("Malzemeler ve yapılışı"):
-                st.markdown("\n".join(f"- {x}" for x in r["ingredients"]))
+                # "Hamuru için:" gibi bölüm başlıkları kalın yazılır
+                st.markdown("\n".join(f"\n**{x}**\n" if x.endswith(":") else f"- {x}"
+                                      for x in r["ingredients"]))
                 st.markdown("\n".join(f"{i}. {s}" for i, s in enumerate(r["steps"], 1)))
+                if r["note"]:
+                    st.caption(f"📝 {r['note']}")
 
 
 for rank, r in enumerate(top, start=1):

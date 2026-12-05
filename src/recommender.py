@@ -18,18 +18,25 @@ import joblib
 import numpy as np
 import pandas as pd
 
-from . import config
+from . import config, llm
+from .categories import NAMES
 from .ingredients import PANTRY_WEIGHT, is_pantry, is_staple, matches
-from .preprocess import embedding_text
+from .preprocess import embedding_text, gemini_inputs
 
 
 @lru_cache(maxsize=20000)
 def _pantry(name: str) -> bool:
     return is_pantry(name)
 
-METHODS = {"tfidf": "TF-IDF (kelime tabanlı)", "embedding": "Embedding (anlamsal, çok dilli)"}
-# Test setinde TF-IDF daha isabetli ve hızlı çıktı (bkz. reports/degerlendirme.md)
-DEFAULT_METHOD = "tfidf"
+METHODS = {"tfidf": "TF-IDF (kelime tabanlı)", "embedding": "Embedding – yerel (MiniLM)",
+           "gemini": "Embedding – Gemini"}
+# Test setinde en isabetli yöntem Gemini embedding oldu (bkz. reports/degerlendirme.md).
+# Gemini anahtarı ya da indeksi yoksa TF-IDF kullanılır (bkz. Recommender.default_method).
+DEFAULT_METHOD = "gemini"
+
+
+class MethodUnavailable(RuntimeError):
+    """Seçilen arama yöntemi şu an çalışmıyor (ör. Gemini'ye ulaşılamadı)."""
 
 
 @dataclass
@@ -60,7 +67,8 @@ class Filters:
 class Recommender:
     def __init__(self):
         if not config.RECIPES_PATH.exists():
-            raise FileNotFoundError("Önce `python -m src.preprocess --embeddings` çalıştırılmalı.")
+            raise FileNotFoundError("Henüz işlenmiş tarif yok. Tarifleri data/recipes/ klasörüne ekleyip "
+                                    "`python -m src.preprocess` çalıştırın.")
         self.df: pd.DataFrame = pd.read_pickle(config.RECIPES_PATH)
         tfidf = joblib.load(config.TFIDF_PATH)
         self.vectorizer, self.tfidf_matrix = tfidf["vectorizer"], tfidf["matrix"]
@@ -75,14 +83,46 @@ class Recommender:
                 self._recipes_by_name[name].add(i)
         self._idf_cache: dict[str, float] = {}
         self._embedder = None   # embedding modeli yalnızca o yöntem seçilince yüklenir (~20 sn)
+        self._gemini: dict[str, np.ndarray | None] = {}
+
+    def gemini_index(self, model: str) -> np.ndarray | None:
+        """Modelin Gemini embedding indeksi; yoksa ya da eski tariflere aitse None."""
+        if model not in self._gemini:
+            path, index = config.gemini_emb_path(model), None
+            if path.exists():
+                data = np.load(path)
+                if data["texts"].tolist() == gemini_inputs(self.df, model):
+                    index = data["emb"]
+            self._gemini[model] = index
+        return self._gemini[model]
 
     @property
     def methods(self) -> dict[str, str]:
-        return {k: v for k, v in METHODS.items() if k == "tfidf" or self.embeddings is not None}
+        """Arayüzde seçilebilen yöntemler (kurulu indeksi olanlar)."""
+        out = {"tfidf": METHODS["tfidf"]}
+        if self.embeddings is not None:
+            out["embedding"] = METHODS["embedding"]
+        if llm.available() and self.gemini_index(config.GEMINI_EMBED_MODEL) is not None:
+            out["gemini"] = f"{METHODS['gemini']} ({config.GEMINI_EMBED_MODEL})"
+        return out
+
+    @property
+    def default_method(self) -> str:
+        """Varsayılan yöntem kuruluysa o, değilse TF-IDF."""
+        return DEFAULT_METHOD if DEFAULT_METHOD in self.methods else "tfidf"
+
+    @staticmethod
+    def _gemini_model(method: str) -> str | None:
+        """"gemini" -> ayarlardaki model; "gemini:<model>" -> o model (karşılaştırma için)."""
+        if method == "gemini":
+            return config.GEMINI_EMBED_MODEL
+        return method.split(":", 1)[1] if method.startswith("gemini:") else None
 
     @property
     def groups(self) -> list[str]:
-        return self.df["group"].value_counts().index.tolist()
+        """Tarifi olan kategoriler, tanımlandıkları sırayla."""
+        present = set(self.df["group"])
+        return [g for g in NAMES if g in present]
 
     def idf(self, ingredient: str) -> float:
         """Nadirlik ağırlığı: log(N / malzemeyi içeren tarif sayısı).
@@ -97,6 +137,15 @@ class Recommender:
 
     # -- Vektörleştirme + benzerlik -------------------------------------------
     def _similarities(self, ingredients: list[str], method: str) -> np.ndarray:
+        if model := self._gemini_model(method):
+            index = self.gemini_index(model)
+            if index is None:
+                raise MethodUnavailable(f"{model} indeksi yok; `python -m src.preprocess --gemini {model}`")
+            try:
+                q = llm.embed_query(embedding_text("", ingredients), model)
+            except Exception as e:  # noqa: BLE001 - kota, ağ ya da anahtar hatası
+                raise MethodUnavailable(f"Gemini'ye ulaşılamadı ({type(e).__name__}: {str(e)[:100]})") from e
+            return index @ q
         if method == "embedding":
             if self._embedder is None:
                 from sentence_transformers import SentenceTransformer
@@ -112,7 +161,7 @@ class Recommender:
                filters: Filters | None = None, top_k: int = config.TOP_K,
                n_candidates: int = 300) -> list[dict]:
         w = weights or Weights()
-        method = method or DEFAULT_METHOD
+        method = method or self.default_method
         user = list(dict.fromkeys(u for u in user if u))
         if not user:
             return []
@@ -124,7 +173,7 @@ class Recommender:
 
         sims = self._similarities(user, method)
         cand_idx = top_n(sims)
-        if method == "embedding":
+        if method != "tfidf":
             # Hibrit aday seçimi: anlamsal benzerliğin kaçırdığı, malzemesi birebir
             # tutan tarifleri (ör. "yumurta, domates, biber" -> menemen) kelime
             # tabanlı TF-IDF adaylarından ekle.
@@ -155,8 +204,8 @@ class Recommender:
             # Eksik listesinde önce gerçekten alınması gerekenler, sonra evde olabilecekler
             missing.sort(key=_pantry)
             results.append({
-                "id": int(row["id"]), "title": row["title"], "group": row["group"],
-                "category": row["category"], "ingredients": row["ingredients"],
+                "id": row["id"], "title": row["title"], "group": row["group"],
+                "tags": row["tags"], "note": row["note"], "ingredients": row["ingredients"],
                 "steps": row["steps"], "core": core,
                 "total_min": None if pd.isna(row["total_min"]) else int(row["total_min"]),
                 "servings": None if pd.isna(row["servings"]) else int(row["servings"]),

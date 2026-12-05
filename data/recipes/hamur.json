@@ -1,0 +1,1954 @@
+[
+  {
+    "id": "hamur-001",
+    "baslik": "Pirinç Yufkasıyla Peynirli Tava Böreği",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "20 adet pirinç yufkası",
+      "İç harcı için:",
+      "150 gr beyaz peynir",
+      "150 gr kaşar peyniri",
+      "Sosu için:",
+      "2 adet yumurta",
+      "Yarım su bardağı sıvı yağ (100 ml)",
+      "1 su bardağı süt (200 ml)",
+      "1 yemek kaşığı yoğurt",
+      "1 çay kaşığı tuz",
+      "Pişirmek için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Yumurta, sıvı yağ, süt, yoğurt ve tuzu geniş bir kasede çırpın.",
+      "Yufkaları tek tek sosa batırıp yumuşatın ve yağlanmış tavaya kat kat dizin. Su böreği görüntüsü için ara katlardaki yufkaları kıvırarak koyabilirsiniz.",
+      "10 kat yufkadan sonra peynirleri karıştırıp yayın. Üzerine sosa batırılmış 10 yufkayı daha dizin; kenarlarını spatulayla içe doğru katlayın.",
+      "Tavayı kısık ateşe alın, altı kızarana kadar yaklaşık 30 dakika pişirin. Yüksek ateşte yakmamaya dikkat edin.",
+      "Bir kapak yardımıyla ters çevirip öbür yüzünü de yaklaşık 30 dakika pişirin. İlk sıcağı çıkınca dilimleyip servis yapın. Afiyet olsun!"
+    ],
+    "not": "Pirinç yufkası doğal olarak glutensizdir, ancak çapraz bulaşma riskine karşı paketin etiketini kontrol edin."
+  },
+  {
+    "id": "hamur-002",
+    "baslik": "Hamsili Pilavlı Börek",
+    "porsiyon": 8,
+    "sure_dk": 95,
+    "etiketler": [
+      "fırın",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2,5 çay bardağı un",
+      "1 çay bardağı ılık su",
+      "Yarım çay kaşığı kuru maya",
+      "Yarım çay kaşığı tuz",
+      "Hamsi için:",
+      "1 kg hamsi (kılçığı ayıklanmış)",
+      "Tuz",
+      "Pilavı için:",
+      "1 çay bardağı pirinç (basmati ya da yasemin)",
+      "1 adet büyük boy kuru soğan",
+      "6 adet mantar",
+      "4 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı tereyağı",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "2,5 çay bardağı kaynar su",
+      "Arası ve üzeri için:",
+      "Dereotu",
+      "Zeytinyağı"
+    ],
+    "yapilis": [
+      "Hamsilerin kılçığını ayıklayıp yıkayın, süzgeçte suyunu süzün. Kağıt serili tepsiye dizip hafifçe tuzlayın, önceden ısıtılmış fırında 10-12 dakika pişirip kenarda bekletin.",
+      "Pilav için küçük doğranmış soğanı zeytinyağı ve tereyağında kavurun. İnce doğranmış mantarları ekleyip kavurmaya devam edin.",
+      "Tuzu, karabiberi ve yıkayıp süzdüğünüz pirinci ekleyin, kaynar suyu ilave edin. Kapağı kapalı, kısık ateşte suyunu çekene kadar pişirin.",
+      "Hamur malzemelerini yoğurup 6 bezeye ayırın ve 15 dakika dinlendirin.",
+      "Bezeleri yufka gibi açın. Kağıt serili tepsiye bir yufka koyup zeytinyağı sürün, üzerine ikinci yufkayı serin. Hamsileri dizin, üzerine pilavı yayıp doğranmış dereotu serpin. Aynı sırayla bir kat daha yapın: iki yufka, hamsi, pilav ve dereotu.",
+      "Kalan iki yufkayı üste serip zeytinyağı sürün. Önceden ısıtılmış 200 derece fırının orta rafında 35-40 dakika pişirin."
+    ]
+  },
+  {
+    "id": "hamur-003",
+    "baslik": "Evde Pizza",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "5 su bardağı un",
+      "1 paket instant maya (ya da yarım paket yaş maya)",
+      "1 yemek kaşığı toz şeker",
+      "Yarım yemek kaşığı tuz",
+      "4 yemek kaşığı zeytinyağı",
+      "2 su bardağı ılık su",
+      "Sosu için:",
+      "2 su bardağı domates sosu",
+      "2 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı fesleğen (kuru)",
+      "1 çay kaşığı kekik",
+      "Üzeri için:",
+      "Mozzarella peyniri (ya da kaşar, rendelenmiş)",
+      "Sucuk (isteğe bağlı)",
+      "Sosis (isteğe bağlı)",
+      "Domates kurusu (isteğe bağlı)",
+      "Mantar (isteğe bağlı)",
+      "Mısır (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Unu yoğurma kabına alıp ortasını havuz gibi açın. Mayayı, şekeri, tuzu, zeytinyağını ve ılık suyu yavaş yavaş ekleyerek yumuşak, ele yapışmayan bir hamur yoğurun.",
+      "Hamurun üzerini streç filmle örtüp yaklaşık 30 dakika mayalandırın.",
+      "Mayalanan hamuru unlu tezgaha alıp havasını alarak toparlayın ve 2 eşit parçaya bölün; ince hamurlu pizza isterseniz 3 parçaya bölebilirsiniz.",
+      "Her parçayı merdaneyle açıp unlanmış 40 cm'lik pizza tepsisine alın, kenarlarını elinizle düzeltin. Normal fırın tepsisine pişirme kağıdı serip ya da altına mısır unu serperek de hazırlayabilirsiniz.",
+      "Hamurun her yerini çatalla delin ki pişerken kabarmasın. Önceden ısıtılmış 200 derece fırında 10 dakika pişirin.",
+      "Bu sırada domates sosunu zeytinyağı, fesleğen ve kekikle karıştırın.",
+      "Yarı pişen hamuru fırından alıp sosu kenarlara kadar bolca sürün. Üzerine rendelenmiş mozzarella ya da kaşar, dilediğiniz gibi dilimlenmiş sucuk, sosis, domates kurusu, mantar ve mısır yerleştirin.",
+      "200 derece fırında peynirler eriyene kadar 20 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-004",
+    "baslik": "Mayalı Poğaça",
+    "porsiyon": 8,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 paket yaş maya",
+      "4 yemek kaşığı şeker",
+      "1 su bardağı ılık su",
+      "1 su bardağı ılık süt",
+      "1 su bardağı sıvı yağ",
+      "1 adet yumurta",
+      "1,5 tatlı kaşığı tuz",
+      "7 su bardağı un",
+      "Üzeri için:",
+      "Yumurta sarısı",
+      "Susam"
+    ],
+    "yapilis": [
+      "Ilık suyu, ılık sütü, yaş mayayı ve şekeri yoğurma kabına alıp maya eriyene kadar çırpın; karışım el yakmayacak kadar ılık olmalı. Üzerini streç filmle örtüp 10 dakika bekletin.",
+      "Sıvı yağı, yumurtayı ve tuzu ekleyip karıştırın. Unu azar azar ekleyerek iyice yoğurun, sonra unlu tezgahta bir süre daha yoğurun.",
+      "Hamuru kaba alıp üzerini streçleyin ve 1 saat mayalandırın.",
+      "Mayalanan hamuru birkaç kez yoğurarak havasını alın. Yumurta büyüklüğünde parçalar koparıp yuvarlayın ve yağlı kağıt serili tepsiye dizin.",
+      "Üzerlerine yumurta sarısı sürüp susam serpin, 20 dakika daha bekletin.",
+      "180 derece fırında 20-25 dakika pişirin. Bu ölçüden 16 poğaça çıkar. Kahvaltıda ekmek yerine ya da arasına peynir, domates koyup sandviç gibi servis edebilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-005",
+    "baslik": "Dereotlu Poğaça",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 çay bardağı sıvı yağ",
+      "1 çay bardağı yoğurt",
+      "1 paket kabartma tozu",
+      "1 çay kaşığı tuz",
+      "Yarım demet dereotu",
+      "1 adet yumurta",
+      "2,5-3 su bardağı un (aldığı kadar)",
+      "Üzeri için:",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Sıvı yağı, yoğurdu, kabartma tozunu, tuzu, ince kıyılmış dereotunu ve yumurtayı bir kaba alın. Unu yavaş yavaş ekleyerek yumuşak bir hamur yoğurun; hamur sert olursa poğaçalar da sert olur.",
+      "Hamurdan küçük bezeler yapıp yağlı kağıt serili fırın tepsisine dizin. Fırına vermeden önce bir süre dinlendirin.",
+      "Üzerlerine yumurta sarısı sürüp önceden ısıtılmış 180 derece fırında üzeri kızarana kadar pişirin. Bu ölçüden yaklaşık 11 poğaça çıkar; daha küçük yaparsanız 15-16 adet olur. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-006",
+    "baslik": "Pastane Poğaçası",
+    "porsiyon": 9,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 paket margarin (250 gr, oda sıcaklığında, ya da tereyağı)",
+      "1 yemek kaşığı instant maya",
+      "1 çay bardağı süt (125 ml, ılık)",
+      "1 çay bardağı sıvı yağ (125 ml)",
+      "2 adet yumurta (birinin sarısı üzeri için)",
+      "1 tatlı kaşığı tuz",
+      "2 yemek kaşığı şeker",
+      "6 su bardağı un",
+      "İçi için:",
+      "Peynir (lor, kaşar ya da beyaz peynir)"
+    ],
+    "yapilis": [
+      "Bir yumurtanın sarısını üzeri için ayırın. Yoğurma kabına ılık sütü, sıvı yağı, yumurtaları (ayırdığınız sarı hariç), şekeri, tuzu ve mayayı alıp karıştırın.",
+      "Oda sıcaklığındaki margarini ekleyin. Unu yavaş yavaş, kontrollü ekleyerek ele yapışmayan bir hamur yoğurun. Bu tarifte mayalandırma yapılmaz; daha kabarık poğaça isterseniz hamuru 1 saat mayalandırabilirsiniz.",
+      "Hamurdan avuç içi büyüklüğünde bezeler koparıp parmak uçlarınızla genişletin. Ortalarına peynir koyup iki ucunu kapatarak birleştirin ve tepsiye dizin.",
+      "Üzerlerine yumurta sarısı sürüp çatalla bastırarak çizgiler yapın.",
+      "Önceden ısıtılmış 200 derece fırında 20-25 dakika pişirin. Bu ölçüden 18 poğaça çıkar. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-007",
+    "baslik": "Açma",
+    "porsiyon": 10,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 su bardağı süt (200 ml, ılık)",
+      "1 su bardağı su (200 ml, ılık)",
+      "Yarım su bardağı sıvı yağ (100 ml)",
+      "1 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1 paket instant maya",
+      "4,5 su bardağı un",
+      "Sıvı yağ (tepsiye, bezelere ve tezgaha sürmek için)",
+      "Tereyağı (oda sıcaklığında)",
+      "Üzeri için:",
+      "Yumurta sarısı",
+      "Susam (isteğe bağlı)",
+      "Çörek otu (isteğe bağlı)",
+      "Mavi haşhaş (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Yoğurma kabına ılık sütü, ılık suyu, sıvı yağı, mayayı, şekeri ve tuzu alıp tel çırpıcıyla karıştırın. Unu yavaş yavaş ekleyerek yumuşak bir hamur yoğurun.",
+      "Hamurun üzerini streç film ve temiz bir bezle örtüp 1 saat mayalandırın.",
+      "Mayalanan hamuru unlu tezgahta toparlayıp 10 eşit parçaya (85-90 gr) bölün ve beze yapın.",
+      "Tepsinin tabanına çok az sıvı yağ yayıp bezeleri dizin, üzerlerine de sıvı yağ sürün. 15-20 dakika bekletin.",
+      "Bezeleri ters çevirip üzerlerine oda sıcaklığındaki tereyağından koyun. Yağlanmış tezgahta her bezeyi elinizle bastırarak açın, üzerindeki yağı hamura yedirin.",
+      "Hamurun kenarlarını içe doğru kıvırarak rulo yapın. Ruloyu kendi etrafında bir kez çevirip uçlarını birleştirerek halka şekli verin.",
+      "Açmaları pişirme kağıdı serili tepsiye aralıklı dizin. Üzerlerine bolca çırpılmış yumurta sarısı sürüp isterseniz susam, çörek otu ya da haşhaş serpin.",
+      "20 dakika daha mayalandırıp önceden ısıtılmış 190 derece fırında (alt-üst, fansız) yaklaşık 30 dakika pişirin. Sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-008",
+    "baslik": "Ispanaklı Gül Böreği",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet yufka",
+      "Sosu için:",
+      "6-7 yemek kaşığı yoğurt",
+      "Yarım su bardağı sıvı yağ",
+      "1 adet yumurta",
+      "İç harcı için:",
+      "1 kg ıspanak",
+      "Su (ıspanağı haşlamak için)",
+      "1 adet kuru soğan",
+      "1 yemek kaşığı domates salçası",
+      "Sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Üzeri için:",
+      "1 adet yumurta"
+    ],
+    "yapilis": [
+      "Ispanakları ayıklayıp hafifçe haşlayın ve süzün.",
+      "Yemeklik doğranmış soğanı sıvı yağda pembeleşene kadar kavurun. Salçayı, tuzu ve baharatları ekleyin.",
+      "Ispanakları ekleyip bir iki dakika kavurun. Harç çok kurursa biraz su ekleyin.",
+      "Sos için yoğurdu, sıvı yağı ve yumurtayı çırpın.",
+      "Yufkaları 4 parçaya bölün. Her parçaya yoğurtlu sos sürüp ıspanaklı harçtan serpin. Rulo şeklinde sarın, ruloyu kendi etrafında dolayarak gül şekli verin.",
+      "Börekleri yağlı kağıt serili tepsiye dizin. Üzerlerine çırpılmış yumurta sürün; yoğurtlu sos arttıysa yumurtayı sosa kırıp onu da sürebilirsiniz.",
+      "190 derece fırında altı üstü kızarana kadar pişirin. Patates, peynir ya da pırasalı iç harçla da yapabilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-009",
+    "baslik": "Lor Peynirli Poğaça",
+    "porsiyon": 5,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 su bardağı yoğurt",
+      "2 adet yumurta (birinin sarısı üzeri için)",
+      "1 çay bardağı sıvı yağ",
+      "1 tatlı kaşığı tuz",
+      "1 paket kabartma tozu",
+      "4 su bardağı un (aldığı kadar)",
+      "İçi için:",
+      "Lor peyniri",
+      "Maydanoz",
+      "Üzeri için:",
+      "Susam ya da çörek otu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Bir yumurtanın sarısını üzeri için ayırın. Derin bir kapta yoğurdu, yumurtaları ve sıvı yağı karıştırın; tuzu ekleyip bir kez daha karıştırın.",
+      "Kabartma tozunu ve unu yavaş yavaş ekleyerek ele yapışmayan bir hamur yoğurun. Yaklaşık 4 su bardağı un yeterlidir, kontrollü ekleyin.",
+      "İç harç için lor peynirini ve kıyılmış maydanozu karıştırın. Dilerseniz patatesli, sucuklu ya da sosisli iç harç da kullanabilirsiniz.",
+      "Hamuru önce 4 parçaya, sonra her parçayı 4'e bölerek 16 beze yapın. Her bezeyi elinizle bastırıp yassıltın, ortasına iç harçtan koyup kenarlarını kapatın ve yuvarlayın.",
+      "Poğaçaları yağlı kağıt serili tepsiye dizin. Üzerlerine ayırdığınız yumurta sarısını sürüp isterseniz susam ya da çörek otu serpin.",
+      "Mayalandırmadan, önceden ısıtılmış 175 derece fırında altı üstü kızarana kadar pişirin. Kabartma tozlu olduğu için pofuduk değil, kurabiyeye yakın bir doku verir. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-010",
+    "baslik": "Çıtır Simit",
+    "porsiyon": 12,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 su bardağı süt (ılık)",
+      "1 su bardağı su (ılık)",
+      "1 su bardağı sıvı yağ (bir parmak eksik)",
+      "1 yemek kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "1 küp yaş maya (ya da 1 küçük paket kuru maya)",
+      "Un (aldığı kadar)",
+      "Pekmezli sosu için:",
+      "Yarım çay bardağı üzüm pekmezi",
+      "Yarım çay bardağı su",
+      "Üzeri için:",
+      "Susam (bol, kavrulmuş)"
+    ],
+    "yapilis": [
+      "Sıvı malzemelerden başlayarak tüm hamur malzemelerini bir kaba alın. Unu azar azar ekleyerek kulak memesi yumuşaklığında bir hamur yoğurun.",
+      "Hamuru 30-45 dakika mayalandırın.",
+      "Mayalanan hamuru mandalina büyüklüğünde bezelere ayırın. Her bezeyi iki eşit parçaya bölüp uzatın, birbirine dolayarak simit şekli verin.",
+      "Pekmezi suyla karıştırın. Simitleri pekmezli suya batırıp bol susama bulayın ve fırın tepsisine dizin.",
+      "200 derece fırında üzeri nar gibi kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-011",
+    "baslik": "Sodalı Patatesli Börek",
+    "porsiyon": 8,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "8 adet yufka",
+      "İç harcı için:",
+      "6 adet patates",
+      "Su (patatesleri haşlamak için)",
+      "3 adet soğan",
+      "4 yemek kaşığı sıvı yağ",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı toz kırmızı biber",
+      "Yarım çay kaşığı pul biber",
+      "1 tatlı kaşığı tuz",
+      "Sosu için:",
+      "1 şişe maden suyu",
+      "Yarım su bardağı süt",
+      "Yarım su bardağı sıvı yağ",
+      "Üzeri için:",
+      "1 adet yumurta sarısı",
+      "Susam",
+      "Çörek otu"
+    ],
+    "yapilis": [
+      "Patatesleri haşlayıp ezin.",
+      "Soğanları küçük doğrayıp sıvı yağda pembeleşene kadar kavurun. Baharatları ve tuzu ekleyip 1-2 dakika daha kavurun.",
+      "Ezilmiş patatesleri ekleyip 5 dakika kavurun, ocaktan alıp soğumaya bırakın.",
+      "Ayrı bir kapta maden suyunu, sütü ve sıvı yağı karıştırın.",
+      "Bir yufkayı tezgaha serin. Yarısına sodalı karışımdan sürüp diğer yarısını üzerine kapatarak yarım daire yapın, üzerine de sodalı karışımdan sürün.",
+      "Yufkanın düz kenarına iç harçtan yerleştirin. Kenarları hafifçe içe katlayıp ne çok sıkı ne çok gevşek olacak şekilde rulo yapın. Tüm yufkalar için tekrarlayın.",
+      "Börekleri pişirme kağıdı serili tepsiye uzun uzun dizin. Üzerlerine yumurta sarısı sürüp susam ve çörek otu serpin.",
+      "Börekleri 3-4 parmak genişliğinde kesip önceden ısıtılmış 180 derece fırında yaklaşık 30 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-012",
+    "baslik": "Çiğ Börek",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4,5 su bardağı un",
+      "2 tatlı kaşığı tuz",
+      "1-1,5 su bardağı su",
+      "İç harcı için:",
+      "350 gr kıyma (orta yağlı, tek çekilmiş)",
+      "Yarım adet soğan",
+      "Karabiber",
+      "Tuz",
+      "Su (harcı sulandırmak için)",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Un, tuz ve suyu yoğurarak sert bir hamur elde edin; suyu kıvama göre göz kararı ayarlayın. Hamurun sert olması bu tarifin püf noktasıdır.",
+      "İç harç için kıymanın içine yarım soğanı rendeleyin. Tuzu ve karabiberi ekleyip biraz suyla kıymayı sulandırın.",
+      "Hamuru bezelere ayırıp ince açın. İç harçtan koyup katlayın; kenarları daha iyi yapışsın diye kenarlarından keserek kapatın.",
+      "Kızgın yağda alt üst kızartıp sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-013",
+    "baslik": "Şerit Poğaça",
+    "porsiyon": 5,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "250 ml süt (ılık)",
+      "2 yemek kaşığı şeker",
+      "1 paket yaş maya",
+      "1 çay bardağı sıvı yağ",
+      "1 adet yumurta akı",
+      "2 tatlı kaşığı tuz",
+      "3 su bardağı un",
+      "İçi için:",
+      "Peynir",
+      "Maydanoz",
+      "Üzeri için:",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Ilık sütü, şekeri ve yaş mayayı yoğurma kabında maya çözülene kadar karıştırın. Sıvı yağı, yumurta akını ve tuzu ekleyip tekrar karıştırın.",
+      "Unu yavaş yavaş ekleyerek yumuşak bir hamur yoğurun; un miktarı unun cinsine göre değişebilir. Üzerini temiz bir bezle örtüp yarım saat mayalandırın.",
+      "İç harç için peyniri ve kıyılmış maydanozu karıştırın; dilerseniz farklı bir iç harç da kullanabilirsiniz.",
+      "Az unlu tezgahta hamurdan ceviz büyüklüğünde parçalar koparın. Her parçayı oval şekilde açıp bıçakla şerit şeklinde kesikler atın.",
+      "İç harçtan koyup rulo yapın ve ay şekli verin.",
+      "Poğaçaları tepsiye dizip üzerlerine yumurta sarısı sürün ve 20 dakika mayalandırın.",
+      "Önceden ısıtılmış 190 derece fırında yaklaşık 20 dakika, altı üstü kızarana kadar pişirin. Fırında ısıtarak birkaç gün sonra da yumuşacık yiyebilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-014",
+    "baslik": "Haşhaşlı Mercimekli Afyon Bükmesi",
+    "porsiyon": 16,
+    "sure_dk": 80,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 litre su",
+      "2 yemek kaşığı yoğurt",
+      "2 yemek kaşığı sirke",
+      "1 yemek kaşığı tuz",
+      "Un (aldığı kadar)",
+      "Nişasta ve un (açmak için)",
+      "Arasına sürmek için:",
+      "150 gr tereyağı",
+      "1 çay bardağı zeytinyağı",
+      "1 çay bardağı sıvı yağ",
+      "1 su bardağı haşhaş",
+      "İç harcı için:",
+      "2 su bardağı yeşil mercimek",
+      "Sıcak su (mercimeği ıslatmak için)",
+      "2 adet kuru soğan",
+      "1 fincan sıvı yağ (soğanı kavurmak için)",
+      "Salça",
+      "Tuz",
+      "Karabiber",
+      "2 su bardağı sıcak su",
+      "Sıvı yağ (tepsiyi yağlamak için)"
+    ],
+    "yapilis": [
+      "Yoğurma kabına 5 su bardağı un koyun. Suyu, sirkeyi, yoğurdu ve tuzu ekleyin; unu kontrollü ekleyerek kulak memesinden biraz daha sıkı, pürüzsüz ve yumuşak bir hamur yoğurun. Üzerini örtüp en az yarım saat dinlendirin.",
+      "İç harç için mercimekleri yıkayıp sıcak suda ıslatın. Yemeklik doğranmış soğanları sıvı yağda kavurun, salçayı ekleyip biraz daha kavurun.",
+      "Süzülmüş mercimekleri ekleyip 1-2 kez karıştırın. Sıcak suyu ekleyin, kaynayınca altını kısın. Tuzu ve karabiberi ekleyip suyunu tamamen çekene ve mercimekler yumuşayana kadar pişirin. Harç tamamen soğumalı; sıcak olursa hamur kendini salar.",
+      "Tereyağını eritip zeytinyağıyla karıştırın ve soğumaya bırakın. Ayrı bir kapta haşhaşı sıvı yağla karıştırıp akışkan bir kıvam elde edin.",
+      "Dinlenen hamuru 4 eşit parçaya bölün. Unu ve nişastayı karıştırıp hamuru bununla açın; çok ince olması gerekmez. Üzerine tereyağlı karışımdan 3-4 kaşık gezdirip elinizle yayın, haşhaşlı karışımdan sürüp elinizle çekiştirerek biraz daha inceltin.",
+      "İlk yufkayı katlayıp kenara alın. İkinci yufkayı aynı şekilde açıp yağlayın; katladığınız ilk yufkayı ortasına koyup aralarına yağ ve haşhaş sürerek katlayın. Kapaklı bir kaba alıp buzdolabına kaldırın. Kalan iki yufkayla da aynısını yapın.",
+      "Hamuru buzdolabında en az 4 saat, mümkünse bir gece bekletin.",
+      "Buzdolabından çıkan hamuru biraz açıp 4 cm çapında parçalar kesin. Her parçayı merdaneyle açıp içine soğuk mercimekli harç koyun ve sıkıştırmadan kapatın. Ek yeri alta gelecek şekilde yağlı tepsiye dizin.",
+      "Üzerlerine yağı fazla, haşhaşı az olacak şekilde yağlı haşhaş sürün. 180 derece fırında kızarana kadar pişirin. Bu ölçü 2 tepsiliktir; 1 tepsi için malzemeleri yarıya indirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-015",
+    "baslik": "Tavada Su Böreği",
+    "porsiyon": 6,
+    "sure_dk": 95,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 adet yufka",
+      "125 gr tereyağı (eritilmiş)",
+      "1 adet yumurta",
+      "1,5 su bardağı su (300 ml)",
+      "5 yemek kaşığı sıvı yağ",
+      "İç harcı için:",
+      "350 gr beyaz peynir",
+      "Yarım demet maydanoz",
+      "Tuz (peynir tuzsuzsa, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Eritilmiş tereyağını biraz ılımaya bırakın; sıcak olursa yumurta pişer. Ardından yumurtayla çırparak sosu hazırlayın.",
+      "İç harç için beyaz peyniri ezip ince kıyılmış maydanozla karıştırın. Peynir tuzsuzsa biraz tuz ekleyin.",
+      "Yufkaları ikiye kesin. Bir yarımı tezgaha serip sostan sürün, iç harçtan serpiştirin ve kenarından ortaya doğru sarın. Tüm yufkaları aynı şekilde hazırlayın.",
+      "Sarılmış yufkaları tavaya ortadan başlayarak sarmal şekilde dolayın. Dilerseniz bu aşamada dondurucuya kaldırıp daha sonra pişirebilirsiniz.",
+      "Yufkaların üzerine suyu gezdirip 5 dakika bekletin, ardından tavada kalan fazla suyu süzün.",
+      "Sıvı yağı böreğin üzerine ve kenarlarına gezdirin. Önce orta ateşte, kızarmaya başlayınca kısık ateşte pişirin; yüksek ateşte içi çiğ kalıp dışı yanabilir. Eşit kızarması için tavayı ara ara sallayıp çevirin.",
+      "Altı kızarınca (yaklaşık 45 dakika) bir kapak yardımıyla ters çevirip tavaya geri alın ve üstünü de yaklaşık 30 dakika kızartın. Süre ocağınızın gücüne göre değişebilir.",
+      "Dilimleyip sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-016",
+    "baslik": "Biberli Ekmek",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1,5 çay kaşığı tuz",
+      "1 çay bardağı zeytinyağı",
+      "1 çay bardağı süt (ılık)",
+      "1 çay bardağı su (ılık)",
+      "1 paket instant maya",
+      "1 çay kaşığı şeker",
+      "Harcı için:",
+      "2 adet soğan",
+      "Yarım çay bardağı ceviz (dövülmüş)",
+      "Yarım çay bardağı susam",
+      "2 yemek kaşığı pul biber",
+      "1,5 yemek kaşığı biber salçası",
+      "1 çay bardağı zeytinyağı",
+      "Tuz",
+      "Yarım çay kaşığı kimyon",
+      "1 tatlı kaşığı kekik",
+      "1 çay kaşığı karabiber"
+    ],
+    "yapilis": [
+      "Unu yoğurma kabına alıp tuzu ekleyin ve ortasını çukur açın. Zeytinyağını, ılık sütü, ılık suyu, mayayı ve şekeri ekleyip iyice yoğurun.",
+      "Üzerini streçleyip temiz bir bezle örtün ve yaklaşık 1 saat mayalandırın.",
+      "Bu sırada harç için ince doğranmış soğanı, dövülmüş cevizi, susamı, pul biberi, biber salçasını ve zeytinyağını karıştırın. Tuzu, kimyonu, kekiği ve karabiberi ekleyip elinizle (eldivenle ya da kaşıkla) iyice karıştırın.",
+      "Mayalanan hamuru biraz yoğurarak havasını alın.",
+      "Porsiyonluk yapmak için hamurdan minik bezeler koparıp yuvarlayın, pişirme kağıdı serili tepsiye dizip elinizle bastırarak düzleştirin. Bütün olarak yapmak isterseniz hamurun tamamını yağlanmış ellerle tepsiye yayın.",
+      "Harcı hamurun üzerine bolca paylaştırın; ekmekler pişerken büyüyecektir. Bu ölçü bir fırın tepsisi içindir.",
+      "Önceden ısıtılmış 200 derece fırında (fansız) 25-30 dakika pişirin. İlk sıcağı çıkınca dilimleyip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-017",
+    "baslik": "Gonca Gül Böreği",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet yufka",
+      "75 gr tereyağı (eritilmiş)",
+      "İçi için:",
+      "Beyaz peynir (200 gr, ya da lor peyniri)",
+      "Maydanoz (7-8 dal)",
+      "Üzeri için:",
+      "1 adet yumurta sarısı",
+      "2 yemek kaşığı sıvı yağ",
+      "Çörek otu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "İç harç için beyaz peyniri çatalla iyice ezin, ince kıyılmış maydanozu ekleyip karıştırın.",
+      "Yufkaları dörde kesin. Bir parçaya eritilmiş tereyağı sürün.",
+      "Yufkanın ortasından tutup aynı yönde çevirerek burun. Ortasına iç harçtan koyup kenarda kalan parçaları üzerine kapatarak gül şekli verin. Tüm parçaları aynı şekilde hazırlayın.",
+      "Börekleri pişirme kağıdı serili tepsiye aralıklı dizin. Yumurta sarısını sıvı yağla karıştırıp üzerlerine bolca sürün; dilerseniz çörek otu serpin.",
+      "Önceden ısıtılmış 180 derece fırında yaklaşık 40 dakika, altı üstü kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-018",
+    "baslik": "Sakallı Poğaça",
+    "porsiyon": 8,
+    "sure_dk": 80,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 çay bardağı süt (ılık)",
+      "1 yemek kaşığı şeker",
+      "1 paket instant maya (10 gr)",
+      "1 tatlı kaşığı tuz",
+      "2 adet yumurta akı",
+      "1 çay bardağı yoğurt",
+      "1 çay bardağı sıvı yağ",
+      "Un (5-6 su bardağı)",
+      "Arası için:",
+      "200 gr labne peyniri",
+      "Üzeri için:",
+      "2 adet yumurta sarısı",
+      "1 çay bardağı kaşar peyniri (rendelenmiş)",
+      "Maydanoz (2 tutam, ince kıyılmış)"
+    ],
+    "yapilis": [
+      "Derin bir kapta ılık sütü, mayayı ve şekeri karıştırın. Üzerini kapatıp mayanın kabarması için 8-10 dakika bekletin.",
+      "Sıvı yağı, yumurta aklarını, yoğurdu ve tuzu ekleyip karıştırın. Unu yavaş yavaş ekleyerek yumuşak bir hamur yoğurun.",
+      "Üzerini streç filmle kapatıp sıcak bir ortamda 40-45 dakika mayalandırın. Bu sırada kaşar peynirini rendeleyin, maydanozu ince kıyın.",
+      "Hamurdan mandalina büyüklüğünde parçalar alıp yuvarlayın ve yağlı kağıt serili tepsiye dizin. Vaktiniz varsa 15-20 dakika tepsi mayası verin.",
+      "Üzerlerine yumurta sarısı sürüp 180 derece fırında 35-40 dakika, üzerleri kızarana kadar pişirin.",
+      "Poğaçalar ılıyınca ortalarından biraz kesin. İçlerine ve kesik kısmın ağzına labne sürün.",
+      "Labne sürülen kısmı rendelenmiş kaşara ve maydanoza bulayıp servis tabağına alın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-019",
+    "baslik": "Cepli Sandviç Poğaça",
+    "porsiyon": 8,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1,5 su bardağı su (ılık)",
+      "1 su bardağı süt (ılık)",
+      "1,5 yemek kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "1 paket instant maya",
+      "Yarım su bardağı sıvı yağ",
+      "Un (aldığı kadar)",
+      "Arası için:",
+      "Sıvı yağ",
+      "Üzeri için:",
+      "1 adet yumurta sarısı",
+      "Susam",
+      "Çörek otu",
+      "Servis için:",
+      "Peynir, domates ve maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Un hariç hamur malzemelerini yoğurma kabında karıştırın. Unu azar azar ekleyerek yumuşak bir hamur yoğurun ve en az 1 saat mayalandırın.",
+      "Mayalanan hamurdan limon büyüklüğünde parçalar koparıp yuvarlayın.",
+      "Her bezeyi merdaneyle ya da elinizle pasta tabağından biraz küçük açın. Üzerine sıvı yağ sürüp ikiye katlayın (D şeklinde olacak). Üstüne yine sıvı yağ sürüp bir kez daha katlayın.",
+      "Yağlı kağıt serili tepsiye dizip 15 dakika tepside mayalandırın.",
+      "Üzerlerine yumurta sarısı sürüp susam ve çörek otu serpin. Önceden ısıtılmış 180 derece fırında 35-40 dakika pişirin.",
+      "Sandviçler soğuyunca katlarını açıp aralarına peynir, domates ve maydanoz koyarak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-020",
+    "baslik": "Kırpık Tava Böreği",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 adet yufka",
+      "2 adet yumurta",
+      "Yarım su bardağı süt",
+      "Beyaz peynir (100-150 gr)",
+      "Maydanoz",
+      "4 yemek kaşığı sıvı yağ"
+    ],
+    "yapilis": [
+      "Yumurtaları ve sütü çırpın. Ufalanmış peyniri ve kıyılmış maydanozu ekleyip karıştırın.",
+      "Yufkayı önce ikiye kesin, sonra 1 cm'lik ince şeritler halinde doğrayın. Şeritleri karışıma ekleyip karıştırın.",
+      "Yapışmaz tavada 2 yemek kaşığı sıvı yağı ısıtın. Karışımı döküp yayın ve orta ateşte altı kızarana kadar pişirin.",
+      "Böreği bir kapak yardımıyla tavadan alın. Tavaya kalan sıvı yağı ekleyip böreği ters çevirerek diğer yüzünü de kızartın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-021",
+    "baslik": "Milföy Mantısı",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Milföy (6 yaprak)",
+      "İç harcı için:",
+      "250 gr kıyma",
+      "1 adet küçük boy soğan",
+      "1 diş sarımsak",
+      "1 tutam maydanoz",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı pul biber",
+      "Üzeri için:",
+      "1 kase yoğurt (sarımsaklı)",
+      "1 yemek kaşığı tereyağı",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "İç harç için soğanı küçük küçük doğrayın, maydanozu çok ince kıyın.",
+      "Kıymayı, soğanı, maydanozu, ezilmiş sarımsağı, tuzu, karabiberi ve pul biberi bir kapta iyice yoğurun.",
+      "Milföylerin buzu biraz çözülünce her birini 18 parçaya kesin. Tamamen çözülünce kesmek zorlaşır, bu yüzden hafif donukken kesin.",
+      "Her parçanın ortasına iç harçtan koyup köşelerinden mantı gibi kapatın ve yağlı kağıt serili tepsiye dizin.",
+      "180 derece fırında yaklaşık 30 dakika, mantılar kızarana kadar pişirin.",
+      "Tavada tereyağını eritip pul biberi ve naneyi ekleyerek kızdırın.",
+      "Fırından alınan mantıların üzerine sarımsaklı yoğurt döküp sosu gezdirerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-022",
+    "baslik": "Minik Kıymalı Pide",
+    "porsiyon": 6,
+    "sure_dk": 65,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 su bardağı süt (ılık)",
+      "1 çay bardağı sıvı yağ",
+      "1 yemek kaşığı kuru maya",
+      "1 adet yumurta akı",
+      "1 tatlı kaşığı tuz",
+      "1 yemek kaşığı şeker",
+      "Un (aldığı kadar, yaklaşık 3,5 su bardağı)",
+      "Harcı için:",
+      "150 gr kıyma",
+      "1 adet kuru soğan",
+      "1 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı su",
+      "1 tatlı kaşığı biber salçası",
+      "1 adet sivri biber",
+      "Kapya biber (1 küçük ya da yarım büyük)",
+      "Bir tutam maydanoz",
+      "Yarım çay kaşığı karabiber",
+      "Tuz",
+      "Pul biber",
+      "Kenarları için:",
+      "1 adet yumurta sarısı",
+      "Sıvı yağ (pişince kenarlara sürmek için)"
+    ],
+    "yapilis": [
+      "Ilık sütü, şekeri ve mayayı yoğurma kabında karıştırın; köpürene kadar yaklaşık 5 dakika bekletin.",
+      "Sıvı yağı, yumurta akını ve tuzu ekleyin. Unu yavaş yavaş ekleyerek kulak memesi kıvamında bir hamur yoğurun.",
+      "Üzerini streç filmle ve temiz bir örtüyle kapatıp iki katına çıkana kadar mayalandırın.",
+      "Hamurdan mandalinadan biraz küçük parçalar alıp yuvarlayın. Yağlı kağıt serili tepsiye, büyütüldüklerinde birbirine değmeyecek şekilde aralıklı dizin. Üzerlerini bezle örtüp iç harç hazırlanana kadar dinlendirin.",
+      "İç harç için kıymayı, küçük doğranmış soğanı, ince doğranmış biberleri, salçayı, sıvı yağı, kıyılmış maydanozu, suyu, tuzu ve baharatları elinizle iyice yoğurun.",
+      "Bezeleri hafifçe bastırıp yassıltın. Parmak uçlarınızla ortadaki hamuru kenarlara doğru iterek çukurlaştırın; ortayı olabildiğince inceltin ki fırında fazla kabarmasın. Ortalarına çatal batırın.",
+      "İç harcı hamurlara paylaştırıp ortalarına yayın. Kenarlarına yumurta sarısı sürüp yaklaşık 10 dakika tepside dinlendirin.",
+      "Kıymalı kısma elinizle tekrar bastırıp önceden ısıtılmış 200 derece fırında kızarana kadar pişirin.",
+      "Fırından çıkar çıkmaz kenarlarına fırçayla sıvı yağ sürün ve ılıyınca servis edin. Bu ölçüyle 18 adet pide çıkar. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-023",
+    "baslik": "Kaşarlı Peynirli Simit Poğaça",
+    "porsiyon": 8,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 su bardağı süt (ılık)",
+      "1 paket yaş maya (42 gr)",
+      "2 adet yumurta",
+      "Yarım su bardağı sıvı yağ",
+      "1 tatlı kaşığı mahlep",
+      "2 tatlı kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "Un (4-4,5 su bardağı)",
+      "İç harcı için:",
+      "2 su bardağı kaşar peyniri (rendelenmiş)",
+      "200 gr beyaz peynir",
+      "Bulamak için:",
+      "Yarım su bardağı su",
+      "2 yemek kaşığı pekmez",
+      "Susam (bolca)"
+    ],
+    "yapilis": [
+      "Mayayı, ılık sütü ve şekeri yoğurma kabında eritin. Yumurtaları, sıvı yağı, mahlebi ve tuzu ekleyin; unu azar azar ekleyerek ele yapışmayan bir hamur yoğurun.",
+      "Üzerini örtüp 40 dakika mayalandırın.",
+      "Hamurdan mandalina büyüklüğünde bezeler alıp elinizle çay tabağından biraz büyük açın. Ortasına biraz beyaz peynir ve kaşar koyun.",
+      "Uçlarından başlayarak ortada birleşecek şekilde toplayıp ağzını açılmayacak şekilde iyice kapatın. Kapanan yer alta gelecek şekilde ters çevirin.",
+      "Pekmezi suyla karıştırın. Poğaçaları önce pekmezli suya, sonra susama bulayıp tepsiye dizin ve 20 dakika tepside mayalandırın.",
+      "Poğaçaların tam ortasını bıçakla keserek açın ve açılan yerlere çok az kaşar koyun.",
+      "Isıtılmamış fırına koyup 200 derecede kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-024",
+    "baslik": "Karnıyarık Börek",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet yufka",
+      "1 çay bardağı süt",
+      "Yarım çay bardağı sıvı yağ",
+      "İç harcı için:",
+      "1 adet kuru soğan",
+      "1 kase kıyma",
+      "2 adet domates",
+      "2 adet yeşil biber",
+      "1 tatlı kaşığı salça",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Sıvı yağ (soğanı kavurmak için)",
+      "Üzeri için:",
+      "1 adet yumurta"
+    ],
+    "yapilis": [
+      "Soğanı minik doğrayıp sıvı yağda pembeleşene kadar kavurun. Doğranmış biberleri ve kıymayı ekleyip iyice kavurun.",
+      "Rendelenmiş ya da minik doğranmış domatesi, salçayı ve baharatları ekleyin. Kapağı kapalı, kısık ateşte domatesler iyice eriyene kadar pişirip kenara alın. Dilerseniz harca patates de ekleyebilirsiniz.",
+      "Sütü ve sıvı yağı karıştırın. Bir yufkayı serip yarısına bu karışımdan sürün, diğer yarısını üzerine kapatın ve üstünü de bolca ıslatın.",
+      "Yufkayı büyüklüğüne göre 6-8 üçgen parçaya bölün. Her parçaya biraz iç harç koyup kenarlarından katlayarak sarın ve tepsiye dizin. Kalan yufkalarla da aynısını yapın.",
+      "Her böreğin üzerine bıçakla, tabanına kadar inmeden bir çizik atın.",
+      "Üzerlerine çırpılmış yumurta sürüp 185 derece fırında kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-025",
+    "baslik": "Şiş Mantısı",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "3 adet yufka",
+      "İç harcı için:",
+      "250 gr kıyma",
+      "1 adet küçük boy soğan",
+      "1 diş sarımsak",
+      "1 tutam maydanoz",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı pul biber",
+      "Kızartmak için sıvı yağ",
+      "Üzeri için:",
+      "1 kase yoğurt (sarımsaklı)",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı domates salçası",
+      "1-2 yemek kaşığı sıcak su",
+      "1 çay kaşığı pul biber",
+      "Maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Yufkaları ikiye katlayıp ortadan kesin. Kullanacağınız 3,5 ya da 4 numara örgü şişinin boyuna göre kenarlardaki fazlalıkları da kesin.",
+      "İç harç için kıymayı, ince kıyılmış maydanozu, soğanı, sarımsağı, tuzu, pul biberi ve karabiberi yoğurun.",
+      "Uzun yufka parçalarının bir ucuna kıymalı harçtan ince bir şerit yerleştirin. Harcın üzerini bir kat yufkayla kapatıp şişi yerleştirin ve yufkayı şişin etrafına sıkıca rulo yapın.",
+      "Yufkanın ucuna fırçayla su sürüp yapıştırın ve şişi dikkatlice çıkarın. Tüm yufkaları aynı şekilde sarın.",
+      "Ruloları birer parmak genişliğinde kesin. Bol kızgın yağda altın sarısı olana kadar kızartıp kağıt havlu serili tabağa alın.",
+      "Sos için tereyağını eritin, pul biberi ve salçayı ekleyip karıştırın. Sıcak suyu ekleyip 1-2 tur karıştırarak ocaktan alın.",
+      "Mantıları servis tabağına alıp üzerine önce sarımsaklı yoğurt, ardından salçalı sos gezdirin. Dilerseniz kıyılmış maydanoz serpip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-026",
+    "baslik": "Arnavut Böreği",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "5 su bardağı un",
+      "2 yemek kaşığı sirke",
+      "1 tatlı kaşığı tuz",
+      "2-2,5 su bardağı su",
+      "Nişasta (açmak için)",
+      "Aralarına sürmek için:",
+      "1 çay bardağı sıvı yağ",
+      "2 yemek kaşığı tereyağı",
+      "İç harcı için:",
+      "1 kg ıspanak (sadece yaprakları)",
+      "2 adet kuru soğan",
+      "1 adet yumurta",
+      "250 gr lor peyniri",
+      "1 tatlı kaşığı tuz",
+      "Sıvı yağ (tepsiyi yağlamak için)"
+    ],
+    "yapilis": [
+      "Unu, tuzu ve sirkeyi karıştırma kabına alın. Suyu azar azar ekleyerek kulak memesi kıvamında bir hamur yoğurun; yaklaşık 2 su bardağı su yetebilir.",
+      "Hamuru iki eşit parçaya, her parçayı da 10'ar bezeye bölün; toplam 20 beze olacak.",
+      "Sıvı yağı ve tereyağını küçük bir cezvede tereyağı eriyene kadar ısıtıp ocaktan alın.",
+      "Bezeleri çok az nişastayla yemek tabağı büyüklüğünde açın. Aralarına birer yemek kaşığı yağ sürerek ilk 10 bezeyi üst üste dizin. Kalan 10 bezeyle de aynısını yapın; 10'ar katlı iki hamur olacak. Hamurları 1 saat dinlendirin.",
+      "Bu sırada ıspanakların yapraklarını ayıklayıp yıkayın ve doğrayın. Tuzu ekleyip elinizle biraz ovalayın. Küçük doğranmış soğanı, yumurtayı ve lor peynirini ekleyip karıştırın.",
+      "Dinlenen hamurlardan birini elinizle çeke çeke tepsi büyüklüğünde açın ve kenarlardan biraz sarkacak şekilde yağlanmış tepsiye yerleştirin. İç harcı üzerine yayın.",
+      "Diğer hamuru da aynı şekilde açıp harcın üzerine kapatın. Sarkan kenarları üst katın üzerine katlayın.",
+      "Tepsinin tam ortasına bir kase koyup böreği bıçakla dilimleyin. 190 derece fırında üzeri kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-027",
+    "baslik": "Kayseri Yağlaması",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 su bardağı su (ılık, 200 ml)",
+      "1 su bardağı süt (ılık, 200 ml)",
+      "2 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "1 paket instant maya",
+      "5 su bardağı un",
+      "Kıymalı harcı için:",
+      "600 gr kıyma",
+      "2 adet kuru soğan",
+      "1 adet yeşil biber",
+      "1 adet kırmızı biber",
+      "2 diş sarımsak",
+      "1 çay bardağı sıvı yağ (125 ml)",
+      "1 yemek kaşığı domates salçası",
+      "2 adet orta boy domates (rendelenmiş)",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "Kimyon",
+      "1 su bardağı sıcak su (200 ml)",
+      "Servis için:",
+      "2 su bardağı yoğurt",
+      "1 diş sarımsak",
+      "Yarım çay kaşığı tuz",
+      "Maydanoz"
+    ],
+    "yapilis": [
+      "Hamur için unu, mayayı, tuzu ve şekeri yoğurma kabında karıştırın. Sütü, suyu ve sıvı yağı ekleyip yumuşak bir hamur yoğurun.",
+      "Üzerini streçleyip temiz bir bezle örtün ve 40 dakika mayalandırın.",
+      "Harç için kıymayı yapışmaz tavada ezerek kavurun. Rengi dönüp suyunu çekince sıvı yağı ekleyin; dilerseniz zeytinyağı ve tereyağı karışımı da kullanabilirsiniz.",
+      "Doğranmış soğanı, sarımsağı, kırmızı ve yeşil biberi ekleyip kavurun. Salçayı, karabiberi, kimyonu, pul biberi ve tuzu ekleyip karıştırın.",
+      "Rendelenmiş domatesi ekleyip karıştırın. Sıcak suyu ilave edin ve kıyma suyunu çekene kadar kısık ateşte 8-10 dakika pişirin.",
+      "Mayalanan hamuru kenarlardan içe doğru toplayarak havasını alın. 12 eşit parçaya bölüp beze yapın ve kurumamaları için üzerlerini streç filmle örtün.",
+      "Unlu tezgahta her bezeyi servis tabağı büyüklüğünde açın ve fazla ununu silkeleyin. Isıtılmış yapışmaz tavada orta ateşte, sık sık çevirerek pişirin.",
+      "Pişen lavaşı geniş bir tabağa alıp üzerine kıymalı harçtan yayın. Lavaşları aralarına harç koyarak üst üste dizin; harç bitene kadar devam edin.",
+      "Yoğurdu ezilmiş sarımsak ve tuzla çırpıp üzerine gezdirin. Dilerseniz kıyılmış maydanoz serpin ve dilimleyerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-028",
+    "baslik": "Sigara Böreği",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 adet yufka",
+      "Beyaz peynir (200 gr, ya da lor peyniri)",
+      "Çeyrek demet maydanoz",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Yufkaları ortadan ikiye kesin. İki parçayı üst üste koyup 6 eşit üçgen olacak şekilde kesin. Kalan yufkaları da aynı şekilde hazırlayın.",
+      "Ezilmiş peyniri ve kıyılmış maydanozu karıştırın. Lor gibi yağsız bir peynir kullanırsanız harç yufkadan taşmaz.",
+      "Her üçgenin geniş ucuna bir kaşık harç koyun. Kenarları içe katlayıp sıkıca rulo yapın; ucunu hafifçe suyla ıslatarak kapatın ki açılmasın.",
+      "Börekleri kızgın yağda çevirerek altın sarısı olana kadar kızartın. Bu ölçüyle 36 börek çıkar; dilerseniz bir kısmını dondurucuda saklayıp istediğiniz zaman kızartabilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-029",
+    "baslik": "Venedik Poğaçası",
+    "porsiyon": 12,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 adet yumurta",
+      "100 gr tereyağı (oda sıcaklığında)",
+      "1 çay bardağı süt (ılık)",
+      "1,5 tatlı kaşığı şeker",
+      "1,5-2 tatlı kaşığı tuz",
+      "Yarım paket instant maya",
+      "1 adet havuç (ince rendelenmiş)",
+      "Yarım demet dereotu",
+      "Un (aldığı kadar)",
+      "İçi için:",
+      "Beyaz peynir",
+      "Üzeri için:",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Oda sıcaklığındaki tereyağını, ılık sütü, oda sıcaklığındaki yumurtaları, tuzu, şekeri ve mayayı karıştırma kabına alın; krema kıvamına gelene kadar elle karıştırın.",
+      "Elenmiş unu ekleyerek ele yapışmayan yumuşak bir hamur yoğurun. Kabın üzerini streçleyip 1 saat mayalandırın.",
+      "Mayalanan hamura ince kıyılmış dereotunu ve rendelenmiş havucu ekleyip iyice dağılana kadar yoğurun.",
+      "Hamurdan yumurta büyüklüğünde parçalar koparıp yuvarlayın. Elinizle açıp ortasına ezilmiş beyaz peynir koyun, kapatıp yağlı kağıt serili tepsiye dizin. Dilerseniz iç harcı değiştirebilir ya da poğaçaları sade yapabilirsiniz.",
+      "Tepside 10 dakika mayalandırın, ardından üzerlerine fırçayla yumurta sarısı sürün.",
+      "Önceden ısıtılmış 180 derece fırında yaklaşık 25 dakika, güzelce kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-030",
+    "baslik": "Kıymalı Kaşarlı Krep",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Krep için:",
+      "2 adet yumurta",
+      "1,5 su bardağı un",
+      "1,5 su bardağı süt",
+      "Tuz",
+      "Tereyağı ya da sıvı yağ (pişirmek için)",
+      "İç harcı için:",
+      "200 gr kıyma",
+      "3-4 adet biber",
+      "1 adet küçük boy soğan",
+      "2 adet domates (rendelenmiş)",
+      "1 tatlı kaşığı salça",
+      "Tereyağı",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Üzeri için:",
+      "Kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "İç harç için soğanı tereyağında kavurun, kıymayı ekleyip güzelce kavurun.",
+      "Doğranmış biberleri ve rendelenmiş domatesi ekleyin. Salçayı, tuzu ve baharatları ekleyip harç iyice pişene kadar pişirin; suyunu çekerse 1 çay bardağı su ekleyebilirsiniz.",
+      "Krep için unu ve sütü çırpın. Yumurtaları ekleyip topak kalmayana kadar çırpın, tuzu ilave edin.",
+      "Yapışmaz tavada 1 çay kaşığı tereyağını ya da sıvı yağı eritin. Bir kepçe hamur döküp tavaya yayın ve orta ateşte iki tarafını da pişirin. Hamur bitene kadar devam edin.",
+      "Her krebin içine kıymalı harçtan koyup paçanga böreği gibi sarın ve fırın kabına yan yana dizin. Kalan harcı kreplerin üzerine dökün.",
+      "Üzerine rendelenmiş kaşar serpip önceden ısıtılmış 180 derece fırında kaşarlar eriyene kadar bekletin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-031",
+    "baslik": "Patatesli Gözleme",
+    "porsiyon": 8,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "6 su bardağı un",
+      "1 tatlı kaşığı kuru maya",
+      "Yarım su bardağı su (ılık, maya için)",
+      "1,5 tatlı kaşığı tuz",
+      "2 su bardağı su (ılık)",
+      "İç harcı için:",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "Tuz",
+      "Pul biber",
+      "Karabiber",
+      "6 adet patates (haşlanmış)",
+      "Üzeri için:",
+      "Tereyağı"
+    ],
+    "yapilis": [
+      "Unu yoğurma kabına alıp ortasını havuz gibi açın. Kuru mayayı ve yarım su bardağı ılık suyu ekleyip hafifçe karıştırın, mayanın aktifleşmesi için 5 dakika bekleyin.",
+      "Tuzu ekleyin, kalan ılık suyu azar azar ilave ederek ele yapışmayan yumuşak bir hamur yoğurun. Üzerini streç filmle örtüp iç harç hazırlanana kadar mayalandırın.",
+      "İç harç için sıvı yağda rendelenmiş soğanı kavurun. Salçayı, tuzu, pul biberi ve karabiberi ekleyip 1-2 dakika kavurun.",
+      "Haşlayıp ezdiğiniz patatesi ekleyip karıştırın, ocaktan alıp soğumaya bırakın.",
+      "Hamuru 8 eşit bezeye bölün. Her bezeyi unlanmış tezgahta servis tabağından biraz büyük açın.",
+      "Hamurun yarısına patatesli harçtan yayın, D şeklinde kapatıp kenarlarına hafifçe bastırın.",
+      "Gözlemeleri saçta ya da tavada çevirerek iki tarafını da güzelce pişirin. Sıcakken üzerine tereyağı sürüp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-032",
+    "baslik": "Bazlama",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3-4 su bardağı un",
+      "Yarım paket yaş maya (ya da 1,5 tatlı kaşığı instant maya)",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı şeker",
+      "2 su bardağı su (ılık, kontrollü ekleyin)"
+    ],
+    "yapilis": [
+      "Yaş mayayı şekerle karıştırıp biraz ılık suyla eritin.",
+      "Unu yoğurma kabına alın, maya karışımını ve tuzu ekleyin. Ilık suyu yavaş yavaş ekleyerek iyice yoğurun.",
+      "Üzerini temiz bir bezle örtüp ılık bir yerde, 1-2 katına çıkıp göz göz olana kadar mayalandırın.",
+      "Hamurdan portakal büyüklüğünde parçalar koparın. Hafif unlanmış sofra bezinde oklava ya da merdaneyle yarım santimden biraz kalın açın.",
+      "Açılan bazlamaların üzerini sofra beziyle örtüp kabarana kadar tekrar mayalandırın.",
+      "Bazlamayı hafif kızmış yağsız tavaya alın. Altı iyice pişmeden 1-2 dakika sonra çevirin, 1-2 dakika sonra yeniden çevirin; iki tarafı da kabarıp kızarınca ocaktan alın.",
+      "Sıcak bazlamaları dilerseniz arasına tereyağı ya da peynir koyarak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-033",
+    "baslik": "Sade Katmer",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 su bardağı süt (ılık)",
+      "1,5 çay kaşığı tuz",
+      "1 çay kaşığı kuru maya",
+      "Un (yaklaşık 2,5 su bardağı)",
+      "İçi için:",
+      "2 yemek kaşığı tereyağı (eritilmiş)",
+      "2 yemek kaşığı sıvı yağ",
+      "Üzeri için:",
+      "Tereyağı"
+    ],
+    "yapilis": [
+      "Un hariç hamur malzemelerini yoğurma kabında karıştırın. Unu yavaş yavaş ekleyerek ele yapışmayan yumuşak bir hamur yoğurun ve ikiye bölün.",
+      "Eritilmiş tereyağını sıvı yağla karıştırın.",
+      "Bezelerden birini unlayarak merdaneyle yufka büyüklüğünde açın. Üzerine yağ karışımından 4-5 kaşık gezdirip fırçayla her yere yayın.",
+      "Yufkayı enine ikiye keserek iki yarım daire elde edin. Her birini rulo yapıp kendi içine kıvırın. Diğer bezeyle de aynısını yapın; toplam 4 katmer olacak.",
+      "Kıvrılmış katmerlerin üzerini örtüp yağın donması için 1 saat buzdolabında bekletin.",
+      "Her katmere çok az un serpip merdaneyle tabak büyüklüğünde açın ve kızgın tavada arkalı önlü kızartın.",
+      "Tavadan alınca üzerine tereyağı sürün; pişerken değil pişince yağlamak katmeri daha yumuşak yapar. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-034",
+    "baslik": "Karadeniz Pidesi",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1 paket instant maya",
+      "1 yemek kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "Su (ılık, yaklaşık 1 su bardağı)",
+      "İç harcı için:",
+      "300 gr kıyma",
+      "1 adet yeşil biber",
+      "2 adet domates",
+      "1 adet soğan",
+      "Salça (yaklaşık 1 tatlı kaşığı)",
+      "Kimyon",
+      "Karabiber",
+      "Tuz",
+      "Kenarları için:",
+      "1 adet yumurta sarısı",
+      "1 yemek kaşığı yoğurt (sulu)",
+      "Üzeri için:",
+      "2 adet yumurta"
+    ],
+    "yapilis": [
+      "Ilık suyu yoğurma kabına alıp mayayı ve şekeri ekleyerek karıştırın. Unu ve tuzu ekleyip yoğurmaya başlayın.",
+      "Bir kaseye ayrıca ılık su koyun; elinizi ıslatarak yoğurmaya devam edin ve yumuşak, ele yapışmayan bir hamur elde edin. Üzerini kapatıp mayalandırın.",
+      "İç harç için soğanı ve domatesi rondodan geçirin, biberi ince doğrayın. Kıymayla karıştırıp salçayı, kimyonu, karabiberi ve tuzu ekleyerek harmanlayın.",
+      "Mayalanan hamuru bezelere ayırın ve unlu zeminde ince uzun açın. Üzerine kıymalı harç yayıp kenarlarını üzerine doğru kapatın ve yağlı kağıt serili tepsiye alın. Diğer bezelerle de aynısını yapın.",
+      "Yumurta sarısını yoğurtla karıştırıp pidelerin kenarlarına sürün.",
+      "180 derece fırında kenarları hafif kızarmaya başlayana kadar pişirin. Ardından iyice çırpılmış yumurtadan kaşıkla kıymaların üzerine yayıp yumurta pişene kadar fırına geri verin.",
+      "Dilimleyip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-035",
+    "baslik": "Kruvasan",
+    "porsiyon": 8,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "200 gr un (2 su bardağı)",
+      "30 gr şeker (1,5 yemek kaşığı)",
+      "Yarım paket yaş maya (20 gr)",
+      "4 gr tuz (1 çay kaşığı)",
+      "40 gr tereyağı (2 yemek kaşığı, eritilip hafif kahverengileştirilmiş)",
+      "95 ml süt (yaklaşık yarım su bardağı)",
+      "Ara katları için:",
+      "100 gr tereyağı (yumuşatılıp kare şekli verilmiş, soğutulmuş)",
+      "Üzeri için:",
+      "1 yemek kaşığı süt",
+      "1 adet yumurta sarısı",
+      "Parlatmak için:",
+      "Yarım su bardağı şeker",
+      "Yarım su bardağı su"
+    ],
+    "yapilis": [
+      "Ara katlar için tereyağını önceden yumuşatıp bir poşet içinde kare şekli verin ve buzdolabında soğutun.",
+      "Unu, tuzu, şekeri, mayayı ve sütü bir kapta karıştırın. Eritilip oda sıcaklığına gelmiş tereyağını ekleyin ve hamuru pürüzsüz olana kadar 10 dakika yoğurun. 1 saat mayalandırın.",
+      "Mayalanan hamuru unlu tezgahta merdaneyle 30x15 cm'lik bir dikdörtgen olacak şekilde açın; ölçüler önemli. 20 dakika buzdolabında soğutun.",
+      "Soğuk tereyağını hamurun ortasına koyup zarf gibi katlayın, ardından tekrar ikiye katlayarak tereyağını içine hapsedin. Streçe sarıp 1 saat buzdolabında dinlendirin. Hamuru yeniden açıp zarf gibi katlama işlemini bir kez daha tekrarlayın.",
+      "Hamuru merdaneyle uzunlamasına açın, dilerseniz kenarlarını düzeltin ve bıçakla uzun üçgenler halinde kesin. Her üçgeni geniş tarafından rulo yapıp kruvasan şekli verin.",
+      "Pişirme kağıdı serili tepsiye dizip 1 saat mayalandırın.",
+      "Yumurta sarısını sütle karıştırıp üzerlerine sürün. Önceden ısıtılmış 180 derece fırında, alt-üst fansız ayarda yaklaşık 17 dakika, güzelce kızarana kadar pişirin; fırınınıza göre süre uzayabilir.",
+      "Parlaklık için şekerle suyu kaynatıp kruvasanların üzerine sürün; dilerseniz kayısı reçeli de kullanabilirsiniz. Aynı hamurla içine çikolata koyarak çikolatalı ekmek de yapabilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-036",
+    "baslik": "İzmir Boyozu",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1,5 su bardağı su (ılık)",
+      "1 tatlı kaşığı tuz (tepeleme)",
+      "1 tatlı kaşığı şeker (tepeleme)",
+      "Arasına sürmek için:",
+      "6 yemek kaşığı tereyağı (tepeleme, yumuşak; ya da margarin)",
+      "Sıvı yağ (bezeleri ve tepsiyi yağlamak için)"
+    ],
+    "yapilis": [
+      "Unu, tuzu ve şekeri yoğurma kabında karıştırın. Suyu azar azar ekleyerek ele yapışmayan yumuşak bir hamur yoğurun.",
+      "Hamuru 6 eşit bezeye bölüp yuvarlayın. Bir tabağa alıp üzerlerini sıvı yağ ya da eritilmiş tereyağıyla yağlayın, poşetle örtüp 20 dakika dinlendirin.",
+      "3 bezeyi elinizle küçük pasta tabağı büyüklüğünde açın. Her birinin ortasına, kenarlara gelmeyecek şekilde 2 yemek kaşığı yumuşak tereyağı sürün.",
+      "Kalan 3 bezeyi de açıp yağ sürmeden üzerlerine kapatın, kenarlarını parmak uçlarınızla bastırarak yapıştırın. Poşetle örtüp 50 dakika dinlendirin.",
+      "Her hamuru tezgahta, çarşaf böreği gibi elinizle çekiştirerek olabildiğince ince açın; küçük yırtıklar sorun olmaz. Uçlarını ortada birleştirerek zarf gibi katlayın ve rulo yapın. Rulolara poşet geçirip 30 dakika bekletin.",
+      "Her ruloyu elinizle 4 parçaya bölün. Parçaları dik tutup bir ucunu içe doğru bastırarak şekil verin ve yağlanmış tepsiye dizin.",
+      "Üzerlerine ezmeden hafifçe bastırıp biraz yassılaştırın. Poşetle örtüp 50-60 dakika dinlendirin.",
+      "Önceden ısıtılmış 200 derece fırında, alt-üst ayarda 20-25 dakika, altı üstü kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-037",
+    "baslik": "Sokak Simidi",
+    "porsiyon": 6,
+    "sure_dk": 65,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1,5 tatlı kaşığı tuz",
+      "1 yemek kaşığı instant maya",
+      "2 su bardağı su (ılık)",
+      "Bulamak için:",
+      "1 çay bardağı üzüm pekmezi",
+      "Yarım çay bardağı su",
+      "Dışı için:",
+      "3 su bardağı susam"
+    ],
+    "yapilis": [
+      "Unu ve tuzu karıştırma kabında karıştırıp ortasını havuz gibi açın. Mayayı ve ılık suyu ortaya ekleyip karıştırın.",
+      "Kenardaki undan azar azar alarak yoğurun ve ele yapışmayan kulak memesi kıvamında bir hamur elde edin. Üzerini streç film ve temiz bir bezle örtüp 1 saat mayalandırın.",
+      "Bu sırada susamı kuru tavada sürekli karıştırarak altın rengi olana kadar kavurun.",
+      "Mayalanan hamuru birkaç kez yoğurarak havasını alın, 12 eşit parçaya bölüp yuvarlayın. Kurumamaları için üzerlerini bezle örtün.",
+      "Pekmezi suyla karıştırın.",
+      "İki bezeyi elinizle uzun şeritler haline getirin, uçlarını birleştirip birbirine kıvırarak simit şekli verin. Kalan bezelerle de aynısını yapın.",
+      "Simitleri önce pekmezli suya, sonra kavrulmuş susama batırın. Pişirme kağıdı serili tepsiye dizip hafifçe bastırın.",
+      "Önceden ısıtılmış 180 derece fırında yaklaşık 30 dakika, güzelce kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-038",
+    "baslik": "Katıklı Ekmek",
+    "porsiyon": 10,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 su bardağı su (ılık)",
+      "1 paket yaş maya",
+      "1 tatlı kaşığı şeker (dolu)",
+      "1 tatlı kaşığı tuz (silme)",
+      "Yarım çay bardağı sıvı yağ",
+      "Un (yaklaşık 6 su bardağı)",
+      "Harcı için:",
+      "Biber salçası (8 yemek kaşığı tatlı, 2 yemek kaşığı acı)",
+      "4 adet kuru soğan (orta boy)",
+      "Lor peyniri (10 yemek kaşığı, ya da taze çökelek)",
+      "6 yemek kaşığı susam (tepeleme, kavrulmuş)",
+      "3 yemek kaşığı kekik (tepeleme)",
+      "Zeytinyağı (2 çay bardağına yakın)",
+      "Kişniş (1,5 çay kaşığı, isteğe bağlı)",
+      "Üzeri için:",
+      "Çörek otu",
+      "Kekik"
+    ],
+    "yapilis": [
+      "Mayayı, şekeri ve ılık suyu yoğurma kabında karıştırarak eritin. Tuzu ve unu ekleyip çok az ele yapışan, pamuk gibi yumuşak bir hamur olana kadar 5 dakika iyice yoğurun.",
+      "Hamuru örtüye sarıp ılık bir yerde 40 dakika mayalandırın.",
+      "Bu sırada harç için soğanı minik doğrayın. Biber salçalarını, lor peynirini, susamı, kekiği, zeytinyağını ve kişnişi ekleyip derin bir kapta yoğurarak karıştırın; acısını damak zevkinize göre ayarlayın.",
+      "Mayalanan hamuru unlu tezgahta 1-2 kez toparlayıp ince uzun şekil verin ve bezelere ayırın (yaklaşık 10 büyük ya da 18 küçük). Altlarına un serpip üzerlerini havluyla örtün.",
+      "Bezeleri un serperek ince ve yuvarlak açın, tepsilere dizin ve tepsi mayası alması için üzerlerini havluyla örtün.",
+      "Hamurların üzerine harçtan koyup kaşığın arkasıyla ince ve eşit şekilde yayın. Üzerine çörek otu ve kekik serpin.",
+      "Önceden ısıtılmış 200 derece fırında, fansız alt-üst ayarda ve alttan ikinci rafta 10-12 dakika pişirin. Pişen ekmekleri geniş bir tepside üst üste biriktirip yumuşak kalmaları için üzerlerini örtün. Kalan hamurlarla devam edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-039",
+    "baslik": "Peynirli Pide Poğaça",
+    "porsiyon": 8,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "125 gr tereyağı",
+      "1 çay bardağı yoğurt",
+      "1 adet yumurta",
+      "Yarım çay bardağı sıvı yağ",
+      "Yarım paket kabartma tozu",
+      "1 tatlı kaşığı tuz",
+      "1 yemek kaşığı sirke",
+      "Un (3 su bardağı, gerekirse biraz daha)",
+      "İçi için:",
+      "Peynir (bir iki çeşit karıştırabilirsiniz)",
+      "Maydanoz",
+      "Üzeri için:",
+      "1 adet yumurta sarısı",
+      "Susam",
+      "Çörek otu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurma kabına alıp ele yapışmayan bir hamur olana kadar yoğurun ve 10 dakika dinlendirin.",
+      "Bu sırada maydanozu kıyın, peynirleri küçük parçalara ayırıp maydanozla karıştırın.",
+      "Hamurdan ceviz büyüklüğünde parçalar alıp elinizle yuvarlak açın. Ortasına bir kaşık iç harç koyup kenarlarını pide gibi kapatın; pişerken açılmaması için uçlarını iyice yapıştırın.",
+      "Tepsiye dizip üzerlerine yumurta sarısı sürün, susam ve dilerseniz çörek otu serpin.",
+      "Önceden ısıtılmış 180 derece fırında kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-040",
+    "baslik": "Avcı Böreği",
+    "porsiyon": 5,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Krep için:",
+      "2 adet yumurta",
+      "1 su bardağı süt",
+      "Un (krep kıvamı olacak kadar)",
+      "Tuz",
+      "İç harcı için:",
+      "300 gr kıyma",
+      "2 adet soğan (iri)",
+      "2 adet sivri biber",
+      "2 adet kapya biber",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Maydanoz",
+      "1 diş sarımsak",
+      "Kaplamak için:",
+      "2 adet yumurta",
+      "Galeta unu",
+      "Kızartmak için sıvı yağ",
+      "Servis için:",
+      "Yoğurt (sarımsaklı, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Yumurtaları, sütü ve tuzu çırpın; krep kıvamı olana kadar un ekleyerek çırpmaya devam edin. Krep tavasında ince krepler pişirin; bu ölçüyle yaklaşık 5 adet çıkar.",
+      "İç harç için soğanı, biberleri, sarımsağı ve maydanozu minik doğrayın. Kıymayla birlikte pişirin, tuzu ve baharatları ekleyip soğumaya bırakın.",
+      "Harcı kreplere paylaştırıp rulo şeklinde sarın.",
+      "Ruloları önce çırpılmış yumurtaya, sonra galeta ununa bulayıp kızgın yağda kızartın.",
+      "Dilerseniz sarımsaklı yoğurtla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-041",
+    "baslik": "Mısır Ekmeği",
+    "porsiyon": 8,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet yumurta",
+      "Yarım su bardağı sıvı yağ",
+      "1 su bardağı un",
+      "1 su bardağı mısır unu",
+      "1 su bardağı yoğurt",
+      "1 paket kabartma tozu",
+      "1 tatlı kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "Sıvı yağ (kalıbı yağlamak için)"
+    ],
+    "yapilis": [
+      "Yumurtayı, sıvı yağı, tuzu, şekeri ve yoğurdu mikserle güzelce çırpın.",
+      "Kabartma tozunu, unu ve mısır ununu ekleyip karıştırın.",
+      "Hamuru yağlanmış baton kek kalıbına döküp üzerini düzeltin.",
+      "Önceden ısıtılmış 200 derece fırında ilk 10 dakika, ardından 180 derecede 35-40 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-042",
+    "baslik": "Amasya Çöreği",
+    "porsiyon": 10,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 çay bardağı süt (ılık, 125 ml)",
+      "125 gr tereyağı (eritilmiş)",
+      "1 çay bardağı sıvı yağ (125 ml)",
+      "1 su bardağı yoğurt",
+      "4,5 su bardağı un",
+      "1 paket instant maya",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı şeker",
+      "2 su bardağı ceviz (ince kıyılmış)",
+      "Üzeri için:",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Ilık sütü, eritilmiş tereyağını, sıvı yağı, yoğurdu, unun bir kısmını, mayayı, tuzu ve şekeri yoğurma kabına alıp yoğurun. Kalan unu kontrollü ekleyerek ele yapışmayan yumuşak bir hamur elde edin.",
+      "İnce kıyılmış cevizi ekleyip tekrar yoğurun. Üzerini örtüp 40 dakika mayalandırın.",
+      "Hamurdan mandalina büyüklüğünde parçalar koparıp yuvarlayın ve pişirme kağıdı serili tepsiye dizin.",
+      "Üzerlerine yumurta sarısı sürün, bıçakla artı şeklinde çizikler atın ve 10 dakika tepside mayalandırın.",
+      "Önceden ısıtılmış 190 derece fırında, alt-üst fansız ayarda 30 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-043",
+    "baslik": "Pita Ekmeği",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 su bardağı süt (ılık)",
+      "Yarım su bardağı su (ılık)",
+      "Yarım su bardağı yoğurt",
+      "1 paket yaş maya (ya da 2 paket kuru maya)",
+      "1 yemek kaşığı şeker",
+      "1,5 tatlı kaşığı tuz",
+      "2 yemek kaşığı sıvı yağ",
+      "Un (5-5,5 su bardağı, kontrollü ekleyin)"
+    ],
+    "yapilis": [
+      "Un hariç tüm malzemeleri bir kapta güzelce karıştırın.",
+      "Unu kontrollü ekleyerek kulak memesi yumuşaklığında, ele yapışmayan bir hamur yoğurun; un miktarı biraz değişebilir.",
+      "Hamuru yuvarlayıp yoğurma kabına alın, streç filmle kapatıp sıcak bir yerde 1 saat mayalandırın.",
+      "Mayalanan hamuru dıştan içe katlayarak havasını alın. Hafif unlanmış tezgahta 10 parçaya bölüp beze yapın.",
+      "Bezeleri hafifçe unlayıp merdaneyle 12-13 cm çapında açın ve tepsiye dizin; bir tepsiye 5 tane sığar.",
+      "Önceden ısıtılmış 250 derece fırında, alt-üst ayarda balon gibi kabarana kadar yaklaşık 5 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-044",
+    "baslik": "Kayseri Açma Kete",
+    "porsiyon": 10,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1,5 su bardağı süt (ılık)",
+      "1 su bardağı su (ılık)",
+      "1 tatlı kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "1 su bardağı sıvı yağ",
+      "1 paket yaş maya",
+      "Un (aldığı kadar, yaklaşık 5-6 su bardağı)",
+      "Arasına sürmek için:",
+      "Margarin (eritilmiş, ya da tereyağı)",
+      "İç harcı için:",
+      "1 çay bardağı sıvı yağ",
+      "4 yemek kaşığı tereyağı",
+      "2 su bardağı un",
+      "Üzeri için:",
+      "1 adet yumurta sarısı",
+      "Susam",
+      "Çörek otu"
+    ],
+    "yapilis": [
+      "Mayayı, suyu, sütü, sıvı yağı, şekeri ve tuzu karıştırma kabına alın. Unu azar azar ekleyerek yumuşak bir hamur yoğurun.",
+      "İç harç için sıvı yağı, tereyağını ve unu tavaya alıp un kokusu çıkana kadar kavurun.",
+      "Hamuru mayalandırmadan 3 bezeye ayırın. Bezeleri tek tek açın, üzerine eritilmiş margarin sürüp rulo yapın.",
+      "Rulodan küçük parçalar kesin; parçaları dik tutup elinizle bastırın.",
+      "Her parçayı oklavayla açın, ortasına kavrulmuş harçtan koyup kenarlarını kapatarak kare şekli verin ve tepsiye dizin.",
+      "Üzerlerine yumurta sarısı sürüp susam ve çörek otu serpin. 250 derece fırında kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-045",
+    "baslik": "İnce Lavaş",
+    "porsiyon": 7,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "1 su bardağı süt (ılık)",
+      "Yarım tatlı kaşığı tuz",
+      "Arasına sürmek için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Unu, ılık sütü ve tuzu yoğurup tezgahta biraz unla toparlayın.",
+      "Hamuru 14 bezeye ayırın ve her birini merdaneyle 10 cm büyüklüğünde açın; daha büyük lavaş isterseniz 10-12 beze yapabilirsiniz.",
+      "Bezelerin yarısının her yerine fırçayla sıvı yağ sürün ve üzerlerine yağlanmamış birer beze kapatın. Üzerlerini örtüp tezgahta 5 dakika bekletin.",
+      "Çift bezeleri merdaneyle tavanız büyüklüğünde açın ve ısınmış tavaya yerleştirin.",
+      "Baloncuklar görününce çevirin; 2-3 kez çevirerek güzelce pişirin.",
+      "Lavaşlar pişince tavadayken elinizle iki katı birbirinden ayırın ve yumuşak kalmaları için poşete koyun. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-046",
+    "baslik": "Tavuklu Milföy Böreği",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Milföy (4 adet)",
+      "İç harcı için:",
+      "1 kase tavuk eti (haşlanmış, didiklenmiş)",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un (tepeleme)",
+      "1 su bardağı süt",
+      "Yarım çay kaşığı karabiber",
+      "Tuz",
+      "Üzeri için:",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Tereyağını küçük bir tavada eritip unu kavurun. Sütü ekleyip çırpma teliyle topak kalmayacak şekilde çırpın. Tuzu ve karabiberi ekleyip göz göz olana kadar karıştırarak pişirin.",
+      "Didiklenmiş tavuğu beşamel sosa ekleyip karıştırın.",
+      "Taşırken zorlanmamak için böreği yağlı kağıt serili tepsinin içinde hazırlayın. Çözülmüş iki milföyü yan yana koyup birbirine yapıştırın ve oklavayla biraz genişletin.",
+      "Kalan iki milföyden şeritler kesin; milföy tamamen çözülmeden daha kolay kesilir. Şeritlerin bir kısmını kenarlara dizip havuz şekli verin.",
+      "İç harcı ortaya yayın ve kalan şeritleri üzerine çapraz şekilde dizin.",
+      "Üzerine yumurta sarısı sürüp 175 derece fırında üzeri kızarana kadar pişirin. Aynı harçla yufkadan börek de yapabilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-047",
+    "baslik": "Bagel Sandviç",
+    "porsiyon": 9,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "5 su bardağı un",
+      "2 su bardağı su (ılık, 400 ml)",
+      "1 yemek kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "1 paket instant maya",
+      "1 yemek kaşığı zeytinyağı",
+      "Haşlamak için:",
+      "2-3 litre su (sıcak)",
+      "1 çay kaşığı karbonat",
+      "2 yemek kaşığı esmer şeker",
+      "Üzeri için:",
+      "Susam",
+      "Çörek otu",
+      "Mavi haşhaş (isteğe bağlı)",
+      "Çekirdek içi (isteğe bağlı)",
+      "İçi için:",
+      "Labne peyniri",
+      "Kaşar peyniri",
+      "Cheddar peyniri"
+    ],
+    "yapilis": [
+      "Suyun bir kısmında mayayı ve şekeri karıştırarak çözdürün.",
+      "Unu yoğurma kabına alıp ortasını çukur açın. Kenarlarına tuzu serpin, ortaya maya karışımını ve zeytinyağını ekleyin. Kalan suyu da ilave ederek hamuru yoğurun.",
+      "Hamurun üzerini streçleyip temiz bir bezle örtün ve 45 dakika mayalandırın.",
+      "Mayalanan hamurun havasını alıp 9 eşit bezeye bölün. Üzerlerini streçle kapatıp 10 dakika dinlendirin.",
+      "Bezelerin ortasını parmağınızla açarak bagel şekli verin. Pişirme kağıdına alıp 15 dakika daha mayalandırın.",
+      "Geniş bir tencerede suyu kaynatıp esmer şekeri ve karbonatı ekleyin. Bagelleri kaynayan suda arkalı önlü 30'ar saniye haşlayın.",
+      "Haşlanan bagelleri pişirme kağıdı serili tepsiye alıp üzerlerini dilediğiniz gibi susam, çörek otu, mavi haşhaş ya da çekirdek içiyle kaplayın.",
+      "Önceden ısıtılmış 220 derece fırında, alt-üst fansız ayarda 20 dakika pişirin.",
+      "Pişen bagelleri ikiye kesip labne sürün, kaşar ve cheddar yerleştirerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-048",
+    "baslik": "Brötchen (Küçük Ekmek)",
+    "porsiyon": 10,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 kg un",
+      "600 ml su (ılık, gerekirse biraz daha)",
+      "2 yemek kaşığı tuz (silme)",
+      "1 paket yaş maya",
+      "Fırın için:",
+      "Yarım su bardağı su"
+    ],
+    "yapilis": [
+      "Suyu ve mayayı karıştırma kabına alıp maya eriyene kadar karıştırın.",
+      "Unu ve tuzu ekleyip kulak memesi yumuşaklığında bir hamur yoğurun; hamur sert olursa biraz daha su ekleyin.",
+      "Üzerini kapatıp ılık bir ortamda yaklaşık 1 saat mayalandırın.",
+      "Hamurun havasını alıp dilediğiniz büyüklükte bezelere ayırın. Her bezenin kenarlarını birkaç kez ortaya doğru katlayarak kat oluşturun; bu adım çok önemlidir. Ardından ekmek şekli verin.",
+      "Şekil verilmiş hamurları pişirme kağıdı serili fırın teline dizin, üzerlerini örtüp 15-20 dakika dinlendirin. Keskin bir bıçakla ortalarına baştan sona çizik atın.",
+      "Fırını 240 derecede, fansız alt-üst ayarda önceden ısıtın. Ekmekleri en alt rafa koyun ve fırının tabanına yarım su bardağı su serpin (ya da suyu fırına dayanıklı bir kapta fırına koyun); bu, ekmeklerin kurumasını önler.",
+      "Ekmekleri altın sarısı olana kadar yaklaşık 25 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-049",
+    "baslik": "Rulo Kat Poğaça",
+    "porsiyon": 5,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 adet yumurta akı",
+      "1 su bardağı yoğurt",
+      "Yarım su bardağı sıvı yağ",
+      "Yarım paket kuru maya",
+      "Yarım paket kabartma tozu",
+      "1 tatlı kaşığı tuz",
+      "1,5 tatlı kaşığı şeker",
+      "Un (aldığı kadar)",
+      "İçi için:",
+      "Beyaz peynir",
+      "Maydanoz",
+      "Ara katları için:",
+      "Tereyağı (oda sıcaklığında, ya da margarin)",
+      "Üzeri için:",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Yumurta akını, yoğurdu, sıvı yağı, mayayı, kabartma tozunu, tuzu ve şekeri yoğurma kabında karıştırın. Unu azar azar ekleyerek yumuşak bir hamur yoğurun ve 1 saat mayalandırın.",
+      "İç harç için beyaz peyniri ezip kıyılmış maydanozla karıştırın.",
+      "Mayalanan hamuru ikiye bölün ve her yarıdan 4 beze yapın; toplam 8 beze olacak.",
+      "Bezeleri tek tek açın. Dört bezeyi aralarına oda sıcaklığında tereyağı ya da margarin sürerek üst üste koyun; en üsttekini yağlamayın. Diğer dört bezeyle de aynısını yapın. Vaktiniz varsa hamurları yarım saat buzdolabında dinlendirin.",
+      "Dört katlı hamuru tek seferde, gerekirse çok az unlayarak açın. Uzun kenarı boyunca peynirli harçtan yayıp rulo yapın ve iki parmak genişliğinde kesin. Diğer hamurla da aynısını yapın.",
+      "Dilimleri peynirli kısmı yukarı gelecek şekilde tepsiye dizin. Üzerlerine yumurta sarısı sürüp 200 derece fırında kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-050",
+    "baslik": "Bafra Nokulu",
+    "porsiyon": 12,
+    "sure_dk": 85,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "1 adet yumurta",
+      "1 adet yumurta akı",
+      "2 yemek kaşığı yoğurt",
+      "1 çay bardağı sıvı yağ",
+      "1 su bardağı su (ılık)",
+      "1 yemek kaşığı sirke (üzüm ya da elma)",
+      "1 çay kaşığı karbonat",
+      "1 paket instant maya",
+      "1 yemek kaşığı şeker",
+      "5,5 su bardağı un",
+      "İç harcı için:",
+      "2,5 su bardağı kuru üzüm",
+      "Sıcak su (kuru üzümü ıslatmak için)",
+      "2 su bardağı ceviz",
+      "Şeker (1 su bardağından biraz eksik)",
+      "1 tatlı kaşığı tarçın",
+      "Arası ve üzeri için:",
+      "Tereyağı (eritilmiş)",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Kuru üzümün üzerine geçecek kadar sıcak su ekleyip hamuru hazırlayana kadar bekletin.",
+      "Yumurtayı ve yumurta akını, yoğurdu, sıvı yağı, ılık suyu, sirkeyi, karbonatı, mayayı ve şekeri yoğurma kabında iyice karıştırın. Unu yavaş yavaş ekleyerek yumuşak, ele yapışmayan bir hamur yoğurun.",
+      "Üzümlerin suyunu süzüp temiz bir bezle kurulayın. Şeker, ceviz ve tarçınla karıştırın.",
+      "Hamuru 8 eşit bezeye bölün ve kurumamaları için üzerlerini örtün.",
+      "Bir bezeyi unlanmış tezgahta önce elinizle bastırıp sonra merdaneyle çok inceltmeden açın. Her yerine eritilmiş tereyağı sürüp iç harçtan bolca serpin.",
+      "İkinci bezeyi de aynı şekilde açıp harcın üzerine yerleştirin. Üzerine yine tereyağı sürün ve sararken dökülmemesi için uç kısmında boşluk bırakarak harç serpin.",
+      "Rulo şeklinde sarıp hafifçe düzeltin ve 3-4 cm genişliğinde kesin. Kalan bezelerle de aynısını yapın.",
+      "Nokulları pişirme kağıdı serili tepsiye dizin. Yumurta sarısını eritilmiş tereyağıyla karıştırıp üzerlerine sürün.",
+      "Önceden ısıtılmış 170 derece fırında yaklaşık 40 dakika pişirin. 10 dakika dinlendirip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-051",
+    "baslik": "Pizza Börek",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet yufka",
+      "İç harcı için:",
+      "1 su bardağı kaşar peyniri (rendelenmiş)",
+      "1 su bardağı sucuk (minik küp doğranmış)",
+      "2 adet domates (çekirdekleri çıkarılmış)",
+      "Kıl biber (5-6 adet)",
+      "Kaplamak için:",
+      "1 şişe maden suyu",
+      "1 kahve fincanı sıvı yağ",
+      "1 adet yumurta sarısı (isteğe bağlı)",
+      "1 su bardağı galeta unu"
+    ],
+    "yapilis": [
+      "Yufkaları 12 eşit parçaya bölün.",
+      "Rendelenmiş kaşarı, minik doğranmış sucuğu ve ince kıyılmış biberi bir kaseye alın. Domateslerin çekirdeklerini çıkarıp minik küpler halinde doğrayın ve ekleyin.",
+      "Her yufka parçasına harçtan koyup yanlarını dikkatlice kapatın ve kalın bir kalem böreği gibi sarın.",
+      "Sos için sıvı yağı ve maden suyunu çırpın; dilerseniz bir yumurta sarısı ekleyin.",
+      "Börekleri önce sosa, ardından galeta ununa batırıp yağlı kağıt serili tepsiye dizin.",
+      "Önceden ısıtılmış 200 derece fırında, alt-üst ayarda kızarana kadar pişirip sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-052",
+    "baslik": "Zeytin Ezmeli Açma",
+    "porsiyon": 10,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 su bardağı süt (ılık)",
+      "1 su bardağı sıvı yağ",
+      "1 paket yaş maya",
+      "1 yemek kaşığı şeker",
+      "Yarım tatlı kaşığı tuz",
+      "Un (aldığı kadar, yaklaşık 5 su bardağı)",
+      "Arasına sürmek için:",
+      "Zeytin ezmesi",
+      "Tereyağı (ya da sıvı yağ)",
+      "Üzeri için:",
+      "1 adet yumurta sarısı",
+      "Çekirdek içi ya da susam (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Mayayı biraz ılık sütle eritin. Kalan hamur malzemelerini ekleyin ve unu azar azar ilave ederek pürüzsüz bir hamur yoğurun. Üzerini bezle örtüp yaklaşık 50 dakika dinlendirin.",
+      "Hamurdan yumurta büyüklüğünde parçalar alıp ince açın.",
+      "Açılan hamurun üzerine yaklaşık 1 çay kaşığı tereyağı ve zeytin ezmesi sürün. Rulo yapıp uçlarını birleştirin. Kalan parçalarla da aynısını yapın.",
+      "Tepsiye dizip üzerlerine yumurta sarısı sürün; dilerseniz çekirdek içi, susam ya da sevdiğiniz bir baharat serpin.",
+      "Tepside 5 dakika daha dinlendirin ve önceden ısıtılmış fırında kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-053",
+    "baslik": "Sarıyer Su Böreği",
+    "porsiyon": 10,
+    "sure_dk": 85,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "5 adet yumurta",
+      "500 gr un",
+      "2 çay kaşığı tuz",
+      "Yarım su bardağı su (ılık)",
+      "Açmak için:",
+      "Nişasta (yarım su bardağı, buğday nişastası)",
+      "Yarım su bardağı un",
+      "İç harcı için:",
+      "1 adet yumurta",
+      "500 ml süt",
+      "150 gr beyaz peynir",
+      "150 gr kaşar peyniri (rendelenmiş)",
+      "180 gr tereyağı (eritilmiş)",
+      "Yarım çay kaşığı tuz",
+      "Haşlamak için:",
+      "Su (kaynar)",
+      "Zeytinyağı (1 Türk kahvesi fincanı)",
+      "1 tatlı kaşığı tuz",
+      "Su (soğuk, hamuru soğutmak için)",
+      "Üzeri için:",
+      "Zeytinyağı (yarım Türk kahvesi fincanı)"
+    ],
+    "yapilis": [
+      "Unu eleyip ortasını açın. Yumurtaları ve tuzu ekleyin, ılık suyu yavaş yavaş ilave ederek sert bir hamur yoğurun.",
+      "Hamuru 12 eşit parçaya bölüp nemli bezin altında 15 dakika dinlendirin. Nişastayı ve unu karıştırın.",
+      "Bezeleri nişastalı unla küçük tabak büyüklüğünde açıp altışar altışar üst üste koyun. Üzerlerini nemli bezle örtüp 5 dakika daha dinlendirin.",
+      "İç harç için sütü, yumurtayı, rendelenmiş kaşarı, ufalanmış beyaz peyniri, eritilmiş tereyağını ve tuzu iyice çırpın.",
+      "Hamurları tek tek ya da çifter çifter nişastalı unla tepsi büyüklüğünde açın; kurumamaları için mutlaka bezle örtün.",
+      "Büyük bir tencerede suyu kaynatıp zeytinyağını ve tuzu ekleyin, yanına soğuk su dolu bir kap hazırlayın. Her yufkayı kaynar suya dikkatlice daldırıp en fazla 5 saniye tutun ve hemen soğuk suya alın; su ılındıkça değiştirin.",
+      "Yufkaları süzüp tepsiye serin ve her katın üzerine yaklaşık bir kepçe harç yayın. Tüm yufkalar bitene kadar devam edin.",
+      "En üstteki yufkaya zeytinyağı sürüp önceden ısıtılmış 200 derece fırında üzeri kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-054",
+    "baslik": "Samsa Böreği",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "150 ml su",
+      "150 ml süt",
+      "2 yemek kaşığı sirke",
+      "1 yemek kaşığı tuz (silme)",
+      "Un (aldığı kadar, yaklaşık 4,5 su bardağı)",
+      "İç harcı için:",
+      "400 gr kıyma",
+      "2 adet kuru soğan (orta boy)",
+      "2 yemek kaşığı sıvı yağ",
+      "Karabiber",
+      "Tuz",
+      "Kimyon",
+      "Arası için:",
+      "150 gr tereyağı (eritilmiş)",
+      "Üzeri için:",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "İç harç için soğanı çok minik doğrayıp sıvı yağda kıymayla birlikte kavurun. Tuzu, karabiberi ve kimyonu ekleyip karıştırın ve kenara alın.",
+      "Hamur malzemelerini yoğurma kabında karıştırıp iyice özleşene kadar yoğurun ve 20 dakika dinlendirin.",
+      "Hamuru ikiye bölün ve iki bezeyi de olabildiğince ince açın.",
+      "Birinci yufkaya eritilmiş tereyağı sürün, ikinci yufkayı üzerine serip ona da tereyağı sürün. Rulo şeklinde sarıp 30 dakika buzdolabında bekletin.",
+      "Ruloyu iki parmak genişliğinde kesin. Her parçayı çay bardağından biraz büyük açıp ortasına kıymalı harç koyun; zarf gibi ya da ikiye katlayarak kapatın.",
+      "Tepsiye dizip üzerlerine yumurta sarısı sürün ve önceden ısıtılmış 180 derece fırında 45 dakika pişirin. Aynı hamurla patatesli ya da bal kabaklı da yapabilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-055",
+    "baslik": "Tahinli Pide",
+    "porsiyon": 10,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 tatlı kaşığı instant maya (tepeleme)",
+      "1 su bardağı süt (ılık)",
+      "1 çay bardağı sıvı yağ",
+      "1,5 yemek kaşığı şeker",
+      "1 adet yumurta akı",
+      "1 çay kaşığı tuz",
+      "Üzeri için:",
+      "1 su bardağı tahin",
+      "1,5 çay bardağı şeker",
+      "1,5 çay bardağı su",
+      "Şeker (serpmek için)",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Unu yoğurma kabına alıp ortasını havuz gibi açın. Mayayı, ılık sütü, sıvı yağı, şekeri, yumurta akını ve tuzu ortaya ekleyip yumuşacık bir hamur yoğurun; ne kadar uzun yoğurursanız o kadar lezzetli olur. Un fazla gelirse elinizi ılık suyla ıslatarak yoğurmaya devam edin.",
+      "Üzerini streç filmle kapatıp sıcak bir yerde 1 saat mayalandırın.",
+      "Bu sırada tahini, şekeri ve suyu bir kapta, şeker eriyene kadar ara ara karıştırın.",
+      "Mayalanan hamuru kısaca yoğurarak havasını alın ve 9-10 eşit bezeye ayırın.",
+      "Her bezeyi parmaklarınızla yuvarlak açın, ortasına bastırarak inceltin ve kenarları hafif kalın kalacak şekilde havuz şekli verin. Yağlı kağıt serili tepsiye dizin.",
+      "Ortalarına 3-4 tatlı kaşığı tahinli karışım koyup kaşığın arkasıyla yayın. Üzerlerine 1-2 tutam şeker serpin ve kenarlarına yumurta sarısı sürün.",
+      "Önceden ısıtılmış 170 derece fırında kenarları kızarana kadar pişirin. Fırından çıkınca üzerlerini bezle örtün; sıcak ya da soğuk servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-056",
+    "baslik": "Beşamel Soslu Kıymalı Krep",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Kıymalı harcı için:",
+      "500 gr kıyma",
+      "2 adet kuru soğan",
+      "4 yemek kaşığı sıvı yağ",
+      "2 adet yeşil biber",
+      "1 adet kırmızı biber",
+      "3 diş sarımsak",
+      "1 yemek kaşığı domates salçası",
+      "1 çay bardağı domates sosu (ya da 2-3 adet kabuğu soyulmuş, doğranmış domates)",
+      "1 çay bardağı su",
+      "Tuz",
+      "Karabiber",
+      "Krep için:",
+      "3 adet yumurta",
+      "3 su bardağı süt",
+      "3 yemek kaşığı sıvı yağ",
+      "2,5 su bardağı un (kontrollü ekleyin)",
+      "1 çay kaşığı tuz",
+      "Beşamel sos için:",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "2,5 su bardağı süt",
+      "Tuz",
+      "Muskat",
+      "Karabiber",
+      "Üzeri için:",
+      "Rendelenmiş kaşar peyniri"
+    ],
+    "yapilis": [
+      "Kıymayı tavada suyunu çekene kadar kavurun. Sıvı yağı, doğranmış soğanı ve sarımsağı ekleyip kavurmaya devam edin.",
+      "Doğranmış biberleri ekleyip 1-2 dakika daha kavurun.",
+      "Salçayı, domates sosunu, suyu, tuzu ve karabiberi ekleyin. Orta ateşte 10 dakika pişirip soğumaya bırakın.",
+      "Krep için un dışındaki malzemeleri kısa süre çırpın. Unu eleyerek azar azar ekleyin ve çırpmaya devam edin; hamur boza kıvamında, akışkan olmalı.",
+      "Geniş bir tavayı ısıtıp çok az yağ dökün. Bir kepçe hamuru ortaya döküp yayın ve krebin iki tarafını da pişirin. Hamur bitene kadar devam edin.",
+      "Her krebin içine 1 kaşık kıymalı harç koyun, iki kenarını içe katlayıp rulo şeklinde sarın ve fırın kabına yan yana dizin.",
+      "Beşamel sos için tereyağını küçük bir tencerede eritin, unu ekleyip rengi hafifçe dönene kadar kavurun. Sütü azar azar ekleyip topaklanmaması için sürekli karıştırarak koyulaştırın. Tuz, muskat ve karabiberi ekleyip ocaktan alın.",
+      "Sıcak beşamel sosu kreplerin üzerine dökün ve bolca rendelenmiş kaşar peyniri serpin.",
+      "Önceden ısıtılmış 220 derece fırında kaşarlar kızarana kadar yaklaşık 30 dakika pişirin ve sıcak servis yapın. Afiyet olsun!"
+    ]
+  }
+]

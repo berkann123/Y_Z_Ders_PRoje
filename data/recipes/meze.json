@@ -1,0 +1,1786 @@
+[
+  {
+    "id": "meze-001",
+    "baslik": "Yoğurtlu Tavuk Salatası",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "malzemeler": [
+      "500 gr tavuk göğsü",
+      "1 tatlı kaşığı tuz (tavuğu haşlamak için)",
+      "2 adet salatalık",
+      "6 adet kornişon turşu",
+      "1 tutam dereotu",
+      "1 su bardağı yoğurt",
+      "3 yemek kaşığı mayonez",
+      "2 diş sarımsak",
+      "1 çay kaşığı tuz",
+      "1 çay bardağı çekilmiş ceviz",
+      "Üzeri için:",
+      "Ceviz (isteğe bağlı)",
+      "Zeytinyağı (isteğe bağlı)",
+      "Toz kırmızı biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü birkaç parçaya bölüp tencereye alalım. Üzerini geçecek kadar su ve tuzu ekleyip haşlayalım; bu sırada üstte oluşan köpükleri ara ara alalım.",
+      "Haşlanan tavukları sudan alıp didikleyelim.",
+      "Salatalıkları soyup küp küp doğrayalım. Kornişon turşuları da küp küp doğrayalım, dereotunu kıyalım.",
+      "Derince bir kapta yoğurdu, mayonezi, ezilmiş ya da rendelenmiş sarımsağı ve tuzu karıştıralım.",
+      "Doğradığımız malzemeleri, cevizi ve tavuğu ekleyip karıştıralım ve servis tabağına alalım.",
+      "Dilerseniz üzerine ceviz serpebilir ya da zeytinyağında veya tereyağında kızdırdığınız cevizi ve toz kırmızı biberi gezdirebilirsiniz. Afiyet olsun!"
+    ],
+    "not": "Yoğurt çok sulu olmamalı; bekledikçe suyunu salar ve tabağın kenarına çıkar. Sulu bir yoğurt kullanıyorsanız süzme yoğurtla karıştırabilirsiniz."
+  },
+  {
+    "id": "meze-002",
+    "baslik": "Tavuklu Makarna Salatası",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 paket boncuk makarna",
+      "500 gr tavuk göğsü (kemiksiz)",
+      "1,5 su bardağı mısır",
+      "1,5 su bardağı garnitür",
+      "10-15 adet kornişon turşu",
+      "6-7 yemek kaşığı mayonez",
+      "6-7 yemek kaşığı yoğurt",
+      "Tuz",
+      "Su",
+      "Birkaç damla sıvı yağ",
+      "Üzeri için:",
+      "Pul biber ya da dereotu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Makarnayı (suyuna birkaç damla sıvı yağ ekleyerek) ve tavuğu ayrı tencerelerde tuzlu suda haşlayın.",
+      "Makarnayı süzüp geniş bir kaba alın. Tavuğu didikleyin, turşuları küçük küçük doğrayın.",
+      "Makarnanın üzerine turşuyu, mısırı, garnitürü, mayonezi, yoğurdu ve tavuğu ekleyip harmanlayın.",
+      "Kaselere alıp üzerini pul biber ya da dereotuyla süsleyerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-003",
+    "baslik": "Cipsli Tavuklu Arpa Şehriye Salatası",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "Salata tabanı için:",
+      "1 parça tavuk göğsü",
+      "1 su bardağı arpa şehriye",
+      "4 yemek kaşığı sıvı yağ",
+      "2,5 su bardağı sıcak su",
+      "1 tatlı kaşığı tuz",
+      "Renklendirmek için:",
+      "2 adet közlenmiş kapya biber",
+      "5-6 adet kornişon turşu",
+      "1 su bardağı mısır",
+      "1 tutam dereotu",
+      "1 tutam maydanoz",
+      "Yoğurtlu sos için:",
+      "5 yemek kaşığı süzme yoğurt",
+      "2 yemek kaşığı mayonez",
+      "1 diş sarımsak (ezilmiş, isteğe bağlı)",
+      "Tuz",
+      "Üzeri için:",
+      "Baharatlı mısır cipsi (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü haşlayın, soğuduktan sonra didikleyin.",
+      "Tencereye sıvı yağı alın, arpa şehriyeyi ekleyip rengi dönene kadar kavurun. Sıcak suyu ve tuzu ekleyip kapağı kapalı olarak pişirin, sonra soğumaya bırakın.",
+      "Bir kasede süzme yoğurdu, mayonezi, ezilmiş sarımsağı ve tuzu pürüzsüz olana kadar karıştırın.",
+      "Geniş bir kaba soğuyan şehriyeyi, didiklenmiş tavuğu, doğranmış köz biberi, kornişon turşuyu, mısırı ve ince kıyılmış dereotu ile maydanozu alın.",
+      "Yoğurtlu sosu ekleyip her yerine eşit dağılacak şekilde harmanlayın.",
+      "Servis tabağına alıp üzerine baharatlı mısır cipsini ufalayın. Afiyet olsun!"
+    ],
+    "not": "Cipsler yumuşamasın diye servisten hemen önce ekleyin."
+  },
+  {
+    "id": "meze-004",
+    "baslik": "Çerkez Tavuğu",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr tavuk",
+      "Su (tavuğu haşlamak için)",
+      "Yoğurt (tavuğu bağlayacak kadar)",
+      "1 su bardağı ceviz",
+      "3 diş sarımsak",
+      "1 tatlı kaşığı tuz",
+      "Üzeri için:",
+      "3 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Tavuğu tencereye alın, üzerini geçecek kadar su ekleyip pişirin. Soğuyunca didikleyin.",
+      "Yoğurdu bir kaba alın. Rendelenmiş sarımsağı, tuzu ve robotta çekilmiş cevizi ekleyin.",
+      "Didiklenmiş tavuğu yoğurda ekleyip karıştırın ve servis tabağına alın.",
+      "Sıvı yağı kızdırıp pul biberi ekleyin ve üzerine gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-005",
+    "baslik": "Hatay Usulü Kısır",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "6 çay bardağı köftelik bulgur",
+      "4 dolu yemek kaşığı acı biber salçası",
+      "1 yemek kaşığı domates salçası",
+      "Yarım su bardağından biraz fazla nar ekşisi",
+      "Yarım su bardağından biraz fazla zeytinyağı",
+      "1 demet taze nane",
+      "1 demet maydanoz",
+      "1 demet taze soğan",
+      "Servis için:",
+      "Marul (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Bulguru biber ve domates salçasıyla geniş bir kapta, ellerinizi ıslatarak yoğurmaya başlayın.",
+      "Bulgura su eklemeyin; yalnızca ellerinizi ıslatarak yoğurun. Bulgur şişerek değil, yoğrularak yenecek kıvama gelir.",
+      "Bulgur yumuşayınca nar ekşisini ekleyip iyice karıştırın. Ardından zeytinyağını ekleyip karıştırın.",
+      "İnce doğranmış maydanoz, nane ve taze soğanı ekleyip karıştırın. Marulla servis edin. Afiyet olsun!"
+    ],
+    "not": "Hatay usulüdür. Zeytinyağı ve nar ekşisi miktarını damak zevkinize göre artırıp azaltabilirsiniz."
+  },
+  {
+    "id": "meze-006",
+    "baslik": "Sıraysır Katma",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı pilavlık bulgur",
+      "2 su bardağı su (haşlamak için)",
+      "Tuz",
+      "1 su bardağı sulu yoğurt",
+      "4 yemek kaşığı süzme yoğurt",
+      "Kuru nane",
+      "Zeytinyağı (isteğe bağlı)",
+      "Buz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Suyu kaynatıp bulguru ve çok az tuz ekleyin. Önce orta, sonra kısık ateşte suyunu çekene kadar pişirin.",
+      "Ocağı kapatıp bulguru geniş bir kaseye alın ve soğumaya bırakın.",
+      "Yoğurtları ve tuzu ekleyip karıştırın. Kıvamı koyuysa biraz suyla açın.",
+      "Üzerine kuru nane serpin; isterseniz buz ve bir kaşık zeytinyağı ekleyip soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Hatay ve Adana yöresine ait, yazın soğuk tüketilen bir lezzettir. Süzme yoğurt yoksa yalnızca yoğurtla da yapabilirsiniz."
+  },
+  {
+    "id": "meze-007",
+    "baslik": "Nohut Salatası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 kase haşlanmış nohut",
+      "1 adet mor soğan",
+      "Yarım demet maydanoz",
+      "Bir tutam dereotu",
+      "1 tatlı kaşığı pul biber",
+      "1 çay kaşığı sumak",
+      "Yarım çay bardağı zeytinyağı (ya da ayçiçek yağı)",
+      "Yarım limonun suyu",
+      "Tuz",
+      "Sirke (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Maydanoz ve dereotunu ince ince doğrayın. Mor soğanı yarım halka şeklinde doğrayın.",
+      "Haşlanmış nohutu geniş bir kaba alın.",
+      "Soğan, yeşillikler, baharatlar, zeytinyağı, limon suyu, tuz ve isteğe göre sirkeyi ekleyip karıştırın.",
+      "Servis tabağına alıp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-008",
+    "baslik": "Yeşil Mercimek Salatası",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı yeşil mercimek",
+      "Yarım paket yıldız şehriye",
+      "Su ve tuz (mercimek ve şehriyeyi haşlamak için)",
+      "1 adet küçük tavuk göğsü (haşlanmış)",
+      "4 dal taze soğan",
+      "Maydanoz",
+      "Dereotu",
+      "4-5 yemek kaşığı zeytinyağı",
+      "1 adet limonun suyu",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Yeşil mercimeği haşlayın. Şehriyeyi tuzlu suda haşlayın. İkisini de süzüp soğuk sudan geçirin.",
+      "Haşlanmış tavuk göğsünü didikleyin.",
+      "Mercimek, şehriye ve tavuğu derin bir kaba alın. Doğranmış taze soğan, maydanoz ve dereotunu ekleyin.",
+      "Zeytinyağı, limon suyu, tuz ve karabiberi ekleyip karıştırın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-009",
+    "baslik": "Bulgur Salatası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı pilavlık bulgur",
+      "Su (bulguru haşlamak için)",
+      "1 adet küçük soğan",
+      "Zeytinyağı",
+      "Salça",
+      "2-3 adet kornişon turşu",
+      "1 adet küçük salatalık",
+      "Taze soğan",
+      "Maydanoz",
+      "Taze nane",
+      "2 diş sarımsak (isteğe bağlı)",
+      "Baharat (isteğe bağlı)",
+      "Limon suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Bulguru üzerini geçmeyecek kadar suda, suyunu çekene kadar kaynatın.",
+      "Yemeklik doğranmış soğanı zeytinyağında iyice kavurun, salçayı ekleyip karıştırmaya devam edin. Dilediğiniz baharatı ekleyin.",
+      "Salçalı karışımı bulgura ekleyip karıştırın.",
+      "Doğranmış kornişon turşu, salatalık ve yeşillikleri ekleyin. Limon suyu ve tuzla tatlandırıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Soğanı kavurmadan ve salça eklemeden de yapabilirsiniz."
+  },
+  {
+    "id": "meze-010",
+    "baslik": "Bat",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı yeşil mercimek",
+      "Su (mercimeği haşlamak için)",
+      "1 çay bardağı ince bulgur",
+      "1 adet kuru soğan",
+      "Maydanoz",
+      "Taze soğan",
+      "1 yemek kaşığı domates salçası",
+      "Soğuk su",
+      "Limon suyu",
+      "Nar ekşisi",
+      "Pul biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Mercimeği derin bir tencerede yumuşayana kadar haşlayın.",
+      "Ocağı kapatıp bulguru mercimeğin üzerine dökün ve karıştırın; kalan su bulguru yumuşatır.",
+      "Kuru soğanı ve yeşillikleri ince ince doğrayın. Salçayı biraz soğuk suda eritin.",
+      "Yeşillikleri ve salçayı ekleyin. Tuz, limon suyu, nar ekşisi ve pul biberle tatlandırın.",
+      "Bir miktar daha soğuk su ekleyip karıştırın ve servis edin. Afiyet olsun!"
+    ],
+    "not": "Tokat yöresine ait, soğuk yenen bir mezedir."
+  },
+  {
+    "id": "meze-011",
+    "baslik": "Sandalda Patates",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Harcı için:",
+      "4 adet haşlanmış patates",
+      "1 su bardağı kısırlık bulgur",
+      "Sıcak su (bulguru ıslatmak için)",
+      "1 adet soğan",
+      "5 yemek kaşığı sıvı yağ",
+      "Yarım yemek kaşığı biber salçası",
+      "Yarım yemek kaşığı domates salçası",
+      "1 tatlı kaşığı pul biber",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "1 tatlı kaşığı karabiber",
+      "1 tatlı kaşığı tuz",
+      "Yarım limonun suyu",
+      "Salatası için:",
+      "1 su bardağı mısır",
+      "1 su bardağı bezelye",
+      "1 adet közlenmiş biber",
+      "3 yemek kaşığı mayonez",
+      "3 yemek kaşığı yoğurt",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Bulgurun üzerini geçecek kadar sıcak su ekleyip ağzını kapatın ve şişmeye bırakın.",
+      "Tavada sıvı yağda doğranmış soğanı kavurun, salçaları ve baharatları ekleyip güzelce kavurun.",
+      "Haşlanmış patatesleri ezin; bulgur, tuz, limon suyu ve soğanlı harcı ekleyip 3-5 dakika yoğurun.",
+      "Salata malzemelerini karıştırın.",
+      "Harçtan parçalar alıp sandal (çanak) şekli verin, içlerine salatadan doldurup servis edin. Afiyet olsun!"
+    ],
+    "not": "Bu ölçülerle 22-23 adet çıkar."
+  },
+  {
+    "id": "meze-012",
+    "baslik": "Etsiz Çiğ Köfte",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "4 su bardağı ince bulgur (kırmızı, çiğ köftelik)",
+      "2 adet kuru soğan",
+      "3 adet domates",
+      "5 diş sarımsak",
+      "Maydanoz",
+      "Taze nane",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı biber salçası",
+      "1 su bardağı isot",
+      "2 çay kaşığı karabiber",
+      "2 çay kaşığı kekik",
+      "2 çay kaşığı kimyon",
+      "Su (yoğururken serpmek için)",
+      "Yarım çay bardağı sıvı yağ"
+    ],
+    "yapilis": [
+      "Soğan, domates, sarımsak, maydanoz ve naneyi robottan geçirip püre hâline getirin.",
+      "Püreyi yoğurma tepsisine alın; salçaları, bulguru ve baharatları ekleyip yoğurun.",
+      "Karışım sertleştikçe hafifçe su serperek yoğurmaya devam edin. Yaklaşık 30-40 dakikada bulgur yumuşar; damak tadınıza göre biraz daha yoğurabilirsiniz.",
+      "Sıvı yağı kızdırıp köfteye dökün ve yağı çekene kadar yoğurun. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-013",
+    "baslik": "Çin Salatası",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "Pilavı için:",
+      "2 su bardağı pirinç (jasmine)",
+      "Ilık su (pirinci bekletmek için)",
+      "1 kahve fincanı dolmalık fıstık",
+      "2-3 yemek kaşığı sıvı yağ",
+      "3 su bardağı kaynar su",
+      "Tuz",
+      "Salatası için:",
+      "3 adet havuç (rendelenmiş)",
+      "1 yemek kaşığı sıvı yağ (havucu kavurmak için)",
+      "2 su bardağı garnitür",
+      "1 su bardağı konserve mısır",
+      "8-10 adet kornişon turşu",
+      "3 sap taze soğan",
+      "1 demet dereotu",
+      "1 demet maydanoz",
+      "Yarım çay bardağı zeytinyağı",
+      "Karabiber",
+      "Pul biber",
+      "Limon (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Pirinci 20 dakika ılık suda bekletip süzün.",
+      "2 kaşık sıvı yağda fıstıkları kavurun, pirinci ekleyip 3-4 dakika kavurun. Kaynar suyu ve tuzu ekleyip kısık ateşte pişirin; pilavı soğutun.",
+      "Rendelenmiş havucu 1 yemek kaşığı sıvı yağda kavurun. Turşuyu ufak, taze soğan, dereotu ve maydanozu ince doğrayın.",
+      "Soğuyan pilava havuç hariç tüm salata malzemelerini ve zeytinyağını ekleyip karıştırın.",
+      "Bir kalıbı streç filmle kaplayın. Tabana kavrulmuş havucu yayın, üzerine pilavı koyup kaşıkla bastırın. 1 saat buzdolabında bekletin.",
+      "Servis tabağına ters çevirin. İsterseniz ortasını yeşillikle süsleyip limon sıkarak servis yapın. Afiyet olsun!"
+    ],
+    "not": "Pirinç salatası adıyla da bilinir."
+  },
+  {
+    "id": "meze-014",
+    "baslik": "Pirinç Salatası",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "Pilavı için:",
+      "2 su bardağı pirinç",
+      "Ilık su (pirinci bekletmek için)",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "3 su bardağı sıcak su",
+      "Tuz",
+      "Salatası için:",
+      "5 adet kornişon turşu",
+      "3 adet közlenmiş kırmızı biber",
+      "Yarım demet dereotu",
+      "2 sap taze soğan",
+      "1 küçük kavanoz garnitür",
+      "1 kutu konserve mısır",
+      "1 adet limon (suyu)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pirinci yıkayıp 15-20 dakika ılık suda bekletin ve süzün.",
+      "Tencerede tereyağı ve sıvı yağı kızdırın, pirinci tane tane olana kadar kavurun. Sıcak suyu ve tuzu ekleyip kapağı kapatın; önce harlı ateşte, pirinçler göz göz olunca kısık ateşte suyunu çekene kadar pişirin.",
+      "Pilavın üzerine temiz bir bez ya da kâğıt havlu örtüp kapağı kapatın ve soğumaya bırakın.",
+      "Turşu, közlenmiş biber, dereotu ve taze soğanı küçük doğrayın. Garnitür ve mısırı süzün, limonu sıkın.",
+      "Geniş bir kapta pilavı ve tüm malzemeleri tuzunu ayarlayarak harmanlayın.",
+      "Salatayı bir kalıba alıp kaşıkla hafifçe bastırın ve servis tabağına ters çevirin. Afiyet olsun!"
+    ],
+    "not": "Çay saatlerine uygundur. Bir gün önceden kalan pilavla da yapılabilir. Basmati pirinci yalnızca suda haşlayıp, közlenmiş biber yerine çiğ kapya biber kullanarak ve limon, sıvı yağ ve tuzu çırpıp sos olarak dökerek kalıplamadan da yapabilirsiniz."
+  },
+  {
+    "id": "meze-015",
+    "baslik": "Şalgamlı Pirinç Salatası",
+    "porsiyon": 8,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3 su bardağı pirinç",
+      "Su (pirinci ıslatmak için)",
+      "Sıvı yağ",
+      "4,5 su bardağı şalgam suyu",
+      "Tuz",
+      "1 kase mısır",
+      "Kornişon turşu",
+      "1 demet maydanoz",
+      "1 demet dereotu",
+      "Zeytinyağı",
+      "Nar ekşisi"
+    ],
+    "yapilis": [
+      "Pirinci ıslatıp süzün. Tencerede sıvı yağı ısıtıp pirinci ekleyin, tuzu ekleyip karıştırın. Şalgam suyu tuzlu olduğu için tuzu az koyun.",
+      "Pilav yapar gibi, su yerine şalgam suyunu ekleyip pişirin. Oran tam olmazsa pilav lapa ya da diri olur.",
+      "Pişen pilavı dinlendirip soğumaya bırakın.",
+      "Soğuyan pilava kıyılmış maydanoz ve dereotu, doğranmış turşu, mısır, zeytinyağı ve nar ekşisini ekleyip karıştırın. 1 saat dinlendirip servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-016",
+    "baslik": "Şakşuka",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "4 adet patlıcan",
+      "Su ve biraz tuz (patlıcanı bekletmek için)",
+      "Sıvı yağ (kızartmak için)",
+      "Sosu için:",
+      "2 yemek kaşığı sıvı yağ",
+      "1 adet kuru soğan",
+      "4 diş sarımsak",
+      "3 adet yeşil biber",
+      "1 tatlı kaşığı domates salçası",
+      "4 adet domates (rendelenmiş)",
+      "1 çay kaşığı şeker",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 çay bardağı sıcak su (125 ml)"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyun, dörde kesip parmak kalınlığında doğrayın. Acılığı çıksın diye tuzlu suda 10-15 dakika bekletin.",
+      "Soğanı yemeklik doğrayın; biberleri dörde kesip biraz uzun doğrayın.",
+      "Patlıcanları süzüp kurulayın, kızgın yağda kızartıp kâğıt havlu serili tabağa alın.",
+      "Tavada 2 kaşık sıvı yağı ısıtın. Soğan ve sarımsağı diriliği gidene kadar kavurun, biberleri ekleyip kavurmaya devam edin.",
+      "Salça ve rendelenmiş domatesi ekleyin. Domates suyunu çekince şeker, tuz, karabiber ve pul biberi ekleyin. Sıcak suyu ekleyip 5 dakika kaynatın.",
+      "Patlıcanları sosa ekleyip nazikçe karıştırın ve ocaktan alın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-017",
+    "baslik": "Patlıcan Çığırtma",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 kg patlıcan",
+      "Su ve tuz (patlıcanı bekletmek için)",
+      "5-6 adet iri domates",
+      "4-5 adet yeşil biber",
+      "3-4 diş sarımsak",
+      "Kızartmak için zeytinyağı (ya da sıvı yağ)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup uzun uzun doğrayın, tuzlu suda bir süre bekletin.",
+      "Biberlerin saplarını ve çekirdeklerini temizleyin. Patlıcanları kurulayın; patlıcan ve biberleri yağda kızartın.",
+      "Domatesleri soyup küp küp doğrayın. Kızartma bitince tavadaki fazla yağı süzün (bir miktar kalsın), kızarmış patlıcan ve biberleri aynı tavaya yerleştirin.",
+      "Üzerlerine domatesleri, doğranmış sarımsakları ve tuzu ekleyin. Kapağını kapatıp domatesler eriyene kadar pişirin. Afiyet olsun."
+    ],
+    "not": "Bergama yöresine özgüdür; orada zeytinyağıyla kızartılır ve odun ateşinde pişirilir. Malzeme miktarlarını damak tadınıza göre ayarlayabilirsiniz."
+  },
+  {
+    "id": "meze-018",
+    "baslik": "Haydari",
+    "porsiyon": 2,
+    "sure_dk": 10,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "6 yemek kaşığı süzme yoğurt",
+      "1 dilim beyaz peynir",
+      "1 tutam dereotu",
+      "1 diş sarımsak",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı nane",
+      "1 çay kaşığı tuz"
+    ],
+    "yapilis": [
+      "Tavada tereyağını eritin; ocağı çok yüksek açıp yağı yakmamaya dikkat edin. Naneyi ekleyip 1-2 tur karıştırın ve ocaktan alın.",
+      "Beyaz peyniri çatalla ezin, dereotunu ince kıyın. Süzme yoğurdu bir kaba alıp peyniri ve dereotunu ekleyin.",
+      "Naneli tereyağını, ezilmiş sarımsağı ve tuzu ekleyip karıştırın."
+    ]
+  },
+  {
+    "id": "meze-019",
+    "baslik": "Köz Biberli Yoğurtlu Patates Salatası",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3-4 adet patates",
+      "Su (patatesleri haşlamak için)",
+      "4 adet kornişon turşu",
+      "3 adet kırmızı biber (közlenmiş)",
+      "1 adet havuç",
+      "1 çay bardağı haşlanmış mısır",
+      "3 dal taze soğan",
+      "1 tutam taze nane",
+      "Sosu için:",
+      "2 su bardağı yoğurt",
+      "5 yemek kaşığı mayonez",
+      "2-3 diş sarımsak (ezilmiş)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patatesleri ortadan ikiye kesip bol suda haşlayın; ikiye kesilince daha kolay haşlanır. Çatalla kontrol edip ocaktan alın, suyunu süzüp soğumaya bırakın.",
+      "Kornişon turşuları ve közlenmiş biberleri küçük küp doğrayın. Havucu soyup rendeleyin, taze soğanı ve naneyi doğrayın. Soğuyan patatesleri soyup küp doğrayın.",
+      "Geniş bir kapta yoğurdu, mayonezi, ezilmiş sarımsağı ve tuzu karıştırın.",
+      "Havucu, biberi, turşuyu, mısırı, yeşillikleri ve patatesleri ekleyip karıştırın ve servis edin."
+    ]
+  },
+  {
+    "id": "meze-020",
+    "baslik": "Yoğurtlu Patates Topları",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet patates",
+      "Su (patatesleri haşlamak için)",
+      "1 tutam maydanoz",
+      "Yarım çay kaşığı karabiber",
+      "1,5 çay kaşığı tuz",
+      "Yarım çay kaşığı pul biber",
+      "Üzeri için:",
+      "Yoğurt",
+      "Sarımsak",
+      "Tereyağı",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Patatesleri soyup küp doğrayın ve haşlayın.",
+      "Haşlanan patatesleri sıcakken çatal ya da patates eziciyle ezin. Kıyılmış maydanozu, baharatları ve tuzu ekleyip iyice karıştırın.",
+      "Harçtan parçalar koparıp elinizle top şeklinde yuvarlayın ve servis tabağına dizin.",
+      "Sarımsağı ezip yoğurtla çırpın. Tereyağını eritip pul biberi kızdırın. Patates toplarının üzerine önce sarımsaklı yoğurdu, ardından pul biberli tereyağını gezdirerek servis edin."
+    ]
+  },
+  {
+    "id": "meze-021",
+    "baslik": "Turşu Tadında Mor Lahana Salatası",
+    "porsiyon": 4,
+    "sure_dk": 10,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Yarım adet orta boy mor lahana",
+      "1 tatlı kaşığı tuz",
+      "2 yemek kaşığı sirke",
+      "1 tutam dereotu",
+      "1 tutam maydanoz",
+      "1 adet limonun suyu",
+      "1 yemek kaşığı nar ekşisi",
+      "3-4 yemek kaşığı zeytinyağı"
+    ],
+    "yapilis": [
+      "Mor lahanayı bıçakla ya da sebze soyacağıyla ince ince doğrayıp bir kaba alın. Tuzu ve sirkeyi ekleyip 2-3 dakika, diriliğini kaybedene kadar ovun.",
+      "Dereotunu ve maydanozu ince kıyıp lahanaya ekleyin.",
+      "Limon suyunu, nar ekşisini ve zeytinyağını ekleyip karıştırın ve servis edin."
+    ]
+  },
+  {
+    "id": "meze-022",
+    "baslik": "Gavurdağı Salatası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3 adet domates",
+      "1 adet yeşil biber",
+      "1 adet kuru soğan",
+      "3-4 dal taze soğan",
+      "Maydanoz",
+      "2 avuç ceviz (iri kırılmış)",
+      "Zeytinyağı",
+      "Nar ekşisi",
+      "1 yemek kaşığı sumak",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Domatesleri ve yeşil biberi küçük küçük doğrayın. Taze soğanı ve maydanozu çok ince kıyın. Kuru soğanı olabildiğince küçük doğrayıp biraz tuzla ovun.",
+      "Hepsini geniş bir kaba alın. İri kırılmış cevizi, zeytinyağını, nar ekşisini ve sumağı ekleyin.",
+      "Karıştırıp servis tabağına alın."
+    ],
+    "not": "Zeytinyağı ve nar ekşisinin miktarını zevkinize göre ayarlayın. Cevizi 1 su bardağına kadar artırabilirsiniz."
+  },
+  {
+    "id": "meze-023",
+    "baslik": "Babagannuş",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "5 adet patlıcan",
+      "2 adet kırmızı biber",
+      "3 adet yeşil biber",
+      "1 adet orta boy soğan",
+      "2 adet domates",
+      "Maydanoz",
+      "2-3 diş sarımsak",
+      "1 yemek kaşığı biber salçası",
+      "1 yemek kaşığı sıvı yağ",
+      "4-5 yemek kaşığı zeytinyağı",
+      "Limon suyu",
+      "Karabiber",
+      "Toz kırmızı biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları ve biberleri közleyin. Kabuklarını soyup döverek ezin.",
+      "Soğanı minik doğrayıp sıvı yağda kavurun. Biber salçasını, karabiberi ve toz kırmızı biberi ekleyip karıştırın.",
+      "Ezilmiş patlıcan ve biberleri, kavrulmuş soğanı, ince doğranmış domatesleri ve maydanozu derin bir kapta karıştırın.",
+      "Limon suyunu, zeytinyağını, tuzu ve dövülmüş sarımsağı ekleyip karıştırın."
+    ]
+  },
+  {
+    "id": "meze-024",
+    "baslik": "Kuru Patlıcan Salatası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "7-8 adet kuru patlıcan",
+      "Su ve tuz (patlıcanları bekletmek ve haşlamak için)",
+      "1 adet kırmızı biber",
+      "1 adet yeşil biber",
+      "1 adet soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı biber salçası",
+      "Pul biber (isteğe bağlı)",
+      "Tuz",
+      "Yarım su bardağı sıcak su",
+      "Üzeri için:",
+      "1 kase yoğurt",
+      "2 diş sarımsak"
+    ],
+    "yapilis": [
+      "Kuru patlıcanları yarım saat tuzlu ılık suda bekletin. Suyunu süzüp yeniden su ekleyin ve yumuşayana kadar haşlayın. Süzüp küçük doğrayın.",
+      "Soğanı ve biberleri küçük doğrayın. Soğanı sıvı yağda hafif pembeleşene kadar kavurun, biberleri ekleyip kavurmaya devam edin. Salçayı ekleyip biraz daha kavurun.",
+      "Patlıcanları, pul biberi ve tuzu ekleyip karıştırın. Sıcak suyu ekleyip suyunu çekene kadar yaklaşık 2 dakika pişirin.",
+      "Servis tabağına alıp soğumaya bırakın. Sarımsağı ezip yoğurtla karıştırın, soğuyan salatanın üzerine gezdirerek servis edin."
+    ],
+    "not": "Biber salçası acıysa pul bibere gerek yoktur. Biber yerine kuru domatesle de yapabilirsiniz."
+  },
+  {
+    "id": "meze-025",
+    "baslik": "Labneli Köz Patlıcan Salatası",
+    "porsiyon": 8,
+    "sure_dk": 10,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "10 adet patlıcan (közlenmiş)",
+      "1 paket labne (200 gr)",
+      "2 tepeleme yemek kaşığı süzme yoğurt",
+      "1 çay kaşığı tuz",
+      "Üzeri için:",
+      "2 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı tereyağı",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Közlenmiş patlıcanları minik doğrayıp bir kaba alın.",
+      "Başka bir kapta süzme yoğurdu, labneyi ve tuzu pürüzsüz olana kadar çırpın. Patlıcanları ekleyip kaşıkla karıştırın. Servise kadar buzdolabında bekletin; kendini çekerse 1 kaşık daha süzme yoğurt ekleyebilirsiniz.",
+      "Servis tabağına aktarın. Tavada tereyağı ile sıvı yağı eritip toz biber ve pul biberi iyice kızdırın, salatanın üzerine gezdirin. Biraz dinlendirip servis edin."
+    ],
+    "not": "Süreye patlıcanların közlenmesi dahil değildir. Süzme yoğurt kullanın; salata cıvık olmamalı."
+  },
+  {
+    "id": "meze-026",
+    "baslik": "Garnitürlü Kuskus Salatası",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı kuskus",
+      "Su (kuskusu haşlamak için)",
+      "Garnitür (konserve)",
+      "Kornişon turşu",
+      "Mısır (konserve)",
+      "Tuz",
+      "Sosu için:",
+      "1,5 su bardağı yoğurt",
+      "4 yemek kaşığı mayonez"
+    ],
+    "yapilis": [
+      "Kuskusu haşlayıp suyunu süzün ve soğumaya bırakın.",
+      "Soğuyan kuskusa garnitürü, doğranmış kornişon turşuyu, mısırı ve tuzu ekleyip karıştırın.",
+      "Yoğurdu ve mayonezi ayrı bir kapta çırpın, salatanın üzerine döküp karıştırın."
+    ]
+  },
+  {
+    "id": "meze-027",
+    "baslik": "Cevizli Tarator",
+    "porsiyon": 6,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3 dilim ekmek (bayat)",
+      "2 yemek kaşığı su",
+      "2 dolu yemek kaşığı domates salçası",
+      "2 yemek kaşığı biber salçası",
+      "3 diş sarımsak",
+      "1 çay bardağı zeytinyağı",
+      "Yarım limonun suyu",
+      "Tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kimyon",
+      "1 su bardağı ceviz (çekilmiş)"
+    ],
+    "yapilis": [
+      "Bayat ekmeği suyla birlikte rondodan geçirip bir kaba alın.",
+      "Domates ve biber salçasını, rendelenmiş sarımsağı ekleyin.",
+      "Zeytinyağını, limon suyunu, tuzu, baharatları ve çekilmiş cevizi ekleyip iyice karıştırın. Servis tabağına alıp servis edin."
+    ],
+    "not": "Kavanozda buzdolabında 15 güne kadar saklanabilir. Biber salçası yoksa yalnızca domates salçasıyla da yapabilirsiniz."
+  },
+  {
+    "id": "meze-028",
+    "baslik": "Patates Salatası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "6 adet patates (haşlanmış)",
+      "Yarım demet maydanoz",
+      "2 adet yeşil soğan",
+      "Sosu için:",
+      "Yarım su bardağı zeytinyağı",
+      "1 adet kuru soğan",
+      "1 yemek kaşığı salça",
+      "Tuz",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Patatesleri haşlayıp kabuklarını soyun, küp küp doğrayın. Doğranmış yeşil soğanı ve maydanozu ekleyin.",
+      "Tavada zeytinyağını ısıtın, doğranmış kuru soğanı hafifçe soldurun. Salçayı, tuzu ve pul biberi ekleyip karıştırın.",
+      "Patatesleri, maydanozu ve yeşil soğanı sosun üzerine ekleyip karıştırın."
+    ],
+    "not": "Yeşil soğan yerine kuru soğan, kuru soğan yerine yeşil soğan kullanabilirsiniz."
+  },
+  {
+    "id": "meze-029",
+    "baslik": "Havuç Salatası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4-5 adet havuç",
+      "2-3 yemek kaşığı sıvı yağ",
+      "1,5-2 su bardağı yoğurt",
+      "2 diş sarımsak",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Havuçları rendeleyin. Tavada sıvı yağı ısıtıp havuçları ekleyin, diriliği gidene kadar 3-5 dakika karıştırarak pişirin ve soğumaya bırakın.",
+      "Soğuyan havuçlara ezilmiş sarımsağı, yoğurdu ve tuzu ekleyip iyice karıştırın.",
+      "Buzdolabında yarım saat bekletip servis edin."
+    ]
+  },
+  {
+    "id": "meze-030",
+    "baslik": "Kek Kalıbında Renkli Salata",
+    "porsiyon": 8,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "7 adet patates (haşlanmış)",
+      "Yarım demet maydanoz",
+      "Birkaç dal taze soğan",
+      "3 adet havuç (rendelenmiş)",
+      "2 su bardağı mor lahana (rendelenmiş)",
+      "1 adet limonun suyu",
+      "3 çay kaşığı tuz",
+      "Zeytinyağı",
+      "Üzeri için:",
+      "1 kase yoğurt (isteğe bağlı)",
+      "1 diş sarımsak (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Haşlanmış patatesleri ezin. Tuz, limon suyu ve zeytinyağı ekleyip karıştırın, ardından ince doğranmış taze soğanı ve maydanozu ekleyin.",
+      "Rendelenmiş havuçları biraz zeytinyağı ve tuzla tavada birkaç dakika kavurun.",
+      "Mor lahanayı limon suyu, tuz ve zeytinyağıyla elinizle iyice yoğurun.",
+      "Kek kalıbını streç filmle kaplayın. Önce mor lahanayı yayıp bastırın, üzerine havucu, en üste patatesi koyup her katı bastırarak düzeltin. Üzerini streç filmle kapatıp buzdolabında 1 saat dinlendirin.",
+      "Salatayı kalıptan servis tabağına ters çevirin. Sarımsağı ezip yoğurtla karıştırın ve servis etmeden önce üzerine gezdirin."
+    ],
+    "not": "Üzerini sade bırakıp yoğurdu herkesin kendi tabağına eklemesini de sağlayabilirsiniz."
+  },
+  {
+    "id": "meze-031",
+    "baslik": "Sosisli Makarna Salatası",
+    "porsiyon": 8,
+    "sure_dk": 40,
+    "etiketler": [
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "Yarım paket boncuk makarna",
+      "Su ve tuz (makarnayı haşlamak için)",
+      "5 adet sosis",
+      "1 büyük kavanoz garnitür (havuç, bezelye, patates)",
+      "1 küçük kutu mısır (konserve)",
+      "10 adet kornişon turşu",
+      "1 avuç yeşil zeytin (çekirdeksiz)",
+      "Yarım demet maydanoz",
+      "Yarım demet dereotu",
+      "Sosu için:",
+      "1,5 su bardağı yoğurt",
+      "Sarımsak",
+      "1 su bardağı mayonez",
+      "1 yemek kaşığı sıvı yağ",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Makarnayı tuzlu suda haşlayıp süzün ve süzgeçte soğumaya bırakın.",
+      "Garnitürü ve mısırı süzün. Sosisleri haşlayıp küp küp doğrayın. Zeytinleri ve kornişon turşuları küçük doğrayın, maydanozu ve dereotunu ince kıyın.",
+      "Bu malzemelerin hepsini derin bir kapta karıştırın.",
+      "Sarımsağı ezip yoğurtla karıştırın. Sarımsaklı yoğurdu, mayonezi, sıvı yağı, tuzu ve karabiberi ekleyip iyice karıştırın.",
+      "Soğuyan makarnayı ekleyip harmanlayın. Tadına bakıp eksik varsa tamamlayın ve servis edin."
+    ],
+    "not": "Hazır garnitür yerine havuç, bezelye ve patatesi evde haşlayarak da kullanabilirsiniz."
+  },
+  {
+    "id": "meze-032",
+    "baslik": "Karnabahar Salatası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Haşlamak için:",
+      "1 adet orta boy karnabahar",
+      "Su (karnabaharı haşlamak için)",
+      "1 tatlı kaşığı tuz",
+      "Çeyrek limonun suyu",
+      "Salatası için:",
+      "Çeyrek demet dereotu",
+      "Çeyrek demet maydanoz",
+      "2 adet kırmızı biber (közlenmiş)",
+      "5-6 yemek kaşığı zeytinyağı",
+      "Limon suyu",
+      "1 tatlı kaşığı tuz",
+      "Süslemek için:",
+      "Nar taneleri (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Karnabaharı küçük parçalara ayırıp bol suda yıkayın. Tencereye alıp üzerini geçecek kadar su, tuz ve limon suyu ekleyin; orta ateşte dağılmadan yumuşayana kadar haşlayın.",
+      "Suyunu süzüp soğumaya bırakın.",
+      "Dereotunu ve maydanozu ince kıyın, közlenmiş biberi küçük küp doğrayın. Soğuyan karnabahara ekleyin.",
+      "Zeytinyağını, limon suyunu ve tuzu ekleyip karıştırın. Servis tabağına alıp nar taneleriyle süsleyin."
+    ],
+    "not": "İsterseniz haşlanmış havuç da ekleyebilirsiniz. Karnabaharı haşlamak yerine buharda da pişirebilirsiniz."
+  },
+  {
+    "id": "meze-033",
+    "baslik": "Hardallı Patates Salatası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet orta boy patates",
+      "Su (patatesleri haşlamak için)",
+      "Kıvırcık marul (2-3 yaprak)",
+      "4-5 dal taze soğan",
+      "Sosu için:",
+      "6 yemek kaşığı mayonez",
+      "2 yemek kaşığı hardal",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Patatesleri soyup küp küp doğrayın ve yumuşayana kadar haşlayın. Suyunu süzüp soğumaya bırakın.",
+      "Bir kasede mayonezi, hardalı, tuzu ve karabiberi çırpın.",
+      "Marulu ve taze soğanı ince doğrayın.",
+      "Soğuyan patatesleri geniş bir kaba alıp sosla ezmeden harmanlayın. Yeşillikleri ekleyip karıştırın, üzerini taze soğanla süsleyerek servis edin."
+    ],
+    "not": "Patatesleri doğrayıp haşlamak hem zaman kazandırır hem de dağılmalarını önler. İsterseniz küçük doğranmış kornişon turşu da ekleyebilirsiniz. Et yemeklerinin yanına garnitür olarak da yakışır."
+  },
+  {
+    "id": "meze-034",
+    "baslik": "Beyaz Lahana Salatası",
+    "porsiyon": 6,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Çeyrek adet beyaz lahana",
+      "3 adet havuç (rendelenmiş)",
+      "1 kase mısır (konserve)",
+      "2 diş sarımsak",
+      "1 kase yoğurt",
+      "1 kase mayonez",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Havucu rendeleyin. Lahanayı ince ince kıyıp ayrı bir kapta tuzla ovun.",
+      "Ezilmiş sarımsağı havuca ekleyin.",
+      "Lahananın üzerine havucu, mısırı, yoğurdu ve mayonezi ekleyip karıştırın. Tuzunu ve mayonezini damak zevkinize göre ayarlayın."
+    ]
+  },
+  {
+    "id": "meze-035",
+    "baslik": "Meksika Fasulyesi Salatası",
+    "porsiyon": 4,
+    "sure_dk": 10,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 kutu meksika fasulyesi (konserve)",
+      "1 demet roka",
+      "2 adet salatalık",
+      "2 adet domates",
+      "Zeytinyağı",
+      "Limon",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Konserve fasulyelerin suyunu süzüp bol suda yıkayın.",
+      "Salatalıkları ve domatesleri küçük doğrayın, rokayı temizleyip minik doğrayın.",
+      "Hepsini derin bir kaba alın. Zeytinyağı, limon suyu ve tuzu ekleyip harmanlayın."
+    ]
+  },
+  {
+    "id": "meze-036",
+    "baslik": "Çıtır Yufkalı Tavuklu Nohut Salatası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "Yarım tavuk göğsü (haşlanmış)",
+      "1 küçük kase nohut (haşlanmış)",
+      "2 adet yufka",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "2 su bardağı yoğurt",
+      "1 yemek kaşığı mayonez",
+      "2 diş sarımsak",
+      "Tuz",
+      "Üzeri için:",
+      "Sıvı yağ",
+      "Toz kırmızı biber",
+      "Kuru nane"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü haşlayıp didikleyin. Nohudu haşlayın.",
+      "Yoğurda ezilmiş sarımsağı, mayonezi ve tuzu ekleyip karıştırın.",
+      "Yufkaların yuvarlak kenarlarını kesip kare elde edin, kareyi ortadan ikiye kesin. Her parçayı bir şişe sıkıca sarın, ucuna su sürerek yapıştırın ve şişi çekin. Ruloları küçük küçük kesip bol sıvı yağda kızartın.",
+      "Servisten hemen önce tavuğu, nohudu ve kızarmış yufkaları yoğurtlu karışıma ekleyip karıştırın.",
+      "Sıvı yağı kızdırıp kırmızı biberi ekleyin, salatanın üzerine gezdirin. Kuru nane serperek servis edin."
+    ],
+    "not": "Nohudu bir gece önceden ıslatın; bu süre toplam süreye dahil değildir. Yufkalar çıtır kalsın diye yoğurda servisten hemen önce ekleyin. Yufkayı şişe daha ince sararsanız daha küçük çıtırlar olur."
+  },
+  {
+    "id": "meze-037",
+    "baslik": "Milföy Çanağında Salata",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Çanakları için:",
+      "1 paket milföy",
+      "1 adet yumurta sarısı",
+      "Susam",
+      "Sıvı yağ (bardakları ve tepsiyi yağlamak için)",
+      "Salatası için:",
+      "3 adet patlıcan",
+      "2 adet kapya biber",
+      "Çeyrek demet dereotu",
+      "1 su bardağı yoğurt",
+      "Sarımsak",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları ve kapya biberleri ocakta közleyin, kolay soyulsun diye poşete alın. Soyup doğrayın ve bir kaseye alın.",
+      "Sarımsağı ezip yoğurt ve tuzla karıştırın. İnce kıyılmış dereotuyla birlikte közlenmiş sebzelere ekleyip karıştırın.",
+      "Milföyleri 4'e kesip merdaneyle hafifçe açın. Yağlanmış çay bardaklarının dışına sarın, yumurta sarısı sürüp susama bulayın ve yağlanmış tepsiye dizin. 190 derece fırında kızarana kadar pişirin.",
+      "Çanaklar soğuyunca bardaklardan çıkarın, içlerine salatayı doldurup servis edin."
+    ]
+  },
+  {
+    "id": "meze-038",
+    "baslik": "Yoğurtlu Kabak Mezesi",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet kabak",
+      "2 yemek kaşığı zeytinyağı",
+      "1 diş sarımsak",
+      "1 su bardağı yoğurt",
+      "3 yemek kaşığı süzme yoğurt",
+      "1 çay kaşığı tuz",
+      "Yarım demet dereotu (isteğe bağlı)",
+      "Üzeri için:",
+      "2 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı ceviz",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Kabakları rendeleyip suyunu sıkın. Tavada zeytinyağını ısıtıp doğranmış sarımsağı kokusu çıkana kadar kavurun.",
+      "Kabakları ekleyip orta ateşte, sürekli karıştırarak suyunu çekene kadar kavurun. Geniş bir tabağa alıp soğutun.",
+      "Yoğurdu, süzme yoğurdu ve tuzu çırpıcıyla pürüzsüz olana kadar çırpın. Soğuyan kabakları ve isterseniz dereotunu ekleyip karıştırın, servis tabağına yayın.",
+      "Tavada zeytinyağını kızdırıp iri doğranmış cevizi ve toz biberi kavurun. Mezenin üzerine gezdirip servis edin."
+    ]
+  },
+  {
+    "id": "meze-039",
+    "baslik": "Yoğurtlu 3 Renkli Salata",
+    "porsiyon": 4,
+    "sure_dk": 65,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet orta boy patates",
+      "1 adet büyük boy pancar",
+      "Su (patatesleri ve pancarı haşlamak için)",
+      "4 adet orta boy havuç",
+      "3 yemek kaşığı zeytinyağı",
+      "Çeyrek demet dereotu",
+      "Sosu için:",
+      "6 yemek kaşığı süzme yoğurt",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı tuz",
+      "Sunum için:",
+      "Roka (isteğe bağlı)",
+      "Ceviz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Pancarı kabuğuyla yumuşayana kadar (yaklaşık 45 dakika) haşlayıp rendeleyin. Patatesleri de haşlayıp rendeleyin ve ince kıyılmış dereotunu ekleyin.",
+      "Havuçları soyup rendeleyin, zeytinyağında orta ateşte 5 dakika kavurun.",
+      "Süzme yoğurdu tuz ve ezilmiş sarımsakla karıştırın. Pancara, havuca ve patatese ayrı ayrı 2'şer kaşık ekleyip karıştırın.",
+      "Yuvarlak kalıplara önce patatesli, sonra havuçlu, en son pancarlı salatayı koyup bastırın.",
+      "Kalıbı çıkarıp roka ve cevizle süsleyerek servis edin."
+    ]
+  },
+  {
+    "id": "meze-040",
+    "baslik": "Semizotu Salatası",
+    "porsiyon": 4,
+    "sure_dk": 10,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 demet semizotu",
+      "2 adet salatalık",
+      "1 kutu mısır (konserve)",
+      "1 diş sarımsak",
+      "1 kase yoğurt",
+      "2 yemek kaşığı zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Semizotunu iyice yıkayıp ince doğrayın. Salatalıkları küp küp doğrayıp ekleyin.",
+      "Tuzu, mısırı, ezilmiş sarımsağı ve yoğurdu ekleyip karıştırın.",
+      "Servis tabağına alıp üzerine zeytinyağı gezdirin."
+    ]
+  },
+  {
+    "id": "meze-041",
+    "baslik": "Kışlık Acılı Ezme",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3 kg kırmızı biber",
+      "1 kg yeşil biber",
+      "3 kg domates",
+      "Yarım demet maydanoz",
+      "1 baş sarımsak",
+      "1 çay bardağı sıvı yağ",
+      "2 yemek kaşığı tuz",
+      "Acı biber (turşuluk, isteğe bağlı)",
+      "Pul biber ya da toz kırmızı biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Bütün sebzeleri yıkayın, biberlerin çekirdeklerini temizleyin.",
+      "Hepsini azar azar rondodan geçirin.",
+      "Karışımı bir tencereye alıp sıvı yağı ekleyin. Kapağı açık şekilde, suyunu çekip seviyesi 3-4 parmak aşağı inene kadar kaynatın.",
+      "Tuzu ekleyin. Acı biberiniz yoksa ya da az geldiyse pul biberle acılığı damak tadınıza göre ayarlayın.",
+      "Suyunu çeken ezmeyi sıcakken kavanozlara doldurup ağızlarını sıkıca kapatın. Kavanozları ters çevirip soğumaya bırakın, serin ve güneş almayan bir rafta saklayın.",
+      "Açılan kavanozu buzdolabında saklayıp 3-4 gün içinde tüketin. Bu ölçüden 1 kg'lık 5 kavanoz ezme çıkar. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-042",
+    "baslik": "Çıtır Salata Kasesi",
+    "porsiyon": 8,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "Kaseleri için:",
+      "2 su bardağı un",
+      "1 adet yumurta",
+      "Yarım paket margarin (oda sıcaklığında)",
+      "1 yemek kaşığı yoğurt",
+      "Yarım çay bardağı sıvı yağ",
+      "Kekik",
+      "Pul biber",
+      "Çörek otu",
+      "Tuz",
+      "Sıvı yağ (kalıpları yağlamak için)",
+      "Salatası için:",
+      "1 kavanoz garnitür (Rus salatası için)",
+      "Mayonez",
+      "Yoğurt",
+      "Balık kraker (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Oda sıcaklığındaki margarini, yumurtayı ve sıvı yağı karıştırın. Yoğurdu, kekiği, pul biberi, çörek otunu ve tuzu ekleyin; unu kıvamına göre azar azar ekleyerek hamur yoğurun. Hamuru 15 dakika dinlendirin.",
+      "Hamuru merdaneyle açıp kek kalıbı büyüklüğünde yuvarlaklar kesin. Hafifçe yağlanmış kek kalıplarının ters tarafına bastırarak yapıştırın ki kalıbın şeklini alsın. Kek kalıbınız yoksa ısıya dayanıklı bardakların dışını kullanabilirsiniz.",
+      "180 derece fırında üzerleri hafifçe kızarana kadar pişirin. Kalan hamurdan küçük şekiller kesip pişirerek salataları süslemekte kullanabilirsiniz.",
+      "Hazır garnitürü yıkayıp süzün, mayonez ve yoğurtla karıştırın. Rus salatası yerine patates salatası da kullanabilirsiniz.",
+      "Kaseler soğuyunca kalıplardan çıkarın. Salata kaselerin çıtırlığını bozmasın diye kaseleri servise yakın doldurun, üzerine balık kraker koyup servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-043",
+    "baslik": "Kızarmış Patates Salatası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "6-7 adet orta boy patates",
+      "1 adet kırmızı biber",
+      "1 adet mor soğan",
+      "1 yemek kaşığı maydanoz (ince kıyılmış)",
+      "1 çay kaşığı tuz",
+      "1 tatlı kaşığı pul biber",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Patatesleri soyup ince dilimler halinde doğrayın. Fazla nişastasından arınıp çıtır olması için soğuk suda 10 dakika bekletin.",
+      "Kırmızı biberin çekirdeklerini temizleyip ince ince doğrayın. Mor soğanı piyazlık doğrayın.",
+      "Patateslerin suyunu süzüp kağıt havluyla iyice kurulayın. Kızgın sıvı yağda çevirerek altın rengini alana kadar kızartın.",
+      "Geniş bir kapta mor soğanı, kırmızı biberi, maydanozu, tuzu ve pul biberi karıştırın. Kızarmış patatesleri ekleyip tekrar karıştırın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-044",
+    "baslik": "Peynirli Kırmızı Biber Mezesi",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 adet kırmızı biber",
+      "Kızartmak için sıvı yağ",
+      "İç malzemesi için:",
+      "Beyaz peynir",
+      "Dereotu",
+      "Pul biber",
+      "Çörek otu",
+      "2 yemek kaşığı zeytinyağı",
+      "Üzeri için:",
+      "4-5 yemek kaşığı zeytinyağı",
+      "Yarım limonun suyu"
+    ],
+    "yapilis": [
+      "Biberleri kızgın sıvı yağda kızartıp soğumaya bırakın. Soğuyunca sap kısımlarını kesip çekirdeklerini çıkarın.",
+      "Beyaz peyniri bir kaba alıp elinizle ezin. İnce kıyılmış dereotunu, pul biberi, çörek otunu ve zeytinyağını ekleyip karıştırın.",
+      "Harcı biberlerin içine doldurup düzgün dilimler halinde kesin.",
+      "Servis tabağına dizip üzerine zeytinyağı ve limon suyu gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-045",
+    "baslik": "Yoğurtlu Mor Lahana Salatası",
+    "porsiyon": 6,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 adet orta boy mor lahana",
+      "6 yemek kaşığı zeytinyağı",
+      "Sosu için:",
+      "1 su bardağı yoğurt",
+      "3 yemek kaşığı süzme yoğurt",
+      "4 yemek kaşığı mayonez",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı tuz (silme)"
+    ],
+    "yapilis": [
+      "Mor lahanayı ortadan ikiye bölüp ortasındaki beyaz sert kısmı çıkarın. Birkaç parçaya bölüp doğrayın.",
+      "Tavada zeytinyağını ısıtın. Mor lahanayı ekleyip orta ateşte yumuşayana kadar 5-6 dakika pişirin, ocaktan alıp soğumaya bırakın.",
+      "Bir kapta yoğurtları, mayonezi, rendelenmiş sarımsağı ve tuzu karıştırın.",
+      "Soğuyan mor lahanayı sosa ekleyip karıştırın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-046",
+    "baslik": "Pembe Sultan",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet pancar",
+      "Su (pancarı haşlamak için)",
+      "2 diş sarımsak",
+      "3 yemek kaşığı yoğurt",
+      "5 yemek kaşığı süzme yoğurt",
+      "2 çay kaşığı tuz",
+      "Mayonez (isteğe bağlı)",
+      "Süslemek için:",
+      "Dereotu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Pancarların yapraklarını ayırıp kabuklarını soyun; elinize renk geçmesin diye eldiven kullanabilirsiniz. Pancarları 2-3 parçaya kesip tencereye alın.",
+      "Üzerine su ekleyip yumuşayana kadar yaklaşık 25 dakika haşlayın; çatal batırarak kontrol edin. Suyunu süzüp soğumaya bırakın.",
+      "El yakmayacak kadar soğuyan pancarları geniş bir kaseye rendeleyin; süslemek için birkaç dilim ayırın.",
+      "Yoğurtları, ezilmiş sarımsağı ve tuzu ekleyip karıştırın. Dilerseniz biraz mayonez de ekleyebilirsiniz.",
+      "Servis tabağına alıp ayırdığınız pancar dilimleri ve dereotuyla süsleyerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-047",
+    "baslik": "Yoğurtlu Arpa Şehriye Salatası",
+    "porsiyon": 5,
+    "sure_dk": 50,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 su bardağı arpa şehriye",
+      "2 su bardağı sıcak su",
+      "Sıvı yağ",
+      "2-3 adet kırmızı biber (közlenmiş)",
+      "3-4 adet kornişon turşu",
+      "1 parça tavuk göğsü",
+      "Su (tavuğu haşlamak için)",
+      "Bir tutam dereotu",
+      "1 kase süzme yoğurt (ya da katı ev yoğurdu)",
+      "2 diş sarımsak",
+      "Tuz",
+      "Mısır (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kırmızı biberleri yağlı kağıt serili tepsiye dizip fırında 40-45 dakika közleyin. Bu arada tavuk göğsünü suda haşlayın.",
+      "Tencerede biraz sıvı yağı ısıtın, arpa şehriyenin yarısını ekleyip kavurun. Kalan yarısını da ekleyip kavurmaya devam edin.",
+      "Sıcak suyu ve tuzu ekleyin. Kapağı kapalı, kısık ateşte suyunu çekene kadar pişirip 10 dakika dinlendirin.",
+      "Közlenen biberleri bir kaba alıp ağzını kapatın; böylece kabukları kolay soyulur. Haşlanan tavuğu küçük küçük doğrayıp bir kaba alın, kıyılmış dereotunu ekleyin.",
+      "Biberlerin kabuklarını soyup doğrayın, doğranmış kornişon turşuyla birlikte kaba ekleyin. İsterseniz mısır da ekleyebilirsiniz. Üzerine pişen şehriyeyi ilave edin.",
+      "Yoğurdu küçük doğranmış sarımsak ve tuzla karıştırıp salataya ekleyin. Karıştırıp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-048",
+    "baslik": "Patatesli Havuçlu Toplar",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet orta boy patates",
+      "Su (patatesleri haşlamak için)",
+      "2 adet havuç",
+      "1 adet kuru soğan",
+      "3 yemek kaşığı sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Üzeri için:",
+      "1 kase yoğurt",
+      "1 diş sarımsak",
+      "Tuz",
+      "Pul biber",
+      "Tereyağı (pul biberi kızdırmak için)"
+    ],
+    "yapilis": [
+      "Tavada sıvı yağı ısıtıp küçük doğranmış soğanı kavurun. Soğan kavrulunca rendelenmiş havuçları ekleyip kavurmaya devam edin.",
+      "Bu arada patatesleri haşlayın ve sıcakken ezin.",
+      "Havuçlu karışımı, tuzu, karabiberi ve pul biberi patatese ekleyip iyice karıştırın, soğumaya bırakın.",
+      "Soğuyan harçtan küçük toplar yapıp servis tabağına dizin.",
+      "Yoğurdu ezilmiş sarımsak ve tuzla karıştırıp topların üzerine gezdirin.",
+      "Tereyağında pul biberi kızdırıp üzerlerine gezdirerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-049",
+    "baslik": "Mercimekli Şehriye Salatası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 su bardağı yıldız şehriye",
+      "Su (şehriyeyi haşlamak için)",
+      "1 su bardağı yeşil mercimek (haşlanmış)",
+      "5 adet kornişon turşu",
+      "1 çay bardağı mısır (konserve)",
+      "1 adet kırmızı biber (közlenmiş)",
+      "Bir tutam maydanoz",
+      "Sosu için:",
+      "Yarım çay bardağı sıvı yağ",
+      "Yarım limonun suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Şehriyeyi haşlayıp süzün.",
+      "Geniş bir kapta haşlanmış şehriyeyi, yeşil mercimeği, küçük doğranmış kornişon turşuyu, mısırı, küçük doğranmış közlenmiş biberi ve kıyılmış maydanozu karıştırın.",
+      "Sıvı yağ, limon suyu ve tuzu karıştırıp salatanın üzerine ekleyin. Karıştırıp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-050",
+    "baslik": "Patlıcan Ezme",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3-4 adet patlıcan",
+      "4-5 adet kapya biber",
+      "1-2 adet domates",
+      "1 adet kuru soğan",
+      "3-4 diş sarımsak",
+      "1 demet maydanoz",
+      "Fesleğen",
+      "1 yemek kaşığı biber salçası",
+      "1 yemek kaşığı nar ekşisi",
+      "4 yemek kaşığı zeytinyağı",
+      "Tuz",
+      "Karabiber",
+      "Pul biber (acı)"
+    ],
+    "yapilis": [
+      "Patlıcanları, biberleri ve domatesleri fırın kağıdı serili tepsiye dizin. Önceden ısıtılmış 220 derece fırında közleyin.",
+      "Közlenen sebzelerin kabuklarını sıcakken soyun.",
+      "Közlenmiş sebzeleri soğan, sarımsak, maydanoz, fesleğen ve biber salçasıyla birlikte mutfak robotunda ya da blenderda çekin.",
+      "Derin bir kaba alıp zeytinyağı, tuz, karabiber, pul biber ve nar ekşisini ekleyin. İyice karıştırıp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-051",
+    "baslik": "Mantarlı Salata",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "400 gr mantar",
+      "Su (mantarları haşlamak için)",
+      "Yarım limonun suyu (mantarları haşlamak için)",
+      "Kıvırcık marul (3-4 yaprak, ya da göbek marul)",
+      "2 adet orta boy havuç",
+      "2-3 dal taze soğan",
+      "2-3 adet kornişon turşu",
+      "Bir avuç maydanoz",
+      "2 adet domates",
+      "Sosu için:",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Mantarların kabuklarını soyup güzelce yıkayın.",
+      "Kaynayan suya yarım limonun suyunu sıkın, mantarları ekleyip 5 dakika haşlayın. Soğuk suya alıp 2 dakika bekletin, ardından süzgece alıp suyunu süzün.",
+      "Havuçları rendeleyin. Marulu, taze soğanı, maydanozu, domatesleri ve kornişon turşuyu doğrayıp derince bir kaba alın.",
+      "Mantarları istediğiniz büyüklükte doğrayıp salataya ekleyin. Zeytinyağı, limon suyu ve tuzu ekleyip harmanlayın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-052",
+    "baslik": "Köpoğlu Mezesi",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 adet orta boy patlıcan",
+      "2 adet orta boy domates",
+      "3 adet sivri biber (tatlı)",
+      "Çeyrek demet maydanoz",
+      "2 diş sarımsak",
+      "2 su bardağı yoğurt",
+      "Zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları közleyip kabuklarını soyun. Tezgahta kıyıp derin bir kaseye alın.",
+      "Ayrı bir kapta yoğurdu çırpıp ezilmiş sarımsakla karıştırın.",
+      "Minik doğranmış biberleri, ince kıyılmış maydanozu ve kabuğu soyulup ufak doğranmış domatesleri yoğurda ekleyin.",
+      "En son patlıcanları ilave edip iyice harmanlayın, tuzunu ayarlayın.",
+      "Buzdolabında iyice dinlendirin. Üzerine zeytinyağı gezdirip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-053",
+    "baslik": "Yoğurtlu Patlıcanlı Erişte Salatası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı erişte",
+      "3-4 yemek kaşığı zeytinyağı (erişteyi kavurmak için)",
+      "Su ve bir fiske tuz (erişteyi haşlamak için)",
+      "2-3 adet patlıcan (közlenmiş)",
+      "2 adet kapya biber (közlenmiş)",
+      "3 yemek kaşığı zeytinyağı (sebzeleri kavurmak için)",
+      "Sosu için:",
+      "1 kase süzme yoğurt",
+      "2 diş sarımsak (ezilmiş)",
+      "1 tatlı kaşığı tuz (silme)"
+    ],
+    "yapilis": [
+      "Tencerede zeytinyağını ısıtıp erişteleri hafif pembeleşene kadar 3-4 dakika kavurun.",
+      "Üzerini biraz geçecek kadar kaynar su ve bir fiske tuz ekleyip erişteler yumuşayana kadar haşlayın. Fazla suyunu süzüp soğumaya bırakın.",
+      "Közlenmiş patlıcan ve biberleri çok iri olmayacak şekilde küp doğrayın. Tavada zeytinyağında 5 dakika kavurup soğumaya bırakın. Buzlukta sakladığınız ya da konserve közlenmiş sebze de kullanabilirsiniz.",
+      "Derin bir kapta süzme yoğurdu biraz suyla çırpın. Ezilmiş sarımsağı, tuzu ve soğuyan malzemeleri ekleyip güzelce karıştırın. Servis tabağına alıp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-054",
+    "baslik": "Coleslaw Salatası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Çeyrek adet beyaz lahana",
+      "2 adet havuç",
+      "Sosu için:",
+      "2 yemek kaşığı yoğurt",
+      "5-6 yemek kaşığı mayonez",
+      "2 yemek kaşığı sirke (elma sirkesi)",
+      "Yarım limonun suyu",
+      "1 tatlı kaşığı şeker",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Lahanayı ince ince kıyın, havuçları rendeleyin.",
+      "Sos malzemelerini bir kapta karıştırıp sebzelerin üzerine gezdirin ve karıştırın. Şekeri damak tadınıza göre azaltıp çoğaltabilirsiniz.",
+      "Sosun sebzelerle özleşmesi için 2-3 saat buzdolabında bekletin. Salata bekledikçe lezzetlenir; akşamdan hazırlayıp ertesi gün de servis edebilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-055",
+    "baslik": "Köz Biberli Bulgur Salatası",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 su bardağı pilavlık bulgur (çok iri olmayan)",
+      "Sıcak su (bulguru ıslatmak için)",
+      "1 kg kırmızı biber (közlenmiş)",
+      "Yarım demet dereotu",
+      "5 dal taze soğan",
+      "Yarım demet maydanoz",
+      "10 adet kornişon turşu",
+      "Sosu için:",
+      "Nar ekşisi",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Bulguru sıcak suyla ıslatın.",
+      "Bulgur şişince doğranmış közlenmiş biberleri ekleyip karıştırın. Kabın ağzını kapatıp 1 gece bekletin.",
+      "Ertesi gün dereotunu, taze soğanı, maydanozu ve kornişon turşuları doğrayıp ekleyin.",
+      "Nar ekşisi, zeytinyağı, limon suyu ve tuzu karıştırıp salatanın üzerine dökün. Güzelce harmanlayıp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-056",
+    "baslik": "Avokado Salatası",
+    "porsiyon": 4,
+    "sure_dk": 10,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "2 adet avokado (olgun)",
+      "1 yemek kaşığı zeytinyağı",
+      "Yarım limonun suyu",
+      "2 diş sarımsak",
+      "1 çay kaşığı tuz",
+      "Dereotu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Avokadolar sertse yumuşayıp olgunlaşması için birkaç gün bekletin.",
+      "Avokadoları ortadan kesip çekirdeğini bıçakla çıkarın, içini kaşıkla kabuğundan sıyırın.",
+      "Avokadoları bir kaba alıp çatalla ezin. Ezilmiş sarımsağı, zeytinyağını, tuzu ve limon suyunu ekleyip güzelce karıştırın.",
+      "Servis tabağına alıp isterseniz kıyılmış dereotuyla süsleyin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-057",
+    "baslik": "Tart Kalıbında Yoğurtlu Patates Salatası",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3-4 adet orta boy patates",
+      "Su (patatesleri haşlamak için)",
+      "1 adet büyük boy havuç",
+      "Sıvı yağ (havucu sotelemek için)",
+      "1 yemek kaşığı tereyağı",
+      "4-5 adet kornişon turşu",
+      "1-2 adet kırmızı biber (közlenmiş, isteğe bağlı)",
+      "3-4 yemek kaşığı mısır",
+      "1 yemek kaşığı mayonez",
+      "Dereotu",
+      "Maydanoz",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Yoğurt",
+      "Sarımsak",
+      "1 tatlı kaşığı pul biber",
+      "Sıvı yağ (pul biberi kızdırmak için)"
+    ],
+    "yapilis": [
+      "Patatesleri haşlayın. Havucu rendeleyip az yağda soteleyin.",
+      "Patatesleri sıcakken soyup derin bir kapta tereyağıyla ezin. Tuz ve karabiberi ekleyin.",
+      "Minik doğranmış turşuyu, mısırı, varsa köz biberi, sotelenmiş havucu ve mayonezi ekleyin. En son ince kıyılmış dereotu ve maydanozu ekleyip karıştırın.",
+      "Tart kalıbının tabanına streç film serip harcı yayın; kalıbınız yoksa derin bir cam servis kabı da kullanabilirsiniz. Üzerini kapatıp buzdolabına kaldırın.",
+      "Servis ederken kalıptan çıkarıp üzerine sarımsaklı yoğurt yayın. Sıvı yağda pul biberi kızdırıp üzerine gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-058",
+    "baslik": "Enginar Salatası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3 adet enginar",
+      "Su (enginarı haşlamak için)",
+      "2 tutam dereotu",
+      "2 tutam maydanoz",
+      "4 yemek kaşığı garnitür",
+      "1 adet büyük kırmızı biber (közlenmiş)",
+      "5 adet kornişon turşu",
+      "5 yemek kaşığı mısır",
+      "Zeytinyağı",
+      "Limon suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Enginarları küp küp doğrayıp tencereye alın. Su, biraz limon suyu ve tuz ekleyip yumuşayana kadar haşlayın ve süzün.",
+      "Dereotu ve maydanozu ince ince kıyıp enginarlara ekleyin.",
+      "Garnitürü, mısırı, küp doğranmış közlenmiş biberi ve turşuyu ekleyin.",
+      "Tuz, limon suyu ve zeytinyağını ekleyip karıştırın. Servis tabağına alıp servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-059",
+    "baslik": "Havuçlu Makarna Salatası",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "250 gr boncuk makarna",
+      "Su ve tuz (makarnayı haşlamak için)",
+      "1 adet küçük boy havuç",
+      "1 adet kırmızı biber",
+      "1 kutu mısır (konserve)",
+      "6 adet kornişon turşu",
+      "2 yemek kaşığı zeytinyağı",
+      "Sosu için:",
+      "1 su bardağı yoğurt",
+      "3 yemek kaşığı mayonez",
+      "1 tatlı kaşığı hardal",
+      "2 yemek kaşığı zeytinyağı",
+      "2 diş sarımsak",
+      "Çeyrek demet dereotu",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı toz kırmızı biber",
+      "Yarım çay kaşığı karabiber"
+    ],
+    "yapilis": [
+      "Makarnayı kaynayan tuzlu suda haşlayıp süzün, geniş bir kaba alın.",
+      "Kırmızı biberi küp doğrayın, havucu rendeleyin. Tavada zeytinyağıyla 5 dakika kavurun.",
+      "Kornişon turşuları küp doğrayıp makarnaya ekleyin.",
+      "Sos için yoğurda mayonez, hardal, ezilmiş sarımsak, ince kıyılmış dereotu, zeytinyağı, tuz, toz kırmızı biber ve karabiberi ekleyip karıştırın.",
+      "Makarnanın üzerine mısırı, sotelenmiş havuç ve biberi, son olarak yoğurtlu sosu ekleyip karıştırın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-060",
+    "baslik": "Peynirli Kırmızı Biber Dolması",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "8-10 adet kırmızı biber (salçalık, küçük boy)",
+      "250 gr peynir (lor, beyaz peynir, kaşar ve tulum karışık)",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Biberlerin baş kısımlarını kesip çekirdeklerini temizleyin. Mümkün olduğunca küçük biberler seçmekte fayda var.",
+      "Peynirleri ufalayıp karabiberle karıştırın ve biberlerin içine doldurun.",
+      "Biberleri fırın torbasına dik şekilde yerleştirin.",
+      "Önceden ısıtılmış 200 °C fırında biberler yumuşayana kadar, yaklaşık 25-30 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-061",
+    "baslik": "Avokadolu Kinoa Salatası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 su bardağı kinoa",
+      "2 su bardağı su",
+      "1 adet avokado",
+      "1 adet közlenmiş kırmızı biber",
+      "Yarım adet kırmızı soğan",
+      "4 dal yeşil soğan",
+      "1 demet maydanoz",
+      "1 adet limonun suyu",
+      "Nar ekşisi",
+      "Zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Kinoayı tencereye alın, 2 su bardağı su ekleyip kaynamaya bırakın. Kaynayınca altını kısın ve suyunu çekene kadar demlendirerek pişirin.",
+      "Avokadonun kabuğunu soyup küçük küpler halinde doğrayın. Kırmızı soğanı, yeşil soğanı ve maydanozu ince ince kıyın. Közlenmiş kırmızı biberi küp küp doğrayın.",
+      "Kinoayı ve doğradığınız malzemeleri bir kapta birleştirin. Tuz serpin; limon suyunu, nar ekşisini ve zeytinyağını gezdirip iyice karıştırın. Afiyet olsun!"
+    ]
+  }
+]

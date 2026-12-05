@@ -1,0 +1,605 @@
+[
+  {
+    "id": "zeytinyagli-001",
+    "baslik": "Zeytinyağlı Barbunya Pilaki",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "500 gr taze barbunya",
+      "Su (barbunyayı haşlamak için)",
+      "Yarım su bardağı zeytinyağı",
+      "1 adet soğan",
+      "Yarım su bardağı su (soğanı pişirmek için)",
+      "1 yemek kaşığı domates salçası",
+      "1 adet domates",
+      "1 adet orta boy patates",
+      "1 adet havuç",
+      "2-3 diş sarımsak",
+      "1 çay kaşığı şeker",
+      "Tuz",
+      "1 su bardağı kaynar su",
+      "Servis için:",
+      "Maydanoz (isteğe bağlı)",
+      "Limon (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Barbunyaları üzerini geçecek kadar suyla 10 dakika kaynatıp süzün; pişsin ama dağılmasın.",
+      "Yemeklik doğranmış soğanı tencerede yarım su bardağı suyla yumuşayana kadar pişirin.",
+      "Zeytinyağını ekleyin. Sırasıyla salçayı, doğranmış domatesi, küp doğranmış patatesi, ince halka doğranmış havucu ve ince kıyılmış sarımsağı ekleyip 2 dakika çevirin.",
+      "Şeker, tuz ve kaynar suyu ekleyip patates ve havuçları 10 dakika pişirin. Barbunyaları ekleyin; su çok azaldıysa biraz kaynar su ilave edin.",
+      "Kapağı kapalı, kısık ateşte sebzeler yumuşayana kadar pişirin; dibi tutmasın diye suyunu kontrol edin. Soğuyunca üzerine kıyılmış maydanoz serpip limonla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "zeytinyagli-002",
+    "baslik": "Zeytinyağlı Barbunya Yemeği",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı barbunya",
+      "Su (barbunyayı haşlamak için)",
+      "Yarım çay bardağı zeytinyağı",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "1 yemek kaşığı salça",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "2 adet patates",
+      "2 adet havuç",
+      "1 çay kaşığı toz şeker",
+      "Tuz",
+      "Sıcak su (üzerini geçecek kadar)"
+    ],
+    "yapilis": [
+      "Barbunyayı üzerini geçecek kadar suyla haşlayın; patates ve havuçla pişeceğini düşünerek çok yumuşatmayın. Süzün.",
+      "Ayrı bir tencerede zeytinyağında doğranmış soğan ve sarımsağı kavurun. Salça ve toz biberi ekleyip kavurmaya devam edin.",
+      "Küp doğranmış patates ve havucu ekleyip biraz kavurun. Haşlanmış barbunyayı ekleyin.",
+      "Tuz, şeker ve üzerini geçecek kadar su ekleyin. Kapağı kapalı, kaynayınca kısık ateşte patates ve havuçlar yumuşayana kadar pişirin.",
+      "Ocağı kapatıp en az yarım saat dinlendirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "zeytinyagli-003",
+    "baslik": "İç Bakla Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "300 gr iç bakla (dondurulmuş)",
+      "1 adet orta boy soğan",
+      "Yarım çay bardağı zeytinyağı",
+      "1,5 yemek kaşığı salça",
+      "Sıcak su (üzerini geçecek kadar)",
+      "Tuz",
+      "Dereotu"
+    ],
+    "yapilis": [
+      "Küp doğranmış soğanı zeytinyağında kokusu çıkana kadar kavurun.",
+      "Salçayı ve baklayı ekleyip 10 dakika kavurun.",
+      "Üzerini geçecek kadar sıcak su ekleyip tuzunu ayarlayın. Baklalar yumuşayana kadar pişirin.",
+      "Doğranmış dereotu ekleyerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "zeytinyagli-004",
+    "baslik": "Zeytinyağlı Enginar Dolması",
+    "porsiyon": 3,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3 adet enginar",
+      "Su ve 1 fincan sirke (enginarları bekletmek için)",
+      "1 su bardağı pirinç (basmati)",
+      "1 adet kuru soğan",
+      "5 adet taze soğan",
+      "1 küçük bağ dereotu",
+      "Birkaç dal maydanoz",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "Çok az kimyon",
+      "1 çay bardağı zeytinyağı",
+      "1,5 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Enginarları temizleyip kararmamaları için sirkeli suda bekletin.",
+      "Pirinci yıkayın. Kuru soğan, taze soğan, dereotu ve maydanozu doğrayıp pirince ekleyin; tuz, karabiber, kimyon ve zeytinyağını ekleyip karıştırın.",
+      "Harcı enginarların ortasına ve yapraklarının arasına dengeli şekilde doldurun.",
+      "Enginarları tencereye dizin, sıcak suyu ekleyip kısık ateşte suyunu çekene kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "zeytinyagli-005",
+    "baslik": "Garnitürlü Zeytinyağlı Enginar",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "6 adet konserve enginar",
+      "Yarım çay bardağı sıcak su",
+      "İç harcı için:",
+      "2 yemek kaşığı zeytinyağı",
+      "1 adet soğan",
+      "1 kase garnitür (yaklaşık 500 gr)",
+      "Sosu için:",
+      "Yarım çay bardağı zeytinyağı",
+      "1 adet limon (suyu)",
+      "1 çay kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "Üzeri için:",
+      "Dereotu",
+      "Limon dilimleri (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tencerede 2 kaşık zeytinyağında yemeklik doğranmış soğanı pembeleşene kadar kavurun. Garnitürü ekleyip 2-3 dakika daha kavurun ve ayırın.",
+      "Zeytinyağı, limon suyu, tuz ve şekeri bir kasede karıştırıp sosu hazırlayın.",
+      "Enginarları çukur kısmı aşağı bakacak şekilde tencereye dizin, üzerine sosu ve sıcak suyu gezdirin.",
+      "Kapağı kapalı, orta ateşte kaynatın; sonra kısık ateşte enginarlar pişene kadar yaklaşık 25 dakika pişirin. Dağılmasınlar diye sık sık kontrol edin. Ocaktan alıp soğumaya bırakın.",
+      "Soğuyan enginarları servis tabağına alıp içlerini garnitürlü harçla doldurun. Dereotu ve isterseniz limonla süsleyerek servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "zeytinyagli-006",
+    "baslik": "Zeytinyağlı Taze Fasulye",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "500 gr taze fasulye",
+      "2 adet kuru soğan",
+      "3 adet domates",
+      "1 çay bardağı zeytinyağı",
+      "1 su bardağı sıcak su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tencereye zeytinyağının yarısını alıp yemeklik doğranmış soğanı kavurun.",
+      "Ayıklanıp istediğiniz boyda kesilmiş fasulyeleri ekleyip karıştırın; kapağı kapalı 6-7 dakika kavurun.",
+      "Kabuğu soyulup doğranmış domatesleri ve sıcak suyu ekleyin. Kapağı kapalı, fasulyeler pişene kadar pişirin; ocaktan almadan tuzunu ekleyin.",
+      "Kalan zeytinyağını ekleyip servis kaselerine alın. Soğuk olarak servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "zeytinyagli-007",
+    "baslik": "Zeytinyağlı Patlıcan",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "5 adet patlıcan",
+      "Su ve 1 tatlı kaşığı tuz (patlıcanı bekletmek için)",
+      "1 adet kuru soğan",
+      "3 adet yeşil biber",
+      "2 adet kırmızı biber",
+      "2 adet domates (rendelenmiş, ya da 4-5 yemek kaşığı domates sosu)",
+      "Yarım çay bardağı zeytinyağı",
+      "1 tatlı kaşığı tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup uzunlamasına dörde bölün, sonra küp doğrayın. Tuzlu suda yaklaşık 20 dakika bekletin.",
+      "Soğanı yemeklik doğrayın. Yeşil biberi ve içi temizlenmiş kırmızı biberi çok kalın olmayacak şekilde doğrayın.",
+      "Tencerede zeytinyağında soğanı hafif pembeleşene kadar kavurun. Biberleri ekleyip orta ateşte diriliği gidene kadar 2-3 dakika kavurun.",
+      "Domatesi ve tuzu ekleyip karıştırın. Süzülmüş patlıcanları ekleyip dikkatlice karıştırın.",
+      "Kapağı kapalı, kısık ateşte ara ara karıştırarak patlıcanlar kendi suyunda yumuşayana kadar pişirin. Sıcak ya da soğuk servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "zeytinyagli-008",
+    "baslik": "Zeytinyağlı Biber Dolması",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "10-12 adet küçük dolmalık biber",
+      "İç harcı için:",
+      "1 su bardağı pirinç",
+      "2 adet kuru soğan",
+      "1 adet büyük boy domates",
+      "Yarım çay bardağı zeytinyağı",
+      "Yarım kahve fincanı dolmalık fıstık",
+      "Yarım kahve fincanı kuş üzümü",
+      "1 tatlı kaşığı tarçın",
+      "1 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı karabiber",
+      "1 tatlı kaşığı toz şeker",
+      "Tuz",
+      "Yarım demet maydanoz",
+      "Birkaç dal taze nane",
+      "Pişirmek için:",
+      "1 adet küçük boy domates (kapak için)",
+      "Yarım çay bardağı zeytinyağı",
+      "Su (biberlerin yarısına gelecek kadar)"
+    ],
+    "yapilis": [
+      "İç harcı için ince doğranmış soğanları yarım çay bardağı zeytinyağında kavurun. Rendelenmiş domatesi ekleyip karıştırın. Yıkanıp süzülmüş pirinci ekleyip hafifçe kavurun.",
+      "Dolmalık fıstık, kuş üzümü, tarçın, kuru nane, karabiber, şeker ve tuzu ekleyip karıştırın, ocaktan alın. İnce doğranmış maydanoz ve taze naneyi ekleyip karıştırın.",
+      "Biberlerin kapaklarını açıp yıkayın. Pirinç şişebilsin diye harcı yarısını biraz geçecek kadar doldurun, sıkı ve tepeleme doldurmayın. Küçük domatesi doğrayıp her biberin ağzını bir parçayla kapatın ve dolmaları tencereye dizin.",
+      "Üzerlerine kalan zeytinyağını gezdirin, biberlerin yarısına gelecek kadar su ekleyin. Kapağı kapalı, pirinçler yumuşayana kadar yaklaşık 20-25 dakika pişirin. Soğuduktan sonra servis edin. Afiyet olsun."
+    ],
+    "not": "İnce kabuklu küçük biberlerle bu ölçüden 10-12 adet dolma çıkar."
+  },
+  {
+    "id": "zeytinyagli-009",
+    "baslik": "Zeytinyağlı Yaprak Sarması",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Salamura asma yaprağı",
+      "İç harcı için:",
+      "1 su bardağı pirinç",
+      "2 adet kuru soğan",
+      "1 adet büyük domates",
+      "Yarım çay bardağı zeytinyağı",
+      "Yarım kahve fincanı dolmalık fıstık",
+      "Yarım kahve fincanı kuş üzümü",
+      "1 tatlı kaşığı tarçın",
+      "1 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı karabiber",
+      "1 tatlı kaşığı toz şeker",
+      "Tuz",
+      "Yarım demet maydanoz",
+      "Birkaç dal taze nane",
+      "Pişirmek için:",
+      "Yarım çay bardağı zeytinyağı",
+      "Su (yaprakların üzerine gelecek kadar)"
+    ],
+    "yapilis": [
+      "İç harcı için ince doğranmış soğanları yarım çay bardağı zeytinyağında kavurun. Rendelenmiş domatesi ekleyip karıştırın. Yıkanıp süzülmüş pirinci ekleyip hafifçe kavurun.",
+      "Dolmalık fıstık, kuş üzümü, tarçın, kuru nane, karabiber, şeker ve tuzu ekleyip karıştırın, ocaktan alın. Tuzu yaprağın tuzuna göre ayarlayın; yaprak çok tuzluysa hiç eklemeyin. İnce doğranmış maydanoz ve taze naneyi ekleyip karıştırın.",
+      "Yaprakları yıkayın, fazla tuzu gitsin diye suda bekletin. Her yaprağa bir tatlı kaşığı harç koyup sarın. Tencerenin tabanını yırtık ya da damarlı yapraklarla örtün, sarmaları dizin ve üzerini de yaprakla kapatın; böylece buhar içeride kalır ve üstteki sarmalar yeşil kalır.",
+      "Kalan zeytinyağını gezdirin, yaprakların üzerine gelecek kadar su ekleyin. Kapağı kapalı, kısık ateşte pişirin; susuz kalırsa su ekleyin. Soğuduktan sonra servis edin. Afiyet olsun."
+    ],
+    "not": "İç harcı Zeytinyağlı Biber Dolması'nınkiyle aynıdır."
+  },
+  {
+    "id": "zeytinyagli-010",
+    "baslik": "Zeytinyağlı Brokoli Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 adet orta boy brokoli",
+      "2 adet havuç",
+      "1-2 adet patates",
+      "1 adet soğan",
+      "4-5 yemek kaşığı zeytinyağı",
+      "1,5 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı toz şeker",
+      "Yarım tatlı kaşığı toz kırmızı biber",
+      "Tuz",
+      "Sıcak su (üzerini geçecek kadar)"
+    ],
+    "yapilis": [
+      "Brokoliyi irice parçalayıp yıkayın ve süzün. Havuçları soyup ince halka, patatesleri küp doğrayın.",
+      "Zeytinyağında yemeklik doğranmış soğanı kavurun. Salçayı ekleyip kavurun. Patates ve havuçları ekleyip 4-5 dakika kavurun, ardından brokoliyi ekleyip 4 dakika daha kavurun.",
+      "Tuz, şeker ve toz biberi ekleyin. Üzerini geçecek kadar sıcak su ekleyip karıştırın, kapağı kapatın. Kaynayınca ateşi kısıp sebzeler yumuşayana kadar pişirin; brokoliler ezilmesin diye sık karıştırmayın.",
+      "Piştikten sonra en az 1-2 saat dinlendirip servis edin. Afiyet olsun."
+    ],
+    "not": "Şeker, yemeğin lezzeti için önemlidir."
+  },
+  {
+    "id": "zeytinyagli-011",
+    "baslik": "Portakallı Zeytinyağlı Brüksel Lahanası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "400 gr brüksel lahanası",
+      "1 adet orta boy soğan",
+      "1 adet orta boy havuç",
+      "4-5 yemek kaşığı zeytinyağı",
+      "1 su bardağı su",
+      "Portakal kabuğu rendesi (yarım portakalın)",
+      "1 adet portakalın suyu",
+      "Yarım tatlı kaşığından az tuz"
+    ],
+    "yapilis": [
+      "Lahanaların dış yapraklarını temizleyip suya atın, hepsini temizleyince bir kez daha yıkayıp süzün.",
+      "Tencereye piyazlık doğranmış soğanı ve parmak şeklinde doğranmış havuçları alıp üzerine zeytinyağı gezdirin. Kapağı kapalı, yumuşayana kadar pişirin.",
+      "Brüksel lahanalarını ekleyip karıştırın. Suyu ekleyip kapağı kapatın, kısık ateşte 5-6 dakika pişirin.",
+      "Portakal kabuğu rendesini, tuzu ve portakal suyunu ekleyip karıştırın. Kapağı kapalı, kısık ateşte suyunu çekene kadar pişirin; lahanalar pişmediyse biraz daha su ekleyin. Soğuduktan sonra servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "zeytinyagli-012",
+    "baslik": "Girit Usulü Bezelye",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "500 gr iç bezelye",
+      "1 su bardağı sızma zeytinyağı",
+      "5-6 dal taze soğan (iri doğranmış)",
+      "7-8 diş sarımsak",
+      "2 adet portakalın suyu",
+      "Yarım çay bardağı su",
+      "1 çay kaşığı tuz",
+      "1 tutam dereotu"
+    ],
+    "yapilis": [
+      "Yıkanan bezelyeleri tencereye alıp üzerine zeytinyağını ekleyin.",
+      "En üste sarımsakları, iri doğranmış taze soğanları, tuzu, portakal suyunu ve suyu koyun. Tencerenin ortasına irice bir tutam dereotu yerleştirip pişirmeye bırakın; 25-30 dakikada pişer.",
+      "Piştikten sonra dereotunu çıkarın, birkaç sap taze dereotunu kıyıp ekleyin. Kapağı kapalı soğumaya bırakın. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "zeytinyagli-013",
+    "baslik": "Zeytinyağlı Lahana Dolması",
+    "porsiyon": 8,
+    "sure_dk": 115,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "1 adet büyük sarmalık lahana (gevşek yapraklı)",
+      "Su (yaprakları haşlamak için)",
+      "İç harcı için:",
+      "2 su bardağı pirinç (büyük bardak)",
+      "Sıcak su (pirinci ıslatmak için)",
+      "3-4 adet kuru soğan",
+      "1 çay bardağı zeytinyağı",
+      "1 paket dolmalık fıstık",
+      "2 yemek kaşığı kuş üzümü",
+      "1-2 tatlı kaşığı toz şeker",
+      "1 çay kaşığı tarçın",
+      "1 tatlı kaşığı yenibahar",
+      "1 yemek kaşığı kuru nane",
+      "1 adet domates (rendelenmiş)",
+      "1,5 su bardağı kaynamış su (pirinç bardağıyla)",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "2-3 dal maydanoz",
+      "Limonatalı sos için:",
+      "2-3 su bardağı su",
+      "Yarım limonun suyu",
+      "1 tatlı kaşığı toz şeker",
+      "2 yemek kaşığı zeytinyağı",
+      "Servis için:",
+      "Tuz, limon ve zeytinyağı (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Pirinci sıcak suda 15-20 dakika bekletin, süzüp akan suyun altında ovarak yıkayın ve iyice süzdürün.",
+      "Tencerede zeytinyağında kare doğranmış soğanları, dolmalık fıstıkları ve kuş üzümlerini şekerle birlikte, fıstıklar pembeleşene kadar kavurun. Pirinci ekleyip orta ateşte 2-3 dakika kavurun. Tarçın, yenibahar ve naneyi ekleyip kısık ateşte 1-2 dakika, rendelenmiş domatesi ekleyip 1 dakika daha kavurun.",
+      "Kaynamış suyu, tuzu ve karabiberi ekleyip karıştırın, kısık ateşte pişirin. Pişen pilava kıyılmış maydanozu karıştırıp soğumaya bırakın.",
+      "Lahananın en dıştaki iki yaprağını atın. Koçanını keserek yaprakları tek tek ayırın, ikiye katlayıp kalın damarlarını makasla kesin. Yaprakları yıkayıp haşlayın ve soğutun.",
+      "Yaprakları damarlı yüzü içe gelecek şekilde serin. Geniş köşesine iç harcından koyup düzgünce sarın. Tencerenin tabanına birkaç yaprak serip dolmaları aralıksız dizin.",
+      "Sos malzemelerini karıştırın. Dolmaların üzerine hafifçe tuz serpin, sosu dolmaların biraz üstüne çıkacak kadar nazikçe dökün. Üzerine ters çevrilmiş porselen bir tabak koyup kapağı kapatın. Kaynayana kadar yüksek, sonra kısık ateşte pişirin. Kapağı açmadan tencerede soğumaya bırakın; ardından saklama kabına dizip buzdolabında 1 gün dinlendirin. Afiyet olsun."
+    ],
+    "not": "Dinlenirken ve servis ederken üzerine çok az tuz, limon ve zeytinyağı gezdirebilirsiniz. Sarılmış ama pişmemiş dolmalar derin dondurucuda saklanabilir; çözdürmeden, yalnızca birbirinden ayrılınca dizip pişirin. Aynı iç harcı yaprak, biber ve patlıcan dolmasında da kullanılabilir."
+  },
+  {
+    "id": "zeytinyagli-014",
+    "baslik": "İmambayıldı",
+    "porsiyon": 6,
+    "sure_dk": 80,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "9-10 adet patlıcan",
+      "Su ve tuz (patlıcanları bekletmek için)",
+      "Kızartmak için sıvı yağ",
+      "Toz şeker (patlıcanların içine serpmek için)",
+      "İç harcı için:",
+      "1 çay bardağından 1 parmak eksik zeytinyağı",
+      "4-5 adet soğan",
+      "2 baş sarımsak",
+      "4-5 adet tatlı sivri biber",
+      "4 adet iri domates",
+      "1 çay kaşığı domates salçası",
+      "1 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "10 dal maydanoz",
+      "Pişirmek için:",
+      "2-3 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Patlıcanları yıkayıp alacalı soyun, ortalarını yarmadan tuzlu suda bekletin.",
+      "İç harcı için piyazlık doğranmış soğanları ve doğranmış sarımsakları zeytinyağında 2-3 dakika kavurun, şekeri ekleyip biraz daha kavurun. Halka doğranmış biberleri ekleyip soğanlar şeffaflaşıp çökene kadar kavurun.",
+      "Kabukları soyulup doğranmış domatesleri, salçayı, tuzu ve karabiberi ekleyin; domates suyunu çekene kadar pişirin. Harç sulu kalmamalı. Ocaktan alıp kıyılmış maydanozu karıştırın ve soğumaya bırakın.",
+      "Patlıcanları sıkarak iyice kurulayın. Bol kızgın yağda önlü arkalı yumuşayana kadar kızartın; yağ çekmesinler diye ateşi çok kısmayın. Kağıt havluya alıp süzdürün.",
+      "Patlıcanları fırın tepsisine ya da tavaya dizin. Ortalarını boyuna yarıp çatalla hafifçe ezin, her birine 2-3 tutam şeker serpin ve içlerini harçla bolca doldurun. Harcı pişirdiğiniz tavaya sıcak suyu ekleyip karıştırın, bu suyu yanlardan dökün; yemek suda yüzmesin.",
+      "Fırında pişirecekseniz tepsinin üzerini folyoyla ya da ıslatılmış yağlı kağıtla kapatıp sıcak fırına verin. Ocakta pişirecekseniz kapağı kapatıp önce kaynatın, sonra kısık ateşe alın. Her iki yolla da 25-35 dakikada pişer. Soğuyunca borcama alıp üzerini kapatın, buzdolabında bir gün dinlendirip soğuk servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "zeytinyagli-015",
+    "baslik": "Zeytinyağlı Kabak Çiçeği Dolması",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "20-25 adet kabak çiçeği",
+      "İç harcı için:",
+      "1 su bardağı pirinç",
+      "1 adet kuru soğan",
+      "1 adet domates (rendelenmiş)",
+      "Zeytinyağı",
+      "Nane",
+      "Maydanoz",
+      "Karabiber",
+      "Tuz",
+      "Yarım su bardağı su",
+      "Pişirmek için:",
+      "1-2 yemek kaşığı zeytinyağı",
+      "Su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Kabak çiçeklerini yıkayıp sap kısmındaki yeşillikleri koparın. İçlerindeki sarı kısmı yaprağı yırtmadan çay kaşığıyla çıkarın.",
+      "Yemeklik doğranmış soğanı zeytinyağında kavurun, yıkanmış pirinci ekleyin. Pirinçler şeffaflaşınca rendelenmiş domatesi ekleyin. Bir iki karıştırıp kıyılmış nane ve maydanozu, karabiberi, yarım su bardağı suyu ve tuzu ekleyip demlenmeye bırakın.",
+      "Harç soğuyunca her çiçeğe birer tatlı kaşığı koyun; fazla doldurmayın. Çiçeğin üst kısmını katlayıp katlanan yer altta kalacak şekilde tencereye hafif dik sıralayın.",
+      "Üzerine bir iki kaşık zeytinyağı gezdirin, tuzunu ve suyunu ekleyip pirinçler pişene kadar pişirin. Afiyet olsun."
+    ],
+    "not": "İç harcını pişirmeden, çiğ olarak da hazırlayabilirsiniz. Ucunda kabak olmayan (erkek) çiçekler, kapanmadan toplanmalıdır."
+  },
+  {
+    "id": "zeytinyagli-016",
+    "baslik": "Ege Usulü Enginar",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "4 adet çanak enginar",
+      "Yarım demet dereotu",
+      "5 dal taze soğan",
+      "3 dal taze sarımsak",
+      "1 çay bardağı zeytinyağı",
+      "1 adet limonun suyu",
+      "2 tatlı kaşığı toz şeker",
+      "1 çay kaşığı tuz",
+      "Yarım çay bardağı sıcak su",
+      "Servis için:",
+      "Zeytinyağı, dereotu ve taze soğan (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Dereotu, taze sarımsak ve taze soğanı ince ince kıyıp tencereye alın.",
+      "Enginarları altıya bölüp yeşilliklerin üzerine yerleştirin. Zeytinyağı, limon suyu, tuz ve şekeri ekleyip harmanlayın, 1 saat bekletin.",
+      "Sıcak suyu ekleyip kısık ateşte enginarlar yumuşayana kadar yaklaşık 1 saat pişirin. Kapağı açmadan soğumaya bırakın.",
+      "Servis tabağına alıp üzerine zeytinyağı gezdirin, doğranmış dereotu ve taze soğanla süsleyin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "zeytinyagli-017",
+    "baslik": "Zeytinyağlı Girit Kabağı",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "4 adet Girit kabağı",
+      "Su (kabakları bekletmek için)",
+      "Yarım limonun suyu",
+      "1 tatlı kaşığı nar ekşisi",
+      "Yarım çay bardağı pirinç",
+      "1 adet kuru soğan",
+      "2 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "3 yemek kaşığı zeytinyağı",
+      "1 tatlı kaşığı toz şeker",
+      "1 çay kaşığı tuz",
+      "Yarım çay bardağı sıcak su (65 ml)",
+      "Bir tutam dereotu"
+    ],
+    "yapilis": [
+      "Kabakları yıkayıp alacalı soyun, ikiye bölüp elma dilimi gibi doğrayın. Üzerini geçecek kadar su, limon suyu ve nar ekşisi ekleyip 10 dakika bekletin. Pirinci yıkayıp süzün.",
+      "Yemeklik doğranmış soğanı sıvı yağda kavurun, dilimlenmiş sarımsakları ekleyip kavurun. Soğanların rengi dönünce süzülmüş kabakları ekleyin.",
+      "Tuz, şeker, pirinç ve zeytinyağını ekleyip karıştırın, 5 dakika kendi suyunda kaynatın. Sıcak suyu ekleyip kapağı kapatın; ara ara karıştırarak kabaklar yumuşayıp pirinç pişene kadar pişirin.",
+      "Ocaktan alıp doğranmış dereotunu ekleyerek hafifçe karıştırın. Soğuyunca servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "zeytinyagli-018",
+    "baslik": "Antep Usulü Zeytinyağlı Kuru Dolma",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "20 adet kuru patlıcan",
+      "10 adet kuru biber",
+      "Su (haşlamak için)",
+      "İç harcı için:",
+      "2 su bardağı pirinç",
+      "3 adet büyük soğan",
+      "5 diş sarımsak",
+      "1 yemek kaşığı biber salçası",
+      "1,5 yemek kaşığı domates salçası",
+      "2 yemek kaşığı nar ekşisi",
+      "Zeytinyağı",
+      "1 çay kaşığı karabiber",
+      "2 çay kaşığı pul biber",
+      "2 tatlı kaşığı sumak",
+      "1 tatlı kaşığı kuru nane",
+      "Maydanoz",
+      "Tuz",
+      "Sosu için:",
+      "3 su bardağı su",
+      "1 yemek kaşığı nar ekşisi",
+      "Yarım çay bardağı zeytinyağı"
+    ],
+    "yapilis": [
+      "Geniş bir tencerede su kaynatıp kuru patlıcan ve biberleri 10 dakika haşlayın.",
+      "Karıştırma kabına pirinç, ince doğranmış soğan ve sarımsak, salçalar, baharatlar, tuz, kıyılmış maydanoz, nar ekşisi ve zeytinyağını alıp iyice karıştırın.",
+      "Patlıcan ve biberlerin her birine birer tatlı kaşığı harç doldurun, ağızlarını bastırarak kapatın ve tencereye yassı şekilde dizin.",
+      "Su, nar ekşisi ve zeytinyağını karıştırıp dolmaların kenarlarından dökün. Üzerine dolma taşı ya da tabak kapatıp kısık ateşte 40 dakika pişirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "zeytinyagli-019",
+    "baslik": "İç Baklalı Enginar",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "6 adet çanak enginar",
+      "500 gr iç bakla",
+      "1 adet büyük kuru soğan",
+      "3-4 dal taze sarımsak (ya da 4-5 diş sarımsak)",
+      "Zeytinyağı",
+      "Yarım limonun suyu",
+      "1 adet kesme şeker",
+      "Tuz",
+      "Yarım demet dereotu"
+    ],
+    "yapilis": [
+      "Küçük doğranmış kuru soğanı sarımsakla birlikte bol zeytinyağında soteleyin.",
+      "İç baklayı ekleyin, çanak enginarları çanak kısmı altta kalacak şekilde baklanın üzerine yerleştirin.",
+      "Limon suyu, kesme şeker ve tuzu ekleyip pişmeye bırakın.",
+      "Pişince kıyılmış dereotunu ekleyin, kapağı kapalı bekletin. Ilık ya da soğuk servis edin. Afiyet olsun."
+    ]
+  }
+]

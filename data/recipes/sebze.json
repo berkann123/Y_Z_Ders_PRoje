@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "sebze-001",
+    "baslik": "Kıymalı Taze Bezelye Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "1 kg taze bezelye (yaklaşık 500 gr ayıklanmış)",
+      "250 gr kıyma",
+      "1 adet kuru soğan",
+      "2 diş sarımsak",
+      "1 adet patates",
+      "1 adet havuç",
+      "4 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı biber salçası",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı kimyon",
+      "4 su bardağı sıcak su (800 ml)"
+    ],
+    "yapilis": [
+      "Bezelyeleri kabuklarından ayırıp yıkayın. Soğanı yemeklik, patates ve havucu küp doğrayın.",
+      "Tencerede sıvı yağda soğanı rengi dönene kadar kavurun. Doğranmış sarımsağı ekleyip birkaç tur çevirin.",
+      "Kıymayı ekleyip kavrulana kadar pişirin. Salçaları ekleyip 1-2 dakika kavurun.",
+      "Patates, havuç ve bezelyeyi ekleyin. Kimyon, tuz ve pul biberi ekleyip karıştırın.",
+      "Sıcak suyu ekleyin. Kapağı aralık, sebzeler yumuşayana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-002",
+    "baslik": "Antep Usulü Etli Taze Fasulye",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "300 gr kuşbaşı et",
+      "2 adet kuru soğan",
+      "1 kg taze fasulye",
+      "Yarım kg domates",
+      "2 adet sivri biber",
+      "Yarım yemek kaşığı biber salçası",
+      "Tuz",
+      "Karabiber",
+      "1-2 su bardağı su"
+    ],
+    "yapilis": [
+      "Kuşbaşı eti tencerede kavurun.",
+      "Doğranmış soğanı ekleyip soğanlar solana kadar kavurun.",
+      "Taze fasulyeyi küçük küçük doğrayıp ekleyin.",
+      "Doğranmış domates, biber, salça, su, tuz ve karabiberi ekleyip kapağı kapatın.",
+      "Orta ateşte ara ara karıştırarak fasulyeler pişene kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Antep usulüdür."
+  },
+  {
+    "id": "sebze-003",
+    "baslik": "Pirpirim Aşı",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 bağ semizotu",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet orta boy soğan",
+      "2 adet yeşil biber",
+      "1 adet kapya biber",
+      "2 diş sarımsak",
+      "1 adet domates",
+      "1 yemek kaşığı salça (yarısı biber salçası olabilir)",
+      "1 çay bardağı bulgur",
+      "1 su bardağı haşlanmış nohut",
+      "1 su bardağı haşlanmış yeşil mercimek",
+      "1 litre sıcak su",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 tatlı kaşığı sumak ekşisi (ya da yarım limonun suyu)",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "3 yemek kaşığı zeytinyağı",
+      "1 tatlı kaşığı kuru nane",
+      "2 diş sarımsak"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağı ısıtıp yemeklik doğranmış soğanı 2 dakika soteleyin. Küçük doğranmış biberleri ve sarımsağı ekleyip 2 dakika daha soteleyin.",
+      "Salça, tuz, karabiber ve minicik doğranmış domatesi ekleyip birkaç dakika kavurun. Bulgur, mercimek ve nohudu ekleyip sıcak suyu ilave edin; kapağı kapalı orta ateşte pişirin.",
+      "Bu sırada semizotunu yıkayıp ayıklayın, ne çok iri ne çok ufak doğrayın. Bulgur yumuşayınca semizotunu yemeğe ekleyin.",
+      "Sos tavasında tereyağı ve zeytinyağını eritin; rendelenmiş sarımsak ve naneyi ekleyip kızdırın.",
+      "Semizotunun rengi değişip yemek kıvam alınca ekşiyi ve hazırladığınız yağı ekleyip karıştırın. Sıcak servis yapın. Afiyet olsun!"
+    ],
+    "not": "Antep'in meşhur yemeğidir."
+  },
+  {
+    "id": "sebze-004",
+    "baslik": "Pirinçli Kabak Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "5 adet orta boy kabak",
+      "1 adet soğan",
+      "2 adet yeşil biber",
+      "2 adet domates",
+      "2 diş sarımsak",
+      "1 yemek kaşığı salça",
+      "2 yemek kaşığı pirinç",
+      "3 yemek kaşığı zeytinyağı",
+      "1 su bardağı su",
+      "Tuz",
+      "Karabiber",
+      "Dereotu (isteğe bağlı)",
+      "Maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Yemeklik doğranmış soğan ve biberi zeytinyağında hafif sararana kadar kavurun.",
+      "Yemeklik doğranmış domatesi ve salçayı ekleyip karıştırın.",
+      "Domates hafif pişince iri doğranmış kabakları, 2-3 parçaya bölünmüş sarımsakları ve yıkanmış pirinci ekleyin.",
+      "1 su bardağı su, tuz ve karabiberi ekleyip kısık ateşte pirinçler açılana kadar pişirin. İsterseniz kıyılmış dereotu ve maydanozla servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-005",
+    "baslik": "Pirinçli Semizotu Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 bağ semizotu",
+      "2 adet kuru soğan",
+      "2 adet domates",
+      "1 adet yeşil biber",
+      "3-4 diş sarımsak",
+      "1 tatlı kaşığı domates salçası",
+      "1 kahve fincanı pirinç",
+      "Yarım çay bardağı zeytinyağı",
+      "1 çay bardağı su",
+      "2 tatlı kaşığı tuz"
+    ],
+    "yapilis": [
+      "Yarım ay doğranmış soğanı zeytinyağıyla tencereye alıp hafifçe kavurun. Semizotunu ekleyip karıştırın, kapağı kapalı 5 dakika daha kavurun.",
+      "Salçayı ekleyip kokusu çıkana kadar kavurun.",
+      "Kabuğu soyulup küp doğranmış domatesi, doğranmış biberi ve sarımsağı (bütün ya da kıyılmış) ekleyin; ara ara karıştırarak 15 dakika pişirin.",
+      "Yıkanmış pirinci, tuzu ve domatesin suyuna göre yaklaşık 1 çay bardağı suyu ekleyin. Pirinç yumuşayıp suyunu çekene kadar 8-10 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Hafif bir yaz yemeğidir. Daha sulu isterseniz suyu biraz artırabilirsiniz."
+  },
+  {
+    "id": "sebze-006",
+    "baslik": "Patatesli Pirinç",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3 adet patates",
+      "1 adet soğan",
+      "1 Türk kahvesi fincanı pirinç",
+      "2 yemek kaşığı sıvı yağ",
+      "Yarım yemek kaşığı biber salçası",
+      "Yarım yemek kaşığı domates salçası",
+      "Toz kırmızı biber",
+      "Su (patatesleri geçecek kadar)",
+      "2 Türk kahvesi fincanı su"
+    ],
+    "yapilis": [
+      "Soğanı küçük, patatesleri küp doğrayın. Pirinci yıkayın.",
+      "Soğanı sıvı yağda rengi dönene kadar kavurun. Salçaları ekleyip 2 dakika daha kavurun.",
+      "Patatesleri ve toz biberi ekleyip 2-3 dakika kavurun, patatesleri geçecek kadar su ekleyin.",
+      "Kaynamaya başlayınca pirinci ve 2 kahve fincanı suyu ekleyin; pirinç suyunu çekip pişene kadar pişirin.",
+      "Ocaktan alıp üzerini temiz bir bezle örterek demlendirin. Afiyet olsun!"
+    ],
+    "not": "Tarifte tuz geçmez; damak tadınıza göre tuz ekleyebilirsiniz."
+  },
+  {
+    "id": "sebze-007",
+    "baslik": "Kabak Mücveri",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 adet kabak",
+      "3 adet yumurta",
+      "Yarım su bardağı un",
+      "2-3 dal taze soğan",
+      "Yarım demet maydanoz",
+      "Bir tutam dereotu",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Sıvı yağ (kızartmak için)"
+    ],
+    "yapilis": [
+      "Kabakları soyup rendenin iri tarafıyla rendeleyin ve suyunu iyice sıkın. Taze soğan, maydanoz ve dereotunu ince doğrayın.",
+      "Yumurtaları derin bir kaba alın. Un, pul biber, karabiber ve tuzu ekleyip pürüzsüz olana kadar çırpın.",
+      "Kabakları ve yeşillikleri ekleyip karıştırın.",
+      "Teflon tavada az sıvı yağı ısıtın. Harçtan kaşıkla dökün, iki yüzü de kızarana kadar çevirerek pişirin.",
+      "Kâğıt havlu serili tabağa alın. Sıcak ya da soğuk servis yapabilirsiniz. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-008",
+    "baslik": "Karnabahar Kızartması",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 adet orta boy karnabahar",
+      "Su ve biraz tuz (haşlamak için)",
+      "Sosu için:",
+      "2 adet yumurta",
+      "1 su bardağı un",
+      "1 su bardağı süt",
+      "1 çay kaşığı tuz",
+      "Kızartmak için:",
+      "Sıvı yağ",
+      "Üzeri için:",
+      "Yoğurt (sarımsaklı ya da sade, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Karnabaharın sert kısımlarını kesip çiçeklerine ayırın. Üzerini geçecek kadar tuzlu suda, dağılmadan haşlayıp süzün.",
+      "Yumurta ve sütü çırpın; un ve tuzu ekleyip tekrar çırpın.",
+      "Karnabaharları tek tek sosa bulayıp orta ateşte kızgın yağda her tarafı kızarana kadar çevirerek kızartın.",
+      "Kâğıt havluyla fazla yağını alıp servis tabağına alın. Sarımsaklı ya da sade yoğurtla servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-009",
+    "baslik": "Fırında Patatesli Kabak Mücveri",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet kabak",
+      "3 adet patates",
+      "4 adet yumurta",
+      "1 büyük çay bardağı sıvı yağ",
+      "1 su bardağı un",
+      "Yarım paket kabartma tozu",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı pul biber",
+      "Yarım demet dereotu",
+      "Yarım demet maydanoz",
+      "4-5 dal taze soğan",
+      "Yoğurt (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kabakları ve patatesleri rendenin iri tarafıyla rendeleyip suyunu iyice sıkın. Dereotu, maydanoz ve taze soğanı ince doğrayın.",
+      "Yumurtaları ve sıvı yağı çırpın. Un, tuz, pul biber ve kabartma tozunu ekleyip karıştırın.",
+      "Kabak, patates ve yeşillikleri ekleyip tekrar karıştırın.",
+      "Harcı pişirme kâğıdı serili fırın tepsisine yayıp üzerini düzeltin. 170 derece fırında yaklaşık 1 saat kontrollü pişirin.",
+      "Dilimleyip isterseniz sarımsaklı ya da sade yoğurtla servis yapın. Afiyet olsun!"
+    ],
+    "not": "Börek tadındadır."
+  },
+  {
+    "id": "sebze-010",
+    "baslik": "Fırında Beşamel Soslu Karnabahar",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet karnabahar",
+      "Su ve biraz tuz (haşlamak için)",
+      "Sıvı yağ (kabı yağlamak için)",
+      "Kaşar peyniri (rendelenmiş)",
+      "Beşamel sos için:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "1,5 yemek kaşığı un",
+      "1,5 su bardağı süt",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Karnabaharı küçük parçalara ayırıp az tuzlu suda haşlayın ve süzün.",
+      "Küçük bir tencerede tereyağı ve sıvı yağı ısıtın. Unu ekleyip kokusu çıkana kadar kavurun.",
+      "Sütü ekleyip topak kalmayacak şekilde çırpıcıyla hızlıca çırpın. Tuz ve karabiberi ekleyin, karıştırarak kaynatın; 1-2 dakika kaynayınca ocaktan alın.",
+      "Karnabaharları yağlanmış fırın kabına alın, üzerine beşamel sosu dökün ve sosa bulanmalarını sağlayın.",
+      "Üzerine kaşar rendesi serpip önceden ısıtılmış 180 derece fırında üzeri kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-011",
+    "baslik": "Pirinçli Ispanak Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 kg ıspanak",
+      "1 adet kuru soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "Yarım çay bardağı pirinç",
+      "1 su bardağı kaynar su",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Yoğurt (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Ispanakları bol suyla yıkayıp çok küçük olmayacak şekilde doğrayın.",
+      "Yemeklik doğranmış soğanı sıvı yağda pembeleşene kadar kavurun. Salçayı ekleyin.",
+      "Ispanakları ekleyip eriyene kadar kavurun. Yıkanmış pirinci, tuzu ve baharatları ekleyin.",
+      "Kaynar suyu ekleyip kapağı kapatın, kısık ateşte pirinçler yumuşayana kadar pişirin. Yoğurtla servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-012",
+    "baslik": "Pırasa Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "5-6 dal pırasa (beyaz kısımları)",
+      "2 adet havuç",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "5-6 yemek kaşığı domates sosu (ya da rendelenmiş domates)",
+      "Yarım Türk kahvesi fincanı pirinç",
+      "Sıcak su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pırasaları temizleyip 1 cm uzunluğunda doğrayın, bol suyla yıkayıp süzün. Havuçları soyup ince halkalar hâlinde dilimleyin.",
+      "Tencerede sıvı yağda salçayı kavurun. Domates sosunu ekleyip 1-2 tur çevirin. Havuçları ekleyip 2-3 dakika birlikte kavurun.",
+      "Pırasaları ekleyip karıştırın, kapağı kapalı orta ateşte pırasalar suyunu salıp çekene kadar pişirin.",
+      "Yıkanmış pirinci ve tuzu ekleyin, yemeğin hizasına gelecek kadar sıcak su ekleyin; gerekirse sonradan su ekleyebilirsiniz.",
+      "Kapağı kapalı, kısık ateşte sebzeler yumuşayana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Domates sosu yerine rendelenmiş domates kullanabilir ya da salça miktarını artırabilirsiniz."
+  },
+  {
+    "id": "sebze-013",
+    "baslik": "Kabak Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "5 adet kabak",
+      "1 adet orta boy soğan",
+      "4-5 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay bardağı pirinç",
+      "2 su bardağı sıcak su",
+      "1 tutam dereotu (ya da maydanoz, isteğe bağlı)",
+      "Yoğurt (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kabakları soyup dilimleyin; büyükse dilimleri ikiye kesip yarım ay yapın.",
+      "Tencerede sıvı yağda doğranmış soğanı pembeleşene kadar kavurun. Salça, karabiber, pul biber ve tuzu ekleyip kavurmaya devam edin.",
+      "Kabakları ekleyip karıştırın. Kapağı kapalı, kısık ateşte ara ara karıştırarak yaklaşık 10 dakika kavurun.",
+      "Kabaklar suyunu çekince yıkanmış pirinci ve sıcak suyu ekleyin. Kısık ateşte kabaklar yumuşayana kadar yaklaşık 30 dakika pişirin.",
+      "İsterseniz üzerine kıyılmış dereotu ya da maydanoz serpip yoğurtla servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-014",
+    "baslik": "Çıtır Patates Kızartması",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "3-4 adet orta boy patates",
+      "1,5 yemek kaşığı un",
+      "1 tatlı kaşığı mısır nişastası",
+      "1 paket kabartma tozu",
+      "Tuz",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Patatesleri soyup yıkayın, iyice kurulayıp ince dilimler hâlinde doğrayın.",
+      "Üzerlerine un, nişasta, tuz ve kabartma tozunu ekleyip iyice harmanlayın.",
+      "Doğrudan kızgın yağa atın, ara sıra karıştırarak kızartın.",
+      "Kızaranları kâğıt havlu serili tabağa alıp servis yapın. Afiyet olsun!"
+    ],
+    "not": "Et ve tavuk yemeklerinin yanına yakışır."
+  },
+  {
+    "id": "sebze-015",
+    "baslik": "Ratatuy",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2-3 adet kabak",
+      "2-3 adet patlıcan",
+      "3-4 adet domates",
+      "3-4 adet patates",
+      "Su ve biraz tuz (patlıcanı bekletmek için)",
+      "Tuz",
+      "Sosu için:",
+      "3-4 adet domates",
+      "1 adet büyük soğan",
+      "3-4 diş sarımsak",
+      "2-3 adet sivri biber",
+      "Yarım çay bardağı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "Tuz",
+      "Karabiber",
+      "Kekik",
+      "Pul biber",
+      "Üzeri için:",
+      "Kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Patlıcanları yuvarlak doğrayıp tuzlu suda bekletin.",
+      "Sos için ince doğranmış soğanı yağda hafifçe kavurun. Doğranmış sarımsak ve sivri biberi ekleyip 2-3 dakika kavurun.",
+      "Kabuğu soyulup doğranmış domatesi ve tereyağını ekleyip 2-3 dakika pişirin. Baharatları ekleyip ocaktan alın ve sosu bir fırın kabına dökün.",
+      "Kabak, patates, domates ve süzülmüş patlıcanı aynı kalınlıkta yuvarlak doğrayıp tuzlayın. Sırayla üst üste, hafif yatırarak sosun üzerine dizin.",
+      "Üzerini folyoyla kapatıp önceden ısıtılmış 180-200 derece fırında 20 dakika pişirin. Folyoyu kaldırıp sebzeler tamamen pişene kadar fırında tutun.",
+      "Üzerine kaşar serpip hafifçe kızarana kadar fırına geri verin. Afiyet olsun!"
+    ],
+    "not": "Sebzeler aynı kalınlıkta doğranırsa görüntüsü daha güzel olur."
+  },
+  {
+    "id": "sebze-016",
+    "baslik": "Fırında Peynirli Kabak Mücveri",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet orta boy kabak",
+      "2 adet yumurta",
+      "200 gr beyaz peynir",
+      "Yarım demet dereotu",
+      "20-25 dal maydanoz",
+      "8-10 dal taze soğan",
+      "1 çay bardağı un (kıvama göre)",
+      "1 paket kabartma tozu",
+      "Yarım kahve fincanı sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Sıvı yağ (kabı yağlamak için)",
+      "Üzeri için:",
+      "250 gr kaşar peyniri (rendelenmiş)",
+      "Yoğurt (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kabakları soyup rendeleyin ve suyunu iyice sıkın. Yeşillikleri ince doğrayın, beyaz peyniri çatalla ezin.",
+      "Yumurtaları ayrı bir kapta köpürene kadar çırpın. Tüm malzemeleri krep harcı gibi birleştirin. Unu kıvama göre ayarlayın; harç çok cıvık olmamalı.",
+      "Harcı az yağlanmış ya da pişirme kâğıdı serili fırın kabına dökün. Önceden ısıtılmış 200 derece fırında pişirin; üzeri kızarmaya başlayınca ısıyı düşürüp içinin pişmesini sağlayın.",
+      "Fırından çıkarıp üzerine kaşar serpin, kaşar eriyip kızarana kadar pişirin.",
+      "İsterseniz sarımsaklı yoğurt ve dereotuyla servis yapın. Afiyet olsun!"
+    ],
+    "not": "Diyet için light beyaz peynir, tam buğday unu kullanabilir; yağı ve kaşarı azaltabilirsiniz. Fırınlar farklı pişirdiği için süreyi kontrol ederek ayarlayın."
+  },
+  {
+    "id": "sebze-017",
+    "baslik": "Karnabahar Graten",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet orta boy karnabahar",
+      "Su ve 1 çay kaşığı tuz (haşlamak için)",
+      "Sıvı yağ (kabı yağlamak için)",
+      "Sosu için:",
+      "1 su bardağı süt",
+      "1 su bardağı yoğurt",
+      "Yarım su bardağı sıvı yağ",
+      "2 adet yumurta",
+      "Yarım su bardağı un",
+      "1 paket kabartma tozu",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı kimyon",
+      "1 tutam maydanoz",
+      "Üzeri için:",
+      "1 su bardağı kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Karnabaharı küçük parçalara ayırıp yıkayın, tuzlu suda hafif diri kalacak şekilde haşlayıp süzün.",
+      "Bu sırada maydanozu ince doğrayın ve tüm sos malzemelerini bir kapta karıştırın.",
+      "Karnabaharları sosa bulayıp yağlanmış fırın kabına sıkıca dizin. Kalan sosu üzerine dökün.",
+      "Önceden ısıtılmış 190 derece fırında üzeri kızarana kadar yaklaşık 30 dakika pişirin.",
+      "Kaşarı serpip hafif kızarana kadar yaklaşık 10 dakika daha pişirin. 10-15 dakika dinlendirip servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-018",
+    "baslik": "Patatesli Havuçlu Bezelye Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 kg bezelye (ayıklanmış)",
+      "2 adet büyük boy patates",
+      "1 adet büyük boy havuç",
+      "2 adet küçük boy soğan",
+      "3-4 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "2,5 çay kaşığı tuz",
+      "2 tatlı kaşığı pul biber",
+      "2,5 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Soğanları yemeklik doğrayıp sıvı yağda kavurun. Patates ve havucu küçük küp doğrayın.",
+      "Soğan kavrulunca salçayı ekleyip birkaç dakika karıştırın.",
+      "Patates, havuç ve bezelyeyi ekleyin. Tuz ve pul biberi ekleyip birkaç dakika daha karıştırın.",
+      "Sıcak suyu ekleyip kısık ateşte yaklaşık 40 dakika pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-019",
+    "baslik": "Etsiz Bamya Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Yarım kg taze bamya",
+      "1 adet soğan",
+      "3 adet yeşil biber",
+      "2 adet domates",
+      "Yarım yemek kaşığı salça",
+      "2 yemek kaşığı sıvı yağ",
+      "Yarım limon (suyu)",
+      "5 su bardağı sıcak su",
+      "Tuz",
+      "Karabiber",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Yemeklik doğranmış soğanı sıvı yağda pembeleşene kadar kavurun. Doğranmış biberleri ekleyip kavurun.",
+      "Küp doğranmış domatesi ve salçayı ekleyip 2-3 dakika karıştırın.",
+      "Yıkanıp temizlenmiş bamyaları ekleyip 1-2 dakika kavurun. Limon suyunu sıkıp sıcak suyu ekleyin.",
+      "Tuz ve baharatları ekleyip çok karıştırmadan, bamyalar yumuşayana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Bamyalar dağılmasın diye pişerken çok karıştırmayın."
+  },
+  {
+    "id": "sebze-020",
+    "baslik": "Fırında Yoğurt Soslu Patates",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "15-20 adet bebe patates (ya da 5 adet orta boy patates)",
+      "5-6 yemek kaşığı yoğurt",
+      "Yarım çay bardağı zeytinyağı",
+      "1 silme tatlı kaşığı kekik",
+      "1 silme tatlı kaşığı kuru nane",
+      "1 çay kaşığı reyhan",
+      "1 tatlı kaşığı pul biber (isteğe bağlı)",
+      "1 diş sarımsak (ezilmiş, isteğe bağlı)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Bebe patatesleri kabuklarıyla iyice yıkayıp ne çok ince ne çok kalın dilimleyin. Normal patates kullanıyorsanız elma dilim kesin; kabuğu kalınsa soyun.",
+      "Derin bir kapta yoğurt, zeytinyağı, baharatlar, tuz ve isterseniz ezilmiş sarımsağı karıştırın. Patatesleri ekleyip iyice harmanlayın.",
+      "Patatesleri yağlı kâğıt serili fırın tepsisine üst üste gelmeyecek şekilde yayın.",
+      "Önceden ısıtılmış 200 derece fırında üzerleri kızarana kadar kontrollü pişirin. Afiyet olsun!"
+    ],
+    "not": "Et ve balık yemeklerinin yanına garnitür olarak ya da dip soslarla aperatif olarak servis edilebilir."
+  },
+  {
+    "id": "sebze-021",
+    "baslik": "Fırında Soslu Karnabahar",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet küçük boy karnabahar",
+      "Sıcak su (haşlamak için)",
+      "Sosu için:",
+      "1 adet yumurta",
+      "2 yemek kaşığı yoğurt",
+      "Yarım çay bardağı zeytinyağı",
+      "1 yemek kaşığı mısır unu (ya da un)",
+      "1 yemek kaşığı galeta unu",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı toz kırmızı biber",
+      "Yarım çay kaşığı kimyon",
+      "1 çay kaşığı tuz",
+      "Servis için:",
+      "Yoğurt (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Karnabaharı çiçeklerine ayırıp yıkayın, sıcak suda çok pişirmeden 5-10 dakika haşlayıp süzün.",
+      "Yumurta ve yoğurdu iyice çırpın. Un, galeta unu ve baharatları ekleyin, en son zeytinyağını ekleyip iyice karıştırın.",
+      "Karnabaharları çatal ya da maşayla tek tek sosa bulayıp yağlı kâğıt serili tepsiye dizin.",
+      "180 derece fırında kızarana kadar 20-30 dakika pişirin. Yoğurtla servis yapın. Afiyet olsun!"
+    ],
+    "not": "Kızartma yerine fırında pişirilen, daha hafif bir karnabahardır."
+  },
+  {
+    "id": "sebze-022",
+    "baslik": "Fırında Pırasa Dilimleri",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "350 gr pırasa (beyaz kısımları)",
+      "1 adet havuç (küçükse 2 adet)",
+      "1 adet yeşil biber",
+      "1 çay bardağı sıvı yağ (125 ml)",
+      "Yarım çay bardağı ince bulgur",
+      "Yarım çay bardağı sıcak su (60 ml)",
+      "3 adet yumurta",
+      "Yarım su bardağı un",
+      "1 tatlı kaşığı kabartma tozu",
+      "1 çay kaşığı tuz",
+      "250 gr beyaz peynir",
+      "Üzeri için:",
+      "Susam",
+      "Çörek otu"
+    ],
+    "yapilis": [
+      "Bulguru sıcak suyla bir kaseye alın, kapağını kapatıp 10-15 dakika şişmeye bırakın; sonra karıştırıp tanelerini ayırın.",
+      "Pırasanın beyaz kısımlarını ve yeşil biberi ince doğrayın, havucu rendeleyin. Tavada sıvı yağı ısıtıp sebzeleri pırasalar yumuşayana kadar yaklaşık 10 dakika kavurun ve soğumaya bırakın.",
+      "Yumurta, un, kabartma tozu ve tuzu çırpma teliyle çırpın. Kavrulmuş sebzeleri, ufalanmış beyaz peyniri ve bulguru ekleyip karıştırın.",
+      "Harcı pişirme kâğıdı serili 20x28 cm fırın kabına yayın, üzerine susam ve çörek otu serpin.",
+      "Önceden ısıtılmış 180 derece fırında, alt-üst fansız ayarda 50 dakika pişirin. Oda sıcaklığına gelince dilimleyip servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-023",
+    "baslik": "Mantar Sote",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "300 gr mantar",
+      "1 adet küçük boy soğan",
+      "1 adet tatlı yeşil biber",
+      "1 adet tatlı kırmızı biber",
+      "3 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı salça",
+      "2 çimdik kimyon",
+      "1 çimdik karabiber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Mantarları yıkayıp çok küçük olmayacak şekilde doğrayın; pişerken küçülürler.",
+      "Soğanı ince, biberleri orta boy doğrayın.",
+      "Tencerede sıvı yağda soğanı kavurun. Salçayı ekleyip bir iki karıştırın, biberleri ekleyip biraz yumuşatın.",
+      "Mantarları, tuzu ve baharatları ekleyip nazikçe karıştırın. Su eklemeden, mantarlar kendi suyunu salıp çekene kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Mantarlar yumuşayınca dağılabileceği için çok karıştırmayın."
+  },
+  {
+    "id": "sebze-024",
+    "baslik": "Patates Kroket",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4-5 adet haşlanmış patates",
+      "60 gr tereyağı (oda sıcaklığında)",
+      "2 adet yumurta sarısı",
+      "1 çay bardağı kaşar peyniri (rendelenmiş)",
+      "1 çay kaşığı karabiber",
+      "Toz kırmızı biber",
+      "Pul biber (isteğe bağlı)",
+      "Bulamak için:",
+      "Un",
+      "2 adet yumurta akı",
+      "Galeta unu",
+      "Kızartmak için:",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Haşlanmış patatesleri rendeleyin ya da ezip püre yapın. Tereyağı, baharatlar ve yumurta sarılarını ekleyip pürüzsüz olana kadar karıştırın, en son kaşarı ekleyin.",
+      "Harcı sıkma torbasına ya da kilitli poşete doldurun. Pişirme kâğıdı serili tabağa şeritler hâlinde sıkın ve derin dondurucuda yaklaşık yarım saat bekletin.",
+      "Şeritleri istediğiniz uzunlukta kesin. Her parçayı önce una, sonra yumurta akına, en son galeta ununa bulayın.",
+      "Kızgın yağda her tarafı kızarana kadar kızartıp kâğıt havluya alın. Afiyet olsun!"
+    ],
+    "not": "Tarifte tuz geçmez; damak tadınıza göre harca tuz ekleyebilirsiniz."
+  },
+  {
+    "id": "sebze-025",
+    "baslik": "Kabak Spagetti",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet orta boy kabak",
+      "4 yemek kaşığı zeytinyağı",
+      "Tuz",
+      "Domates sosu için:",
+      "1 adet büyük boy domates (rendelenmiş)",
+      "2 diş sarımsak",
+      "2 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı domates salçası",
+      "3 yemek kaşığı sıcak su",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Üzeri için:",
+      "Kaşar peyniri (rendelenmiş, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kabakları soyup soyacakla ya da bıçakla uzun ince şeritler hâlinde kesin.",
+      "Tavada zeytinyağını ısıtıp kabakları tuzla birlikte yüksek ateşte, sürekli karıştırarak hafif kızarmaya başlayana kadar kavurun; saldıkları su çekilsin.",
+      "Bu sırada sos için tencerede zeytinyağında ince doğranmış sarımsağı bir iki tur çevirin. Rendelenmiş domates, salça, karabiber ve pul biberi ekleyip kavurun.",
+      "Kaynamaya başlayınca suyu ve tuzu ekleyip pişirin. Kabakları ekleyip birkaç dakika daha pişirin.",
+      "İsterseniz üzerine kaşar rendesi serpip servis yapın. Afiyet olsun!"
+    ],
+    "not": "Makarna yerine geçen hafif bir tariftir; kaşarsız yapılırsa vegandır."
+  },
+  {
+    "id": "sebze-026",
+    "baslik": "Fırında Kremalı Patates",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3-4 adet patates",
+      "Tuz",
+      "Sıvı yağ (kabı yağlamak için)",
+      "1 paket krema (200 ml)",
+      "Yarım su bardağı süt",
+      "Kaşar peyniri (ince dilimlenmiş)",
+      "Karabiber ya da pul biber (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Patatesleri soyup ince dilimleyin ve tuzlayın.",
+      "Yağlanmış fırın kabına çok sıkışık olmadan, eğimli şekilde dizin. Üzerine sütü ve kremayı dökün.",
+      "160 derece fırında üzeri hafif kızarana kadar pişirin.",
+      "Üzerine ince dilimlenmiş kaşarı koyup eriyene kadar fırında bekletin. İsterseniz karabiber ya da pul biber serpip servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-027",
+    "baslik": "Beşamel Soslu Fırında Ispanak",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "700 gr ıspanak",
+      "1 adet kuru soğan",
+      "3-4 yemek kaşığı zeytinyağı",
+      "1 küçük kavanoz garnitür (275 gr)",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "Beşamel sos için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tepeleme tatlı kaşığı un",
+      "1 su bardağı süt (200 ml)",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Üzeri için:",
+      "1 su bardağı kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Tavada zeytinyağında doğranmış soğanı pembeleşene kadar kavurun.",
+      "Yıkanıp doğranmış ıspanağı, tuzu ve karabiberi ekleyip ıspanak diriliğini kaybedene kadar kavurun. Süzülmüş garnitürü ekleyip birkaç tur karıştırın ve ocaktan alın.",
+      "Beşamel için tavada tereyağını eritin, unu kokusu çıkana kadar kavurun. Sütü ekleyip karıştırın; tuz ve karabiberi ekleyin, kaynamaya başlayınca ocaktan alın.",
+      "Ispanaklı harcı fırın kabına yayın, üzerine beşamel sosu gezdirin ve kaşarı bolca serpin.",
+      "Önceden ısıtılmış 190 derece fırında 20 dakika pişirin. İlk sıcaklığı çıkınca servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-028",
+    "baslik": "Yoğurtlu Karnabahar Kavurma",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım karnabahar (küçükse tamamı)",
+      "3 yemek kaşığı zeytinyağı",
+      "1 tatlı kaşığı tuz",
+      "1 diş sarımsak (rendelenmiş)",
+      "Üzeri için:",
+      "1 su bardağı yoğurt",
+      "1 diş sarımsak",
+      "Tuz",
+      "Sosu için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı salça",
+      "1 tatlı kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Karnabaharı yıkayıp kurulayın, bıçakla ince ince kıyarak küçük parçalara ayırın.",
+      "Geniş bir tavada zeytinyağını hafifçe ısıtın. Karnabaharı ekleyip ara ara karıştırarak pembeleşmeye başlayana kadar kavurun.",
+      "Tuzu ve rendelenmiş sarımsağı ekleyip 5 dakika daha kavurun ve servis tabağına alın.",
+      "Yoğurdu sarımsak ve tuzla karıştırıp karnabaharın üzerine gezdirin.",
+      "Tereyağını eritip salça ve pul biberi ekleyin, sosu yoğurdun üzerine gezdirin. Sıcak ya da soğuk servis yapabilirsiniz. Afiyet olsun!"
+    ],
+    "not": "Soğuk olarak meze gibi de servis edilebilir."
+  },
+  {
+    "id": "sebze-029",
+    "baslik": "Portakallı Kereviz Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 kg kereviz",
+      "Su ve limon suyu (kerevizi bekletmek için)",
+      "2 adet patates",
+      "1-2 adet havuç",
+      "1-2 adet soğan",
+      "Zeytinyağı",
+      "1 adet kesme şeker",
+      "1 su bardağı taze sıkılmış portakal suyu",
+      "1-1,5 su bardağı sıcak su (gerekirse)",
+      "Tuz",
+      "Dereotu (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kerevizi orta boy küp doğrayıp kararmaması için limonlu suda bekletin. Soğanı yemeklik, havucu halka doğrayın; patatesi de küp doğrayın.",
+      "Tencerede zeytinyağında havuç ve soğanı hafif pembeleşene kadar kavurun. Süzülmüş kereviz ve patatesi ekleyip hafif sararana kadar kavurun.",
+      "Kesme şekeri ve portakal suyunu ekleyin; gerekirse 1-1,5 su bardağı sıcak su ekleyin. Tuzu ekleyin.",
+      "Sebzeler yumuşayana kadar yaklaşık 30-35 dakika pişirin. Sıcak ya da soğuk, isterseniz dereotuyla servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-030",
+    "baslik": "Yelpaze Patates",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Büyük boy taze patates (kişi sayısına göre)",
+      "4-5 yemek kaşığı zeytinyağı",
+      "2-3 diş sarımsak (ezilmiş)",
+      "Tuz",
+      "Biberiye",
+      "Kaşar peyniri (rendelenmiş, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Patatesleri bol suyla iyice yıkayın.",
+      "Patatesin tabanını düzleyip iki yanına tahta kaşık koyun; böylece ince dilimler keserken bıçak alta ulaşmaz ve dilimler kopmadan yelpaze şeklini alır.",
+      "Patatesleri fırçayla zeytinyağıyla yağlayın, dilimlerin arasını hafifçe açıp yağın içine girmesini sağlayın ve tuz serpin. Dilimlerin arasına ezilmiş sarımsak ve biberiye yerleştirin. İsterseniz yağ, sarımsak, tuz ve biberiyeyi karıştırıp fırçayla sürebilirsiniz.",
+      "Patatesleri fırın torbasına koyup ağzını kapatın, kürdanla birkaç delik açın. Önceden ısıtılmış 200 derece fırında patates yumuşayana kadar yaklaşık 30 dakika pişirin; süre patatesin boyutuna göre değişir.",
+      "Torbadan çıkarıp servis yapın. İsterseniz dilimlerin arasına rendelenmiş kaşar koyup eriyene kadar fırına geri verin. Afiyet olsun!"
+    ],
+    "not": "Küçük patateslerle daha kısa sürede yapılabilir. Kahvaltıda ve et yemeklerinin yanında servis edilebilir. Kaşar eklenirse vegan olmaz."
+  },
+  {
+    "id": "sebze-031",
+    "baslik": "Ispanaklı Fırın Patates",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet patates",
+      "500 gr ıspanak",
+      "2 adet kuru soğan",
+      "2 diş sarımsak",
+      "Üç çeyrek çay bardağı zeytinyağı",
+      "1 paket krema",
+      "1 yemek kaşığı tereyağı",
+      "2 çay kaşığı tuz",
+      "1 çay kaşığı muskat",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı pul biber",
+      "Kap için:",
+      "Yarım yemek kaşığı tereyağı",
+      "1 yemek kaşığı un",
+      "Üzeri için:",
+      "1,5 su bardağı kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Yapışmaz tavada zeytinyağını iyice ısıtın. Küp doğranmış soğanı solana kadar kavurun.",
+      "Küçük küçük doğranmış patatesleri ekleyip ara ara karıştırarak hafif kızarana kadar kavurun.",
+      "Kıyılmış ıspanağı, rendelenmiş sarımsağı, baharatları (pul biberin birazını üzeri için ayırın) ve kremayı ekleyip karıştırın. Kısık ateşte, kapağı kapalı, ara ara karıştırarak patatesler pişene kadar pişirin. Tereyağını ekleyip eriyince ocaktan alın.",
+      "28x22 cm fırın kabını tereyağıyla yağlayıp unlayın, fazla unu dökün. Harcı kaba eşit şekilde yayın; üzerine kaşar ve pul biber serpin.",
+      "Önceden ısıtılmış 180 derece fırında kaşar eriyip kızarana kadar pişirin. Dilimleyerek servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-032",
+    "baslik": "Patatesli Ispanak Graten",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "5 adet orta boy patates",
+      "Su ve biraz tuz (haşlamak için)",
+      "700 gr ıspanak",
+      "1 adet büyük soğan",
+      "2 diş sarımsak",
+      "2 adet kapya biber",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı toz kırmızı biber",
+      "Tuz",
+      "Beşamel sos için:",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "2 su bardağı süt",
+      "1 çay kaşığı tuz",
+      "Üzeri için:",
+      "100 gr kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Patatesleri soyup dilimleyin, tuzlu suda 5 dakika haşlayın. Süzüp 28 cm'lik kare fırın kabının tabanına dizin.",
+      "Tavada sıvı yağda yemeklik doğranmış soğan ve sarımsağı kavurun. Doğranmış kapya biberi ekleyip 2-3 dakika daha kavurun.",
+      "İri doğranmış ıspanağı ekleyip diriliğini kaybedene kadar pişirin. Baharatları ve tuzu ekleyip ocaktan alın.",
+      "Beşamel için tereyağını eritip unu kokusu çıkana kadar kavurun. Sütü yavaş yavaş ekleyip karıştırarak koyulaşıp kaynayana kadar pişirin; tuzunu ekleyin.",
+      "Patateslerin üzerine önce ıspanaklı harcı, sonra beşameli yayın. Kaşarla kaplayıp 180 derece fırında peynir eriyip kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-033",
+    "baslik": "Yoğurtlu Semizotu Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 bağ semizotu",
+      "Yarım çay bardağı pilavlık bulgur",
+      "1 adet soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça",
+      "1 su bardağı sıcak su",
+      "Tuz",
+      "Üzeri için:",
+      "1 kase yoğurt",
+      "2 diş sarımsak (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağda yemeklik doğranmış soğanı pembeleşene kadar kavurun.",
+      "Salçayı ve ayıklanıp yıkanmış, süzülmüş semizotunu ekleyip 2-3 dakika kavurun. Bulguru ekleyin.",
+      "Sıcak suyu ve tuzu ekleyip kapağı kapatın, kısık ateşte bulgur şişip yumuşayana kadar pişirin. Gerekirse biraz su ekleyin.",
+      "Sarımsaklı ya da sade yoğurtla servis yapın. Afiyet olsun!"
+    ],
+    "not": "Yemek çok sulu olmamalı ama dibi tutmayacak kadar suyla pişmelidir."
+  },
+  {
+    "id": "sebze-034",
+    "baslik": "Patates Graten",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "5 adet patates",
+      "Beşamel sos için:",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "2 su bardağı süt (400 ml)",
+      "1 paket krema (200 ml)",
+      "2 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Üzeri için:",
+      "200 gr kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Patatesleri soyup yıkayın, kurulayın ve ne çok ince ne çok kalın dilimleyin. Fırın kabına dizin.",
+      "Beşamel için tencerede tereyağı ve unu, unun kokusu çıkana kadar yakmadan kavurun. Süt ve kremayı ekleyip karıştırarak koyulaşana kadar pişirin.",
+      "Tuz ve karabiberi ekleyip 1-2 dakika daha pişirin ve sosu patateslerin üzerine gezdirin.",
+      "Kabın üzerini folyo ya da pişirme kâğıdıyla kapatın. Önceden ısıtılmış 190 derece fırında, alt-üst fansız ayarda patatesler yumuşayana kadar yaklaşık 40 dakika pişirin.",
+      "Folyoyu kaldırıp kaşarı serpin, peynir eriyip kızarana kadar 15 dakika daha pişirin. İlk sıcaklığı çıkınca servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-035",
+    "baslik": "Hamursuz Patates Pizzası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet büyük boy patates",
+      "1 yemek kaşığı zeytinyağı",
+      "Sosu için:",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı su",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı kekik",
+      "Üzeri için:",
+      "60 gr sucuk",
+      "1 çay bardağı kaşar peyniri (rendelenmiş)",
+      "2 yemek kaşığı konserve mısır",
+      "2-3 adet cherry domates"
+    ],
+    "yapilis": [
+      "Patatesleri yıkayıp kabuklarını soymadan uzunlamasına yarım cm kalınlığında dilimleyin. Pişirme kâğıdı serili tepsiye dizip üzerlerine bıçakla çapraz çizgiler atın.",
+      "Patateslere fırçayla zeytinyağı sürün, önceden ısıtılmış 190 derece fırında 15 dakika pişirin.",
+      "Bu sırada salça, zeytinyağı, su, karabiber ve kekiği karıştırıp sosu hazırlayın.",
+      "Fırından aldığınız patateslere fırçayla sos sürüp kaşarın yarısını serpin. Küçük doğranmış sucuk, mısır ve domatesi yerleştirip kalan kaşarı serpin.",
+      "Peynirler eriyene kadar yaklaşık 10 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Sucuk, mısır ve domates yerine istediğiniz pizza malzemelerini kullanabilirsiniz."
+  },
+  {
+    "id": "sebze-036",
+    "baslik": "Patates Mantısı",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "5-6 adet patates",
+      "Su ve 1 tatlı kaşığı tuz (haşlamak için)",
+      "Çeyrek demet maydanoz",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı pul biber",
+      "Yoğurtlu sosu için:",
+      "Yarım su bardağı yoğurt",
+      "2-3 diş sarımsak (isteğe bağlı)",
+      "1 fiske tuz",
+      "Üzeri için:",
+      "2-3 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı domates salçası",
+      "3-4 yemek kaşığı sıcak su"
+    ],
+    "yapilis": [
+      "Patatesleri soyup iki üç parçaya kesin, tuzlu suda haşlayın ve süzüp ezin.",
+      "Kıyılmış maydanozu, tuzu, karabiberi ve pul biberi ekleyip iyice karıştırın.",
+      "Harçtan ceviz büyüklüğünde parçalar alıp yuvarlayın, ortalarına parmağınızla bastırıp çanak şekli verin ve servis tabağına dizin.",
+      "Yoğurdu ezilmiş sarımsak ve tuzla karıştırıp çanakların içine doldurun.",
+      "Tavada sıvı yağı ısıtıp salçayı ekleyin, sıcak suyu ekleyip 1-2 dakika karıştırarak pişirin. Sosu patateslerin üzerine gezdirip servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-037",
+    "baslik": "Fırında Kaşarlı Mantar",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "400 gr kültür mantarı",
+      "Tereyağı (her mantar için 1 çay kaşığı)",
+      "150 gr kaşar peyniri (rendelenmiş)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Mantarları temizleyip kabuklarını soyun ve fırın kabına yan yana dizin.",
+      "Üzerlerine tuz serpin, her mantarın içine 1 çay kaşığı tereyağı koyun.",
+      "185 derece fırında yaklaşık 20 dakika pişirin.",
+      "Üzerlerine kaşar serpip peynir kızarana kadar yaklaşık 10 dakika daha pişirin. Sıcak servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-038",
+    "baslik": "Fırında Sebze Kebabı",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet havuç",
+      "3 adet kabak",
+      "2 adet patates",
+      "2 adet yeşil biber",
+      "2 adet kırmızı biber",
+      "1 baş sarımsak",
+      "Sosu için:",
+      "Yarım çay bardağı zeytinyağı",
+      "2 tatlı kaşığı kekik",
+      "1 yemek kaşığı domates salçası",
+      "Tuz",
+      "Servis için:",
+      "Yoğurt (ya da süzme yoğurt)"
+    ],
+    "yapilis": [
+      "Bir kapta zeytinyağı, kekik, salça ve tuzu karıştırıp sosu hazırlayın.",
+      "Havuç, kabak, patates ve biberleri jülyen doğrayıp sosa ekleyin. Sarımsağı da ekleyip sebzeleri sosa iyice bulayın.",
+      "Sebzeleri folyo serili tepsiye dizin, üzerini de folyoyla kapatıp kenarlarını açılmayacak şekilde katlayın.",
+      "Önceden ısıtılmış 180 derece fırında 20 dakika pişirin. Üstteki folyoyu açıp kızarması için 10 dakika daha pişirin.",
+      "Çırpılmış yoğurtla servis yapın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-039",
+    "baslik": "Taze Bakla Yemeği",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 kg taze bakla",
+      "Su (baklaları bekletmek için)",
+      "1 adet limonun suyu",
+      "1 yemek kaşığı un",
+      "5 yemek kaşığı sıvı yağ",
+      "1 adet orta boy kuru soğan",
+      "1 yemek kaşığı domates salçası",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı karabiber",
+      "1 tatlı kaşığı tuz",
+      "1 yemek kaşığı toz şeker",
+      "1 litre sıcak su",
+      "Sarımsaklı yoğurt (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Baklaları bol suda yıkayıp küçük küçük doğrayın. Üzerini geçecek kadar su doldurup limon suyu ve unu ekleyerek karıştırın; böyle bekleyen baklalar kararmaz.",
+      "Düdüklü tencerede yemeklik doğranmış soğanı sıvı yağda pembeleşene kadar kavurun. Salçayı ekleyip karıştırın, baharatları ilave edip 1-2 dakika daha kavurun.",
+      "Baklaları süzüp tencereye alın, birkaç dakika kavurun. Kaynamış suyu baklaların üzerini 1-2 parmak geçecek kadar ekleyin; tuzu ve şekeri ekleyip karıştırın.",
+      "Düdüklünün kapağını kapatıp yüksek ateşte kaynatın, ardından kısık ateşte 20 dakika pişirin. Sarımsaklı yoğurtla servis edin. Afiyet olsun."
+    ],
+    "not": "Normal tencerede de pişirebilirsiniz; pişme süresi uzar."
+  },
+  {
+    "id": "sebze-040",
+    "baslik": "Terbiyeli Kereviz Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 adet orta boy kereviz",
+      "Kereviz yaprağı (kerevizin sap ve yaprakları)",
+      "2 adet patates",
+      "2 adet havuç",
+      "1 adet soğan",
+      "Zeytinyağı",
+      "Sıcak su (üzerini kaplayacak kadar)",
+      "Tuz",
+      "Terbiyesi için:",
+      "1 yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "1 adet limonun suyu (ya da 1 adet limon tuzu)"
+    ],
+    "yapilis": [
+      "Patates, kereviz ve havuçları soyup yıkayın, küp küp doğrayın. Orta ateşte zeytinyağında kavurun.",
+      "Yemeklik doğranmış soğanı ekleyip kavurun. Kerevizin sap ve yapraklarını ince doğrayıp iyice yıkayın, tencereye ekleyin.",
+      "Bir iki karıştırıp üzerini kaplayacak kadar sıcak su ve tuzu ekleyin. Sebzeler yumuşayana kadar pişirin.",
+      "Terbiye için un, limon ve yumurta sarısını kavanozda iyice çalkalayın (ya da kasede çırpın). Pişen yemeğe döküp 5 dakika daha kaynatın. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-041",
+    "baslik": "Fırında Patlıcan Graten",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 adet patlıcan",
+      "Su ve tuz (patlıcanı bekletmek için)",
+      "5 adet domates",
+      "1 adet kuru soğan",
+      "1 çay bardağı sıvı yağ",
+      "1 tatlı kaşığı tuz",
+      "Yarım tatlı kaşığı karabiber",
+      "2 adet küp şeker",
+      "Kaşar peyniri (dilimlenmiş)"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup iri doğrayın, tuzlu suda 20 dakika bekletin.",
+      "Tencerede yemeklik doğranmış soğanı sıvı yağda çevirin, tuzu ekleyin. Kabukları soyulup küp küp doğranmış domatesleri ekleyip pişirin.",
+      "Küp şekeri ve karabiberi ekleyin. Süzülmüş patlıcanları ilave edip hiç su koymadan, domatesin suyuyla kısık ateşte 30 dakika pişirin.",
+      "Pişen yemeği borcama alın, üzerine dilimlenmiş kaşarları koyun. 200 °C fırında üzeri kızarana kadar pişirin. Afiyet olsun."
+    ],
+    "not": "Patlıcan sevmeyenlerin bile beğeneceği bir yemek."
+  },
+  {
+    "id": "sebze-042",
+    "baslik": "Tavada Patates Böreği",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3-4 adet orta boy patates",
+      "3 dal taze soğan",
+      "Maydanoz",
+      "2 adet yumurta",
+      "2 yemek kaşığı un",
+      "1 çay bardağı beyaz peynir",
+      "1 çay bardağı kaşar peyniri (rendelenmiş)",
+      "Tuz",
+      "Toz kırmızı biber",
+      "Yarım çay bardağı sıvı yağ"
+    ],
+    "yapilis": [
+      "Patatesleri rendeleyip suyunu iyice sıkın.",
+      "Taze soğanı ve maydanozu ince doğrayın. Diğer tüm malzemeleri ekleyip yoğurun.",
+      "Yağlanmış tavaya harcı elinizle düzelterek yayın. Kısık ateşte alt üst çevirerek kızartın. Afiyet olsun."
+    ],
+    "not": "Haşlanmış patatesle de yapılabilir. Taze soğan yerine kuru soğan kullanırsanız onun da suyunu iyice sıkın; yoksa daha fazla un gerekir."
+  },
+  {
+    "id": "sebze-043",
+    "baslik": "Pırasa Kavurması",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 kg pırasa",
+      "1 adet büyük soğan",
+      "2 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı su",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Yoğurt",
+      "Sarımsak",
+      "Tereyağı",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Pırasaları ince ince doğrayıp yıkayın.",
+      "Tencerede sıvı yağda doğranmış soğanı hafif pembeleşene kadar kavurun. Pırasaları ve sarımsakları ekleyip orta ateşte biraz kavurun. Salçayı, tuzu ve karabiberi ekleyip 2-3 dakika daha kavurun.",
+      "Suyu ekleyin, ara ara karıştırarak pırasalar yumuşayana kadar orta ateşte pişirin. Su çekildiğinde pırasalar henüz yumuşamadıysa kontrollü olarak su ekleyin. Pişince soğumaya bırakın.",
+      "Servis tabağına alıp üzerine sarımsaklı yoğurt dökün. Tereyağını kızdırıp pul biberi ekleyin, pırasaların üzerine gezdirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-044",
+    "baslik": "Türlü",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "2 adet patlıcan",
+      "Su ve biraz tuz (patlıcanı bekletmek için)",
+      "300 gr taze fasulye",
+      "1 adet kırmızı kapya biber",
+      "2 adet yeşil biber",
+      "2 adet küçük boy patates",
+      "1 adet kabak",
+      "1 adet kuru soğan",
+      "3 adet domates",
+      "4-5 diş sarımsak",
+      "Yarım çay bardağı sıvı yağ (60 ml)",
+      "1,5 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı biber salçası",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "3,5 su bardağı sıcak su (700 ml)"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup uzunlamasına dörde bölün, birer parmak kalınlığında doğrayın. Biraz tuz ekleyip üzerini geçecek kadar suyla doldurun; pişirme aşamasına kadar acısı çıksın.",
+      "Fasulyelerin uçlarını kesip boyuna ikiye ayırın, boyutuna göre iki üç parçaya bölün. Biberlerin içini temizleyip doğrayın. Patatesi, kabuğu soyulmuş kabağı ve domatesi küp küp, soğanı yemeklik doğrayın.",
+      "Tencerede sıvı yağda soğanı pembeleşene kadar kavurun. Salçaları ekleyip 1-2 dakika daha kavurun. Fasulyeleri ekleyip ara ara karıştırarak diriliğini kaybedene kadar kavurun.",
+      "Biberleri, sarımsakları, patates, kabak, süzülmüş patlıcan, domates, baharatlar, tuz ve sıcak suyu ekleyin. Kapağı kapalı yaklaşık 30 dakika, sebzeler dağılmadan pişene kadar pişirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-045",
+    "baslik": "Kereviz Sapı ve Yaprağı Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "750 gr kereviz sapı ve yaprağı (yaklaşık 5 küçük kerevizin)",
+      "1 adet büyük boy kuru soğan",
+      "2 adet havuç",
+      "1 adet orta boy patates",
+      "Yarım çay bardağı zeytinyağı",
+      "Yarım çay bardağı sıcak su",
+      "1 tatlı kaşığı tuz",
+      "Üzeri için:",
+      "Yoğurt",
+      "1 diş sarımsak",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Soğanı ay şeklinde piyazlık doğrayın, tencerede zeytinyağında pembeleşene kadar çevirin. Halka doğranmış havuçları ekleyip soğanla birlikte 5 dakika pişirin.",
+      "Yıkayıp yemeklik doğradığınız kereviz sapı ve yapraklarını ekleyip karıştırın. Sıcak suyu ve tuzu ekleyin; pişmeden suyu biterse biraz daha su ekleyin.",
+      "Kapağı kapalı, kısık ateşte yapraklar iyice suyunu salana kadar 15 dakika pişirin. Patatesi rendeleyip ekleyin ve 10 dakika daha pişirin; dibi tutmasın diye ara ara karıştırın.",
+      "Üzerine çırpılmış sarımsaklı koyu yoğurt ve pul biber ekleyerek servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-046",
+    "baslik": "Fırında Kabak Dizme",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet kabak",
+      "1-2 adet domates",
+      "1 adet kuru soğan",
+      "1 adet kırmızı biber",
+      "4 diş sarımsak",
+      "Zeytinyağı",
+      "Kekik",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Kabakları yıkayıp kabuğunu soymadan dilimleyin. Domatesleri yarım cm kalınlığında dilimleyin; büyükse önce ikiye kesin. Soğanı ve kırmızı biberi dilimleyin.",
+      "Fırın kabının ortasına domatesleri, etrafına kabakları dizin; aralarına soğan dilimleri sıkıştırın. Soyup 2-3 parçaya böldüğünüz sarımsakları kabın farklı yerlerine serpin, en üste kırmızı biber dilimlerini yerleştirin.",
+      "Tuz, karabiber ve kekik serpip zeytinyağı gezdirin.",
+      "Üzerini folyoyla kapatıp önceden ısıtılmış 190 °C fırında yarım saat pişirin. Folyoyu alıp üzeri kızarana kadar yaklaşık 15 dakika daha pişirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-047",
+    "baslik": "Kiremitte Kaşarlı Mantar",
+    "porsiyon": 3,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "750 gr mantar",
+      "2-3 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı kekik (isteğe bağlı)",
+      "200 gr kaşar peyniri (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Mantarları temizleyin; sünger gibi su çektikleri için yıkamak yerine saplarını koparıp kabuklarını soyabilirsiniz. Ardından dilimleyin.",
+      "Tavada sıvı yağda mantarları, suyunu salıp çekene kadar karıştırarak pişirin. Tuz ve baharatları ekleyip karıştırın, ocaktan alın.",
+      "Mantarları toprak (kiremit) fırın kabına aktarın; başka bir fırın kabı da kullanabilirsiniz. Üzerine kaşar rendesini serpin.",
+      "Önceden ısıtılmış 180 °C fırında üzeri kızarana kadar yaklaşık 15 dakika pişirin. Afiyet olsun."
+    ],
+    "not": "Et ve balık yemeklerinin yanına çok yakışır."
+  },
+  {
+    "id": "sebze-048",
+    "baslik": "Ayvalı Portakallı Mandalinalı Kereviz Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "2 adet orta boy kereviz",
+      "Kereviz yaprağı (kerevizlerin sap ve yaprakları)",
+      "1 adet orta boy ayva",
+      "Su ve limon (kereviz ve ayvayı bekletmek için)",
+      "1 adet küçük boy patates",
+      "2 adet orta boy havuç",
+      "1 adet orta boy soğan",
+      "4-5 yemek kaşığı sıvı yağ",
+      "Çeyrek çay bardağı sıcak su",
+      "Tuz",
+      "1,5 çay bardağı portakal suyu",
+      "1,5 çay bardağı mandalina suyu"
+    ],
+    "yapilis": [
+      "Tüm sebzeleri yıkayıp soyun. Kereviz ve ayvaları limonla ovup limon suyu sıktığınız suda bekletin. Havucu kalınca halka, patatesi iri küp doğrayın. Kereviz saplarını iyice yıkayıp yapraklarıyla birlikte ince kıyın.",
+      "Tencerede sıvı yağda yemeklik doğranmış soğanı pembeleşene kadar kavurun. Patates ve havuçları ekleyip birkaç dakika kavurun. Kerevizleri kalın halkalar halinde doğrayıp her halkayı dörde bölün, tencereye ekleyin.",
+      "Sıcak suyu ve tuzu ekleyip kapağı kapatın, kısık ateşte pişirin. Yarım saat sonra iri küp doğranmış ayvaları ekleyin. 45. dakikada kereviz saplarını ekleyin.",
+      "Sebzeler yumuşamaya yakınken, son 5-10 dakika kala portakal ve mandalina suyunu ekleyin. Sebzeler yumuşayınca ocaktan alın. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-049",
+    "baslik": "Tavada Karnabahar Sote",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 kg karnabahar",
+      "Yarım çay bardağı zeytinyağı",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "Sarımsaklı yoğurt (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Karnabaharı çiçeklerine ayırıp yıkayın, süzgeçte 5 dakika bekletin.",
+      "Yapışmaz tavaya karnabaharı alın, üzerine zeytinyağını gezdirip tuzu ekleyin. Kapağı kapalı, orta ateşte karnabahar suyunu salıp iyice kızarana kadar pişirin. Kesinlikle su eklemeyin; su lezzetini alır.",
+      "Ocaktan almadan 5 dakika önce pul biberi ekleyin. İsterseniz üzerine sarımsaklı yoğurt ekleyerek sıcak servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-050",
+    "baslik": "Biber Kavurması",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Yarım kg yeşil biber",
+      "4 adet büyük boy domates",
+      "5 yemek kaşığı zeytinyağı",
+      "5-6 diş sarımsak",
+      "1 su bardağı su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Biberlerin çekirdeklerini temizleyip uzun uzun dilimleyin, büyük bir tavaya alın. Üzerine kabukları soyulmuş domatesleri küp küp doğrayın.",
+      "Zeytinyağını gezdirip biberleri domatesin suyuyla 10-15 dakika kavurun.",
+      "Ufak doğranmış sarımsakları, suyu ve tuzu ekleyin. Biberler yumuşayıp suyunu çekene kadar pişirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-051",
+    "baslik": "Yoğurtlu Pırasa ve Havuç Kavurması",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet pırasa",
+      "2 adet havuç (rendelenmiş)",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "1 tatlı kaşığı domates salçası",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Sarımsaklı yoğurt",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Tavada zeytinyağında doğranmış soğan ve sarımsağı hafif pembeleşene kadar kavurun. Salçayı ekleyip karıştırın.",
+      "Doğranmış pırasayı ekleyip kavurmaya devam edin. Tuz ve karabiberi ekleyip biraz daha kavurun. Rendelenmiş havucu ekleyip karıştırın, kapağı kapatın; ara ara karıştırarak pırasaların diriliği gidene kadar yaklaşık 10 dakika pişirin.",
+      "Sos tenceresinde tereyağı ve sıvı yağı hafifçe kızdırın, toz biberi ekleyip çok az kavurun.",
+      "Hafif soğuyan pırasayı servis tabağına alın. Üzerine sarımsaklı yoğurdu, en son biberli tereyağını gezdirin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-052",
+    "baslik": "Kabak Sinkonta",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "5 adet kabak",
+      "2 adet kuru soğan",
+      "5-6 diş sarımsak",
+      "5-6 dal yeşil soğan",
+      "Yarım demet taze nane",
+      "1 çay bardağı zeytinyağı",
+      "1 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı karabiber",
+      "1 tatlı kaşığı pul biber",
+      "Tuz",
+      "Sosu için:",
+      "1,5 yemek kaşığı domates salçası",
+      "1 yemek kaşığı un",
+      "1 yemek kaşığı elma sirkesi",
+      "1,5 su bardağı su",
+      "Yoğurt (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kabakları yıkayıp kurulayın, kabuğunu soymadan orta kalınlıkta doğrayın. Derin bir kaba alıp tuz, karabiber, zeytinyağı, pul biber ve kuru naneyi ekleyip karıştırın.",
+      "Kuru soğanı söğüş doğrayın. İnce doğranmış yeşil soğan, sarımsak ve taze naneyi ekleyip karıştırın.",
+      "Kabakları orta boy fırın kabına eşit şekilde dizin, üzerine soğanlı karışımı yayın. Salça, sirke ve unu karıştırıp suyu ekleyerek çırpın; yemeğin her yerine gelecek şekilde dökün.",
+      "Önceden ısıtılmış 180 °C fırında yaklaşık 1 saat pişirin. Biraz soğuyunca isterseniz yoğurtla servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "sebze-053",
+    "baslik": "Patates Püresi",
+    "porsiyon": 6,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "6-8 adet patates",
+      "Su (patatesleri haşlamak için)",
+      "2 yemek kaşığı tereyağı",
+      "1 su bardağı süt",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "Rendelenmiş kaşar peyniri (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Patatesleri soyup doğrayın, yumuşayana kadar bol suda haşlayıp süzün.",
+      "Patatesler soğumadan tereyağını ekleyip ezin. Sütü, tuzu ve karabiberi ekleyip iyice püre haline gelene kadar ezmeye devam edin.",
+      "Dilerseniz üzerine rendelenmiş kaşar serpin. Sıcak olarak et, tavuk ya da rosto yemekleriyle servis edin."
+    ]
+  },
+  {
+    "id": "sebze-054",
+    "baslik": "Kumpir",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3-4 adet patates",
+      "Su (patatesleri haşlamak için)",
+      "1-2 yemek kaşığı tereyağı",
+      "1 kase kaşar peyniri (rendelenmiş)",
+      "Tuz",
+      "Üzeri için:",
+      "Rus salatası (isteğe bağlı)",
+      "Kısır (isteğe bağlı)",
+      "Haydari (isteğe bağlı)",
+      "Mısır (isteğe bağlı)",
+      "Kornişon turşu (isteğe bağlı)",
+      "Ketçap (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Patatesleri yıkayıp bol suda haşlayın; çatal kolayca batıyorsa pişmiştir. Suyunu süzün.",
+      "El yakmayacak kadar soğuyunca kabuklarını soyup geniş bir kaba alın. Tuzu, kaşarı ve tereyağını ekleyip çatalla ya da patates eziciyle ezin; patatesler sıcakken tereyağı ve peynir kolayca erir.",
+      "Patatesler soğumadan muffin kalıbına ya da küçük kaselere paylaştırın.",
+      "Üzerine sevdiğiniz malzemeleri yerleştirip bekletmeden servis edin."
+    ],
+    "not": "Üzerine zeytin, konserve mantar ya da sotelenmiş sosis de koyabilirsiniz. Kumpir soğumadan yenmeli; patatesleri servisten hemen önce ezin."
+  },
+  {
+    "id": "sebze-055",
+    "baslik": "Kırmızı Biber Yatağında Karışık Kızartma",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet kapya biber",
+      "1 adet patlıcan",
+      "1 adet kabak",
+      "1 adet patates",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "2 adet domates",
+      "2-3 diş sarımsak",
+      "1 yemek kaşığı sıvı yağ",
+      "Üzeri için:",
+      "Yoğurt"
+    ],
+    "yapilis": [
+      "Kapya biberlere uzunlamasına çizik atıp kızgın yağda kızartın.",
+      "Patlıcanı, kabağı ve patatesi küp küp doğrayıp kızartın.",
+      "Domatesleri küp doğrayın, sarımsağı rendeleyin. Sos tavasında az sıvı yağla kaynatın ve kızarmış sebzelerin üzerine döküp karıştırın.",
+      "Karışımı kapya biberlerin içine doldurun ve yoğurtla servis edin."
+    ],
+    "not": "Biber sayısını kişi sayısına göre artırabilirsiniz."
+  },
+  {
+    "id": "sebze-056",
+    "baslik": "Kaşarlı Patates Mücveri",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet patates (orta boy)",
+      "1 su bardağı kaşar peyniri (rendelenmiş)",
+      "1 adet yumurta",
+      "3 yemek kaşığı un (kıvamına göre)",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karabiber (isteğe bağlı)",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Patatesleri rendenin kalın tarafıyla rendeleyin ve elinizle sıkarak suyunu çıkarın.",
+      "Unu, yumurtayı, rendelenmiş kaşarı, tuzu ve dilerseniz karabiberi ekleyip kaşıkla iyice karıştırın.",
+      "Tavada sıvı yağı kızdırın. Harçtan birer kaşık aralıklı dökün ve kaşığın arkasıyla hafifçe bastırarak düzeltin.",
+      "Orta ateşte arkalı önlü kızartın; düşük ateşte yağ çeker, çok yüksek ateşte çabuk yanar.",
+      "Fazla yağını süzmek için kağıt havlu serili tabağa alın ve harç bitene kadar devam edin.",
+      "Yanında yeşillik ve dilerseniz yoğurt sosuyla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-057",
+    "baslik": "Et Tadında İstiridye Mantarı",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "500 gr istiridye mantarı",
+      "3 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı tereyağı",
+      "1 diş sarımsak",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Kekik",
+      "Maydanoz (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Mantarları iyice temizleyip jülyen (ince uzun şeritler) şeklinde dilimleyin. Geniş bir tavada zeytinyağını hafifçe ısıtın.",
+      "Mantarları tavaya alın. Önce suyunu bırakacaklar; ara sıra karıştırarak suyunu tamamen çekene kadar kavurun.",
+      "Suyunu çekince tereyağını ekleyin. Rendelenmiş sarımsağı, tuzu, karabiberi, pul biberi ve kekiği ilave edin.",
+      "Mantarlar iyice kızarıp kenarları nar gibi olana kadar kavurmaya devam edin. Üzerine kıyılmış maydanoz serpip sıcak servis yapın. Afiyet olsun!"
+    ],
+    "not": "Yalnızca sarımsak, tuz ve kekikle de çok lezzetli olur. Aynı yöntemle kültür mantarı da yapılabilir. İyice kavrulan mantar mangalda pişmiş eti andıran bir lezzet kazanır."
+  }
+]

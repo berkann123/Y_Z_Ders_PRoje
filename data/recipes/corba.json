@@ -1,0 +1,2912 @@
+[
+  {
+    "id": "corba-001",
+    "baslik": "Krem Gibi Sebzeli Tavuk Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 75,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "5 adet tavuk but",
+      "Su (tavukları haşlamak için)",
+      "4 adet patates",
+      "4 adet havuç",
+      "2 adet soğan",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı karabiber",
+      "Biraz zeytinyağı",
+      "Küçük 1 parça tereyağı",
+      "Üzeri için sos:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı biber salçası",
+      "Servis için:",
+      "Taze maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavuk butlarını tencereye alın, üzerini geçecek kadar su ekleyip 30-45 dakika haşlayın. Tavukları çıkarıp etlerini kemiklerinden ayırın; haşlama suyunu saklayın.",
+      "Başka bir tencerede zeytinyağı ve tereyağını eritin. Küp doğranmış patatesi, dilimlenmiş havucu ve doğranmış soğanı ekleyip kısa süre kavurun.",
+      "Tavuk suyunu, tuzu ve karabiberi ekleyip sebzeler yumuşayana kadar yaklaşık 15 dakika pişirin.",
+      "Çorbayı blenderdan geçirip pürüzsüz hale getirin. Tavuk etlerini ekleyip kısa süre ısıtın.",
+      "Küçük bir tavada tereyağını eritip biber salçasını kısa süre kavurun. Sosu çorbaya ekleyip karıştırın.",
+      "İsterseniz üzerine maydanoz serperek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-002",
+    "baslik": "Yayla Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 çay bardağı pirinç",
+      "3 su bardağı su",
+      "3 su bardağı sıcak su (ya da tavuk veya kemik suyu)",
+      "Tuz",
+      "Terbiyesi için:",
+      "1 adet yumurta sarısı",
+      "1,5 su bardağı yoğurt",
+      "1 yemek kaşığı un",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Pirinci yıkayıp 3 su bardağı suda yumuşayana kadar haşlayın.",
+      "Bu sırada yumurta sarısı, yoğurt ve unu bir kasede iyice çırpın.",
+      "Pişen pirince sıcak suyu (varsa tavuk ya da kemik suyunu) ekleyin.",
+      "Çorbanın suyundan 1-2 kepçe alıp yavaş yavaş terbiyeye ekleyerek ılıştırın. Bu karışımı çorbaya ekleyin ve karıştırarak 1-2 taşım kaynatın.",
+      "Tuzunu ekleyip birkaç dakika daha kaynatın ve ocağı kapatın.",
+      "Tereyağını eritip kuru naneyi kızdırın ve çorbanın üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Çorba bekledikçe koyulaşır; servisten önce sıcak su ekleyerek kıvamını ayarlayabilirsiniz. İsterseniz 1-2 kaşık köftelik bulgur ve bir iki avuç haşlanmış nohut da ekleyebilirsiniz."
+  },
+  {
+    "id": "corba-003",
+    "baslik": "Ezogelin Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı kırmızı mercimek",
+      "1 tatlı kaşığı pirinç",
+      "1 tatlı kaşığı bulgur",
+      "1 adet orta boy soğan",
+      "2 diş sarımsak",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı biber salçası",
+      "1 yemek kaşığı kuru nane",
+      "2 çay kaşığı pul biber",
+      "2 litreye yakın sıcak su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Düdüklü tencerede rendelenmiş soğanı ve ezilmiş sarımsağı tereyağında, yakmadan orta ateşte diriliğini kaybedene kadar kavurun.",
+      "Naneyi, pul biberi ve salçayı ekleyip kavurmaya devam edin.",
+      "Yıkanmış mercimeği, pirinci, bulguru ve tuzu ekleyip karıştırın.",
+      "Kaynamakta olan suyu üzerine dökün. Düdüklünün kapağını kapatıp 10 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Normal tencerede de yapabilirsiniz; pişmesi 30-40 dakika sürer."
+  },
+  {
+    "id": "corba-004",
+    "baslik": "Sütlü Domates Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "5 adet domates",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "2 tepeleme yemek kaşığı un",
+      "1 yemek kaşığı domates salçası",
+      "4 su bardağı su",
+      "Yarım su bardağı süt",
+      "1 silme tatlı kaşığı tuz",
+      "Servis için:",
+      "Kaşar rendesi (isteğe bağlı)",
+      "Karabiber (isteğe bağlı)",
+      "Krema (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Domatesleri rendeleyin. Tencerede sıvı yağ ile tereyağını eritin.",
+      "Unu ekleyip kokusu çıkana kadar kavurun. Salçayı ekleyip biraz daha kavurun.",
+      "Rendelenmiş domatesleri ekleyip 3-4 dakika kavurun.",
+      "Suyu ekleyip çırpın ve kısık ateşte pişirin. İsterseniz bu aşamada ya da servisten önce blenderdan geçirin.",
+      "Tuzu ve sütü ekleyip karıştırın.",
+      "Kaselere paylaştırın; isteğe göre üzerine kaşar rendesi ve karabiber serpin ya da krema gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-005",
+    "baslik": "Kırmızı Mercimek Çorbası",
+    "porsiyon": 8,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı kırmızı mercimek",
+      "1 adet soğan",
+      "1 adet havuç",
+      "2 yemek kaşığı un",
+      "5 yemek kaşığı sıvı yağ",
+      "Yarım yemek kaşığı salça (biber ya da domates)",
+      "2 litre sıcak su",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı kimyon (isteğe bağlı)",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "Servis için:",
+      "Limon (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Sıvı yağda yemeklik doğranmış soğanı hafif pembeleşene kadar kavurun. Unu ekleyip kısık ateşte kavurmaya devam edin.",
+      "Salçayı ekleyip kavurun. Küp doğranmış havucu ve yıkayıp süzdüğünüz mercimeği ekleyin.",
+      "Suyu ekleyip karıştırın, kapağı kapatın. Kaynayana kadar orta ateşte, sonra mercimek ve havuç yumuşayana kadar kısık ateşte ara ara karıştırarak pişirin.",
+      "Çorbayı blenderdan geçirin (blender yoksa süzgeçten geçirebilirsiniz). Tuz, karabiber ve isteğe göre kimyonu ekleyip 5 dakika daha pişirin. Koyu gelirse biraz su ekleyip bir taşım kaynatın.",
+      "Küçük bir tavada tereyağını kızdırın, toz kırmızı biberi ekleyip ocaktan alın.",
+      "Çorbayı kaselere alıp üzerine sosu gezdirin, limonla servis edin. Afiyet olsun!"
+    ],
+    "not": "Salçayı rengi daha kırmızı olsun diye artırabilir ya da hiç kullanmayabilirsiniz."
+  },
+  {
+    "id": "corba-006",
+    "baslik": "Mantar Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "10 adet mantar",
+      "2 adet kuru soğan",
+      "4 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "1 litre sıcak su",
+      "1 su bardağı süt (oda sıcaklığında)",
+      "Yarım çay kaşığı karabiber",
+      "1 tatlı kaşığı tuz",
+      "Sosu için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Soğanları ve mantarları minik minik doğrayın. Mantarları dilerseniz yıkayın, dilerseniz silin.",
+      "Tencerede sıvı yağ ve tereyağını eritin. Soğanları hafif pembeleşene kadar kavurun.",
+      "Mantarları ekleyip orta ateşte suyunu salıp çekene kadar kavurun. Unu ekleyip kokusu çıkana kadar kavurun.",
+      "Sıcak suyu karıştırarak ekleyin ve orta ateşte kaynatın.",
+      "Kaynayınca altını kısın; sütü ve karabiberi ekleyip karıştırın ve tekrar kaynatın. Tuzu ekleyip ocaktan alın.",
+      "Küçük bir tavada tereyağını eritin, toz kırmızı biberi ekleyip kızdırın. Çorbayı kaselere alıp sosu üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Sosu tencereye ekleyip karıştırarak da servis edebilirsiniz."
+  },
+  {
+    "id": "corba-007",
+    "baslik": "Şehriyeli Tavuk Suyu Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "200 gr tavuk göğsü",
+      "Su (tavuğu haşlamak için)",
+      "1 tatlı kaşığı tuz (haşlarken)",
+      "1 su bardağı tavuk suyu (tavuğun haşlama suyu)",
+      "3 su bardağı sıcak su",
+      "Yarım çay bardağı tel şehriye",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı kuru nane",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "Terbiyesi için:",
+      "2 yemek kaşığı un",
+      "1 yemek kaşığı limon suyu",
+      "2 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Tavuğu tencereye alın, tuzu ve üzerini geçecek kadar su ekleyip haşlayın; oluşan köpükleri ara ara alın.",
+      "Tavuğu sudan çıkarın, haşlama suyunu süzüp ayırın. Tavuk soğuyunca didikleyin.",
+      "Çorba tenceresine tavuk suyunu, sıcak suyu ve didiklenmiş tavuğu alıp kaynatın. Kaynayınca tel şehriyeyi ekleyip karıştırın.",
+      "Un, limon suyu ve ılık suyu çırpıp çorbaya ekleyin. Kısık ateşte ara ara karıştırarak pişirin.",
+      "Şehriyeler pişmeye yakın tuz, nane, pul biber ve karabiberi ekleyin. 5 dakika kaynatıp ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Bebekler için yapıyorsanız pul biberi azaltın ya da hiç kullanmayın."
+  },
+  {
+    "id": "corba-008",
+    "baslik": "Erişteli Yoğurt Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı yoğurt",
+      "3 tepeleme yemek kaşığı un",
+      "5 su bardağı su",
+      "1 çay bardağı erişte",
+      "1 silme tatlı kaşığı tuz",
+      "Sosu için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Tencerede yoğurt, un ve suyu tel çırpıcıyla pürüzsüz olana kadar çırpın.",
+      "Tencereyi ocağa alıp kaynayana kadar orta ateşte karıştırarak pişirin.",
+      "Kaynayınca erişteyi ekleyin ve kısık ateşte ara ara karıştırarak erişteler yumuşayana kadar pişirin.",
+      "Tuzu ekleyip 1-2 dakika daha kaynatın, ocağı kapatıp 10 dakika dinlendirin.",
+      "Küçük bir tavada tereyağını eritin; toz kırmızı biber ve naneyi ekleyip yüksek olmayan ateşte kızdırın.",
+      "Çorbayı kaselere alıp sosu üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Sosu tencereye ekleyip karıştırarak da servis edebilirsiniz."
+  },
+  {
+    "id": "corba-009",
+    "baslik": "Brokoli Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "500 gr brokoli",
+      "1 adet havuç",
+      "1 adet orta boy patates",
+      "1 adet soğan",
+      "Sıcak su (sebzelerin üzerini geçecek kadar)",
+      "2 su bardağı süt",
+      "1 çay bardağı krema",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı un",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Yıkanmış brokoliyi, küp doğranmış patatesi, halka doğranmış havucu ve doğranmış soğanı tencereye alın. Üzerini geçecek kadar su ekleyip sebzeler yumuşayana kadar haşlayın.",
+      "Başka bir tencerede tereyağını eritip unu kavurun. Sütü yavaş yavaş ekleyip karıştırarak beşamel sos pişirin.",
+      "Haşlanmış sebzeleri ve haşlama suyunun yarısını beşamel sosa ekleyip blenderla ezin. Koyu gelirse kalan haşlama suyuyla kıvamını ayarlayın.",
+      "Tuz ve karabiberi ekleyip 3-4 dakika kaynatın.",
+      "Kremayı ekleyip 1-2 taşım kaynatın ve ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Servisi brokoliyle süslemek isterseniz haşlanan sebzelerden birkaç brokoli ayırın."
+  },
+  {
+    "id": "corba-010",
+    "baslik": "Erişteli Yeşil Mercimek Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "malzemeler": [
+      "1 su bardağı yeşil mercimek",
+      "Su (mercimeği haşlamak için)",
+      "1 su bardağı erişte",
+      "1 adet kuru soğan",
+      "1 yemek kaşığı salça",
+      "Yarım çay bardağı sıvı yağ",
+      "8 su bardağı et suyu",
+      "Tuz",
+      "Pul biber",
+      "Kuru nane",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Yeşil mercimeği 20 dakika kadar haşlayıp süzün.",
+      "Tencerede sıvı yağı ısıtın, yemeklik doğranmış soğanı pembeleşene kadar kavurun.",
+      "Salçayı ekleyip biraz çevirin, et suyunu ekleyin.",
+      "Su kaynayınca haşlanmış mercimeği, ardından erişteyi ekleyin.",
+      "Tuz ve baharatları ekleyip erişteler yumuşayana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-011",
+    "baslik": "Cennet Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "2 yemek kaşığı tereyağı",
+      "3 yemek kaşığı mısır unu",
+      "1 adet soğan",
+      "1 adet patates",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı sarımsak tozu",
+      "2 su bardağı tavuk suyu (400 ml)",
+      "5 su bardağı sıcak su (1 litre)",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Patates ve soğanı soyup iri parçalar halinde doğrayın.",
+      "Tencerede tereyağını eritin, mısır ununu ekleyip yaklaşık 3 dakika kavurun.",
+      "Soğan ve patatesi ekleyip birkaç dakika daha kavurun. Tuz, karabiber ve sarımsak tozunu ekleyip karıştırın.",
+      "Tavuk suyunu ve sıcak suyu ekleyin; sebzeler yumuşayana kadar ara ara karıştırarak pişirin.",
+      "Blenderla pürüzsüz olana kadar ezin. Koyu gelirse biraz tavuk suyu ya da sıcak su ekleyin. Birkaç dakika daha kaynatıp ocağı kapatın.",
+      "Küçük bir tavada tereyağını eritip toz kırmızı biberi kızdırın ve kaselere aldığınız çorbanın üzerine gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-012",
+    "baslik": "Lokanta Usulü Mercimek Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "malzemeler": [
+      "1 su bardağı kırmızı mercimek",
+      "1 adet kuru soğan",
+      "1 adet havuç",
+      "1 adet patates",
+      "3-4 yemek kaşığı sıvı yağ",
+      "5 su bardağı sıcak su (1 litre)",
+      "1 su bardağı sıcak tavuk suyu (200 ml)",
+      "1 tatlı kaşığı tuz",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Havucu rendenin kalın tarafıyla rendeleyin. Patatesi küçük küp, soğanı yemeklik doğrayın.",
+      "Düdüklü tencerede sıvı yağı ısıtıp soğanı 1-2 dakika kavurun. Havuç ve patatesi ekleyip kavurmaya devam edin.",
+      "Yıkanmış mercimeği, tuzu, sıcak suyu ve tavuk suyunu ekleyip karıştırın. Kapağı kapatın; kaynadıktan sonra 10 dakika pişirin.",
+      "Çorbayı blenderdan ya da süzgeçten geçirin. Gerekirse çok az sıcak suyla kıvamını ayarlayın.",
+      "Küçük bir tavada tereyağını eritip toz kırmızı biberi kızdırın ve kaselere aldığınız çorbanın üzerine gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-013",
+    "baslik": "Paça Tadında Tavuk Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet tavuk but",
+      "8 su bardağı sıcak su (tavuğu haşlamak için)",
+      "1 tatlı kaşığı tuz",
+      "3 yemek kaşığı sıvı yağ",
+      "3 diş sarımsak",
+      "1 yemek kaşığı biber salçası",
+      "1 yemek kaşığı un",
+      "6 su bardağı tavuk suyu (tavuğun haşlama suyu)",
+      "Yarım tatlı kaşığı kuru nane",
+      "Servis için:",
+      "Limon (isteğe bağlı)",
+      "Karabiber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavuk butlarını düdüklü tencereye alın, sıcak suyu ve tuzu ekleyip 25 dakika pişirin.",
+      "Tavuğu çıkarıp soğumaya bırakın, haşlama suyunu süzüp ayırın.",
+      "Tencerede sıvı yağı ısıtın, dövülmüş sarımsağı kavurun. Salçayı ekleyip kavurun, kokusu çıkınca unu ekleyip kavurmaya devam edin.",
+      "6 su bardağı tavuk suyunu hızlıca ekleyip karıştırın. Naneyi ekleyip 5 dakika kaynatın.",
+      "Bu sırada tavuk etlerini kemikten ayırıp doğrayın, çorbaya ekleyip 10 dakika daha kaynatın.",
+      "İsteğe göre limon ve karabiberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Adana usulü bir tarif; aynı yöntemle kelle paça da yapılır."
+  },
+  {
+    "id": "corba-014",
+    "baslik": "Domatesli Şehriye Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "malzemeler": [
+      "4 adet domates",
+      "Yarım su bardağı arpa şehriye",
+      "1 su bardağına yakın haşlanmış nohut",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı tavuk suyu",
+      "4 su bardağı sıcak su",
+      "1 tatlı kaşığı tuz",
+      "Servis için:",
+      "Limon (isteğe bağlı)",
+      "Maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tereyağını tencerede eritin, salçayı ekleyip kokusu çıkana kadar kavurun.",
+      "Kabuğu soyulup rendelenmiş domatesleri ekleyip birkaç dakika kavurun.",
+      "Şehriyeyi ve nohutu ekleyip birkaç dakika daha kavurun.",
+      "Tavuk suyunu, sıcak suyu ve tuzu ekleyip karıştırın. Ara ara karıştırarak şehriyeler yumuşayana kadar kaynatın; gerekirse su ekleyin.",
+      "Limonla ya da üzerine ince kıyılmış maydanoz serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Tereyağı yerine sıvı yağ, tavuk suyu yerine su ya da tavuk bulyon kullanabilirsiniz."
+  },
+  {
+    "id": "corba-015",
+    "baslik": "Terbiyeli Patates Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet patates",
+      "1 adet kuru soğan",
+      "3 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 litre sıcak su",
+      "1 tatlı kaşığı tuz",
+      "Terbiyesi için:",
+      "1 çay bardağı yoğurt",
+      "1 yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "1 yemek kaşığı limon suyu",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Patatesleri soyup küçük küp doğrayın. Soğanı ve sarımsağı ince ince doğrayın.",
+      "Tencerede sıvı yağı ısıtıp soğan ve sarımsağı rengi dönene kadar kavurun. Patatesleri ekleyip kavurmaya devam edin.",
+      "Sıcak suyu ekleyin ve kapağı kapalı olarak pişirin.",
+      "Terbiye için yoğurt, yumurta sarısı, un ve limon suyunu çırpın. Çorbadan bir iki kepçe alıp yavaş yavaş ekleyerek terbiyeyi ılıştırın.",
+      "Terbiyeyi karıştırarak kaynayan çorbaya ekleyin, kesilmemesi için ara ara karıştırarak birkaç dakika kaynatın. Tuzunu ayarlayın.",
+      "Küçük bir tavada tereyağını eritip toz kırmızı biberi kızdırın. Ocaktan aldığınız çorbaya ekleyip karıştırarak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-016",
+    "baslik": "Tarhana Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 yemek kaşığı tarhana (ev yapımı)",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça",
+      "1 yemek kaşığı kuru nane",
+      "6 su bardağı su",
+      "Pul biber",
+      "Karabiber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağ, nane, salça, baharatlar ve tarhanayı biraz karıştırarak kavurun.",
+      "Suyu yavaş yavaş ekleyin. Topaklanmaması için tel çırpıcıyla kaynayana kadar sürekli karıştırarak pişirin.",
+      "Kaynadıktan sonra 5 dakika daha pişirip ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Sıvı yağ yerine tereyağı kullanabilirsiniz. Topaklanmasın derseniz tarhanayı kavurmak yerine suyu ekledikten sonra çırpıcıyla karıştırarak ekleyin."
+  },
+  {
+    "id": "corba-017",
+    "baslik": "Erişteli Köfteli Çorba",
+    "porsiyon": 5,
+    "sure_dk": 50,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "200 gr kıyma",
+      "2 yemek kaşığı köftelik bulgur",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı pul biber",
+      "1 yemek kaşığı un (bulamak için)",
+      "Çorbası için:",
+      "1 adet soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça",
+      "1,5 litre sıcak su",
+      "Yarım su bardağı erişte",
+      "1,5 tatlı kaşığı tuz",
+      "Terbiyesi için:",
+      "1 adet yumurta",
+      "1 su bardağı yoğurt",
+      "1 yemek kaşığı un",
+      "Üzeri için:",
+      "2-3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "Yarım tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Kıyma, köftelik bulgur, karabiber ve pul biberi yoğurun. Küçük parçalar koparıp yuvarlayın ve unlu bir tabağa alın; tabağı ileri geri sallayarak köfteleri una bulayın.",
+      "Tencerede sıvı yağı ısıtıp rendelenmiş soğanı pembeleşene kadar kavurun. Salçayı ve kaynar suyu ekleyip kaynatın.",
+      "Köfteleri yavaş yavaş suya bırakın. 3-4 dakika pişince erişteyi ekleyip erişteler pişene kadar kaynatın.",
+      "Terbiye için un, yoğurt ve yumurtayı çırpın. Çorbadan bir kepçe alıp yavaş yavaş ekleyerek ılıştırın, sonra karıştırarak tencereye ekleyin.",
+      "4-5 dakika kaynattıktan sonra tuzu ekleyip ocağı kapatın.",
+      "Tereyağını eritip nane ve toz kırmızı biberi kızdırın, çorbanın üzerine gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Çorba kesilmesin diye tuzu en sonda ekleyin."
+  },
+  {
+    "id": "corba-018",
+    "baslik": "Çeşmi Nigar Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı kırmızı mercimek",
+      "1 adet kuru soğan",
+      "Yarım çay bardağı zeytinyağı (60 ml)",
+      "1 yemek kaşığı un",
+      "6 su bardağı sıcak su (1200 ml)",
+      "1 tatlı kaşığı tuz",
+      "Terbiyesi için:",
+      "1 çay bardağı süt (125 ml, oda sıcaklığında)",
+      "1 adet yumurta sarısı",
+      "Yarım limonun suyu",
+      "Sosu için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Mercimeği yıkayıp süzün.",
+      "Tencerede zeytinyağını ısıtıp yemeklik doğranmış soğanı pembeleşene kadar kavurun. Unu ekleyip orta ateşte sürekli karıştırarak kokusu çıkana kadar kavurun.",
+      "Mercimeği ve sıcak suyu ekleyin; mercimekler iyice dağılana kadar pişirin.",
+      "Terbiye için süt, yumurta sarısı ve limon suyunu çırpın.",
+      "Ocağı kapatıp çorbayı blenderdan geçirin. Bir kepçe çorbayı yavaş yavaş terbiyeye ekleyerek ılıştırın, sonra karıştırarak çorbaya ekleyin.",
+      "Ocağı tekrar açıp birkaç dakika kaynatın, tuzu ekleyip ocaktan alın.",
+      "Tereyağını eritip nane ve pul biberi kızdırın, çorbanın üzerine gezdirerek sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Zeytinyağı yerine sıvı yağ kullanabilirsiniz."
+  },
+  {
+    "id": "corba-019",
+    "baslik": "Kremalı Mantar Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "400 gr mantar",
+      "1 adet orta boy kuru soğan",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "1-2 yemek kaşığı un",
+      "200 ml sıvı krema (ya da 1,5 su bardağı süt)",
+      "3,5 su bardağı su (oda sıcaklığında)",
+      "Tuz",
+      "Karabiber",
+      "1 tutam maydanoz"
+    ],
+    "yapilis": [
+      "Mantarları yıkayıp saplarını çıkarın ve küp küp doğrayın.",
+      "Tencerede sıvı yağ ve tereyağını eritin, ince doğranmış soğanı hafif pembeleşene kadar kavurun. Mantarları ekleyip suyunu salıp çekene kadar kavurun.",
+      "Unu ekleyip 1 dakika kavurun. Kremayı (ya da sütü) ve suyu ekleyip orta ateşte kaynayana kadar karıştırarak pişirin.",
+      "Altını kısıp 10 dakika kaynatın.",
+      "Tuz, karabiber ve ince kıyılmış maydanozu ekleyip bir taşım daha kaynatın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-020",
+    "baslik": "Tel Şehriyeli Tarhana Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "6 yemek kaşığı tarhana",
+      "Yarım çay bardağı tel şehriye",
+      "5 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "8 su bardağı su",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "1 yemek kaşığı domates salçası (isteğe bağlı)",
+      "1 tatlı kaşığı kuru nane (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağ ve tereyağını eritin.",
+      "Salça, tuz, nane, pul biber ve karabiberi ekleyip orta ateşte salçanın kokusu çıkana kadar kavurun.",
+      "Tarhanayı ekleyip karıştırın, ardından suyu ekleyin.",
+      "Tel çırpıcıyla sürekli karıştırarak kaynayana kadar pişirin.",
+      "Kaynayınca tel şehriyeyi ekleyin ve kısık ateşte ara ara karıştırarak şehriyeler yumuşayana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Suyun bir kısmı yerine et ya da kemik suyu kullanırsanız daha lezzetli olur. Brokoli, karnabahar ya da kıymayla zenginleştirebilirsiniz. Tarhananızda nane varsa ayrıca eklemeyin."
+  },
+  {
+    "id": "corba-021",
+    "baslik": "Hanım Ağa Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 adet soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça",
+      "6 su bardağı su",
+      "1 çay kaşığı tuz (ya da 1 adet bulyon)",
+      "1 çay bardağı erişte",
+      "Yarım çay bardağı tel şehriye",
+      "1 çay bardağı haşlanmış nohut",
+      "1 çay bardağı haşlanmış yeşil mercimek",
+      "Üzeri için:",
+      "2-3 dal maydanoz",
+      "1 yemek kaşığı tereyağı",
+      "1 çay kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Soğanı ince rendeleyin. Tencerede sıvı yağda kısık ateşte yumuşayana kadar kavurun.",
+      "Salçayı ekleyip bir iki tur çevirin, suyu ve tuzu (ya da bulyonu) ekleyin.",
+      "Su ısınmaya başlayınca erişte ve şehriyeyi ekleyip kaynatın. Kaynayınca nohutu ekleyin.",
+      "3-4 dakika kısık ateşte kaynatın, mercimeği ekleyip 3-4 dakika daha kaynatın ve ocağı kapatın.",
+      "İnce kıyılmış maydanozu ekleyip karıştırın, kapağını kapatın.",
+      "5 dakika sonra tereyağını kızdırıp naneyi ekleyin ve çorbaya karıştırın. Kapağı kapalı dinlendirin; dinlendikçe kıvamı oturur. Afiyet olsun!"
+    ],
+    "not": "Suyun yarısı yerine tavuk ya da et suyu kullanırsanız daha lezzetli olur."
+  },
+  {
+    "id": "corba-022",
+    "baslik": "Havuç Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 40,
+    "malzemeler": [
+      "2 adet havuç",
+      "3 yemek kaşığı sıvı yağ",
+      "3 su bardağı sıcak tavuk suyu (600 ml)",
+      "2 su bardağı sıcak su (400 ml)",
+      "Terbiyesi için:",
+      "2 yemek kaşığı sıvı yağ",
+      "Yarım çay bardağı un",
+      "1 su bardağı süt (200 ml)",
+      "1 adet yumurta sarısı",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Süslemek için:",
+      "Dereotu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Havuçları soyup rendenin kalın tarafıyla rendeleyin. Tencerede sıvı yağda, çok yüksek olmayan ateşte kavurun.",
+      "Sıcak tavuk suyunu ekleyip havuçlar yumuşayana kadar pişirin, sonra blenderdan geçirin.",
+      "Ayrı bir tencerede sıvı yağı ısıtın, unu ekleyip kısık ateşte kokusu çıkana kadar kavurun.",
+      "Ocağı kapatıp karıştırarak sütü, ardından yumurta sarısını ekleyin.",
+      "Havuçlu karışımı bu tencereye ekleyin. Ocağı açıp çırpıcıyla sürekli karıştırarak pişirin; kıvamını sıcak suyla ayarlayın.",
+      "Tuz ve karabiberi ekleyip birkaç dakika kaynatın. Dereotuyla süsleyerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-023",
+    "baslik": "Tutmaç Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 çay bardağı erişte",
+      "1 çay bardağı haşlanmış nohut",
+      "1 çay bardağı haşlanmış yeşil mercimek (diri haşlanıp süzülmüş)",
+      "5-6 su bardağı su",
+      "Tuz",
+      "Terbiyesi için:",
+      "1,5 su bardağı yoğurt",
+      "1 adet yumurta sarısı",
+      "1 yemek kaşığı un",
+      "Üzeri için:",
+      "1 adet soğan",
+      "4-5 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Suyu kaynatın. Tuz, nohut, yeşil mercimek ve erişteyi ekleyip erişteler pişene kadar kaynatın.",
+      "Terbiye malzemelerini çırpın. Çorbanın suyundan yavaş yavaş ekleyerek ılıştırın.",
+      "Terbiyeyi karıştırarak çorbaya ekleyin ve 2-3 dakika karıştırmaya devam edin. Kaynayınca altını kısın.",
+      "Ayrı bir tavada yemeklik doğranmış soğanı sıvı yağda iyice karamelize olana kadar kavurun, naneyi ekleyin.",
+      "Bu karışımı çorbaya ekleyip 8-10 dakika daha kaynatın ve ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Mercimek çorbada da pişeceği için haşlarken biraz diri bırakın."
+  },
+  {
+    "id": "corba-024",
+    "baslik": "Kremalı Sebze Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "1 adet patates",
+      "1 adet havuç",
+      "1 adet kırmızı biber",
+      "1 adet kabak",
+      "1 çay bardağı konserve bezelye",
+      "3 yemek kaşığı sıvı yağ",
+      "2 dolu yemek kaşığı un",
+      "6-7 su bardağı sıcak su",
+      "1 kutu krema (200 ml)",
+      "1 avuç dereotu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Soğanı ve sarımsağı ince kıyın; patates, havuç, biber ve kabağı minik küpler halinde doğrayın.",
+      "Tencerede sıvı yağı ısıtıp soğan ve sarımsağı 2-3 dakika hafifçe kavurun. Havucu ekleyip kavurmaya devam edin.",
+      "Patates, biber ve kabağı ekleyip 2 dakika daha kavurun.",
+      "Unu ekleyip 1-2 tur karıştırın. Bezelyeyi ve sıcak suyu ekleyip karıştırın. Kaynayınca ateşi kısın ve sebzeler diriliğini kaybedene kadar pişirin.",
+      "Kremayı ekleyip karıştırın ve bir taşım kaynatın.",
+      "Tuzu ve ince kıyılmış dereotunu ekleyip karıştırın, ocaktan alın. İlk sıcaklığı çıkınca servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-025",
+    "baslik": "Arabaşı Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 75,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet kalçalı tavuk but",
+      "1 litre sıcak su (tavuğu haşlamak için)",
+      "Çorbası için:",
+      "3-4 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı tereyağı",
+      "2 tepeleme yemek kaşığı un",
+      "1,5 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı biber salçası",
+      "Tavuk suyu (tavuğun haşlama suyu)",
+      "2-3 su bardağı sıcak su",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı kuru nane",
+      "Tuz",
+      "Servis için:",
+      "Limon"
+    ],
+    "yapilis": [
+      "Tavukları düdüklü tencerede 1 litre suyla yaklaşık 20 dakika haşlayın. Derisini ve kemiklerini ayırıp ince ince didikleyin; haşlama suyunu saklayın.",
+      "Tencerede zeytinyağı ve tereyağını eritin. Unu ekleyip rengi değişip kokusu çıkana kadar yaklaşık 5 dakika kavurun. Salçaları ekleyip kavurun.",
+      "Tavuk suyunu yavaş yavaş dökerken unun topaklanmaması için tel çırpıcıyla hızlıca karıştırın; zorlanırsanız bu sırada ocağı kapatabilirsiniz.",
+      "2-3 su bardağı sıcak su daha ekleyip bir taşım kaynatın.",
+      "Tuz, baharatlar ve didiklenmiş tavuğu ekleyin. 20-25 dakika daha kaynatıp ocaktan alın.",
+      "Bol limonla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Konya'nın meşhur kış çorbasıdır. Çok koyu gelirse 1-2 su bardağı sıcak su ekleyip bir taşım kaynatın. Tamamını tavuk suyuyla yapmak isterseniz tavukları 2 litre suda haşlayın."
+  },
+  {
+    "id": "corba-026",
+    "baslik": "Terbiyeli Havuç Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "2 adet orta boy havuç",
+      "1 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 çay bardağı tel şehriye",
+      "1 adet tavuk bulyon",
+      "5 su bardağı su",
+      "1 çay kaşığı tuz",
+      "Terbiyesi için:",
+      "4 yemek kaşığı yoğurt",
+      "1 tepeleme yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "1 su bardağı su",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "1 çay kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağı ısıtın; rendelenmiş havuç ve sarımsağı yumuşayana kadar kavurun.",
+      "Şehriyeyi, bulyonu ve suyu ekleyip karıştırın, bir iki taşım kaynatın.",
+      "Terbiye için yoğurt, un, yumurta sarısı ve suyu çırpın. Çorbadan 2-3 kepçe ekleyip çırpmaya devam edin.",
+      "Terbiyeyi, kesilmemesi için çorbayı karıştırarak yavaş yavaş tencereye dökün. Bir iki taşım kaynatın, tuzunu ekleyip ocağı kapatın.",
+      "Tereyağını eritin, köpürünce naneyi ekleyip ocaktan alın ve çorbanın üzerine gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-027",
+    "baslik": "Kıymalı Şehriye Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "2 yemek kaşığı kıyma",
+      "3 yemek kaşığı sıvı yağ",
+      "5 yemek kaşığı domates sosu (ya da 2 adet rendelenmiş domates)",
+      "1 tatlı kaşığı domates salçası",
+      "1 çay bardağı arpa şehriye",
+      "1 çay kaşığı tuz",
+      "6 su bardağı sıcak su",
+      "1 tutam maydanoz"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağı ısıtın, kıymayı ekleyip rengi dönene kadar birkaç dakika kavurun.",
+      "Domates sosunu ve salçayı ekleyip orta ateşte salçanın kokusu çıkana kadar 1-2 dakika kavurun.",
+      "Şehriyeyi ve tuzu ekleyip karıştırın.",
+      "Sıcak suyu ekleyin; ara ara karıştırarak şehriyeler yumuşayana kadar yaklaşık 15 dakika pişirin.",
+      "İnce kıyılmış maydanozu ekleyip 1-2 kez karıştırın ve ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Domates salçası yerine biber salçası da kullanabilirsiniz."
+  },
+  {
+    "id": "corba-028",
+    "baslik": "Yoğurtlu Dövme Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "malzemeler": [
+      "1 su bardağı dövme buğday (aşurelik)",
+      "1,5 su bardağı nohut",
+      "Su (buğday ve nohutu ıslatmak için)",
+      "1 litre su",
+      "2 su bardağı sıcak tavuk suyu ya da et suyu (400 ml)",
+      "1 tatlı kaşığı tuz",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt",
+      "1 tepeleme yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "Sosu için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Buğday ve nohutu üzerini geçecek kadar suda bir gece bekletin.",
+      "Süzüp yıkayın, düdüklü tencereye alın. 1 litre su ekleyip yumuşayana kadar pişirin.",
+      "Terbiye için yoğurt, un ve yumurta sarısını tel çırpıcıyla çırpın.",
+      "Buğday ve nohutu suyuyla birlikte bir tencereye alın. Bir kepçe sıcak çorba suyunu terbiyeye ekleyerek ılıştırın, sonra sürekli karıştırarak terbiyeyi çorbaya ekleyin.",
+      "Kaynamaya başlayınca tavuk suyuyla kıvamını ayarlayın. Kaynatmaya devam edip tuzunu ayarlayın ve ocağı kapatın.",
+      "Tereyağını eritip kırmızı biber ve naneyi kızdırın. Çorbaya ekleyin ya da kaselere paylaştırdıktan sonra üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Süreye bir gece ıslatma süresi dahil değildir."
+  },
+  {
+    "id": "corba-029",
+    "baslik": "Lebeniye Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "2 yemek kaşığı pirinç",
+      "5,5 su bardağı su",
+      "1 su bardağı haşlanmış nohut",
+      "1,5 su bardağı yoğurt",
+      "2 yemek kaşığı un",
+      "Yarım limonun suyu",
+      "Tuz",
+      "Köftesi için:",
+      "200 gr kıyma",
+      "1 adet soğan",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Pirinci yıkayıp 1 su bardağı suyla pişirin. Kalan 4,5 su bardağı suyu ekleyip kaynatın, kaynayınca nohutu ekleyin.",
+      "Bir kasede yoğurt, un ve limon suyunu karıştırın. Kaynayan çorbadan bir kepçe ekleyip karıştırın, sonra bu karışımı yavaşça çorbaya dökerek karıştırın. Tuzunu ayarlayın.",
+      "Kıymayı rendelenmiş soğan, tuz ve karabiberle yoğurup nohut büyüklüğünde toplar yapın.",
+      "Köfteleri tereyağında kızartın, naneyi ekleyin ve çorbanın üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Gaziantep usulü bir çorbadır."
+  },
+  {
+    "id": "corba-030",
+    "baslik": "Terbiyeli İşkembe Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 85,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "1 kg işkembe (iyi temizlenmiş)",
+      "Su ve biraz sirke (işkembeyi bekletmek için)",
+      "1,5 litre su",
+      "Sıvı yağ",
+      "4 yemek kaşığı un",
+      "7 diş sarımsak",
+      "Yarım çay bardağı sirke",
+      "Terbiyesi için:",
+      "2 yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "2 yemek kaşığı yoğurt",
+      "Yarım limonun suyu",
+      "Servis için:",
+      "Pul biber (isteğe bağlı)",
+      "Karabiber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "İşkembeyi bir saat sirkeli suda bekletin, sonra küp küp doğrayın.",
+      "Doğranmış işkembeyi düdüklü tencerede 1,5 litre suda 45 dakika pişirin. Suyunu ayırıp soğutun.",
+      "Ayrı bir tencerede sıvı yağda 4 yemek kaşığı unu kavurun. Soğumuş işkembe suyunu topaklanmaması için azar azar ekleyerek karıştırın.",
+      "İşkembeleri ekleyip 15 dakika kaynatın. Dövülmüş sarımsağı ve sirkeyi ekleyin.",
+      "Terbiye için yumurta sarısı, yoğurt, limon suyu ve unu çırpın; yavaş yavaş çorbaya ekleyip 10 dakika daha kaynatın.",
+      "Üzerini pul biber ve karabiberle süsleyerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-031",
+    "baslik": "Fırında Közlenmiş Domates Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Közlemek için:",
+      "4 adet domates",
+      "1 adet kapya biber",
+      "3 diş sarımsak",
+      "2 adet kuru soğan",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı dolusu tuz",
+      "1 tatlı kaşığı şeker",
+      "Çorbası için:",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı un",
+      "1 tatlı kaşığı domates salçası",
+      "4 su bardağı sıcak su",
+      "1 çay kaşığı pul biber",
+      "1 tatlı kaşığı tuz",
+      "Yarım su bardağı süt (oda sıcaklığında)",
+      "Servis için:",
+      "Kaşar rendesi (isteğe bağlı)",
+      "Kızarmış ekmek (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Fırın tepsisine yağlı kağıt serin. Ortadan ikiye kesilmiş domatesleri ve kapya biberi dizin; soyulmuş sarımsakları domateslere batırın, halka doğranmış soğanları da tepsiye yerleştirin.",
+      "Karabiber, kekik, tuz ve şekeri karıştırıp sebzelerin üzerine serpin. Önceden ısıtılmış 180 derece fırında yaklaşık yarım saat közleyin.",
+      "Soğuyan domates ve biberlerin kabuklarını soyun.",
+      "Tencerede tereyağını eritin, unu kokusu çıkana kadar kavurun. Salçayı ekleyip kısık ateşte 1-2 dakika kavurun.",
+      "Közlenmiş sebzeleri ve sıcak suyu ekleyip kaynatın. Blenderdan geçirin, gerekirse sıcak suyla kıvamını ayarlayın ve 3-4 dakika daha kaynatın.",
+      "Pul biber, tuz ve sütü ekleyip kısık ateşte 5 dakika pişirin. Kaşar rendesi ve kızarmış ekmekle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-032",
+    "baslik": "Anadolu Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 yemek kaşığı kırmızı mercimek",
+      "1 yemek kaşığı yeşil mercimek",
+      "1 yemek kaşığı pirinç",
+      "2 yemek kaşığı bulgur",
+      "5 su bardağı su",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt",
+      "1 adet yumurta sarısı",
+      "1 yemek kaşığı un",
+      "Sosu için:",
+      "1 adet kuru soğan",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı pul biber",
+      "Karabiber",
+      "1,5 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı tuz"
+    ],
+    "yapilis": [
+      "Yıkanıp süzülmüş mercimek, pirinç ve bulguru tencereye alın, suyu ekleyip kaynatın. Kaynayınca ateşi kısıp yumuşayana kadar yaklaşık 20 dakika pişirin.",
+      "Terbiye için yoğurt, yumurta sarısı ve unu pürüzsüz olana kadar çırpın. Çorbadan bir kepçe ekleyip ılıştırın.",
+      "Terbiyeyi hızlıca karıştırarak yavaş yavaş çorbaya ekleyin; kısık ateşte ara ara karıştırarak kaynatın.",
+      "Sos tavasında tereyağı ve zeytinyağını kızdırın, küçük doğranmış soğanı 2-3 dakika kavurun. Baharatları ekleyip kızdırın.",
+      "Sosu çorbaya dökün, 1-2 taşım kaynatın. Tuzu en son ekleyip ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Tuzu en son eklerseniz çorba kesilmez. Daha yoğun bir çorba için bakliyat miktarını ikişer yemek kaşığına çıkarabilirsiniz."
+  },
+  {
+    "id": "corba-033",
+    "baslik": "Kabak Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet kabak",
+      "1 dolu yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "2 tepeleme yemek kaşığı un",
+      "3 su bardağı süt",
+      "4 su bardağı su",
+      "1 tutam dereotu",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı karabiber",
+      "1 çay kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Tencerede tereyağı ve sıvı yağı eritin. Unu ekleyip kokusu çıkana kadar birkaç dakika kavurun.",
+      "Tel çırpıcıyla hızlıca çırparken sütü ekleyin. Suyun bir kısmını ekleyip karıştırın ve kaynatın; kıvamına göre kalan suyu sıcak olarak ekleyin.",
+      "Kaynayınca kabukları soyulup küçük doğranmış kabakları ekleyin; dibi tutmasın diye ara ara karıştırarak yaklaşık 20 dakika, kabaklar yumuşayana kadar pişirin.",
+      "Çorbayı blenderdan geçirin. Tuz, ince kıyılmış dereotu ve baharatları ekleyip karıştırın ve ocaktan alın.",
+      "İsterseniz üzerine tereyağı kızdırıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Kremasız olduğu halde kremalı tadında olur. Kıvamı kabakların büyüklüğüne göre değişir; koyu gelirse suyla ayarlayın."
+  },
+  {
+    "id": "corba-034",
+    "baslik": "Bulgur Köfteli Yoğurt Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "Yarım su bardağı köftelik bulgur",
+      "2 silme yemek kaşığı un",
+      "1 çay bardağı sıcak su",
+      "Tuz",
+      "Çorbası için:",
+      "1 su bardağı yoğurt",
+      "2 tepeleme yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "5 su bardağı su",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "1 çay kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini yoğurun. Elinizi ıslatarak nohut büyüklüğünde minik toplar yapın.",
+      "Yoğurt, su, un ve yumurta sarısını tencerede çırpın; kaynayana kadar sürekli karıştırarak pişirin.",
+      "Kaynayınca köfteleri ekleyin. Koyu gelirse suyla kıvamını ayarlayın, 5 dakika kaynatıp ocaktan alın.",
+      "Tereyağını eritip nane ve kırmızı biberi çevirin, çorbanın üzerine gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-035",
+    "baslik": "Toyga Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı dövme buğday (yarma)",
+      "1 su bardağı haşlanmış nohut",
+      "1 su bardağı süzme yoğurt",
+      "2 yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "6 su bardağı su",
+      "Tuz",
+      "Üzeri için:",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Süzme yoğurt, un ve yumurta sarısını tencereye alın, 1 su bardağı su ekleyip çırpın.",
+      "Kalan 5 su bardağı suyu ve yarmayı ekleyip ocağa alın; kaynayana kadar sürekli karıştırın.",
+      "Kaynayınca yarmalar dibe yapışmasın diye ara ara karıştırarak 10-15 dakika pişirin.",
+      "Nohutu ekleyip yarmalar pişene kadar kısık ateşte pişirin. Tuzunu ayarlayın; koyu gelirse su ekleyin.",
+      "Küçük bir tavada tereyağını eritip naneyi ekleyin ve çorbaya karıştırın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-036",
+    "baslik": "Hasta Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet tavuk but",
+      "1 adet soğan",
+      "Su (tavuğu haşlamak için)",
+      "1 adet havuç",
+      "1 diş sarımsak",
+      "1 parça zencefil (ceviz büyüklüğünde)",
+      "2 yemek kaşığı sıvı yağ",
+      "2 su bardağı tavuk suyu (tavuğun haşlama suyu)",
+      "4 su bardağı sıcak su",
+      "1 çay bardağı tel şehriye (ya da ince kırılmış spagetti)",
+      "Tuz",
+      "Karabiber",
+      "Terbiyesi için:",
+      "2 yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "1 adet limonun suyu",
+      "Biraz su",
+      "Üzeri için:",
+      "Dereotu",
+      "Maydanoz"
+    ],
+    "yapilis": [
+      "Tavuk butunu ve dörde bölünmüş soğanı düdüklü tencereye alın, üzerini geçecek kadar su ekleyin. Kaynadıktan sonra 20 dakika pişirin. Tavuğun derisini ayırıp etini didikleyin; suyunu saklayın.",
+      "Tencerede sıvı yağı ısıtıp iri rendelenmiş havucu hafifçe kavurun. Rendelenmiş sarımsak ve zencefili ekleyip 30 saniye kavurun.",
+      "Tavuk suyunu ve sıcak suyu ekleyip kaynatın. Kaynayınca didiklenmiş tavuğu ve şehriyeyi ekleyin.",
+      "Terbiye için yumurta sarısı ve unu biraz suyla çırpın, limon suyunu ekleyin. Karıştırarak yavaş yavaş çorbaya ekleyin ve 3-4 dakika kaynatın.",
+      "Tuz ve karabiberi ekleyin. Kıyılmış dereotu ve maydanozu ekleyip karıştırın ve ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Zencefil ve sarımsak isteğe göre azaltılabilir; sarımsak çorbaya paça tadı verir. Kıvamı sıcak su ya da tavuk suyuyla ayarlayabilirsiniz."
+  },
+  {
+    "id": "corba-037",
+    "baslik": "Un Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "malzemeler": [
+      "5 yemek kaşığı un",
+      "2 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı salça",
+      "2 su bardağı tavuk suyu",
+      "5 su bardağı sıcak su",
+      "1 diş sarımsak",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağ ve tereyağını eritin. Unu ekleyip kokusu çıkana kadar kavurun.",
+      "Salçayı ekleyip kavurmaya devam edin. Tavuk suyunu ekleyip karıştırın.",
+      "Tuz, karabiber ve sıcak suyu yavaş yavaş ekleyerek karıştırın.",
+      "Rendelenmiş sarımsağı ekleyip kaynatın.",
+      "Tereyağında naneyi kızdırıp çorbanın üzerine gezdirerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-038",
+    "baslik": "Ispanaklı Çorba",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "150 gr ıspanak",
+      "1 litre su",
+      "Yarım Türk kahvesi fincanı tel şehriye",
+      "Tuz",
+      "Terbiyesi için:",
+      "4 yemek kaşığı yoğurt",
+      "2 yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "Üzeri için:",
+      "Tereyağı",
+      "Toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Ispanağı doğrayıp 1 litre suda 5 dakika haşlayın.",
+      "Yoğurt, un ve yumurta sarısını çırpın. Ispanağın suyundan 1-2 kepçe ekleyip hızlıca çırparak terbiyeyi ılıştırın.",
+      "Terbiyeyi çırparak tencereye ekleyin. Kaynayınca tel şehriyeyi ekleyin.",
+      "Tuzunu ayarlayıp şehriyeler yumuşayana kadar pişirin.",
+      "Kaselere alıp tereyağında kızdırılmış kırmızı biberi gezdirerek sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Yoğurt kesilmesin diye terbiyeyi mutlaka ılıştırın ve tuzu yoğurttan sonra ekleyin."
+  },
+  {
+    "id": "corba-039",
+    "baslik": "Soğan Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 30,
+    "malzemeler": [
+      "1 adet kuru soğan",
+      "1 tepeleme yemek kaşığı tereyağı",
+      "1,5 yemek kaşığı un",
+      "4-5 su bardağı sıcak tavuk suyu",
+      "Tuz",
+      "Karabiber",
+      "Servis için:",
+      "Kruton ekmek (isteğe bağlı)",
+      "Pul biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Soğanı ortadan kesip ince yarım halkalar halinde dilimleyin.",
+      "Tereyağını tencerede eritin, soğanları yakmadan pembeleşene kadar kavurun.",
+      "Unu ekleyip yüksek ateşte sürekli karıştırarak soğanla birlikte 2 dakika daha kavurun.",
+      "Sıcak tavuk suyunu ekleyin. Ateşi kısıp sürekli karıştırarak 5 dakika pişirin.",
+      "Tuz ve karabiberi ayarlayın. Soğan tanesi istemiyorsanız blenderdan geçirin.",
+      "İsteğe göre kruton ekmek ve yağda kızdırılmış pul biberle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Su mutlaka sıcak olmalı, yoksa un topaklanır. Tavuk suyunun bir kısmı yerine sıcak su ya da et suyu kullanabilirsiniz."
+  },
+  {
+    "id": "corba-040",
+    "baslik": "Sütlü Brokoli Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 büyük dal brokoli",
+      "Su (brokoliyi haşlamak için)",
+      "1 adet soğan",
+      "1 adet havuç",
+      "2 diş sarımsak",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı sıvı yağ",
+      "3 tepeleme yemek kaşığı un",
+      "6 su bardağı su",
+      "2 su bardağı süt",
+      "Tuz",
+      "Karabiber",
+      "Tavuk bulyon ya da tavuk suyu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Brokoliyi küçük parçalara ayırıp az suda 4-5 dakika hafifçe haşlayın, süzüp bekletin.",
+      "Tencerede tereyağı ve sıvı yağı ısıtın, yemeklik doğranmış soğanı kavurun. Rendelenmiş havucu ekleyip diriliğini kaybedene kadar kavurun.",
+      "Doğranmış sarımsağı ekleyip biraz kavurun, ardından unu ekleyip hafifçe kavurun.",
+      "Suyu ekleyip sürekli karıştırarak pişirin. Kaynayınca brokoliyi (isterseniz bulyonu da) ekleyip 4-5 dakika pişirin.",
+      "Sütü ekleyip 4-5 dakika daha pişirin. Tuz ve karabiberi ekleyip bir taşım kaynatın ve ocağı kapatın.",
+      "Sıcakken blenderdan geçirin; koyu gelirse biraz su ekleyin. 10-15 dakika dinlendirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Brokoliyi önceden haşlamak hem baskın kokusunu alır hem de daha az gaz yapmasını sağlar."
+  },
+  {
+    "id": "corba-041",
+    "baslik": "Mahluta Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı kırmızı mercimek",
+      "1 yemek kaşığı pirinç",
+      "1 yemek kaşığı bulgur",
+      "1 adet kuru soğan",
+      "1 adet havuç",
+      "2 yemek kaşığı sıvı yağ",
+      "1,5 litre sıcak su",
+      "1 tatlı kaşığı tuz",
+      "Sosu için:",
+      "Yarım çay bardağı sıvı yağ (60 ml)",
+      "1 tatlı kaşığı domates salçası",
+      "1 tatlı kaşığı biber salçası",
+      "2 yemek kaşığı nar ekşisi",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı pul biber",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Soğanı küçük doğrayın, havucu rendeleyin. Mercimek, bulgur ve pirinci bol suyla yıkayın.",
+      "Tencerede sıvı yağı ısıtıp soğan ve havucu diriliğini kaybedene kadar kavurun.",
+      "Mercimek, bulgur, pirinç, tuz ve sıcak suyu ekleyip karıştırın. Orta ateşte mercimekler tamamen pişene kadar 20-25 dakika pişirin.",
+      "Çorbayı hafif diri kalacak şekilde birkaç saniye blenderdan geçirin.",
+      "Sos için tavada sıvı yağı ısıtıp domates ve biber salçasını kavurun. Nane, pul biber, kimyon ve nar ekşisini ekleyip karıştırın ve ocaktan alın.",
+      "Sosu çorbaya ekleyip karıştırın ve servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-042",
+    "baslik": "4 Kaşık Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "malzemeler": [
+      "1 yemek kaşığı kırmızı mercimek",
+      "1 yemek kaşığı yeşil mercimek",
+      "1 yemek kaşığı pirinç",
+      "1 yemek kaşığı bulgur",
+      "5 su bardağı su",
+      "2 su bardağı tavuk suyu",
+      "1 çay bardağı haşlanmış nohut",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt",
+      "1 adet yumurta",
+      "1 dolu yemek kaşığı un",
+      "Yarım limonun suyu",
+      "Sosu için:",
+      "2 yemek kaşığı zeytinyağı",
+      "1 dolu yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "1 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Mercimekleri ve pirinci yıkayıp süzün, bulgurla birlikte tencereye alın. 5 su bardağı su ekleyip yumuşayana kadar haşlayın.",
+      "Terbiye için un, yumurta, yoğurt ve limon suyunu çırpın. Tencereden 1-2 kepçe su ekleyip karıştırarak ılıştırın.",
+      "Terbiyeyi yavaş yavaş karıştırarak tencereye ekleyin. Nohutu ve tavuk suyunu ekleyip 10 dakika kaynatın.",
+      "Sos için tavada zeytinyağı ve tereyağını ısıtıp küçük doğranmış soğanı kavurun. Nane, kırmızı biber ve tuzu ekleyip ocaktan alın.",
+      "Sosu çorbaya gezdirip 5 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-043",
+    "baslik": "Kabaklı Havuçlu Patatesli Çorba",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 adet kabak",
+      "2 adet orta boy havuç",
+      "2 adet küçük patates",
+      "2 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "5 su bardağı su",
+      "1 su bardağı süt",
+      "1 avuç dereotu",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Kabak ve havucu rendeleyin, patatesleri küçük küçük doğrayın.",
+      "Tencerede zeytinyağı ve tereyağını eritin. Sebzeleri ekleyip ara ara karıştırarak suyunu salıp çekene kadar pişirin.",
+      "Unu ekleyip sebzelerle 1 dakika kavurun. Suyu topaklanmasın diye karıştırarak ekleyin ve 5 dakika kaynatın.",
+      "Sütü ekleyin. Tuz ve karabiberi ekleyip dereotunu serpin, bir taşım daha kaynatıp ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "İsterseniz blenderdan geçirebilirsiniz; o zaman biraz daha su eklemeniz gerekir."
+  },
+  {
+    "id": "corba-044",
+    "baslik": "Muradiye Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 parça tavuk göğsü",
+      "1 adet kabak",
+      "1 adet havuç",
+      "2 yemek kaşığı arpa şehriye",
+      "3 yemek kaşığı sıvı yağ",
+      "5 su bardağı sıcak su",
+      "Tuz",
+      "Karabiber",
+      "1 adet et bulyon (isteğe bağlı)",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt",
+      "2 yemek kaşığı un",
+      "Yarım çay bardağı su",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Tavuk, kabak ve havucu küçük küpler halinde doğrayın.",
+      "Tencerede sıvı yağı ısıtıp tavuğu iyice pişirin. Kabak ve havucu ekleyip 5 dakika kavurun.",
+      "Sıcak suyu ekleyip sebzeler az pişene kadar kaynatın. Arpa şehriyeyi ekleyip şişene kadar kaynatın.",
+      "Yoğurt ve unu karıştırıp yarım çay bardağı suyla açın. Çorbadan bir kepçe ekleyerek ılıştırın, sonra çorbaya ekleyip karıştırın.",
+      "1-2 dakika kaynatıp tuz, karabiber ve isteğe göre bulyonu ekleyin (bulyon kullanırsanız tuzu azaltın). Kaynayınca ocağı kapatın.",
+      "Tereyağında naneyi kızdırıp çorbanın üzerine dökün. Afiyet olsun!"
+    ],
+    "not": "Bursa yöresine ait bir çorbadır."
+  },
+  {
+    "id": "corba-045",
+    "baslik": "Andaloz Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı pirinç",
+      "Su (pirinci haşlamak için)",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "1,5 yemek kaşığı domates salçası",
+      "7 su bardağı kaynar su",
+      "1 tatlı kaşığı tuz",
+      "Maydanoz"
+    ],
+    "yapilis": [
+      "Pirinci yıkayıp yumuşayana kadar yaklaşık 15 dakika haşlayın.",
+      "Tencerede tereyağını orta ateşte eritin, unu ekleyip kokusu çıkana kadar kavurun. Salçayı ekleyip birkaç dakika daha kavurun.",
+      "Kaynar suyu sürekli karıştırarak ekleyin.",
+      "Haşlanmış pirinci ekleyip kaynayana kadar karıştırın.",
+      "Tuzu ve doğranmış maydanozu ekleyip karıştırın. Afiyet olsun!"
+    ],
+    "not": "Koyu gelirse biraz kaynar su ekleyerek kıvamını açabilirsiniz."
+  },
+  {
+    "id": "corba-046",
+    "baslik": "Düğün Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 55,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "500 gr kuzu eti (gerdan)",
+      "1,5 litre su",
+      "1 tatlı kaşığı tuz",
+      "Terbiyesi için:",
+      "5 yemek kaşığı yoğurt",
+      "3 yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "Yarım limonun suyu",
+      "1 su bardağı su",
+      "Üzeri için:",
+      "2-3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı pul biber",
+      "1 çay kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Etleri düdüklü tencereye alıp suyu ekleyin, kapağı kapatıp 30-35 dakika pişirin.",
+      "Etleri tabağa alıp ilk sıcaklığı çıkınca küçük küçük didikleyin. Et suyunu süzün; yaklaşık 4 su bardağı çıkar, gerekirse sıcak su ekleyin.",
+      "Terbiye için yoğurt, un, yumurta sarısı, limon suyu ve suyu çırpın. Sıcak et suyundan 2 kepçe ekleyip karıştırarak ılıştırın.",
+      "Kalan et suyunu tencereye alın, terbiyeyi karıştırarak yavaş yavaş ekleyin. Kaynayınca didiklenmiş eti ekleyip kısık ateşte kaynatın.",
+      "Tuzu ekleyip 1-2 dakika sonra ocaktan alın.",
+      "Tavada tereyağını eritip pul biber ve kırmızı biberi 1-2 tur çevirerek kızdırın, çorbanın üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Dilerseniz sirkeli sarımsaklı sosla servis edebilirsiniz. Pişme süresi düdüklü tencerenize göre değişebilir."
+  },
+  {
+    "id": "corba-047",
+    "baslik": "Aşçıbaşı Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 70,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet tavuk but",
+      "Su (tavuğu haşlamak için)",
+      "6 su bardağı tavuk suyu (tavuğun haşlama suyu)",
+      "Yarım su bardağı kırmızı mercimek",
+      "Yarım çay bardağı tel şehriye",
+      "1 adet soğan",
+      "1 adet domates",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı un",
+      "1 tatlı kaşığı domates salçası",
+      "2 çay kaşığı kuru nane",
+      "1 çay kaşığı toz kırmızı biber",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "Tuz",
+      "Üzeri için:",
+      "Maydanoz"
+    ],
+    "yapilis": [
+      "Tavuk butunu haşlayıp didikleyin; haşlama suyunu saklayın.",
+      "Tencerede tereyağı ve sıvı yağı eritin, yemeklik doğranmış soğanı 2 dakika kavurun. Unu ekleyip kokusu çıkana kadar kavurun.",
+      "Salçayı ekleyip biraz kavurun. Yıkayıp süzdüğünüz mercimeği ekleyip biraz daha kavurun, tavuk suyunu ekleyin ve mercimek yumuşayana kadar kaynatın.",
+      "Çorbayı blenderdan pürüzsüz olana kadar geçirin.",
+      "Tel şehriyeyi, didiklenmiş tavuğu ve küçük doğranmış domatesi ekleyip şehriye ve domates yumuşayana kadar pişirin. Koyu gelirse sıcak su ekleyin.",
+      "Tuz ve baharatları ekleyip 2 taşım kaynatın. Üzerine ince kıyılmış maydanoz serperek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-048",
+    "baslik": "Yoğurtlu Yüksük Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "malzemeler": [
+      "2 su bardağı mantı",
+      "1 su bardağı haşlanmış nohut",
+      "2 litre kaynar su",
+      "1 su bardağı soğuk su",
+      "Tuz",
+      "Terbiyesi için:",
+      "2 su bardağı yoğurt",
+      "2 tepeleme yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "Üzeri için:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı kuru nane",
+      "1 tatlı kaşığı pul biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Suyu kaynatın; mantıları ve tuzu ekleyip mantılar yumuşayana kadar pişirin. Nohutu ekleyip 2 dakika daha kaynatın.",
+      "Yoğurt, yumurta sarısı ve unu blenderdan geçirin. Mantının sıcak suyundan 2 kepçe ekleyip karıştırın.",
+      "Terbiyeyi azar azar, çorbayı karıştırarak ekleyin ve bir taşım kaynatın.",
+      "Ocağı kapatıp soğuk suyu ekleyin; böylece mantılar diri kalır, ezilmez.",
+      "Tavada tereyağı, nane ve pul biberi kavurun; çorbaya ya da servis ederken kaselere ekleyin. Afiyet olsun!"
+    ],
+    "not": "Hazır mantı kullanabilirsiniz. Mantı çorbası olarak da bilinir."
+  },
+  {
+    "id": "corba-049",
+    "baslik": "Valide Sultan Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "300 gr kıyma",
+      "1 adet kuru soğan",
+      "Yarım çay bardağı galeta unu",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "Yarım çay kaşığı karabiber",
+      "1 yemek kaşığı tereyağı",
+      "2 tatlı kaşığı kuru nane",
+      "Çorbası için:",
+      "3 adet havuç",
+      "3 adet patates",
+      "1 çay bardağı bezelye",
+      "Su (sebzeleri haşlamak için)",
+      "Yarım çay bardağı bulgur",
+      "Yarım çay bardağı pirinç",
+      "8 su bardağı sıcak su (1600 ml)",
+      "1 tatlı kaşığı tuz",
+      "Terbiyesi için:",
+      "2 su bardağı yoğurt",
+      "2 yemek kaşığı un"
+    ],
+    "yapilis": [
+      "Kıyma, rendelenmiş soğan, galeta unu, tuz, pul biber ve karabiberi yoğurun. Küçük parçalar koparıp misket köfteler yapın.",
+      "Tavada tereyağını eritip köfteleri her yeri eşit pişecek şekilde pişirin. Naneyi ekleyip 1-2 dakika daha pişirin.",
+      "Havuç ve patatesi soyup küp doğrayın. Havuç ve bezelyeyi suda 5 dakika kaynatın, patatesi ekleyip 5 dakika daha kaynatın ve süzün.",
+      "Ayrı bir tencerede pirinç ve bulguru sıcak suyla yumuşayana kadar haşlayın. Süzülmüş sebzeleri ekleyip kaynatmaya devam edin.",
+      "Terbiye için yoğurt ve unu çırpın. Çorbadan 1-2 kepçe ekleyerek ılıştırın, sonra karıştırarak yavaş yavaş tencereye ekleyin.",
+      "Çorba tekrar fokurdayınca tuzu ve köfteleri ekleyip karıştırın, 1-2 dakika daha pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-050",
+    "baslik": "Kış Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet patates",
+      "2 adet havuç",
+      "1 adet soğan",
+      "1 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı zerdeçal",
+      "1 tatlı kaşığı tuz",
+      "8 su bardağı su",
+      "Terbiyesi için:",
+      "3 yemek kaşığı yoğurt",
+      "2 yemek kaşığı un",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Patates ve havucu soyup küp doğrayın.",
+      "Tencerede zeytinyağını ısıtıp doğranmış soğan ve sarımsağı pembeleşene kadar kavurun. Patates ve havucu ekleyip biraz daha kavurun.",
+      "Tuz ve zerdeçalı ekleyin, üzerini geçecek kadar su koyup sebzeler yumuşayana kadar pişirin. Ardından blenderdan geçirin.",
+      "Terbiye için un, yumurta sarısı ve yoğurdu çırpın; çorbadan biraz ekleyerek ılıştırın.",
+      "Terbiyeyi hızlıca karıştırarak çorbaya ekleyin ve tekrar kaynatın. Koyu gelirse su ekleyin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-051",
+    "baslik": "Bebekler İçin Pirinç Çorbası",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "tavuk",
+      "bebek"
+    ],
+    "malzemeler": [
+      "Yarım çay bardağı pirinç",
+      "Su (pirinci haşlamak için)",
+      "1 çay bardağı tavuk suyu",
+      "1 parça haşlanmış tavuk eti",
+      "6-7 adet haşlanmış nohut",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı un",
+      "1 tatlı kaşığı domates salçası (ya da rendelenmiş domates)",
+      "Az tuz"
+    ],
+    "yapilis": [
+      "Pirinci üzerini geçecek kadar suyla haşlayın; pişmeye yakın tavuk suyunu ve az tuz ekleyin.",
+      "Haşlanmış tavuğu bıçakla kıyma gibi ince kıyın. Nohutların kabuğunu soyup onları da kıyın, ikisini kaynayan çorbaya ekleyin.",
+      "Ayrı bir tavada tereyağı ve sıvı yağı kızdırın, unu ekleyip biraz karıştırın. Salçayı (ya da domatesi) ve çok az su ekleyip sos haline getirin.",
+      "Sosu çorbaya ekleyip karıştırın. Pirinçler yumuşayana kadar birkaç dakika kaynatıp ocaktan alın ve ılımaya bırakın. Afiyet olsun!"
+    ],
+    "not": "Suyu az tutarsanız koyu kıvamlı olur; bebeğinize göre ayarlayın. Gaz problemi olan bebekler için nohutu çıkarabilirsiniz. Kendiniz için haşladığınız tavuktan küçük bir parça ayırmanız yeterli."
+  },
+  {
+    "id": "corba-052",
+    "baslik": "Sıkıcık Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "1 su bardağı ince bulgur",
+      "1 su bardağı sıcak su",
+      "Yarım çay bardağı tarhana",
+      "Yarım çay bardağı un",
+      "1 tatlı kaşığı salça",
+      "1 adet soğan",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kuru nane",
+      "Çorba suyu için:",
+      "4 su bardağı sıcak su",
+      "1 yemek kaşığı tereyağı",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça",
+      "2 çay kaşığı tuz",
+      "Üzeri için:",
+      "1 kase yoğurt",
+      "1 diş sarımsak",
+      "1 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "Pul biber (isteğe bağlı)",
+      "Kuru nane (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Bulguru sıcak suyla ıslatın, ağzını kapatıp 10 dakika dinlendirin.",
+      "Ilınan bulgura tarhana, un, rendelenmiş soğan, salça, baharatlar ve tuzu ekleyip en az 10 dakika hamur kıvamına gelene kadar yoğurun.",
+      "Elinizi hafifçe ıslatarak hamurdan fındık büyüklüğünde parçalar koparıp yuvarlayın.",
+      "Tencerede tereyağı ve sıvı yağı eritin, salça ve tuzu ekleyin. Sıcak suyu ekleyip kaynatın.",
+      "Kaynayan suya köfteleri atıp kısık ateşte yaklaşık 20 dakika pişirin.",
+      "Kaselere alıp üzerine sarımsaklı yoğurt ve tereyağında kızdırılmış kırmızı biber gezdirin. Pul biber ve nane serperek sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kütahya yöresine ait bir çorbadır. Köfteleri bol yapıp dondurucuda saklayabilirsiniz."
+  },
+  {
+    "id": "corba-053",
+    "baslik": "Balkabağı Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "malzemeler": [
+      "3 dilim balkabağı",
+      "1 adet patates",
+      "1 adet havuç",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "Sıvı yağ",
+      "2 litre su",
+      "1 su bardağı et suyu (ya da 2 adet et suyu tableti)",
+      "1 su bardağı süt",
+      "Tuz",
+      "Pul biber",
+      "Karabiber",
+      "Yarım çay kaşığı zerdeçal",
+      "Servis için:",
+      "Limon (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Balkabağını temizleyip küp doğrayın ve yıkayın. Suyla birlikte tencereye alın, rendelenmiş patatesi ekleyip kaynatın.",
+      "Tavada sıvı yağda rendelenmiş havucu, küp doğranmış soğanı ve sarımsağı kavurup tencereye ekleyin.",
+      "Et suyunu ve tuzu ekleyip sebzeler yumuşayana kadar kaynatın.",
+      "Blenderdan geçirin. Süt, pul biber ve zerdeçalı ekleyip kısık ateşte 5 dakika kaynatın.",
+      "Karabiberi ekleyip ocağı kapatın. Limonla servis edin. Afiyet olsun!"
+    ],
+    "not": "Koyu gelirse sütle birlikte biraz sıcak su, sulu gelirse sütte çırpılmış 1 yemek kaşığı un ekleyin. Tablet et suyu kullanacaksanız sütten sonra, son 5 dakikada ekleyin."
+  },
+  {
+    "id": "corba-054",
+    "baslik": "Beyran Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 80,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "1 kg kuzu eti (kemikli gerdan)",
+      "Su (eti haşlamak için)",
+      "8 su bardağı et suyu (etin haşlama suyu)",
+      "1 su bardağı pirinç",
+      "2 yemek kaşığı tereyağı",
+      "8-10 diş sarımsak",
+      "Yarım yemek kaşığı biber salçası",
+      "Tuz",
+      "Toz kırmızı biber",
+      "Karabiber",
+      "Servis için:",
+      "Maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Eti düdüklü tencereye alın, üzerini geçecek kadar su ekleyip yumuşayana kadar pişirin.",
+      "Etleri süzün (suyunu saklayın), kemiklerinden ayırıp ufak parçalara bölün.",
+      "Et suyunu tencereye alın, pirinci ekleyip yumuşayana kadar pişirin.",
+      "Tereyağı, biber salçası, dövülmüş sarımsak, tuz ve baharatları ekleyin. Etleri ekleyip bir süre kaynatın ve ocağı kapatın.",
+      "İsterseniz tereyağının bir kısmını servis ederken kaselerin üzerine gezdirin ve kıyılmış maydanoz serpin. Afiyet olsun!"
+    ],
+    "not": "Gaziantep'in meşhur çorbasıdır. Su miktarını istediğiniz kıvama göre ayarlayın."
+  },
+  {
+    "id": "corba-055",
+    "baslik": "Tavuklu Mısır Unu Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 su bardağı mısır unu",
+      "4 su bardağı tavuk suyu",
+      "4 su bardağı su",
+      "1 kase haşlanmış tavuk eti (didiklenmiş)",
+      "2 diş sarımsak",
+      "Tuz",
+      "Üzeri için:",
+      "2 yemek kaşığı tereyağı",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Mısır ununu tencereye alın, suyu ve tavuk suyunu ekleyip çırpıcıyla kaynayana kadar karıştırın.",
+      "Kaynayınca didiklenmiş tavuğu ve ezilmiş sarımsağı ekleyin.",
+      "Tuzunu ayarlayıp kısık ateşte 5-6 dakika kaynatın.",
+      "Tavada tereyağını eritip biberleri ekleyin, rengi çıkınca ocaktan alın.",
+      "Çorbayı kaselere alıp üzerine sosu gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-056",
+    "baslik": "Mengen Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "malzemeler": [
+      "4 yemek kaşığı pilavlık bulgur",
+      "Su (bulguru haşlamak için)",
+      "2 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "2 yemek kaşığı un",
+      "2 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı biber salçası",
+      "2 su bardağı soğuk su",
+      "4 su bardağı et suyu (ya da 2 adet et bulyon)",
+      "1,5 çay kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Bulguru yıkayıp üzerini geçecek kadar suda haşlayın ve süzün.",
+      "Tencerede tereyağını eritin, ince doğranmış soğanı rengi dönene kadar kavurun. Unu ekleyip biraz daha kavurun.",
+      "Salçaları ve pul biberi ekleyin, soğuk suyu katıp kıvamı açın.",
+      "Et suyunu ve haşlanmış bulguru ekleyip karıştırın; gerekirse sıcak suyla kıvamını ayarlayın.",
+      "Tuzunu ekleyip ocaktan alın. Üzerine nane serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Bolu yöresine ait bir çorbadır."
+  },
+  {
+    "id": "corba-057",
+    "baslik": "Nohutlu Tavuklu Paşa Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 65,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet büyük tavuk göğsü",
+      "7 su bardağı su (tavuğu haşlamak için)",
+      "6 su bardağı tavuk suyu (tavuğun haşlama suyu)",
+      "1 su bardağı haşlanmış nohut",
+      "Yarım çay bardağı tel şehriye",
+      "Tuz",
+      "Terbiyesi için:",
+      "2 su bardağı yoğurt",
+      "2 yemek kaşığı un",
+      "Yarım su bardağı su",
+      "Üzeri için:",
+      "Yarım çay bardağı zeytinyağı",
+      "1 çay kaşığı tatlı toz kırmızı biber",
+      "Yarım çay kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Tavuğu 7 su bardağı suda yumuşayana kadar haşlayın (düdüklüde yaklaşık 15 dakika). Çıkarıp soğuyunca küçük parçalara ayırın.",
+      "Terbiye için yoğurt, un ve suyu karıştırıp yoğurdu çözdürün.",
+      "6 su bardağı tavuk suyunu tencerede kaynatın. Bir iki kepçesini terbiyeye ekleyip hızlıca çırpın, sonra terbiyeyi çırparak tencereye dökün.",
+      "Nohut ve tavuğu ekleyip orta ateşte 15 dakika kaynatın.",
+      "Tel şehriyeyi ekleyip 5 dakika daha kaynatın, tuzunu ekleyip ocağı kapatın. Koyu gelirse sıcak su ya da tavuk suyu ekleyin.",
+      "Zeytinyağını biberlerle kızdırıp kaselere aldığınız çorbanın üzerine dökün. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-058",
+    "baslik": "Toros Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "malzemeler": [
+      "Köftesi için:",
+      "1 su bardağı ince bulgur",
+      "1 su bardağı irmik",
+      "1 adet soğan",
+      "1 adet yumurta akı",
+      "Yarım su bardağından biraz fazla sıcak su",
+      "Tuz",
+      "Karabiber",
+      "Çorbası için:",
+      "2 litre su",
+      "1 adet et bulyon",
+      "1 su bardağı haşlanmış nohut",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt",
+      "1 adet yumurta sarısı",
+      "1 yemek kaşığı limon suyu",
+      "1 yemek kaşığı un",
+      "Üzeri için:",
+      "50 gr tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "1 çay kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Bulgur, irmik, tuz ve karabiberi derin bir kaba alın. Sıcak suyu ekleyip üzerini 1-2 dakika kapatarak kabarmasını bekleyin.",
+      "Yumurta akını ve rendelenmiş soğanı ekleyip iyice yoğurun. Elinizi suyla ıslatarak küçük nohut büyüklüğünde köfteler yapın.",
+      "Köfteleri kaynar suya atın, et bulyonunu ekleyin ve yaklaşık 10 dakika pişirin. Nohutu ekleyip 5 dakika daha kaynatın.",
+      "Terbiye için yoğurt, yumurta sarısı, un ve limon suyunu çırpın. Çorbadan bir kepçe ekleyerek inceltin, sonra karıştırarak yavaş yavaş çorbaya ekleyin. Kısık ateşte 2-3 dakika kaynatıp ocağı kapatın.",
+      "Tereyağı ve sıvı yağı eritip toz biber ve pul biberi hafifçe kızdırın, çorbanın üzerine gezdirin. Tuzunu kontrol edip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-059",
+    "baslik": "Nohutlu Düğün Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 100,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "500 gr kuzu eti (gerdan, yaklaşık 4 parça)",
+      "Su (eti haşlamak için)",
+      "1 su bardağı et suyu (etin haşlama suyu, ılık)",
+      "3 su bardağı su",
+      "Yarım su bardağı haşlanmış nohut",
+      "Tuz",
+      "Terbiyesi için:",
+      "4 yemek kaşığı yoğurt",
+      "3 yemek kaşığı un",
+      "1 adet yumurta",
+      "1 yemek kaşığı limon suyu",
+      "Üzeri için:",
+      "Tereyağı",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Kuzu etini haşlayın, kemiklerinden ayırıp didikleyin; haşlama suyunu saklayın.",
+      "Yumurta, un, yoğurt ve limon suyunu çırpın. Ilınmış et suyunu ekleyip karıştırın (sıcak olursa yoğurt kesilebilir).",
+      "Terbiyeyi tencereye alın; 3 su bardağı suyu, didiklenmiş eti ve nohutu ekleyip kaynayana kadar karıştırın.",
+      "Kaynayınca 5 dakika pişirin. Ocağı kapatıp tuzunu ekleyin.",
+      "Tereyağını eritip pul biberi kızdırın ve çorbanın üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Suyu istediğiniz kıvama göre artırabilirsiniz."
+  },
+  {
+    "id": "corba-060",
+    "baslik": "Mülayim Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 yemek kaşığı un",
+      "3 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı tereyağı",
+      "3 diş sarımsak",
+      "5-6 su bardağı su (ya da et suyu)",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt",
+      "1 adet yumurta sarısı",
+      "Yarım limonun suyu",
+      "Tuz",
+      "Üzeri için:",
+      "Tereyağı",
+      "3 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Tereyağı ve sıvı yağı ısıtıp unu fazla sarartmadan kavurun.",
+      "Dövülmüş sarımsağı ekleyip kavurun. Suyu ya da et suyunu karıştırarak ekleyip kaynatın.",
+      "Terbiye için yoğurt, yumurta sarısı ve limon suyunu çırpın. Kaynayan çorbadan beş altı kaşık ekleyerek ılıştırın.",
+      "Terbiyeyi yavaş yavaş çorbaya ekleyin, bir taşım kaynatın ve tuzunu ayarlayın.",
+      "Tereyağında kızdırdığınız naneyi ekleyip ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Et suyuyla yaparsanız daha lezzetli olur."
+  },
+  {
+    "id": "corba-061",
+    "baslik": "Tavuklu Yalancı İşkembe Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr kemiksiz tavuk eti",
+      "5 su bardağı su",
+      "1 yemek kaşığı limon suyu",
+      "2-3 diş sarımsak",
+      "Yarım çay bardağı sıvı yağ",
+      "Tuz",
+      "Karabiber",
+      "Terbiyesi için:",
+      "2 yemek kaşığı un",
+      "1 su bardağı süt",
+      "1 adet yumurta sarısı",
+      "Servis için:",
+      "Pul biber (isteğe bağlı)",
+      "Sirke ya da limon suyu (isteğe bağlı)",
+      "Ezilmiş sarımsak (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavuğu iri parçalar halinde 5 su bardağı suda iyice pişene kadar kaynatın. Çıkarıp küçük küçük doğrayın ve tencereye geri koyun.",
+      "Limon suyu, ezilmiş sarımsak ve sıvı yağı ekleyip kısık ateşte 5-10 dakika kaynatın.",
+      "Un, süt ve yumurta sarısını pürüzsüz olana kadar tel çırpıcıyla çırpın. Çorbadan bir kepçe ekleyip karıştırın.",
+      "Bu karışımı, süt kesilmesin diye çorbayı sürekli karıştırarak yavaş yavaş ekleyin.",
+      "Tuz, karabiber ve suyunu ayarlayıp kısık ateşte 5 dakika daha pişirin.",
+      "Servis ederken isteğe göre sarımsak, sirke ve pul biber ekleyin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-062",
+    "baslik": "Salçalı Buğday Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı aşurelik buğday",
+      "Yarım su bardağı nohut",
+      "Su (buğday ve nohutu ıslatmak için)",
+      "6 su bardağı su (ya da su ve et suyu karışımı)",
+      "Sosu için:",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "1 yemek kaşığı salça",
+      "1 adet domates",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "1 dolu tatlı kaşığı kuru nane",
+      "1 çay kaşığı karabiber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Buğday ve nohutu akşamdan ıslatın, sonra yıkayın.",
+      "Düdüklü tencereye alıp 6 su bardağı suyu ekleyin ve yaklaşık 20 dakika pişirin.",
+      "Sos tenceresinde sıvı yağ ve tereyağını kızdırın, küp doğranmış soğanı kavurun. Salçayı ekleyip kavurun, ardından doğranmış ya da rendelenmiş domatesi ekleyip pişirin.",
+      "Tuz ve baharatları ekleyip ocaktan alın.",
+      "Sosu haşlanmış buğday ve nohuta dökün; 1-2 kez fokurdayınca ocağı kapatın. Su az gelirse biraz sıcak su ekleyin. Afiyet olsun!"
+    ],
+    "not": "Islatmaya vaktiniz yoksa buğday ve nohutu düdüklüde 30 dakika pişirin. Suyun bir kısmı yerine et suyu kullanırsanız daha lezzetli olur. Süreye bir gece ıslatma süresi dahil değildir."
+  },
+  {
+    "id": "corba-063",
+    "baslik": "Terbiyeli Pırasa Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 85,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 adet pırasa",
+      "1 adet kuru soğan",
+      "1 adet havuç",
+      "1 adet domates",
+      "1 avuç tel şehriye",
+      "1 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı un",
+      "1,5 litre su",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "Terbiyesi için:",
+      "3 yemek kaşığı yoğurt",
+      "1 adet yumurta sarısı",
+      "Servis için:",
+      "Elma sirkesi (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Suyu tencereye alıp ocağa koyun. Küçük doğranmış soğanı ekleyip su sararana kadar yaklaşık 15 dakika kaynatın.",
+      "Küçük doğranmış pırasaları ekleyin.",
+      "Tavada sıvı yağı ısıtıp rendelenmiş havucu rengi sararana kadar kavurun. Unu ekleyip biraz daha kavurun ve tencereye dökün.",
+      "Kabuğu soyulup küp doğranmış domatesi ve tuzu ekleyin. Sebzeler iyice yumuşayana kadar yaklaşık 45 dakika pişirin.",
+      "Şehriyeyi ekleyip 10 dakika daha kaynatın.",
+      "Yoğurt ve yumurta sarısını karıştırın, çorbadan biraz ekleyerek ılıştırıp tencereye ekleyin. Kısık ateşte 2 dakika pişirin; pul biber ve karabiberi ekleyip ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Servis ederken her kaseye bir tatlı kaşığı elma sirkesi ekleyebilirsiniz."
+  },
+  {
+    "id": "corba-064",
+    "baslik": "Saray Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet tavuk göğsü (bütün)",
+      "1 adet tavuk but",
+      "2 adet havuç",
+      "1 dolu tatlı kaşığı tane karabiber",
+      "3 adet defne yaprağı",
+      "1 litre su",
+      "Terbiyesi için:",
+      "Yarım su bardağı yoğurt",
+      "1 adet yumurta sarısı",
+      "1 kahve fincanı un",
+      "Yarım limonun suyu",
+      "1 tatlı kaşığı tuz",
+      "Servis için:",
+      "Tereyağı (isteğe bağlı)",
+      "Toz kırmızı biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavukları tencereye alın. Soyulup ikiye bölünmüş havuçları, tane karabiberi ve defne yaprağını ekleyin. 1 litre suyla haşlayın.",
+      "Süzgeçten geçirip suyunu ayırın. Tavuk etini küçük küçük doğrayın.",
+      "Tavuk suyunu tencereye alın ve suyla 6 su bardağına tamamlayın.",
+      "Terbiye için yumurta sarısı, un, limon suyu ve yoğurdu çırpın. Bir bardak tavuk suyu ekleyip çırpın, tencereye ekleyip kaynayana kadar karıştırın.",
+      "Kaynayınca tavuk etini ve tuzu ekleyip 15 dakika pişirin ve ocaktan alın.",
+      "İsterseniz tereyağında kızdırılmış kırmızı biberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Osmanlı mutfağından bir çorbadır."
+  },
+  {
+    "id": "corba-065",
+    "baslik": "Karalahana Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 bağ karalahana",
+      "5 su bardağı su (haşlamak için)",
+      "1 tatlı kaşığı tuz (haşlarken)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 adet patates",
+      "Yarım yemek kaşığı salça",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "1 yemek kaşığı pilavlık bulgur",
+      "Yarım çay bardağı haşlanmış mısır",
+      "Yarım su bardağı haşlanmış barbunya",
+      "6 su bardağı sıcak su",
+      "2 yemek kaşığı mısır unu",
+      "Yarım su bardağı su (mısır ununu açmak için)"
+    ],
+    "yapilis": [
+      "Karalahanayı yıkayıp ince ince doğrayın, tuzlu suda 15 dakika haşlayıp süzün.",
+      "Tencerede sıvı yağı ısıtıp yemeklik doğranmış soğanı kavurun. Küp doğranmış havuç ve patatesi ekleyip 2-3 dakika kavurun.",
+      "Salçayı ve baharatları ekleyip karıştırın. Lahanayı ekleyip orta ateşte birkaç dakika daha kavurun.",
+      "Bulgur, mısır ve barbunyayı ekleyip karıştırın. Sıcak suyu ekleyip kısık ateşte yaklaşık 25 dakika pişirin.",
+      "Mısır ununu yarım su bardağı suyla pürüzsüz olana kadar karıştırıp çorbaya ekleyin. 5 dakika daha pişirip ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Mısır ekmeğiyle çok yakışır. Bulgur yerine pirinç de kullanabilirsiniz."
+  },
+  {
+    "id": "corba-066",
+    "baslik": "Vitamin Deposu Çorba (Kereviz, Patates, Havuç ve Mercimek)",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 adet küçük boy kereviz",
+      "Kereviz yaprağı (isteğe bağlı)",
+      "2 adet havuç",
+      "2 adet küçük boy patates",
+      "1 adet kuru soğan",
+      "3 diş sarımsak",
+      "Yarım çay bardağı mercimek (sarı ya da kırmızı)",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı sebze çeşnisi",
+      "1,5 çay kaşığı tuz",
+      "2 litre kaynamış su"
+    ],
+    "yapilis": [
+      "Bütün sebzeleri yemeklik küp şeklinde doğrayın.",
+      "Tencerede tereyağı ve zeytinyağını kızdırıp soğan ve sarımsağı hafifçe soteleyin.",
+      "Patates, havuç ve kerevizi ekleyip güzel kokular gelene kadar 2-3 dakika kavurun.",
+      "Mercimeği ve kereviz yaprağını ekleyip kaynamış suyu dökün. Sebzeler yumuşayana kadar pişirin.",
+      "Çorbayı blenderdan geçirin. Kıvamı koyu gelirse 1 su bardağı kadar su ekleyin. Bir taşım daha kaynatıp ocaktan alın ve baharatlarla tatlandırıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Kerevizin tadını sevmiyorsanız daha az kullanabilirsiniz. Suyun miktarı patateslerin büyüklüğüne ve istediğiniz kıvama göre değişebilir."
+  },
+  {
+    "id": "corba-067",
+    "baslik": "Acem Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı kırmızı mercimek",
+      "1 su bardağı ince bulgur",
+      "10 su bardağı su",
+      "Sosu için:",
+      "1,5 yemek kaşığı tereyağı",
+      "5 diş sarımsak",
+      "1 yemek kaşığı tatlı biber salçası",
+      "1 tatlı kaşığı karabiber",
+      "1 tatlı kaşığı sumak",
+      "1 çay kaşığı pul biber",
+      "Tuz",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt"
+    ],
+    "yapilis": [
+      "Mercimek ve bulguru yıkayıp süzün. Suyla birlikte tencereye alıp yumuşayana kadar haşlayın.",
+      "Sarımsakları soyup ince dilimleyin, tavada tereyağında kavurun.",
+      "Salçayı ve baharatları ekleyip bir süre daha kavurun. Salçalı karışımı çorbaya ekleyip karıştırın ve tuzunu ayarlayın.",
+      "Yoğurdu ayrı bir kapta çırpın. Çorbadan 4-5 kaşık alıp yoğurda ekleyerek ılıştırın, sonra tencereye ekleyin.",
+      "Bir süre kaynattıktan sonra ocaktan alın. Üzerine isteğe göre baharat serpip servis edin. Afiyet olsun!"
+    ],
+    "not": "Ölçüleri yarıya indirerek daha az çorba yapabilirsiniz."
+  },
+  {
+    "id": "corba-068",
+    "baslik": "Közlenmiş Patlıcan Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 adet közlenmiş patlıcan",
+      "1,5 su bardağı soğuk süt",
+      "1,5 litre su",
+      "3 yemek kaşığı un",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı sıvı yağ",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Közlenmiş patlıcanların kabuklarını soyup küçük küpler şeklinde doğrayın.",
+      "Çorba tenceresinde yağları ısıtın, unu ekleyip kokusu çıkana kadar kavurun.",
+      "Patlıcanları ekleyip 2 dakika daha kavurun. Soğuk sütü döküp topaklanmaması için hızlıca karıştırın.",
+      "Suyu ekleyin, ara ara karıştırarak orta ateşte kaynatın. Kaynamaya başladıktan sonra 15 dakika daha pişirin.",
+      "Tuzunu ekleyip ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Patlıcanlar közlendiği ve sütle piştiği için yumuşacık olur. İsterseniz blenderdan geçirebilirsiniz."
+  },
+  {
+    "id": "corba-069",
+    "baslik": "Bamya Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Bamyaları haşlamak için:",
+      "100 gr kuru bamya",
+      "Sıcak su (bamyaların üzerini geçecek kadar)",
+      "1 çay kaşığı limon tuzu",
+      "Çorbası için:",
+      "300 gr kuzu kuşbaşı",
+      "2 adet büyük boy soğan",
+      "3 yemek kaşığı tereyağı",
+      "2 yemek kaşığı domates salçası",
+      "1 yemek kaşığı tatlı biber salçası",
+      "1 tatlı kaşığı tuz",
+      "Sıcak su (üzerini geçecek kadar)",
+      "Limon tuzu (en son eklemek için)"
+    ],
+    "yapilis": [
+      "Kuru bamyaları elinizle ovalayarak tüylerini ve kenarlarındaki saçakları temizleyin.",
+      "Bamyaları limon tuzu eklediğiniz kaynar suda 10 dakika haşlayın; limon tuzu sünmelerini önler. Süzüp soğuk sudan geçirin ve iplerini çıkarın.",
+      "Eti suyunu çekene kadar kavurun. Tereyağını ve ince doğranmış soğanları ekleyip soğanlar pembeleşene kadar kavurun.",
+      "Salçaları ekleyip kokusu çıkana kadar kavurun. Suyu ve bamyaları ekleyin; kaynayınca tuzu ekleyip kısık ateşte 30 dakika pişirin.",
+      "Kıvam alan çorbaya limon tuzunu ekleyip 10 dakika daha kaynatın. İlk sıcaklığı geçince servis edin. Afiyet olsun!"
+    ],
+    "not": "Konya usulüdür. Bamya çorbası sıcak sıcak yenir."
+  },
+  {
+    "id": "corba-070",
+    "baslik": "Köy Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı yeşil mercimek",
+      "Su (mercimeği haşlamak için)",
+      "Yarım çay bardağı bulgur",
+      "Yarım çay bardağı pirinç",
+      "Sıvı yağ",
+      "1,5 yemek kaşığı domates salçası",
+      "1 tutam kuru nane",
+      "1 tutam pul biber",
+      "1 tutam tuz",
+      "1,5 litre su"
+    ],
+    "yapilis": [
+      "Mercimeği üzerini bolca geçecek kadar suda 5 dakika kaynatın; bu işlem kara suyunu alır. Süzüp yıkayın.",
+      "Tencerede sıvı yağ ve salçayı kavurun. Baharatları ekleyip kısa süre yakın.",
+      "Mercimeği, yıkanmış pirinci ve bulguru ekleyip bir iki karıştırın.",
+      "Suyu ekleyin. Kaynayınca ateşi kısıp çorba özleşene kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Bulgur ve pirinç suyu çektiği için çorba koyulaşırsa kaynar su ekleyerek açabilirsiniz."
+  },
+  {
+    "id": "corba-071",
+    "baslik": "Hedik Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 80,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı aşurelik buğday",
+      "1 su bardağı nohut",
+      "Su (buğday ve nohutu ıslatmak ve haşlamak için)",
+      "1 adet kuru soğan",
+      "4 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı biber salçası",
+      "1 tatlı kaşığı kekik",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı pul biber",
+      "1,5 litre sıcak su"
+    ],
+    "yapilis": [
+      "Aşurelik buğdayı ve nohutu ayrı kaplarda yıkayıp soğuk suda 1 gece bekletin.",
+      "Suyunu süzdüğünüz buğday ve nohutu tencereye alın, sıcak suyu ekleyip yumuşayana kadar haşlayın.",
+      "Ayrı bir tavada sıvı yağda yemeklik doğranmış soğanı kavurun. Biber ve domates salçasını ekleyip kokusu çıkana kadar kavurun.",
+      "Salçalı soğanı çorbaya ekleyip karıştırın. Kekik, pul biber ve tuzu ekleyip son kez karıştırın ve ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Buğday ve nohutun bir gece önceden ıslatılması gerekir. Süreye bir gece ıslatma süresi dahil değildir."
+  },
+  {
+    "id": "corba-072",
+    "baslik": "Etli Çorba",
+    "porsiyon": 4,
+    "sure_dk": 110,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "5-6 parça kemikli et",
+      "Su (eti haşlamak için)",
+      "3 su bardağı et suyu (etin haşlama suyu)",
+      "2 su bardağı su",
+      "Terbiyesi için:",
+      "5 yemek kaşığı yoğurt",
+      "2 yemek kaşığı un",
+      "Yarım limonun suyu",
+      "1 adet yumurta sarısı",
+      "Üzeri için:",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "1 diş sarımsak",
+      "Toz kırmızı biber",
+      "Tuz",
+      "Servis için:",
+      "Pul biber (isteğe bağlı)",
+      "Sirke (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kemikli eti haşlayın. Etleri kemikten ayırıp doğrayın (yaklaşık 1 kase). 3 su bardağı et suyunu ve 2 su bardağı suyu tencereye alıp kaynatın.",
+      "Terbiye malzemelerini iyice çırpın. Kaynar çorbadan azar azar ekleyerek ılıştırın.",
+      "Terbiyeyi sürekli karıştırarak yavaş yavaş çorbaya ekleyin. Çorba kaynayınca doğranmış eti ekleyip 4-5 dakika daha pişirin.",
+      "Rendelenmiş sarımsağı tereyağı ve zeytinyağında kavurup toz kırmızı biberi ekleyin. Sosu tuzla birlikte çorbaya ekleyip ocağı kapatın.",
+      "Sıcak servis edin; isteğe göre pul biber ve sirke ekleyebilirsiniz. Afiyet olsun!"
+    ],
+    "not": "Su bardağı ölçüsü 200 ml'dir."
+  },
+  {
+    "id": "corba-073",
+    "baslik": "Naneli Soslu Valide Sultan Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "300 gr kıyma",
+      "2 yemek kaşığı galeta unu",
+      "1 adet küçük boy soğan",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı toz kırmızı biber",
+      "Sıvı yağ (köfteleri kızartmak için)",
+      "Çorbası için:",
+      "1 adet havuç",
+      "1 adet patates",
+      "1 çay bardağı bezelye",
+      "Su (sebzeleri haşlamak için)",
+      "Yarım çay bardağı pirinç",
+      "Yarım çay bardağı bulgur",
+      "1 adet et bulyon",
+      "1 yemek kaşığı tuz",
+      "1 yemek kaşığı hürrem baharatı",
+      "7 su bardağı su",
+      "Terbiyesi için:",
+      "1,5 su bardağı yoğurt",
+      "2 yemek kaşığı un",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini iyice yoğurup küçük köfteler yuvarlayın. Tavada az sıvı yağda kızartın.",
+      "Havuç ve patatesi küçük doğrayın. Havuç ve bezelyeyi haşlayın, yumuşayınca patatesi ekleyip haşlamaya devam edin.",
+      "Tencereye bulgur, pirinç ve suyu alıp pişirin. Pirinçler yumuşayınca haşlanan sebzeleri ekleyip bir iki taşım kaynatın.",
+      "Köfteleri, et bulyonu, baharatı ve tuzu ekleyip biraz kaynatın. Yoğurt ve unu çırpın, tencereden iki kepçe sıcak su ekleyip ılıştırın ve karıştırarak yavaş yavaş çorbaya dökün.",
+      "Kaynayınca ateşi kısıp 2 dakika daha pişirin ve ocağı kapatın. Tereyağını köpürene kadar eritip naneyi ekleyin, çorbaya dökün. Afiyet olsun!"
+    ],
+    "not": "Kıvamı koyu olursa su ekleyebilirsiniz."
+  },
+  {
+    "id": "corba-074",
+    "baslik": "Yoğurtlu Ispanak Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım kg ıspanak",
+      "5 su bardağı su",
+      "2 yemek kaşığı zeytinyağı",
+      "1 adet orta boy soğan",
+      "2 adet havuç",
+      "Tuz",
+      "Terbiyesi için:",
+      "2 su bardağı yoğurt",
+      "2 yemek kaşığı un",
+      "2 adet yumurta sarısı",
+      "3 tatlı kaşığı limon suyu"
+    ],
+    "yapilis": [
+      "Ispanakları temizleyip yıkayın, süzüp ufak doğrayın. 5 su bardağı suyla haşlayın. Süzün, haşlama suyunu ayırın.",
+      "Ayrı bir tencerede zeytinyağında yemeklik doğranmış soğan ve havuçları kavurun.",
+      "Ispanakları ve haşlama suyunu ekleyip harlı ateşte 15 dakika kaynatın, sonra ateşi kısın.",
+      "Yoğurt, un, yumurta sarısı ve limon suyunu iyice çırpın. Çorbadan alarak ılıştırın ve sürekli karıştırarak çorbaya ekleyin.",
+      "Tuzunu ekleyip 8-10 dakika daha kaynatın. Sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-075",
+    "baslik": "Yeşil Mercimek Çorbası",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı yeşil mercimek",
+      "4 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "Yarım yemek kaşığı biber salçası",
+      "1 yemek kaşığı arpa şehriye",
+      "2 litre sıcak su",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağda doğranmış soğanı pembeleşene kadar kavurun. Domates ve biber salçasını ekleyip kavurmaya devam edin.",
+      "Yıkanmış mercimekleri ekleyin. Tuz, karabiber ve suyu ekleyip karıştırarak kaynatın.",
+      "Mercimekler yumuşayana kadar pişirin.",
+      "Şehriyeyi ekleyip kapağı kapalı 15 dakika daha kaynatın. Şehriyeler yumuşayınca ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Kara Şimşek adıyla da bilinir. Şehriyeyi mercimeğin pişme durumuna göre ekleyin."
+  },
+  {
+    "id": "corba-076",
+    "baslik": "Mısır Unlu Cennet Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 yemek kaşığı tereyağı",
+      "2 dolu yemek kaşığı mısır unu",
+      "1 adet orta boy patates",
+      "1 adet orta boy soğan",
+      "1 diş sarımsak",
+      "5 su bardağı tavuk suyu",
+      "Tuz",
+      "Üzeri için:",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Tencerede tereyağını eritin. Mısır ununu ekleyip yakmadan kokusu çıkana kadar kavurun.",
+      "Yemeklik doğranmış soğan, sarımsak ve patatesi ekleyip 2-3 dakika kavurun. Tavuk suyunu ekleyin.",
+      "Kapağı kapalı, kısık ateşte patatesler yumuşayana kadar pişirin. Blenderdan geçirip pürüzsüz hale getirin.",
+      "Sos tavasında tereyağını kızdırıp toz biberi ekleyin, kaynayan çorbanın üzerine gezdirin. 1-2 dakika daha kaynatıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Tavuk suyu yerine et bulyonlu su kullanabilirsiniz; o zaman tuz eklemeyin. Kıvamı koyu olursa sıcak su ekleyin. Su bardağı 200 ml'dir."
+  },
+  {
+    "id": "corba-077",
+    "baslik": "Nohutlu Yarma Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı yoğurt",
+      "2,5 dolu yemek kaşığı un",
+      "1 yemek kaşığı pirinç unu",
+      "1 su bardağı haşlanmış nohut",
+      "Yarım su bardağı dövme buğday (yarma)",
+      "7-8 su bardağı su",
+      "Tuz",
+      "Üzeri için:",
+      "Sıvı yağ ya da tereyağı",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Yoğurt, un, pirinç unu ve suyu pürüzsüz olana kadar çırpın.",
+      "Ocağa alıp yarmayı ekleyin, kaynayana kadar sürekli karıştırın.",
+      "Nohutu ekleyip 15 dakika kaynatın, ocağı kapatın. Yoğurt kesilmesin diye tuzu bu aşamada ekleyin.",
+      "Yağı kızdırıp naneyi ekleyin, çorbaya dökerek karıştırın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-078",
+    "baslik": "Karnabahar Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım adet karnabahar",
+      "2 adet havuç",
+      "2 yemek kaşığı pirinç",
+      "Sıcak su (üzerini geçecek kadar)",
+      "Tuz",
+      "Terbiyesi için:",
+      "1 kase yoğurt",
+      "1 adet yumurta",
+      "1 yemek kaşığı un",
+      "Üzeri için:",
+      "Yarım yemek kaşığı tereyağı",
+      "3 yemek kaşığı sıvı yağ"
+    ],
+    "yapilis": [
+      "Karnabaharı çiçeklerine ayırıp yıkayın, iri doğrayıp tencereye alın. Havuçları soyup doğrayarak ekleyin.",
+      "Pirinci ekleyin, üzerini geçecek kadar sıcak su koyup sebzeler iyice yumuşayana kadar pişirin.",
+      "Bu arada yoğurt, yumurta ve unu iyice çırpın.",
+      "Pişen sebzeleri el blenderıyla, biraz parçalı kalacak şekilde ezin. Terbiyeyi ekleyip karıştırarak kaynatın, tuzunu ayarlayın.",
+      "Tavada tereyağı ve sıvı yağı eritip çorbanın üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Çorbayı tamamen pürüzsüz yapmayın; karnabahar ve havuç parçaları biraz kalsın."
+  },
+  {
+    "id": "corba-079",
+    "baslik": "Kereviz Yaprağı Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Kereviz yaprağı (1 kerevizin)",
+      "1 adet kuru soğan",
+      "1 adet yeşil biber ya da kapya biber",
+      "3 yemek kaşığı sıvı yağ",
+      "1,5 litre kaynar su",
+      "1 adet et bulyon (isteğe bağlı)",
+      "Tuz",
+      "Terbiyesi için:",
+      "1,5 su bardağı yoğurt",
+      "4 yemek kaşığı un",
+      "Yarım limonun suyu"
+    ],
+    "yapilis": [
+      "Kereviz yapraklarını yıkayıp salata yapar gibi ince doğrayın.",
+      "Tencerede sıvı yağda yemeklik doğranmış soğan ve biberi kavurun. Kereviz yapraklarını ekleyip onları da kavurun.",
+      "İsteğe göre et bulyonu, tuzu ve kaynar suyu ekleyip karıştırarak pişirin. Pişen çorbayı el blenderından geçirin.",
+      "Yoğurt, un ve limon suyunu çırpın. Çorbadan ekleyerek ılıştırın, sonra yavaş yavaş çorbaya ekleyin.",
+      "1 dakika kaynatıp ocağı kapatın. Afiyet olsun!"
+    ],
+    "not": "Et bulyon kullanırsanız çorba vejetaryen olmaz."
+  },
+  {
+    "id": "corba-080",
+    "baslik": "İçli Köfte Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "300 gr kıyma",
+      "1 adet kuru soğan (rendelenmiş)",
+      "Yarım çay bardağı ekmek kırıntısı",
+      "Yarım çay bardağı süt",
+      "1 yemek kaşığı biber salçası",
+      "1 adet yumurta",
+      "1 tutam maydanoz",
+      "Tuz",
+      "Karabiber",
+      "Sıvı yağ (köfteleri kızartmak için)",
+      "Bulgur topları için:",
+      "1 su bardağı ince bulgur",
+      "Sıcak su (bulguru ıslatmak için)",
+      "Yarım su bardağı un",
+      "1 adet yumurta",
+      "Yarım yemek kaşığı salça",
+      "Yarım çay kaşığı kimyon",
+      "Tuz",
+      "Çorbası için:",
+      "2 litre su",
+      "2 adet patates",
+      "Tuz",
+      "1 yemek kaşığı un (isteğe bağlı, kıvam için)",
+      "Sosu için:",
+      "Sıvı yağ",
+      "Sarımsak",
+      "Salça",
+      "Kuru nane"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini karıştırıp küçük toplar yuvarlayın. Çok az sıvı yağda bir iki çevirerek hafifçe kızartın; tam pişmesi gerekmez.",
+      "Bulguru sıcak suyla ıslatın. Yumuşayınca un, yumurta, salça, kimyon ve tuzu ekleyip iyice yoğurun. Köfteler büyüklüğünde toplar yuvarlayın.",
+      "Derin bir tencerede suyu kaynatıp biraz tuz ekleyin. Köfteleri ve bulgur toplarını yavaşça suya bırakın, dibine yapışmasın diye hafifçe karıştırın.",
+      "Su yeniden kaynayınca ateşi kısıp küp doğranmış patatesleri ekleyin. İsterseniz unu soğuk suda çırpıp ekleyerek kıvamı koyulaştırın; tuzunu ve suyunu ayarlayın.",
+      "Ayrı tavada sıvı yağı ısıtıp sarımsak, salça ve naneyi kavurun, çorbaya dökün. Patates ve bulgur pişene kadar kaynatın. Afiyet olsun!"
+    ],
+    "not": "Köfteli bulgur çorbası olarak da bilinir; tadı içli köfteyi andırır."
+  },
+  {
+    "id": "corba-081",
+    "baslik": "Yuvalama",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "200 gr az yağlı kıyma",
+      "1 su bardağı kırık pirinç",
+      "Sıcak su (pirinci ıslatmak için)",
+      "Yarım su bardağı un",
+      "2 yemek kaşığı irmik",
+      "Sıvı yağ (köfteleri yuvarlamak için)",
+      "Çorbası için:",
+      "500 gr incik",
+      "1 su bardağı nohut",
+      "Su (nohudu ıslatmak için)",
+      "1 adet kuru soğan",
+      "1,5 litre su",
+      "Tane karabiber",
+      "Tuz",
+      "Yoğurt sosu için:",
+      "300 gr süzme yoğurt",
+      "1 adet yumurta",
+      "1 yemek kaşığı un",
+      "4 su bardağı su",
+      "Üzeri için:",
+      "Tereyağı",
+      "Kuru nane",
+      "Pul biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Bir gece önceden ıslattığınız nohutu, bütün soğanı ve inciği tane karabiber ve tuzla birlikte düdüklü tencerede yaklaşık 15 dakika haşlayın. Etleri soğutup kemiklerinden ayırın ve küçük doğrayın; et suyunu süzün.",
+      "Pirinci sıcak suda 30 dakika ıslatın. İrmiği 2-3 kaşık suyla ıslatıp şişirin. Kıyma ve pirinci mutfak robotundan geçirin, un ve irmikle karıştırıp iyice yoğurun. Harcı 30 dakika buzdolabında dinlendirin.",
+      "Elinizi az sıvı yağa batırarak harçtan nohut büyüklüğünde toplar yuvarlayın.",
+      "Süzülmüş et suyunu kaynatıp köfteleri atın, 2-3 dakika haşlayın. Bu arada süzme yoğurdu soğuk suyla ezin, yumurta ve unu ekleyip iyice karıştırın.",
+      "Yoğurt sosuna 2 kepçe et suyu ekleyerek ılıştırın, sonra karıştırarak yavaş yavaş çorbaya ekleyin. Haşlanmış nohutu ve etleri ekleyin.",
+      "Tereyağını hafifçe kızdırıp naneyi ekleyin, çorbaya döküp 1-2 taşım kaynatın ve ocaktan alın. İsterseniz naneli yağı servis sırasında porsiyonlara da ekleyebilirsiniz. Afiyet olsun!"
+    ],
+    "not": "Gaziantep yöresine ait, bayram sabahları, düğün ve cenaze evlerinde ikram edilen yemek kıvamında bir çorbadır. Tarif 6-8 kişiliktir; köfte harcının yarısı yeterlidir, kalan yarısını yuvarlayıp dondurucuda saklayabilirsiniz. Yuvarlama adıyla da bilinir. Süreye bir gece ıslatma süresi dahil değildir."
+  },
+  {
+    "id": "corba-082",
+    "baslik": "Cimcik Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı yeşil mercimek",
+      "Sıcak su (mercimeği bekletmek için)",
+      "1 su bardağı kesme hamur",
+      "4-5 su bardağı su",
+      "1 büyük kase yoğurt",
+      "Tuz",
+      "Üzeri için:",
+      "Tereyağı",
+      "Kuru nane"
+    ],
+    "yapilis": [
+      "Mercimeği sıcak suda 20-25 dakika bekletin. Koyu rengi tamamen çıksın diye suyunu iki kez değiştirin, sonra süzüp yıkayın.",
+      "Tencereye suyu alıp mercimeği ve kesme hamuru ekleyin. Ara ara karıştırarak, yumuşayana kadar orta ateşte pişirin; su azalırsa ekleyin.",
+      "Çorbadan 3-4 kaşık alıp yoğurda katarak ılıştırın, sonra karıştırarak yavaş yavaş çorbaya ekleyin. Bir taşım kaynatıp ocağı kapatın.",
+      "Tavada tereyağını kızdırıp naneyi ekleyin, çorbanın üzerine gezdirin. Tuzunu ekleyip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Amasya yöresine ait bir çorbadır. Yanında taze soğan ya da kuru soğanla servis edebilirsiniz."
+  },
+  {
+    "id": "corba-083",
+    "baslik": "Mısır Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 yemek kaşığı un",
+      "1 yemek kaşığı mısır unu",
+      "Zeytinyağı",
+      "1 su bardağı süt",
+      "Su (istenen kıvama göre)",
+      "1 kutu konserve mısır",
+      "Tuz",
+      "Üzeri için:",
+      "Tereyağı",
+      "Toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Un ve mısır ununu zeytinyağında hafif kokusu çıkana kadar kavurun.",
+      "Süt ve suyu ekleyip kaynatın. Kaynadıkça koyulaşır, kıvamına göre su ekleyin.",
+      "Bir taşım kaynayınca mısırın yarısını ekleyip blenderdan geçirin; mısırlar hafif parçalansın.",
+      "Kalan mısırları ve tuzu ekleyip 5 dakika daha pişirin ve ocağı kapatın.",
+      "Tereyağını eritip toz kırmızı biberi ekleyin, çorbanın üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "Kıvamı koyulaşırsa su ekleyebilirsiniz."
+  },
+  {
+    "id": "corba-084",
+    "baslik": "Kütahya Sıkıcık Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "1 su bardağı köftelik bulgur",
+      "1 su bardağı kaynar su",
+      "Yarım su bardağı un",
+      "Yarım su bardağı toz tarhana",
+      "1 adet kuru soğan",
+      "1 diş sarımsak",
+      "1 yemek kaşığı salça",
+      "1 yemek kaşığı kuru nane",
+      "1 tatlı kaşığı tuz",
+      "2 yemek kaşığı un (köfteleri bulamak için)",
+      "Sosu için:",
+      "1 yemek kaşığı tereyağı",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça",
+      "1 litre kaynar su",
+      "1 tatlı kaşığı kuru nane",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı toz kırmızı biber",
+      "Servis için:",
+      "2 yemek kaşığı yoğurt",
+      "1 yemek kaşığı tereyağı",
+      "1 çay kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Bulguru derin bir kaba alıp kaynar suyu ekleyin, karıştırıp ağzını kapatın ve 10 dakika şişmeye bırakın.",
+      "Bulgura rendelenmiş soğan, sarımsak, tarhana, un, nane, tuz ve salçayı ekleyip yoğurun.",
+      "Harçtan misket büyüklüğünde parçalar koparıp yuvarlayın. Tepsiye 2 yemek kaşığı un serpip köfteleri unlu tepside sallayın.",
+      "Tencerede tereyağı ve sıvı yağı eritip salçayı kokusu çıkana kadar kavurun. Tuz ve baharatları, ardından kaynar suyu ekleyin. Köfteleri nazikçe ekleyip yüzeye çıkana kadar orta ateşte 10-15 dakika kaynatın.",
+      "Ocaktan alıp yarım saat dinlendirin. Kaselere alıp üzerine yoğurt ve tereyağında kızdırılmış toz kırmızı biber ekleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Kütahya yöresine ait bir çorbadır."
+  },
+  {
+    "id": "corba-085",
+    "baslik": "Köfteli Erzurum Çorbası",
+    "porsiyon": 5,
+    "sure_dk": 50,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "250 gr orta yağlı dana kıyma",
+      "Tuz",
+      "Karabiber",
+      "Un (köfteleri bulamak için)",
+      "Çorbası için:",
+      "1 küçük çay bardağı pirinç",
+      "Sıcak su (yaklaşık 1,5 litre)",
+      "Tuz",
+      "Terbiyesi için:",
+      "1 su bardağı yoğurt",
+      "3 yemek kaşığı un",
+      "1 adet yumurta",
+      "Sosu için:",
+      "Yarım çay bardağı sıvı yağ",
+      "1 adet kuru soğan",
+      "1 yemek kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Kıymayı tuz ve karabiberle yoğurun. Nohut büyüklüğünde parçalar koparıp yuvarlayın, unlu zeminde sallayarak her yerini unlayın.",
+      "Tencerede suyu kaynatıp yıkanmış pirinci ekleyin. Pirinç hafif pişince köfteleri ekleyip pişirmeye devam edin.",
+      "Un, yumurta ve yoğurdu özleşene kadar çırpın. Köfteler yumuşayınca terbiyeyi karıştırarak yavaş yavaş çorbaya ekleyin.",
+      "Rendelenmiş soğanı sıvı yağda hafif pembeleşene kadar kavurun, naneyi ekleyip karıştırın.",
+      "Sosu çorbaya ekleyip tuzunu ayarlayın. Kısık ateşte 5 dakika daha pişirip biraz dinlendirin. Afiyet olsun!"
+    ],
+    "not": "Erzurum yöresine ait bir çorbadır. Suyun miktarını istediğiniz kıvama göre ayarlayın."
+  },
+  {
+    "id": "corba-086",
+    "baslik": "Pul Biberli Köz Patlıcan Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet patlıcan",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "1 su bardağı süt",
+      "5 su bardağı su",
+      "Tuz",
+      "Üzeri için:",
+      "Tereyağı",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Patlıcanları ocağın üzerinde közleyin, kabuklarını soyup küçük doğrayın.",
+      "Tencerede tereyağı ve unu kavurun. Patlıcanları ekleyip karıştırın.",
+      "Sütü ve suyu ekleyin; suyu azar azar ekleyerek kıvamını ayarlayın.",
+      "Çorba kaynayınca tuzunu ekleyip blenderla pürüzsüz hale getirin.",
+      "Tereyağını eritip pul biberi ekleyin, çorbanın üzerine gezdirerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-087",
+    "baslik": "Balıkesir Etli Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 85,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "250 gr kemikli et (dana ya da koyun)",
+      "2 litre su (eti haşlamak için)",
+      "2 adet defne yaprağı",
+      "1,5 litre et suyu (etin haşlama suyu)",
+      "2 su bardağı su",
+      "1 yemek kaşığı tereyağı",
+      "3 yemek kaşığı zeytinyağı",
+      "3 yemek kaşığı un",
+      "Terbiyesi için:",
+      "2 su bardağı yoğurt",
+      "3 adet yumurta sarısı",
+      "1 tatlı kaşığı tuzot"
+    ],
+    "yapilis": [
+      "Kemikli eti defne yaprakları ve 2 litre suyla düdüklü tencerede 1 saat pişirin. Etler soğuyunca didikleyin, et suyunu süzün.",
+      "Yoğurt ve yumurta sarılarını 2-3 dakika çırpın.",
+      "Derin bir tencerede tereyağı ve zeytinyağını eritip unu kokusu çıkana kadar kavurun.",
+      "Et suyunu ve suyu ekleyip karıştırın. Çırpılmış yoğurt karışımını ekleyip çırparak karıştırın.",
+      "Didiklenmiş etleri ve tuzotu ekleyin. Kaynayınca 10 dakika daha pişirip ocaktan alın. Afiyet olsun!"
+    ],
+    "not": "Balıkesir yöresine ait bir çorbadır."
+  },
+  {
+    "id": "corba-088",
+    "baslik": "Enginar Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet soyulmuş enginar",
+      "1 adet soğan",
+      "2 adet havuç",
+      "1 adet patates",
+      "Sıvı yağ",
+      "1 yemek kaşığı un",
+      "1 yemek kaşığı tereyağı (unu kavurmak için)",
+      "2 litre kaynar su (ya da et suyu)",
+      "Tuz",
+      "Toz kırmızı biber",
+      "Karabiber",
+      "1 tutam maydanoz"
+    ],
+    "yapilis": [
+      "Tencerede sıvı yağda iri doğranmış soğanı kavurun. Sırasıyla iri doğranmış havuç, patates ve enginarları ekleyip kavurun.",
+      "Ayrı bir tavada unu tereyağında kavurup sebzelere ekleyin.",
+      "Kaynar suyu ekleyip sebzeler yumuşayana kadar pişirin. Blenderdan geçirin; kıvamı koyuysa biraz su ekleyip bir taşım daha kaynatın.",
+      "Ocaktan almadan önce tuz, toz kırmızı biber ve karabiberi ekleyin.",
+      "İnce kıyılmış maydanozu ekleyip servis edin. Afiyet olsun!"
+    ],
+    "not": "Su yerine et suyu kullanırsanız çorba vejetaryen olmaz."
+  },
+  {
+    "id": "corba-089",
+    "baslik": "Hidiv Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet kabak",
+      "2 adet patates",
+      "2 adet havuç",
+      "4 yemek kaşığı sıvı yağ",
+      "1 litre su",
+      "Tuz",
+      "Meyanesi için:",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "Terbiyesi için:",
+      "1 adet yumurta",
+      "1 su bardağı süt",
+      "Üzeri için:",
+      "3-4 dal dereotu"
+    ],
+    "yapilis": [
+      "Sebzeleri yıkayıp soyun ve rendeleyin. Tencerede sıvı yağla soteleyin.",
+      "Suyu ekleyip yaklaşık 15 dakika, sebzeler yumuşayana kadar kaynatın. Ocağı kapatıp blenderdan geçirin.",
+      "Küçük bir tavada tereyağını eritip unu kokusu çıkana kadar kavurun. Meyaneyi çorbanın suyuyla açıp tencereye ekleyin ve kısık ateşte pişirin.",
+      "Yumurta ve sütü ayrı bir kapta çırpın, karıştırarak çorbaya ekleyin.",
+      "Kaynayınca tuzunu ekleyip ocağı kapatın. Üzerine doğranmış dereotu serpip servis edin. Afiyet olsun!"
+    ],
+    "not": "Osmanlı saray mutfağından bir çorbadır."
+  },
+  {
+    "id": "corba-090",
+    "baslik": "Soğuk Ayran Aşı Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı yoğurt",
+      "Yarım su bardağı su",
+      "1 su bardağı haşlanmış nohut",
+      "2 su bardağı haşlanmış buğday",
+      "Tuz",
+      "Kuru nane"
+    ],
+    "yapilis": [
+      "Nohut ve buğday haşlanmış değilse önceden soğuk suda bekletip yumuşayana kadar haşlayın ve süzün.",
+      "Yoğurdu suyla ve tuzla birlikte kasede çırpın.",
+      "Nohut ve buğdayı ekleyip karıştırın, naneyi ekleyin.",
+      "Soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Geleneksel olarak daha sulu yapılır; kıvamını su miktarıyla ayarlayabilirsiniz."
+  },
+  {
+    "id": "corba-091",
+    "baslik": "Pirinçli Domates Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı sıvı yağ",
+      "5 yemek kaşığı un",
+      "1 yemek kaşığı domates salçası",
+      "2 adet domates",
+      "2 litre su",
+      "1 çay bardağı pirinç",
+      "Tuz",
+      "Karabiber",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Tencerede tereyağı ve sıvı yağı eritin. Unu ekleyip kokusu çıkana kadar kavurun.",
+      "Salçayı ekleyip biraz daha kavurun. Kabuğunu soyup rendelediğiniz domatesleri ekleyip karıştırın.",
+      "Tuz, karabiber, pul biber ve suyu ekleyip karıştırarak kaynatın.",
+      "Kaynayınca yıkanmış pirinci ekleyin; ara sıra karıştırarak pirinçler yumuşayana kadar pişirin. Afiyet olsun!"
+    ]
+  }
+]

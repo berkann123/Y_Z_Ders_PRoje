@@ -31,6 +31,8 @@ ALIASES = [
     (r"\bkrem ?[sş]anti\b", "krem şanti"),
     (r"\b(tereyağ|teremyağ|teremyağı)\b", "tereyağı"),   # Teremyağ: tereyağı markası
     (r"\bkiyma\b", "kıyma"),
+    # yağ oranı malzemenin adı değildir: "az yağlı kıyma" -> kıyma ("az" atılıp "yağlı kıyma" kalmasın)
+    (r"\b((az|orta|çok|tam) )?yağ(lı|sız) (?=(kıyma|dana|kuzu|et|süt|yoğurt|krema|beyaz|peynir))", " "),
     (r"\byesil\b", "yeşil"),
     (r"\bsogan\b", "soğan"),
     (r"\bsivribiber\b", "sivri biber"),
@@ -52,14 +54,29 @@ ALIASES = [
     (r"\b(dış|dis|diş)\s+(rendelenmi[sş]\s+)?sarımsak", "sarımsak"),
     (r"\bay ?çiçe(k|ği)? ?yağ(ı)?\b", "sıvı yağ"),
     (r"\bkuş ?başı\b", "kuşbaşı"),
+    # "dana kuşbaşı" bir ettir: "et", "dana eti" yazan kullanıcıyla da eşleşsin
+    (r"\b(dana|kuzu|koyun|sığır|dana veya kuzu) kuşbaşı\b(?! et)", r"kuşbaşı \1 eti"),
+    # dana etinin parça adları: "bonfile" -> "bonfile dana eti" ("et", "dana", "bonfile" ile eşleşir)
+    # "tavuk bonfile" / "piliç bonfile" dana sayılmaz
+    (r"(?<!tavuk )(?<!piliç )\b(dana |sığır )?(bonfile|biftek|antrikot|kontrfile)\b(?! (dana|sığır|et))",
+     r"\2 dana eti"),
+    (r"\bkanad(ı|ları)\b", "kanat"),                     # "tavuk kanadı" -> tavuk kanat
     (r"\bdere ?otu\b", "dereotu"),
+    (r"\bbal ?kaba(k|ğ)", r"balkaba\1"),                 # "bal kabağı" -> balkabağı
+    (r"\bkara ?lahana", "karalahana"),
+    (r"\b(taze|yeşil) fasulye\w*", "yeşil fasulye"),     # kuru fasulyeyle karışmasın
     (r"\bsemiz ?otu\b", "semizotu"),
     (r"\bkeçi ?boynuzu\b", "keçiboynuzu"),
+    (r"\bkültür mantar\w*", "mantar"),                    # "kültür mantarı" -> mantar
+    (r"\bistiridye mantar\w*", "istiridye mantar"),     # "mantar" yazan kullanıcıyla da eşleşsin
+    (r"\barap ?saçı\b", "marata"),                       # arapsaçı = marata (yabani rezene)
+    (r"\bavakado", "avokado"),                            # sık yazım hatası: "avakadolu" -> avokadolu
+    (r"\bbalı(ğı|kları)\b", "balık"),                     # "levrek balığı" -> levrek balık
     # ölçü olarak kullanılan kaplar: "1 türk kahvesi fincanı sıvı yağ", "1 çay tabağı kaşar"
     (r"\btürk kahvesi (fincanı\w*)?\s*(?=(un|şeker|toz şeker|pudra şekeri|sıvı yağ|su|süt|"
      r"yoğurt|krema|tereyağı|zeytinyağı|irmik|nişasta|mısır|ceviz|fındık|kakao|yağ)\b)", " "),
-    (r"\b(türk )?kahve fincanı\w*", " "),
-    (r"\bçay tabağı\w*", " "),
+    (r"\b(türk )?kahve(si)? fincanı\w*", " "),
+    (r"\b(çay|yemek) tabağı\w*( dolusu)?", " "),
     (r"\bkibrit kutusu\w*", " "),
     (r"\b(çorba |sos |salata |küçük |orta )?kase(si|sı)?\w*\b", " "),
     (r"\b(su|çay) bar\b\.?", " "),
@@ -226,8 +243,10 @@ def split_ingredient_line(text: str) -> list[str]:
     parts = re.split(r"[,;]|\bve\b|\s(?=\d)", s)
     out = []
     for part in parts:
-        part = re.split(r"\b(veya|ya da|yada)\b", part)[0]   # alternatiflerden ilki
-        cleaned = _clean_part(part)
+        # Alternatiflerden malzeme adı içeren ilki: "tereyağı ya da margarin" -> tereyağı,
+        # "haşlanmış ya da konserve bezelye" -> konserve bezelye ("haşlanmış" tek başına malzeme değil)
+        alternatives = re.split(r"\b(?:veya|ya da|yada)\b", part)
+        cleaned = next((c for c in map(_clean_part, alternatives) if c), None)
         if not cleaned:
             continue
         for name in _split_atomic(cleaned) or [cleaned]:
@@ -313,8 +332,17 @@ def dictionary_extract(text: str, vocab: set[str]) -> list[str]:
 
     Önce iki kelimelik ifadelere ("tavuk göğüs"), sonra tek kelimelere bakar;
     "soğanları", "tavuklu" gibi ekli kelimeler kökleriyle denenir.
+    İki kelimelik ifade virgülü aşmaz: "domates, salça" iki ayrı malzemedir, "domates salçası" değil.
     """
-    words = re.findall(r"[a-zçğıöşüâîû]+", _normalize(text))
+    found: list[str] = []
+    for segment in re.split(r"[,;\n]", _normalize(text)):
+        for hit in _extract_segment(re.findall(r"[a-zçğıöşüâîû]+", segment), vocab):
+            if hit not in found:
+                found.append(hit)
+    return found
+
+
+def _extract_segment(words: list[str], vocab: set[str]) -> list[str]:
     found: list[str] = []
     i = 0
     while i < len(words):

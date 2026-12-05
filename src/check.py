@@ -1,6 +1,6 @@
 """Demo sorgularını çalıştırıp ilk sonuçları yazdırır (doğruluk kontrolü ve sunum provası).
 
-Gemini kotası harcamaz: malzemeler yerleşik sözlükle ayıklanır.
+Gemini kotası harcamaz: malzemeler yerleşik sözlükle ayıklanır, arama TF-IDF ile yapılır.
 
 Kullanım:
     python -m src.check                              # varsayılan demo sorguları
@@ -32,7 +32,7 @@ def main() -> None:
     for q in queries:
         items = dictionary_extract(q, _vocab())
         print(f"\n▶ {q}   (sorgu: {', '.join(items) or '—'})")
-        for i, r in enumerate(rec.search(items, top_k=config.TOP_K), 1):
+        for i, r in enumerate(rec.search(items, method="tfidf", top_k=config.TOP_K), 1):
             print(f"   {i}. {r['title'][:50]:50s} [{r['group']}] skor={r['score']:.2f} "
                   f"kapsama={r['coverage']:.0%} eksik={', '.join(r['missing'][:4]) or '—'}")
 
