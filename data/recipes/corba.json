@@ -368,7 +368,8 @@
     "porsiyon": 6,
     "sure_dk": 70,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "yöresel"
     ],
     "malzemeler": [
       "2 adet tavuk but",
@@ -744,7 +745,8 @@
     "porsiyon": 5,
     "sure_dk": 75,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "yöresel"
     ],
     "malzemeler": [
       "2 adet kalçalı tavuk but",
@@ -868,7 +870,8 @@
     "porsiyon": 4,
     "sure_dk": 45,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "2 yemek kaşığı pirinç",
@@ -1255,7 +1258,8 @@
     "porsiyon": 5,
     "sure_dk": 45,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "1 su bardağı kırmızı mercimek",
@@ -1353,7 +1357,8 @@
     "porsiyon": 4,
     "sure_dk": 40,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "yöresel"
     ],
     "malzemeler": [
       "1 parça tavuk göğsü",
@@ -1614,7 +1619,8 @@
     "porsiyon": 4,
     "sure_dk": 50,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "Köftesi için:",
@@ -1688,7 +1694,8 @@
     "porsiyon": 6,
     "sure_dk": 80,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "1 kg kuzu eti (kemikli gerdan)",
@@ -1746,6 +1753,9 @@
     "baslik": "Mengen Çorbası",
     "porsiyon": 4,
     "sure_dk": 40,
+    "etiketler": [
+      "yöresel"
+    ],
     "malzemeler": [
       "4 yemek kaşığı pilavlık bulgur",
       "Su (bulguru haşlamak için)",
@@ -2048,7 +2058,8 @@
     "porsiyon": 6,
     "sure_dk": 70,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "1 bağ karalahana",
@@ -2174,7 +2185,8 @@
     "porsiyon": 5,
     "sure_dk": 70,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "Bamyaları haşlamak için:",
@@ -2564,7 +2576,8 @@
     "sure_dk": 60,
     "etiketler": [
       "kırmızı et",
-      "misafir sofrası"
+      "misafir sofrası",
+      "yöresel"
     ],
     "malzemeler": [
       "Köftesi için:",
@@ -2608,7 +2621,8 @@
     "porsiyon": 4,
     "sure_dk": 40,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "2 su bardağı yeşil mercimek",
@@ -2664,7 +2678,8 @@
     "porsiyon": 4,
     "sure_dk": 35,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "Köftesi için:",
@@ -2706,7 +2721,8 @@
     "porsiyon": 5,
     "sure_dk": 50,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "Köftesi için:",
@@ -2769,7 +2785,8 @@
     "porsiyon": 6,
     "sure_dk": 85,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "250 gr kemikli et (dana ya da koyun)",
@@ -2908,5 +2925,2402 @@
       "Tuz, karabiber, pul biber ve suyu ekleyip karıştırarak kaynatın.",
       "Kaynayınca yıkanmış pirinci ekleyin; ara sıra karıştırarak pirinçler yumuşayana kadar pişirin. Afiyet olsun!"
     ]
+  },
+  {
+    "id": "corba-092",
+    "baslik": "Doğaba Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 su bardağı aşurelik buğday (bir gece önceden ıslatılmış)",
+      "500 gr kemikli kuzu eti (kol ya da kaburga)",
+      "500 gr süzme yoğurt",
+      "1 adet yumurta",
+      "1 yemek kaşığı un",
+      "2 litre su",
+      "Tuz",
+      "Üzeri için:",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru kekik",
+      "1 çay kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Eti ve süzülmüş buğdayı suyla birlikte tencereye alın. Köpüğünü alıp kısık ateşte 1,5 saat, buğday ve et iyice yumuşayana kadar pişirin.",
+      "Etleri çıkarıp kemiklerinden ayırın, didikleyip tencereye geri koyun.",
+      "Yoğurt, yumurta ve unu çırpın. Çorbadan birkaç kepçe alıp yavaş yavaş karışıma ekleyerek ılıştırın.",
+      "Terbiyeyi çorbaya ekleyip kaynayana kadar sürekli aynı yöne karıştırın; tuzunu ayarlayıp 5 dakika daha pişirin.",
+      "Tereyağını eritip kekik ve pul biberi ekleyin; kaselere aldığınız çorbanın üzerine gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Hakkari yöresine ait bir çorbadır; yörede dağ kekiği \"catır\" kullanılır."
+  },
+  {
+    "id": "corba-093",
+    "baslik": "Tunceli Şorbik Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 110,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "400 gr dana kuşbaşı eti",
+      "1 su bardağı nohut (bir gece önceden ıslatılmış)",
+      "2 adet kuru soğan",
+      "2 yemek kaşığı tereyağı",
+      "1,5 litre su",
+      "3 su bardağı süt",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Eti ve süzülmüş nohudu suyla birlikte tencereye alın. Köpüğünü alıp kısık ateşte 1 saat, ikisi de yumuşayana kadar pişirin.",
+      "Soğanları ince doğrayıp tereyağında pembeleşene kadar kavurun ve çorbaya ekleyin.",
+      "Sütü ılıtıp azar azar ekleyin; karıştırarak kaynamaya yaklaştırın.",
+      "Tuz ve karabiberi ekleyip kısık ateşte 10 dakika daha pişirin; sütün kesilmemesi için fokur fokur kaynatmayın.",
+      "Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Tunceli yöresine ait bir düğün çorbasıdır; süt yerine ayranla da yapılır. \"Tunceli Şorbik Çorbası\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "corba-094",
+    "baslik": "Terbiyeli Balık Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr kemikli beyaz etli balık (levrek, mezgit ya da kırlangıç)",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 adet patates",
+      "1 dal kereviz sapı",
+      "2 yemek kaşığı pirinç",
+      "6 su bardağı su",
+      "1 adet defne yaprağı",
+      "Terbiyesi için: 1 adet yumurta sarısı",
+      "1 adet limonun suyu",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Balığı soğanın yarısı, defne yaprağı ve suyla 20 dakika haşlayın; suyunu süzüp etini kılçıklarından ayırın.",
+      "Kalan soğanı, küp doğranmış havuç, patates ve kereviz sapını balık suyuna ekleyin.",
+      "Pirinci ekleyip sebzeler yumuşayana kadar 15 dakika pişirin, balık etlerini katın.",
+      "Yumurta sarısını limon suyuyla çırpıp çorbadan birkaç kepçe ekleyerek ılıtın ve tencereye dökün.",
+      "Bir taşım kaynatıp tuz, karabiber ve maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "Balıkla yapılan bir çorbadır; Türk mutfağında genellikle sebzelerle pişirilip yumurta ve limonla terbiye edilir."
+  },
+  {
+    "id": "corba-095",
+    "baslik": "Çanakkale İskorpit Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 adet iskorpit (temizlenmiş)",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "2 adet domates",
+      "1 adet havuç",
+      "3 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı pirinç",
+      "6 su bardağı su",
+      "1 adet limonun suyu",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "İskorpitleri suyla 20 dakika haşlayın; suyunu süzün, etlerini kılçıklarından dikkatle ayırın.",
+      "Soğan ve sarımsağı zeytinyağında kavurun, rendelenmiş havucu ve domatesi ekleyin.",
+      "Balık suyunu ve pirinci ekleyip 15 dakika pişirin.",
+      "Balık etlerini ve limon suyunu ekleyip 5 dakika daha kaynatın.",
+      "Tuz, karabiber ve kıyılmış maydanozla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "İskorpit balığıyla yapılan bir çorbadır; Girit Türklerinin mutfağında ve Çanakkale yöresel mutfağında yer alır."
+  },
+  {
+    "id": "corba-096",
+    "baslik": "Kelle Paça Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 240,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "2 adet temizlenmiş kuzu paçası",
+      "1 adet temizlenmiş kuzu kellesi",
+      "10 su bardağı su",
+      "Terbiyesi için: 2 yemek kaşığı un",
+      "1 adet yumurta sarısı",
+      "1 adet limonun suyu",
+      "Sosu için: 4 diş sarımsak",
+      "Yarım su bardağı sirke",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı pul biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Paçaları ve kelleyi bol suda haşlayıp ilk suyunu dökün.",
+      "Yeniden su ekleyip etler kemikten ayrılana kadar kısık ateşte 3-3,5 saat pişirin.",
+      "Etleri kemiklerinden ayırıp didikleyin ve süzülmüş suya geri ekleyin.",
+      "Unu, yumurta sarısını ve limon suyunu çırpıp çorbanın suyuyla ılıtarak tencereye ekleyin, 10 dakika kaynatın.",
+      "Ezilmiş sarımsağı sirkeyle karıştırın; tereyağında pul biber kızdırıp çorbanın üzerine gezdirerek sarımsaklı sirkeyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Küçük ve büyükbaş hayvanların kelle ve ayak bölümlerinden yapılan bir çorbadır; adı Farsça kale-paça'dan gelir. Kıkırdaklı yapısıyla kış aylarında sevilir."
+  },
+  {
+    "id": "corba-097",
+    "baslik": "Terbiyeli Ciğer Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "300 gr kuzu ciğeri (akciğer ve karaciğer)",
+      "1 adet soğan",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı un",
+      "5 su bardağı et suyu",
+      "Terbiyesi için: 2 adet yumurta sarısı",
+      "1 adet limonun suyu",
+      "Tuz, karabiber",
+      "Yarım demet maydanoz"
+    ],
+    "yapilis": [
+      "Ciğerleri ufak doğrayıp biraz suyla 10 dakika haşlayın, süzün.",
+      "Soğanı tereyağında kavurup unu ekleyin ve kokusu çıkana kadar çevirin.",
+      "Et suyunu ekleyip karıştırın, ciğerleri katıp 20 dakika pişirin.",
+      "Yumurta sarılarını limon suyuyla çırpın, çorbadan alarak ılıtın ve tencereye ekleyin.",
+      "Bir taşım kaynatıp tuz, karabiber ve maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuzu ya da koyun ciğeriyle yapılan bir çorbadır; basılı ilk Türkçe yemek kitabı Melceü't-Tabbâhîn'de yumurta sarısı ve limonla terbiye edilen tarifi yer alır."
+  },
+  {
+    "id": "corba-098",
+    "baslik": "Osmanlı Badem Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "1 su bardağı çiğ badem",
+      "2 yemek kaşığı un",
+      "2 yemek kaşığı tereyağı",
+      "3 su bardağı süt",
+      "2 su bardağı tavuk ya da kemik suyu",
+      "1 çay kaşığı muskat (Hindistan cevizi)",
+      "Tuz",
+      "Üzeri için nar taneleri ve maydanoz"
+    ],
+    "yapilis": [
+      "Bademleri kaynar suda 5 dakika bekletip kabuklarını soyun, biraz sütle blenderda ince bir krema hâline getirin.",
+      "Tereyağını eritip unu kokusu çıkana kadar kavurun.",
+      "Kalan sütü ve kemik suyunu azar azar ekleyerek topaklanmadan karıştırın.",
+      "Badem kremasını, muskatı ve tuzu ekleyip kısık ateşte 15 dakika pişirin.",
+      "Kâselere alıp nar taneleri ve maydanozla süsleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Osmanlı saray düğünlerinde yapılan çorbalardandır; 1539'da Bayezid ve Cihangir'in sünnet düğünü ziyafetinde ikram edildiği kaydedilmiştir. Süt, badem, kemik suyu, nar ve maydanozla yapılır."
+  },
+  {
+    "id": "corba-099",
+    "baslik": "Isparta Bulamaç Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "200 gr kuşbaşı kuzu ya da dana eti",
+      "1 adet soğan",
+      "4 yemek kaşığı un",
+      "3 yemek kaşığı tereyağı",
+      "6 su bardağı su",
+      "1 tatlı kaşığı pul biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Eti suyla haşlayıp yumuşayana kadar 45 dakika pişirin.",
+      "Unu bir kase suyla topaksız bir bulamaç hâline getirin.",
+      "Bulamacı karıştırarak kaynayan et suyuna ekleyin ve un kokusu gidene kadar 10 dakika pişirin.",
+      "Tereyağında ince doğranmış soğanı kavurup çorbaya ekleyin, tuzunu ayarlayın.",
+      "Tereyağında pul biber kızdırıp üzerine gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Isparta yöresine ait, un, tereyağı, et, soğan ve pul biberle hazırlanan bir çorbadır."
+  },
+  {
+    "id": "corba-100",
+    "baslik": "Düğürcük Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı düğürcük (çok ince bulgur)",
+      "1 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı biber salçası",
+      "3 yemek kaşığı tereyağı",
+      "6 su bardağı sıcak su",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Soğanı ince doğrayıp tereyağında kavurun.",
+      "Salçaları ekleyip kokusu çıkana kadar çevirin.",
+      "Düğürcüğü ekleyip 1-2 dakika kavurun.",
+      "Sıcak suyu ve tuzu ekleyip kısık ateşte 15-20 dakika pişirin.",
+      "Nane ve pul biber serperek, isterseniz peynirli dürümle servis edin. Afiyet olsun!"
+    ],
+    "not": "Adını bulgurun en incesi olan düğürcükten alır; Halaçlara mahsus olup Amasya'nın Gümüşhacıköy yöresinde de yapılır. Sabah çorbası olarak bilinir ve çömlek peynirli dürümle ikram edilir."
+  },
+  {
+    "id": "corba-101",
+    "baslik": "Kastamonu Ecevit Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı pirinç",
+      "1,5 su bardağı yoğurt",
+      "1 adet yumurta",
+      "2 yemek kaşığı un",
+      "6 su bardağı su",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pirinci suyla yumuşayana kadar 15 dakika haşlayın.",
+      "Yoğurt, yumurta ve unu bir kapta pürüzsüz olana kadar çırpın.",
+      "Pirinçli sudan birkaç kepçe ekleyerek terbiyeyi ılıtın.",
+      "Terbiyeyi sürekli karıştırarak tencereye ekleyin ve kaynayana kadar karıştırmaya devam edin; tuzunu ayarlayın.",
+      "Tereyağında naneyi kızdırıp üzerine gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Toygarlı pirinç çorbası olarak da bilinir; pirinç, yumurta, yoğurt, un ve tereyağıyla yapılan bir Kastamonu yoğurt çorbasıdır. Adını Dr. Fahri Ecevit'ten alır."
+  },
+  {
+    "id": "corba-102",
+    "baslik": "Osmanlı Ekşili Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "300 gr yağlıca kuşbaşı koyun eti",
+      "6 su bardağı su",
+      "3 yemek kaşığı un",
+      "Terbiyesi için: 2 adet yumurta",
+      "2 yemek kaşığı sirke ya da 1 limonun suyu",
+      "Tuz",
+      "Üzeri için tarçın"
+    ],
+    "yapilis": [
+      "Eti ufak kuşbaşı doğrayıp suyla yumuşayana kadar 45 dakika pişirin.",
+      "Unu biraz suyla bulamaç kıvamına getirip kaynayan tencereye karıştırarak ekleyin.",
+      "Un kokusu gidene kadar 10 dakika pişirip tuzlayın ve ocaktan alın.",
+      "Yumurtaları sirke ya da limonla çırpıp çorbadan alarak ılıtın, hızla karıştırarak tencereye ekleyin.",
+      "Kâselere paylaştırıp tarçın serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Osmanlı döneminde düğünlerde pişirilen, koyun etiyle yapılan bir çorbadır; Melceü't-Tabbâhîn'de yumurta ve sirkeyle terbiye edilip tarçınla sunulan tarifi verilir."
+  },
+  {
+    "id": "corba-103",
+    "baslik": "Akyurt Fıtı Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vegan",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı fıtılık (ince) bulgur",
+      "1 adet kuru soğan",
+      "2 adet yeşil biber",
+      "2 adet domates",
+      "1 yemek kaşığı domates salçası",
+      "3 yemek kaşığı sıvı yağ",
+      "6 su bardağı sıcak su",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Soğanı ve biberleri ince doğrayıp yağda kavurun.",
+      "Rendelenmiş domatesi ve salçayı ekleyip 5 dakika pişirin.",
+      "Bulguru ekleyip birkaç dakika çevirin.",
+      "Sıcak suyu ve tuzu ekleyip kısık ateşte 20 dakika pişirin.",
+      "Pul biber serperek sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Fıtılık bulgur, kuru soğan, yeşil biber, domates ve salçayla yapılan bir çorbadır; Akyurt Fıtı Çorbası 2021'de coğrafi işaret almıştır."
+  },
+  {
+    "id": "corba-104",
+    "baslik": "Kıymalı Kulak Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için: 2 su bardağı un",
+      "1 adet yumurta",
+      "Yarım su bardağı su",
+      "Tuz",
+      "İçi için: 200 gr kıyma",
+      "1 küçük soğan",
+      "Tuz, karabiber",
+      "Çorbası için: 6 su bardağı et suyu",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "Servis için sarımsaklı yoğurt"
+    ],
+    "yapilis": [
+      "Un, yumurta, su ve tuzla sert bir hamur yoğurup 15 dakika dinlendirin.",
+      "Kıymayı rendelenmiş soğan, tuz ve karabiberle yoğurun.",
+      "Hamuru ince açıp 4 cm çapında yuvarlaklar kesin, ortalarına kıyma koyup yarım ay gibi kapatın ve uçlarını birleştirerek kulak şekli verin.",
+      "Salçayı tereyağında kavurup et suyunu ekleyin; kaynayınca kulakları atıp 15 dakika pişirin.",
+      "Nane serpip sarımsaklı yoğurtla servis edin. Afiyet olsun!"
+    ],
+    "not": "Hamurunun kulağa benzemesinden adını alan, mantıya yakın bir çorbadır; bazı yörelerde kulaklı makarna denir. Diyarbakır Kulak Çorbası 2022'de coğrafi işaret almıştır; Antalya, Malatya ve Manisa'da da çeşitleri vardır."
+  },
+  {
+    "id": "corba-105",
+    "baslik": "Hatay Kumbursiye Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 su bardağı yoğurt",
+      "2 su bardağı su",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Yoğurdu suyla pürüzsüz olana kadar çırpın.",
+      "Karışımı tencereye alıp kaynayana kadar sürekli karıştırarak ısıtın, tuzunu ekleyin.",
+      "Soğanı ince doğrayıp tereyağında kavurun, ezilmiş sarımsağı ekleyin.",
+      "Soğanlı karışımı çorbaya ekleyip birkaç dakika kaynatın.",
+      "Tereyağında kırmızı biber ve naneyi kızdırıp üzerine gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Hatay'ın yöresel yoğurt çorbalarındandır; tuzlu yoğurt, soğan, sarımsak, tereyağı, kırmızı biber ve naneyle yapılır. Şehriyeli bulgur pilavıyla yenecekse içine kuşbaşı et de konur."
+  },
+  {
+    "id": "corba-106",
+    "baslik": "Maraş Ekşili Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "vegan",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 su bardağı dövme (yarma)",
+      "Yarım su bardağı yeşil mercimek",
+      "1 su bardağı haşlanmış nohut",
+      "1 adet patlıcan",
+      "1 avuç semizotu ya da pazı",
+      "1 adet kuru soğan",
+      "3 diş sarımsak",
+      "3 yemek kaşığı ekşi (sumak suyu ya da nar ekşisi)",
+      "2 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı kuru nane",
+      "8 su bardağı su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Dövmeyi bir gece ıslatıp suyla 30 dakika haşlayın.",
+      "Mercimeği ekleyip 20 dakika daha pişirin, nohudu katın.",
+      "Patlıcanı küp doğrayıp semizotu ya da pazıyla birlikte tencereye ekleyin.",
+      "Soğan ve sarımsağı yağda kavurup çorbaya ekleyin, ekşi ve tuzu katıp 15 dakika pişirin.",
+      "Nane serperek sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kahramanmaraş mutfağının dövme, mercimek, nohut, sebze ve ekşiyle yapılan bir çorbasıdır; Osmanlı ekşili çorbasından farklıdır. Maraş ekşili çorba 2023'te coğrafi işaret almıştır."
+  },
+  {
+    "id": "corba-107",
+    "baslik": "Maş Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vegan",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 su bardağı maş fasulyesi",
+      "Yarım su bardağı pilavlık bulgur",
+      "1 adet soğan",
+      "1 yemek kaşığı biber salçası",
+      "3 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı kuru nane",
+      "7 su bardağı su",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Maş fasulyesini ayıklayıp yıkayın, suyla 25 dakika haşlayın.",
+      "Soğanı yağda kavurup salçayı ekleyin.",
+      "Soğanlı karışımı ve bulguru tencereye ekleyin.",
+      "Tuzunu ayarlayıp kısık ateşte bulgur ve maş yumuşayana kadar 20 dakika pişirin.",
+      "Nane ve pul biber serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Maş fasulyesiyle yapılan bir çorbadır; Gaziantep ve Antalya mutfağında yapılır. Kitâbu'l-Müntehab fi't-Tıb'da 'mâş müzevveresi' olarak anılır."
+  },
+  {
+    "id": "corba-108",
+    "baslik": "Tarhunlu Yoğurt Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı pirinç",
+      "2 su bardağı yoğurt",
+      "1 adet yumurta sarısı",
+      "1 yemek kaşığı un",
+      "6 su bardağı su",
+      "1 demet taze tarhun (ya da 1 yemek kaşığı kuru tarhun)",
+      "2 yemek kaşığı tereyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pirinci suyla yumuşayana kadar 15 dakika haşlayın.",
+      "Yoğurt, yumurta sarısı ve unu çırpıp çorbadan birkaç kepçe ekleyerek ılıtın.",
+      "Terbiyeyi sürekli karıştırarak tencereye ekleyin ve kaynayana kadar karıştırın.",
+      "Tarhun yapraklarını kıyıp çorbaya ekleyin, tuzunu ayarlayıp 3-4 dakika pişirin.",
+      "Üzerine eritilmiş tereyağı gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Tarhun bitkisinin yapraklarıyla yapılan bir çorbadır; anason benzeri aromasıyla yoğurt çorbalarına farklı bir tat verir."
+  },
+  {
+    "id": "corba-109",
+    "baslik": "Osmanlı Nohut Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı nohut",
+      "200 gr kuşbaşı kuzu eti",
+      "1 adet soğan",
+      "3 yemek kaşığı tereyağı",
+      "1 adet limonun suyu",
+      "7 su bardağı su",
+      "Tuz, karabiber",
+      "Üzeri için kimyon ve maydanoz"
+    ],
+    "yapilis": [
+      "Nohudu bir gece ıslatıp süzün.",
+      "Eti tereyağında kavurup doğranmış soğanı ekleyin.",
+      "Nohudu ve suyu ekleyip nohutlar dağılacak kadar yumuşayana kadar 1 saat pişirin.",
+      "Nohutların bir kısmını kepçeyle ezerek çorbaya kıvam verin, tuz ve karabiberi ekleyin.",
+      "Limon suyunu ekleyip kimyon ve maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "Nohud-âb adıyla Osmanlı mutfağında bulunur; Kitâb-ı Me'kûlât'ta nohut çorbasının içine et ve mumbar dolması konulduğu yazılıdır."
+  },
+  {
+    "id": "corba-110",
+    "baslik": "Gemici Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 su bardağı haşlanmış kuru fasulye",
+      "3 yemek kaşığı pirinç",
+      "2 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "3 yemek kaşığı zeytinyağı",
+      "6 su bardağı sıcak su",
+      "Tuz, karabiber, pul biber"
+    ],
+    "yapilis": [
+      "Soğanları ince doğrayıp zeytinyağında kavurun.",
+      "Salçayı ekleyip birkaç dakika çevirin.",
+      "Pirinci ve sıcak suyu ekleyip 10 dakika pişirin.",
+      "Haşlanmış fasulyeyi ekleyip pirinç yumuşayana kadar 15 dakika daha pişirin.",
+      "Tuz, karabiber ve pul biberle tatlandırıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Haşlanmış fasulye, pirinç ve soğandan yapılan sade bir çorbadır; Feyzi Halıcı'nın İkinci Milletlerarası Yemek Kongresi kitabında anılır."
+  },
+  {
+    "id": "corba-111",
+    "baslik": "Van Kurut Aşı",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "200 gr kurut (kurutulmuş yoğurt)",
+      "4 su bardağı ılık su",
+      "Yarım su bardağı pilavlık bulgur",
+      "1 adet soğan",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Kurutu ufalayıp ılık suda 1-2 saat bekletin, sonra ezerek ya da blenderdan geçirerek çözün.",
+      "Bulguru 2 su bardağı suyla 10 dakika haşlayın.",
+      "Kurutlu suyu bulgura ekleyip sürekli karıştırarak kaynatın.",
+      "Soğanı tereyağında kavurup çorbaya ekleyin, tuzunu ayarlayın.",
+      "Tereyağında naneyi kızdırıp üzerine gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Kurutla yapılan, yoğurt çorbasına benzeyen bir çorbadır; geleneksel Van mutfağında bulunur."
+  },
+  {
+    "id": "corba-112",
+    "baslik": "Van Püşürük Aşı",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "300 gr kemikli kuzu eti",
+      "1 su bardağı ev eriştesi",
+      "1 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "8 su bardağı su",
+      "Tuz, karabiber, pul biber"
+    ],
+    "yapilis": [
+      "Kemikli eti suyla haşlayıp köpüğünü alın, yumuşayana kadar 1 saat pişirin.",
+      "Etleri kemiklerinden ayırıp didikleyin, suyunu süzün.",
+      "Soğanı tereyağında kavurup salçayı ekleyin, et suyunu katın.",
+      "Erişteleri ve didiklenmiş eti ekleyip erişteler yumuşayana kadar 15 dakika pişirin.",
+      "Tuz, karabiber ve pul biberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Van yöresel mutfağında yer alan erişteli ve etli bir çorbadır; aynı adla bir Artvin çorbası da vardır."
+  },
+  {
+    "id": "corba-113",
+    "baslik": "Muş Çorti Aşı",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "500 gr kuzu kol eti",
+      "1 su bardağı yarma (dövme buğday)",
+      "2 su bardağı çorti (lahana turşusu), doğranmış",
+      "1 su bardağı çorti turşusu suyu",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "8 su bardağı su",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Yarmayı bir gece ıslatın.",
+      "Kuzu kol etini suyla haşlayıp köpüğünü alın, yumuşayana kadar 1 saat pişirin.",
+      "Yarmayı ekleyip 30 dakika daha pişirin.",
+      "Tereyağında salçayı kavurup tencereye ekleyin; doğranmış çortiyi ve turşu suyunu katın.",
+      "Tuzunu kontrol edip 15 dakika pişirin, pul biberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Muş'un turşusu çorti, kuzu kol eti, yarma, tereyağı ve salçayla yapılan bir yemektir; ekşi lahana yemeğine benzer. Muş Çorti Aşı 2019'da coğrafi işaret almıştır."
+  },
+  {
+    "id": "corba-114",
+    "baslik": "Kayseri Kurşun Aşı Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı ince bulgur",
+      "3 yemek kaşığı irmik",
+      "1 adet yumurta",
+      "2 yemek kaşığı un",
+      "1 çay kaşığı kimyon",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "7 su bardağı sıcak su",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "İnce bulguru yarım su bardağı sıcak suyla ıslatıp 10 dakika bekletin.",
+      "Bulgura irmik, yumurta, un, kimyon ve tuzu ekleyip yoğurun.",
+      "Hamurdan nohut büyüklüğünde küçük toplar yuvarlayın.",
+      "Tereyağında salçayı ve pul biberi kavurup kalan sıcak suyu ekleyin, kaynayınca topları atın.",
+      "Kısık ateşte 15 dakika pişirip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "İnce bulgur, irmik, yumurta, un, kimyon, pul biber ve salçayla yapılan bir çorbadır; adını kurşun gibi küçük toplarından alır. Kayseri Kurşun Aşı Çorbası 2021'de coğrafi işaret almıştır."
+  },
+  {
+    "id": "corba-115",
+    "baslik": "Shoyu Ramen",
+    "porsiyon": 4,
+    "sure_dk": 180,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "4 porsiyon ramen eriştesi (yaklaşık 500 gr)",
+      "Et suyu için:",
+      "1 kg tavuk kemiği ya da kanat",
+      "500 gr dana kemiği",
+      "1 adet soğan",
+      "1 parça zencefil (4 cm)",
+      "4 diş sarımsak",
+      "3 dal yeşil soğan",
+      "Shoyu sosu için:",
+      "6 yemek kaşığı soya sosu",
+      "1 yemek kaşığı şeker",
+      "1 yemek kaşığı susam yağı",
+      "Dana chashu için:",
+      "500 gr dana döş (rulo yapılıp iple bağlanmış)",
+      "Yarım su bardağı soya sosu",
+      "2 yemek kaşığı şeker",
+      "Servis için:",
+      "4 adet rafadan yumurta (soya sosunda bekletilmiş)",
+      "Bambu filizi, nori, ince doğranmış yeşil soğan, balık keki (naruto, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kemikleri kaynatıp ilk suyunu dökün; temiz suyla soğan, zencefil, sarımsak ve yeşil soğanı ekleyip çok kısık ateşte 2,5-3 saat pişirin ve süzün.",
+      "Dana döşü tavada her yüzünü kızartın; soya sosu, şeker ve 1 su bardağı suyla kapağı kapalı, kısık ateşte 2 saat çevirerek pişirin. Soğuyunca ince dilimleyin.",
+      "Shoyu sosu malzemelerini karıştırıp kâselere paylaştırın; her kâseye 1,5 su bardağı sıcak et suyu ekleyin.",
+      "Erişteleri paketteki süre kadar haşlayıp iyice süzün ve kâselere koyun.",
+      "Üzerine dana dilimleri, ikiye kesilmiş yumurta, bambu filizi, nori ve yeşil soğanı dizip hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Tokyo usulü soya soslu ramendir; özgün tarifteki domuz chashu yerine dana döş kullanılmıştır."
+  },
+  {
+    "id": "corba-116",
+    "baslik": "Tavuk Tempuralı Udon (Toriten Udon)",
+    "porsiyon": 2,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 porsiyon udon eriştesi",
+      "Çorbası için:",
+      "3 su bardağı dashi ya da tavuk suyu",
+      "3 yemek kaşığı soya sosu",
+      "1 çay kaşığı şeker",
+      "Toriten için:",
+      "300 gr tavuk but (kuşbaşı)",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "Yarım su bardağı un",
+      "2 yemek kaşığı nişasta",
+      "Yarım su bardağı buzlu su",
+      "Kızartmak için sıvı yağ",
+      "Servis için:",
+      "Yeşil soğan, wakame yosunu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tavukları soya sosu ve zencefille 15 dakika marine edin.",
+      "Un, nişasta ve buzlu suyu kısaca, topaklı kalacak şekilde karıştırarak tempura hamuru yapın.",
+      "Tavukları hamura batırıp 170 °C yağda 4-5 dakika altın rengi olana kadar kızartın.",
+      "Dashi, soya sosu ve şekeri kaynatın; udon eriştesini ayrı suda haşlayıp süzün ve kâselere paylaştırın.",
+      "Eriştenin üzerine sıcak çorbayı dökün, çıtır tavukları ve doğranmış yeşil soğanı koyup hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Japonya'nın Oita yöresine özgü tavuk tempurası (toriten) ile yapılan udon çorbasıdır."
+  },
+  {
+    "id": "corba-117",
+    "baslik": "Samgyetang (Ginsengli Tavuk Çorbası)",
+    "porsiyon": 2,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet piliç (yarım kiloluk) ya da 1 küçük tavuk",
+      "Yarım su bardağı yapışkan pirinç (1 saat ıslatılmış)",
+      "2 adet taze ginseng kökü (ya da 1 yemek kaşığı kuru ginseng)",
+      "6 adet hünnap (kırmızı jujube)",
+      "6 diş sarımsak",
+      "1 parça zencefil (2 cm)",
+      "6 adet kestane (isteğe bağlı)",
+      "Servis için:",
+      "Tuz, karabiber, ince doğranmış yeşil soğan"
+    ],
+    "yapilis": [
+      "Piliçleri yıkayıp içlerini temizleyin.",
+      "Pirinci, birer ginseng kökünü, 2'şer hünnap ve sarımsağı piliçlerin içine doldurun; bacaklarını çaprazlayıp deriyi keserek ya da iple bağlayarak kapatın.",
+      "Piliçleri tencereye koyup kalan malzemeleri ekleyin ve üzerini suyla kaplayın.",
+      "Kaynayınca köpüğünü alıp kapağı kapalı, orta-kısık ateşte 1 saat pişirin.",
+      "Her pilici kendi kâsesinde suyuyla servis edin; masada tuz, karabiber ve yeşil soğanla tatlandırılır. Afiyet olsun!"
+    ],
+    "not": "Kore'de yazın en sıcak günlerinde 'sıcağı sıcakla yenmek' için içilen besleyici bir çorbadır."
+  },
+  {
+    "id": "corba-118",
+    "baslik": "Bouillabaisse",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "1,5 kg karışık balık (iskorpit, kırlangıç, dil, levrek; temizlenmiş, iri parçalar)",
+      "500 gr midye ve karides",
+      "6 yemek kaşığı zeytinyağı",
+      "1 adet soğan",
+      "1 adet pırasa",
+      "1 adet rezene (ya da 1 çay kaşığı rezene tohumu)",
+      "4 diş sarımsak",
+      "3 adet domates",
+      "1 adet portakalın kabuğu (bir şerit)",
+      "Bir tutam safran",
+      "2 dal kekik, 1 defne yaprağı",
+      "1,5 litre balık suyu",
+      "4 adet patates (kalın dilim)",
+      "Tuz, karabiber",
+      "Rouille ve servis için:",
+      "3 yemek kaşığı mayonez",
+      "1 diş sarımsak",
+      "1 çay kaşığı toz biber",
+      "Bir tutam safran",
+      "Baget dilimleri (kızartılmış)"
+    ],
+    "yapilis": [
+      "Geniş tencerede zeytinyağında doğranmış soğan, pırasa, rezene ve sarımsağı 8 dakika yumuşatın.",
+      "Doğranmış domates, portakal kabuğu, safran, kekik, defne ve balık suyunu ekleyip patatesleri koyun ve 15 dakika kaynatın.",
+      "Önce sert etli balıkları, 5 dakika sonra yumuşak balıkları ve deniz ürünlerini ekleyip 8-10 dakika daha pişirin; karıştırmayın, tencereyi sallayın.",
+      "Rouille için mayoneze ezilmiş sarımsak, toz biber ve safranı karıştırın.",
+      "Önce çorbayı rouille sürülmüş kızarmış ekmeklerle, ardından balıkları ve patatesleri ayrı tabakta servis edin. Afiyet olsun!"
+    ],
+    "not": "Marsilya balıkçılarının satılamayan kaya balıklarıyla yaptığı çorbadır."
+  },
+  {
+    "id": "corba-119",
+    "baslik": "Cullen Skink",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "iskoç",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr tütsülenmiş mezgit ya da morina fileto",
+      "1 adet soğan",
+      "2 adet patates (küp)",
+      "2 su bardağı süt",
+      "2 su bardağı su",
+      "1 adet defne yaprağı",
+      "30 gr tereyağı",
+      "Yarım su bardağı krema",
+      "2 yemek kaşığı kıyılmış frenk soğanı ya da maydanoz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Balığı su ve defne yaprağıyla 5 dakika haşlayın; balığı çıkarıp suyunu saklayın.",
+      "Tereyağında ince doğranmış soğanı 6 dakika renk almadan yumuşatın.",
+      "Patatesleri ve balık suyunu ekleyip 15 dakika patatesler yumuşayana kadar pişirin.",
+      "Sütü ekleyin; patateslerin bir kısmını kaşıkla ezerek çorbayı koyulaştırın.",
+      "Balığı iri parçalar halinde ve kremayı ekleyip ısıtın; karabiber ve frenk soğanıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "İskoçya'nın Moray kıyısındaki Cullen kasabasının tütsülenmiş balık çorbasıdır."
+  },
+  {
+    "id": "corba-120",
+    "baslik": "Istakoz Bisküsü",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet ıstakoz ya da 500 gr kabuklu karides",
+      "50 gr tereyağı",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 sap kereviz",
+      "2 diş sarımsak",
+      "2 yemek kaşığı domates salçası",
+      "3 yemek kaşığı pirinç",
+      "1 litre balık suyu",
+      "1 dal kekik, 1 defne yaprağı",
+      "1 su bardağı krema",
+      "Bir tutam kırmızı biber",
+      "1 yemek kaşığı limon suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Istakozları kaynar suda 6 dakika haşlayın; etini ayıklayıp kabuklarını saklayın.",
+      "Tereyağında kabukları 5 dakika kavurun; doğranmış soğan, havuç, kereviz ve sarımsağı ekleyip 8 dakika daha kavurun.",
+      "Salçayı, pirinci, balık suyunu, kekik ve defneyi ekleyip 30 dakika kaynatın.",
+      "Kabukları ve otları çıkarıp çorbayı blenderdan geçirin ve ince süzgeçten süzün.",
+      "Kremayı, ıstakoz etinin yarısını (küçük doğranmış), kırmızı biber, limon suyu ve tuzu ekleyip ısıtın; kalan etle süsleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Fransız mutfağında bisküye konyak eklenir; burada kullanılmamış, pirinç kıvam vermek için konmuştur."
+  },
+  {
+    "id": "corba-121",
+    "baslik": "Uha (Rus Balık Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg balık (levrek, sudak, somon; başlarıyla birlikte)",
+      "1 adet soğan (bütün)",
+      "1 adet havuç",
+      "1 adet maydanoz kökü ya da kereviz",
+      "3 adet patates (küp)",
+      "2 adet defne yaprağı",
+      "1 çay kaşığı tane karabiber",
+      "1 demet dereotu",
+      "Yarım demet yeşil soğan",
+      "Tuz",
+      "Limon dilimleri"
+    ],
+    "yapilis": [
+      "Balık başlarını ve kemiklerini bütün soğan, havuç, kök, defne ve karabiberle 2,5 litre suda 30 dakika kaynatıp süzün.",
+      "Süzülen suya patatesleri ve doğranmış havucu ekleyip 10 dakika pişirin.",
+      "Balık filetolarını iri parçalar halinde ekleyip 8-10 dakika, kaynatmadan pişirin.",
+      "Tuzla tatlandırıp bolca kıyılmış dereotu ve yeşil soğanı ekleyin.",
+      "Ocağı kapatıp 10 dakika demlendirin; limon dilimleri ve çavdar ekmeğiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Rus mutfağının en eski çorbalarındandır; geleneksel olarak nehir kıyısında açık ateşte pişirilir."
+  },
+  {
+    "id": "corba-122",
+    "baslik": "Minestrone",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 yemek kaşığı zeytinyağı",
+      "1 adet soğan",
+      "2 adet havuç",
+      "2 sap kereviz",
+      "2 diş sarımsak",
+      "1 adet kabak",
+      "2 adet patates",
+      "1 su bardağı doğranmış beyaz lahana ya da karalahana",
+      "1 su bardağı taze fasulye",
+      "1 kutu domates (400 gr)",
+      "1,5 litre sebze suyu",
+      "1 su bardağı haşlanmış barbunya ya da kuru fasulye",
+      "Yarım su bardağı küçük makarna (ditalini)",
+      "1 parça parmesan kabuğu (isteğe bağlı)",
+      "Fesleğen, rendelenmiş parmesan",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Zeytinyağında doğranmış soğan, havuç, kereviz ve sarımsağı 8 dakika yumuşatın.",
+      "Patates, kabak, lahana ve taze fasulyeyi ekleyip 5 dakika çevirin.",
+      "Domates, sebze suyu ve varsa parmesan kabuğunu ekleyip 25 dakika kaynatın.",
+      "Fasulyeyi ve makarnayı ekleyip makarna pişene kadar 10 dakika daha kaynatın; tuz ve karabiberle tatlandırın.",
+      "Fesleğen, bir tutam parmesan ve zeytinyağı gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Mevsiminde ne sebze varsa onunla yapılan İtalyan çorbasıdır; ertesi gün daha da lezzetlenir."
+  },
+  {
+    "id": "corba-123",
+    "baslik": "Gazpacho",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 kg çok olgun domates",
+      "1 adet salatalık",
+      "1 adet yeşil biber",
+      "Yarım kırmızı soğan",
+      "1 diş sarımsak",
+      "1 dilim bayat ekmek (kabuksuz)",
+      "Yarım su bardağı sızma zeytinyağı",
+      "2 yemek kaşığı şeri ya da üzüm sirkesi",
+      "1 çay kaşığı tuz",
+      "Servis için:",
+      "Küp doğranmış salatalık, biber, soğan ve kızarmış ekmek"
+    ],
+    "yapilis": [
+      "Domatesleri, salatalığı, biberi ve soğanı iri doğrayın.",
+      "Ekmeği biraz suyla ıslatıp sebzeler ve sarımsakla blendera koyun.",
+      "Pürüzsüz olana kadar çekin; çalışırken zeytinyağını ince ince ekleyin.",
+      "Sirke ve tuzla tatlandırıp isterseniz süzgeçten geçirin; buzdolabında en az 2 saat soğutun.",
+      "Buz gibi, üzerine küp sebzeler, kızarmış ekmek ve birkaç damla zeytinyağıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Endülüs'ün yaz sıcağında içilen soğuk çorbasıdır."
+  },
+  {
+    "id": "corba-124",
+    "baslik": "Vichyssoise (Soğuk Pırasa Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet pırasa (yalnız beyaz kısımları)",
+      "1 adet soğan",
+      "40 gr tereyağı",
+      "3 adet patates",
+      "1 litre sebze ya da tavuk suyu",
+      "1 su bardağı süt",
+      "1 su bardağı krema",
+      "Tuz, beyaz biber",
+      "Kıyılmış frenk soğanı (servis için)"
+    ],
+    "yapilis": [
+      "Pırasaları ve soğanı ince doğrayıp tereyağında renk almadan 10 dakika yumuşatın.",
+      "Doğranmış patatesleri ve suyu ekleyip 20 dakika patatesler dağılana kadar pişirin.",
+      "Blenderdan geçirip ince süzgeçten süzün.",
+      "Süt ve kremayı ekleyip tuz ve beyaz biberle tatlandırın; buzdolabında iyice soğutun.",
+      "Soğuk kâselerde, üzerine frenk soğanı serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Fransız kasabası Vichy'den gelse de New York'taki Ritz-Carlton'da bir Fransız aşçı tarafından yaratılmıştır."
+  },
+  {
+    "id": "corba-125",
+    "baslik": "Tom Yum",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "tay",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr iri karides (kabukları ayrı)",
+      "1 litre su",
+      "3 sap limon otu (ezilmiş, parçalanmış)",
+      "1 parça galangal ya da zencefil (4 cm, dilimlenmiş)",
+      "6 adet kafir limon yaprağı",
+      "200 gr istiridye ya da kültür mantarı",
+      "2 adet domates (dilimlenmiş)",
+      "3-4 adet kırmızı acı biber (ezilmiş)",
+      "2 yemek kaşığı Tay acı biber ezmesi (nam prik pao, isteğe bağlı)",
+      "3 yemek kaşığı balık sosu ya da soya sosu",
+      "3 adet misket limonunun suyu",
+      "1 çay kaşığı şeker",
+      "Kişniş yaprakları"
+    ],
+    "yapilis": [
+      "Karides kabuklarını suda 10 dakika kaynatıp süzerek çorba suyu hazırlayın.",
+      "Suya limon otu, galangal ve limon yapraklarını ekleyip 5 dakika kaynatın.",
+      "Mantar, domates ve acı biberi ekleyip 3 dakika pişirin; biber ezmesini karıştırın.",
+      "Karidesleri ekleyip pembeleşene kadar 2 dakika pişirin ve ocaktan alın.",
+      "Balık sosu, limon suyu ve şekerle ekşi-acı-tuzlu dengesini ayarlayın; kişnişle servis edin. Afiyet olsun!"
+    ],
+    "not": "Limon otu, galangal ve limon yaprakları koku içindir; yenmez, kâsede bırakılır."
+  },
+  {
+    "id": "corba-126",
+    "baslik": "Tom Kha Gai",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "tay",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr tavuk göğsü (ince dilimlenmiş)",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "2 su bardağı tavuk suyu",
+      "2 sap limon otu",
+      "1 parça galangal ya da zencefil (5 cm, dilimlenmiş)",
+      "5 adet kafir limon yaprağı",
+      "150 gr istiridye mantarı",
+      "2-3 adet kırmızı acı biber (ezilmiş)",
+      "3 yemek kaşığı balık sosu ya da soya sosu",
+      "2 adet misket limonunun suyu",
+      "1 çay kaşığı şeker",
+      "Kişniş"
+    ],
+    "yapilis": [
+      "Hindistan cevizi sütü ve tavuk suyunu limon otu, galangal ve limon yapraklarıyla kaynama noktasına getirin.",
+      "Kısık ateşte 5 dakika kokuların çıkması için bekletin.",
+      "Tavukları ve mantarları ekleyip 6-8 dakika, tavuk pişene kadar kaynatmadan pişirin.",
+      "Acı biberi ekleyip ocaktan alın.",
+      "Balık sosu, limon suyu ve şekerle tatlandırıp kişnişle servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'galangallı tavuk çorbası' anlamına gelir; tom yum'un daha yumuşak, kremamsı kardeşidir."
+  },
+  {
+    "id": "corba-127",
+    "baslik": "Miso Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 su bardağı dashi ya da sebze suyu",
+      "3 yemek kaşığı miso ezmesi",
+      "150 gr tofu (küçük küp)",
+      "1 yemek kaşığı kurutulmuş wakame yosunu",
+      "2 dal yeşil soğan (ince doğranmış)"
+    ],
+    "yapilis": [
+      "Wakame yosununu 5 dakika suda bekletip süzün.",
+      "Dashiyi kaynama noktasına getirip ocağı kısın.",
+      "Miso ezmesini bir kepçe sıcak suyla ayrı kapta pürüzsüz olana kadar açın.",
+      "Tofu ve wakameyi tencereye ekleyip 1 dakika ısıtın; miso karışımını ekleyip karıştırın, artık kaynatmayın.",
+      "Yeşil soğan serpip hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Miso kaynatılırsa kokusu ve faydalı mayaları kaybolur."
+  },
+  {
+    "id": "corba-128",
+    "baslik": "Ekşi Acı Çorba",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "150 gr tavuk göğsü (ince şerit)",
+      "1 litre tavuk suyu",
+      "6 adet kuru şitake mantarı (ıslatılmış, şerit)",
+      "100 gr tofu (şerit)",
+      "Yarım su bardağı bambu filizi (şerit, isteğe bağlı)",
+      "3 yemek kaşığı pirinç sirkesi ya da elma sirkesi",
+      "2 yemek kaşığı soya sosu",
+      "1 çay kaşığı beyaz biber",
+      "1 çay kaşığı şeker",
+      "3 yemek kaşığı nişasta (yarım su bardağı suyla açılmış)",
+      "1 adet yumurta (çırpılmış)",
+      "1 çay kaşığı susam yağı",
+      "1 çay kaşığı acı biber yağı (isteğe bağlı)",
+      "2 dal yeşil soğan"
+    ],
+    "yapilis": [
+      "Tavuk suyunu kaynatıp tavuk, mantar ve bambu filizini ekleyerek 5 dakika pişirin.",
+      "Tofuyu, soya sosunu, şekeri ve beyaz biberi ekleyin.",
+      "Nişastalı suyu karıştırarak ekleyin ve çorba koyulaşana kadar 2 dakika kaynatın.",
+      "Ocağı kapatıp yumurtayı ince bir şerit halinde dökün ve hafifçe karıştırarak ipliksi tanecikler oluşturun.",
+      "Sirke, susam yağı ve acı biber yağını ekleyip yeşil soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Ekşiliği sirkeden, acılığı beyaz biberden gelir; sirke en son eklenirse kokusu korunur."
+  },
+  {
+    "id": "corba-129",
+    "baslik": "Yumurtalı Çin Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "vejetaryen",
+      "pratik",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 litre tavuk ya da sebze suyu",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "Yarım çay kaşığı zerdeçal (renk için, isteğe bağlı)",
+      "2 yemek kaşığı nişasta (4 yemek kaşığı suyla açılmış)",
+      "3 adet yumurta",
+      "1 çay kaşığı susam yağı",
+      "Beyaz biber, tuz",
+      "Yarım su bardağı mısır taneleri (isteğe bağlı)",
+      "2 dal yeşil soğan"
+    ],
+    "yapilis": [
+      "Çorba suyunu zencefil, zerdeçal ve mısırla kaynatın.",
+      "Nişastalı suyu ekleyip çorba hafif koyulaşana kadar karıştırın.",
+      "Yumurtaları ayrı kapta çırpın.",
+      "Çorbayı bir yöne doğru çevirirken yumurtayı çatal üzerinden ince bir şerit halinde akıtın; ipek gibi şeritler oluşacak.",
+      "Susam yağı, tuz, beyaz biber ve yeşil soğanla hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-130",
+    "baslik": "Pho (Vietnam Erişte Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 240,
+    "etiketler": [
+      "dünya mutfağı",
+      "vietnam",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,5 kg dana ilik kemiği ve incik",
+      "500 gr dana bonfile ya da kontrfile (çok ince dilimlenmiş, çiğ)",
+      "300 gr dana köftesi (bò viên, hazır ya da ev yapımı; ikiye kesilmiş)",
+      "2 adet soğan (ikiye kesilmiş)",
+      "1 parça zencefil (8 cm)",
+      "Baharat için:",
+      "4 adet yıldız anason",
+      "1 adet tarçın çubuğu",
+      "6 adet karanfil",
+      "1 yemek kaşığı kişniş tohumu",
+      "1 çay kaşığı rezene tohumu",
+      "3 yemek kaşığı balık sosu",
+      "1 yemek kaşığı şeker",
+      "Servis için:",
+      "400 gr yassı pirinç eriştesi",
+      "Fasulye filizi, Tay fesleğeni, kişniş, nane",
+      "Misket limonu, acı biber dilimleri, hoisin ve sriracha sosları"
+    ],
+    "yapilis": [
+      "Kemikleri kaynar suda 10 dakika haşlayıp yıkayın; soğan ve zencefili ocak ateşinde ya da fırın ızgarasında kararana kadar közleyin.",
+      "Baharatları kuru tavada kavurup tülbente bağlayın; kemikler, közlenmiş soğan-zencefil ve 4 litre suyla en az 3 saat çok kısık ateşte, köpüğünü alarak kaynatın.",
+      "Suyu süzüp balık sosu, şeker ve tuzla tatlandırın.",
+      "Erişteleri paketteki gibi haşlayıp kâselere paylaştırın; üzerine çiğ et dilimlerini ve çorba suyunda 5 dakika haşladığınız köfteleri yerleştirin.",
+      "Fokur fokur kaynayan suyu etlerin üzerine döküp pişirin; yeşillikler, filiz, limon ve soslarla masada tatlandırarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Vietnam'da kahvaltıda bile yenen ulusal çorbadır; berrak suyu sabırla kaynatmanın sırrıdır."
+  },
+  {
+    "id": "corba-131",
+    "baslik": "Borş Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "ukrayna",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr kemikli dana eti",
+      "3 adet pancar (jülyen)",
+      "1 adet havuç (jülyen)",
+      "1 adet soğan",
+      "3 adet patates (küp)",
+      "Çeyrek beyaz lahana (ince doğranmış)",
+      "2 yemek kaşığı domates salçası",
+      "2 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı elma sirkesi",
+      "1 çay kaşığı şeker",
+      "3 diş sarımsak",
+      "2 adet defne yaprağı",
+      "1 demet dereotu",
+      "Tuz, karabiber",
+      "Ekşi krema (servis için)"
+    ],
+    "yapilis": [
+      "Eti 2,5 litre suda defne yaprağıyla 1,5 saat haşlayıp kemiklerinden ayırın ve suyuna geri koyun.",
+      "Yağda soğan ve havucu 5 dakika kavurun; pancarı, salçayı, sirkeyi ve şekeri ekleyip 10 dakika pişirin.",
+      "Patatesleri et suyuna ekleyip 10 dakika, ardından lahanayı ekleyip 5 dakika pişirin.",
+      "Pancarlı karışımı ekleyip 10 dakika kaynatın; ezilmiş sarımsak, dereotu, tuz ve karabiberle tatlandırın.",
+      "Ocağı kapatıp 15 dakika dinlendirin; kâselere bir kaşık ekşi krema ve dereotuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Ukrayna'nın ulusal yemeğidir; sirke pancarın canlı kırmızı rengini korur."
+  },
+  {
+    "id": "corba-132",
+    "baslik": "Ribollita (Toskana Ekmek Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan"
+    ],
+    "malzemeler": [
+      "5 yemek kaşığı zeytinyağı",
+      "1 adet soğan",
+      "2 adet havuç",
+      "2 sap kereviz",
+      "3 diş sarımsak",
+      "1 demet karalahana (kabaca doğranmış)",
+      "Çeyrek beyaz lahana",
+      "2 adet patates",
+      "1 kutu domates (400 gr)",
+      "2 su bardağı haşlanmış nohut ve kuru fasulye karışımı",
+      "1,5 litre sebze suyu",
+      "1 dal biberiye, 1 dal kekik",
+      "4 dilim bayat köy ekmeği",
+      "Tuz, karabiber",
+      "Sızma zeytinyağı (servis için)"
+    ],
+    "yapilis": [
+      "Zeytinyağında soğan, havuç, kereviz ve sarımsağı 10 dakika yumuşatın.",
+      "Lahanaları, patatesleri, domatesi ve otları ekleyip 5 dakika çevirin; sebze suyunu ekleyip 30 dakika kaynatın.",
+      "Baklagillerin yarısını ezip, kalanını bütün olarak çorbaya ekleyin ve 10 dakika daha pişirin.",
+      "Bayat ekmekleri parçalara ayırıp çorbaya ekleyin ve dağılana kadar karıştırın; çorba çok koyu olmalı.",
+      "Bir gece dinlendirip ertesi gün yeniden ısıtın ('ribollita' = yeniden kaynatılmış); bolca zeytinyağı gezdirip yanında köy ekmeği dilimleriyle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "corba-133",
+    "baslik": "Stracciatella Çorbası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "tavuk",
+      "pratik"
+    ],
+    "malzemeler": [
+      "1,2 litre ev yapımı tavuk suyu",
+      "3 adet yumurta",
+      "40 gr parmesan (ince rendelenmiş)",
+      "2 yemek kaşığı irmik ya da galeta unu",
+      "1 yemek kaşığı kıyılmış maydanoz",
+      "Bir tutam muskat",
+      "Yarım limonun kabuğu rendesi",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavuk suyunu kaynama noktasına getirip tuzla tatlandırın.",
+      "Yumurtaları parmesan, irmik, maydanoz, muskat ve limon kabuğuyla çırpın.",
+      "Suyu kısık kaynar halde tutarak yumurta karışımını yavaşça dökün.",
+      "Çatalla nazikçe karıştırarak yumurtanın küçük 'paçavralar' halinde pişmesini sağlayın; 1-2 dakika pişirin.",
+      "Karabiber ve ekstra parmesanla hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı İtalyanca 'küçük paçavralar' anlamına gelir; Roma'da Paskalya ve Noel'de içilir."
+  },
+  {
+    "id": "corba-134",
+    "baslik": "Avgolemono (Yunan Terbiyeli Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "yunan",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr tavuk göğsü ya da but",
+      "1,5 litre tavuk suyu",
+      "Yarım su bardağı pirinç ya da orzo şehriye",
+      "3 adet yumurta",
+      "2 adet limonun suyu",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Dereotu, limon dilimleri",
+      "Kızarmış ekmek küpleri"
+    ],
+    "yapilis": [
+      "Tavukları tavuk suyunda 25 dakika haşlayıp çıkarın ve didikleyin.",
+      "Suya pirinci ekleyip 15 dakika yumuşayana kadar pişirin.",
+      "Yumurtaları köpürene kadar çırpıp limon suyunu ekleyin.",
+      "Sıcak çorba suyundan kepçe kepçe yumurtaya ekleyip sürekli çırparak ılıtın, sonra karışımı tencereye dökün.",
+      "Tavuğu ekleyip kaynatmadan 3-4 dakika, çorba ipek gibi koyulaşana kadar karıştırın; kızarmış ekmek küpleri, dereotu ve limon dilimiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Bizim terbiyeli çorbalarımızın Yunan akrabasıdır; limon oranı daha yüksektir."
+  },
+  {
+    "id": "corba-135",
+    "baslik": "Harira",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "fas",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "300 gr kuzu ya da dana eti (küçük küp)",
+      "1 su bardağı haşlanmış nohut",
+      "Yarım su bardağı yeşil mercimek",
+      "1 adet soğan",
+      "2 sap kereviz (yapraklarıyla)",
+      "1 demet kişniş",
+      "1 demet maydanoz",
+      "2 yemek kaşığı tereyağı",
+      "1 kutu rendelenmiş domates (400 gr)",
+      "2 yemek kaşığı domates salçası",
+      "1 çay kaşığı zencefil",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı tarçın",
+      "Yarım çay kaşığı karabiber",
+      "Bir tutam safran",
+      "3 yemek kaşığı tel şehriye ya da pirinç",
+      "3 yemek kaşığı un (1 su bardağı suyla açılmış)",
+      "Limon dilimleri ve hurma (servis için)"
+    ],
+    "yapilis": [
+      "Tereyağında eti, doğranmış soğanı, kerevizi ve baharatları 5 dakika kavurun.",
+      "Kıyılmış yeşilliklerin yarısını, domatesi, salçayı, mercimeği ve 2 litre suyu ekleyip 45 dakika kaynatın.",
+      "Nohutu ve şehriyeyi ekleyip 10 dakika pişirin.",
+      "Unlu suyu sürekli karıştırarak ekleyin ve çorba ipeksi bir kıvama gelene kadar 10 dakika kaynatın.",
+      "Kalan yeşillikleri ekleyip limon dilimleri ve hurmayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Fas'ta Ramazan iftarlarının vazgeçilmezidir; orucu hurma ve harira ile açmak gelenektir."
+  },
+  {
+    "id": "corba-136",
+    "baslik": "Mulligatawny",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "300 gr tavuk göğsü (küp)",
+      "1 su bardağı kırmızı mercimek",
+      "2 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 sap kereviz",
+      "1 adet ekşi elma (rendelenmiş)",
+      "2 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "2 yemek kaşığı köri tozu",
+      "1,5 litre tavuk suyu",
+      "1 su bardağı hindistan cevizi sütü",
+      "1 yemek kaşığı limon suyu",
+      "Yarım su bardağı haşlanmış pirinç (servis için)",
+      "Kişniş, tuz"
+    ],
+    "yapilis": [
+      "Tereyağında soğan, havuç ve kerevizi 6 dakika yumuşatın; sarımsak, zencefil ve köriyi ekleyip 1 dakika kavurun.",
+      "Mercimek, elma ve tavuk suyunu ekleyip 25 dakika pişirin.",
+      "Çorbayı blenderdan geçirin.",
+      "Tavuk küplerini ve hindistan cevizi sütünü ekleyip 10 dakika, tavuk pişene kadar kaynatın.",
+      "Limon suyu ve tuzla tatlandırıp her kâseye bir kaşık pilav ve kişnişle servis edin. Afiyet olsun!"
+    ],
+    "not": "Tamilce 'biberli su' anlamına gelir; İngiliz sömürge döneminde Hint mutfağından İngiliz sofralarına geçmiştir."
+  },
+  {
+    "id": "corba-137",
+    "baslik": "Mısırlı Chowder",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 su bardağı mısır tanesi (taze ya da dondurulmuş)",
+      "3 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "2 sap kereviz",
+      "1 adet kırmızı biber",
+      "3 adet patates (küp)",
+      "1 litre sebze suyu",
+      "1 su bardağı süt",
+      "1 su bardağı krema",
+      "1 çay kaşığı kekik",
+      "Yarım çay kaşığı isli toz biber",
+      "Tuz, karabiber",
+      "Frenk soğanı (servis için)"
+    ],
+    "yapilis": [
+      "Tereyağında soğan, kereviz ve biberi 6 dakika yumuşatın.",
+      "Patatesleri, mısırın 3/4'ünü, kekiği ve sebze suyunu ekleyip 15 dakika pişirin.",
+      "Çorbanın yaklaşık üçte birini blenderdan geçirip tencereye geri dökün.",
+      "Süt, krema ve kalan mısırı ekleyip 5 dakika kaynatmadan ısıtın.",
+      "Tuz, karabiber ve isli biberle tatlandırıp frenk soğanıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuzeydoğu Amerika'nın koyu, kremalı chowder çorbalarının mısırlı halidir."
+  },
+  {
+    "id": "corba-138",
+    "baslik": "İsveç Usulü Bezelye Çorbası ve Pankek",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "isveç",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "2 su bardağı sarı ya da yeşil kuru bezelye (bir gece ıslatılmış)",
+      "1 adet soğan",
+      "400 gr dana döş ya da dana incik",
+      "1,5 litre su",
+      "1 çay kaşığı mercanköşk",
+      "1 çay kaşığı kekik",
+      "Tuz, karabiber",
+      "Hardal (servis için)",
+      "İnce pankek için:",
+      "1 su bardağı un",
+      "2 su bardağı süt",
+      "2 adet yumurta",
+      "2 yemek kaşığı eritilmiş tereyağı",
+      "Bir tutam tuz",
+      "Çilek ya da yaban mersini reçeli, krema (servis için)"
+    ],
+    "yapilis": [
+      "Bezelyeyi suyla kaynatıp köpüğünü alın; doğranmış soğanı, eti, mercanköşk ve kekiği ekleyip kapağı aralık 1,5 saat, bezelyeler dağılana kadar pişirin.",
+      "Eti çıkarıp küçük doğrayın ve çorbaya geri koyun; tuz ve karabiberle tatlandırın.",
+      "Pankek malzemelerini pürüzsüz olana kadar çırpıp 15 dakika dinlendirin.",
+      "Yağlanmış tavada ince pankekleri her yüzü 1'er dakika pişirin.",
+      "Çorbayı bir kaşık hardalla, ardından pankekleri reçel ve krema ile servis edin. Afiyet olsun!"
+    ],
+    "not": "İsveç'te perşembe akşamları bezelye çorbasının ardından pankek yenmesi yüzyıllık bir okul ve ordu geleneğidir; özgün tarifteki domuz eti yerine dana kullanılmıştır."
+  },
+  {
+    "id": "corba-139",
+    "baslik": "Solyanka",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "300 gr haşlanmış dana eti (şerit)",
+      "150 gr dana sucuk ya da dana sosis (şerit)",
+      "100 gr hindi füme (şerit)",
+      "1,5 litre et suyu",
+      "2 adet soğan",
+      "4 adet kornişon turşu (şerit) ve yarım su bardağı turşu suyu",
+      "2 yemek kaşığı domates salçası",
+      "2 yemek kaşığı sıvı yağ",
+      "10 adet siyah zeytin",
+      "1 yemek kaşığı kapari",
+      "1 adet limon",
+      "2 adet defne yaprağı",
+      "Dereotu",
+      "Ekşi krema (servis için)"
+    ],
+    "yapilis": [
+      "Yağda doğranmış soğanı yumuşatıp salçayı ekleyerek 2 dakika kavurun.",
+      "Turşu şeritlerini ekleyip 3 dakika çevirin.",
+      "Et suyunu, etleri, sucuk ve hindi fümeyi, defneyi ekleyip 15 dakika kaynatın.",
+      "Turşu suyu, zeytin ve kapariyi ekleyip 5 dakika daha pişirin; tadına göre tuz ekleyin.",
+      "Kâselere birer limon dilimi, ekşi krema ve dereotu koyarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Rus mutfağının ekşi, tuzlu ve zengin etli çorbasıdır; turşu ve limon ona karakterini verir."
+  },
+  {
+    "id": "corba-140",
+    "baslik": "Şçi (Rus Lahana Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr kemikli dana eti",
+      "Yarım baş beyaz lahana ya da 2 su bardağı lahana turşusu",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 adet maydanoz kökü ya da kereviz",
+      "3 adet patates",
+      "2 adet domates",
+      "2 yemek kaşığı tereyağı",
+      "2 adet defne yaprağı",
+      "3 diş sarımsak",
+      "Dereotu",
+      "Tuz, karabiber",
+      "Ekşi krema (servis için)"
+    ],
+    "yapilis": [
+      "Eti 2,5 litre suda defneyle 1 saat haşlayıp etini kemikten ayırın.",
+      "Tereyağında doğranmış soğan, havuç ve kökü kavurun; rendelenmiş domatesi ekleyip 5 dakika pişirin.",
+      "Et suyuna patatesleri ve doğranmış lahanayı ekleyip 15 dakika pişirin.",
+      "Sebzeli kavurmayı ve eti ekleyip 10 dakika daha kaynatın; sarımsak, tuz ve karabiberle tatlandırın.",
+      "Dereotu ve ekşi kremayla, çavdar ekmeği eşliğinde servis edin. Afiyet olsun!"
+    ],
+    "not": "Rusların 'şçi ve kaşa, işte bizim yemeğimiz' diye andığı en eski halk çorbasıdır."
+  },
+  {
+    "id": "corba-141",
+    "baslik": "Okroşka (Soğuk Ayranlı Çorba)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet haşlanmış patates (küçük küp)",
+      "4 adet haşlanmış yumurta (küçük küp)",
+      "2 adet salatalık (küçük küp)",
+      "6 adet kırmızı turp (küçük küp)",
+      "150 gr hindi füme ya da haşlanmış dana dil (küçük küp)",
+      "1 demet yeşil soğan",
+      "1 demet dereotu",
+      "1 litre kefir ya da ayran",
+      "Yarım su bardağı soğuk maden suyu",
+      "2 yemek kaşığı ekşi krema",
+      "1 çay kaşığı hardal",
+      "1 yemek kaşığı limon suyu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Patates, yumurta, salatalık, turp ve hindi fümeyi küçük küpler halinde doğrayıp büyük bir kâseye alın.",
+      "Yeşil soğan ve dereotunu ince kıyıp bir tutam tuzla ezerek ekleyin.",
+      "Kefiri maden suyu, ekşi krema, hardal ve limon suyuyla çırpın.",
+      "Sebzeleri sıvıyla karıştırıp tuz ve karabiberle tatlandırın.",
+      "Buzdolabında 30 dakika soğutup buz gibi servis edin. Afiyet olsun!"
+    ],
+    "not": "Rusya'nın yaz çorbasıdır; geleneksel olarak ekmekten mayalanan kvas ile de yapılır, burada kefir kullanılmıştır."
+  },
+  {
+    "id": "corba-142",
+    "baslik": "Aş Reşte",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "iran",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı nohut (ıslatılmış)",
+      "Yarım su bardağı barbunya (ıslatılmış)",
+      "Yarım su bardağı yeşil mercimek",
+      "200 gr reşte (ince erişte) ya da tel erişte",
+      "2 demet ıspanak",
+      "1 demet maydanoz",
+      "1 demet kişniş",
+      "1 demet dereotu",
+      "1 demet yeşil soğan",
+      "3 adet soğan",
+      "4 diş sarımsak",
+      "1 çay kaşığı zerdeçal",
+      "4 yemek kaşığı sıvı yağ",
+      "1 su bardağı kaşk ya da süzme yoğurt",
+      "2 yemek kaşığı kuru nane",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Nohut ve barbunyayı 2,5 litre suda 1 saat haşlayın; mercimeği ekleyip 20 dakika daha pişirin.",
+      "Soğanların ikisini ince dilimleyip yağda koyu kızarana kadar kavurun; yarısını süsleme için ayırın, zerdeçal ve sarımsağın yarısını ekleyip tencereye aktarın.",
+      "İnce kıyılmış tüm yeşillikleri ekleyip 20 dakika pişirin.",
+      "Erişteyi ekleyip 10 dakika, çorba koyulaşana kadar pişirin; tuz ve karabiberle tatlandırın.",
+      "Kalan soğan ve sarımsağı yağda kavurup kuru naneyi ekleyin; çorbayı kâselere alıp kaşk, kızarmış soğan ve naneli yağla süsleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "İran'da Nevruz'da ve yolculuğa çıkanlar için pişirilir; erişte yeni bir yolun başlangıcını simgeler."
+  },
+  {
+    "id": "corba-143",
+    "baslik": "Limonlu Tavuk Çorbası (Sopa de Lima)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr tavuk göğsü",
+      "1,5 litre tavuk suyu",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "2 adet domates",
+      "3 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kekik",
+      "Yarım çay kaşığı tarçın",
+      "4 adet karanfil",
+      "3 adet misket limonunun suyu ve 1 limonun dilimleri",
+      "Kişniş",
+      "Tuz",
+      "Servis için:",
+      "Şerit kesilip kızartılmış mısır tortilla",
+      "Avokado"
+    ],
+    "yapilis": [
+      "Tavuğu tavuk suyunda kekik, tarçın ve karanfille 25 dakika haşlayıp didikleyin.",
+      "Yağda doğranmış soğan, biber ve sarımsağı yumuşatın; doğranmış domatesi ekleyip 5 dakika pişirin.",
+      "Sebzeleri tavuk suyuna ekleyip 10 dakika kaynatın; tavuğu geri koyun.",
+      "Limon suyunu ve dilimlerini ekleyip 2 dakika daha pişirin, tuzla tatlandırın.",
+      "Kâselere çıtır tortilla şeritleri koyup çorbayı dökün; kişniş ve avokadoyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Meksika'nın Yucatán yarımadasının çorbasıdır; özgün tarif yerel ekşi 'lima' ile yapılır."
+  },
+  {
+    "id": "corba-144",
+    "baslik": "Caldo Verde",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "portekiz",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "5 adet patates",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "1,5 litre su ya da sebze suyu",
+      "1 demet karalahana (çok ince şeritler)",
+      "200 gr dana sucuk (ince dilimlenmiş)",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Zeytinyağının yarısında doğranmış soğan ve sarımsağı yumuşatın.",
+      "Doğranmış patatesleri ve suyu ekleyip 20 dakika patatesler dağılana kadar pişirin.",
+      "Çorbayı blenderdan geçirip pürüzsüz hale getirin.",
+      "Karalahanayı ekleyip 5 dakika pişirin; ayrı tavada sucukları kızartıp yarısını çorbaya ekleyin.",
+      "Kâselere alıp kalan sucuk dilimleri ve birkaç damla zeytinyağıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Portekiz'in kuzeyinin ulusal çorbasıdır; özgün tarifteki domuz sucuğu (chouriço) yerine dana sucuk kullanılmıştır."
+  },
+  {
+    "id": "corba-145",
+    "baslik": "Ajiaco (Kolombiya Tavuk Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "800 gr tavuk göğsü ve but",
+      "3 adet mısır koçanı (üçe bölünmüş)",
+      "500 gr sarı etli küçük patates",
+      "500 gr beyaz patates",
+      "2 adet yeşil soğan",
+      "2 diş sarımsak",
+      "1 demet kişniş",
+      "2 yemek kaşığı kuru guasca otu (bulunmazsa kekik ve maydanoz)",
+      "2,5 litre su",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Krema, kapari, avokado dilimleri, pilav"
+    ],
+    "yapilis": [
+      "Tavukları su, yeşil soğan, sarımsak ve kişniş saplarıyla 30 dakika haşlayın; tavukları çıkarıp didikleyin.",
+      "Suya dilimlenmiş beyaz patatesleri ekleyip 20 dakika, dağılıp çorbayı koyulaştırana kadar pişirin.",
+      "Sarı patatesleri ve mısırları ekleyip 20 dakika daha pişirin.",
+      "Guasca otunu ve tavukları ekleyip 5 dakika kaynatın; tuz ve karabiberle tatlandırın.",
+      "Kâselere birer mısır koyup çorbayı dökün; krema, kapari, avokado ve pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Bogotá'nın simge yemeğidir; üç farklı patates çorbaya kıvamını verir."
+  },
+  {
+    "id": "corba-146",
+    "baslik": "Karidesli Sinigang",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "filipin",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr iri karides (kabuklu)",
+      "1,5 litre su",
+      "1 adet soğan",
+      "2 adet domates",
+      "1 adet beyaz turp (daikon, halka)",
+      "1 adet patlıcan (dilimlenmiş)",
+      "1 su bardağı börülce ya da taze fasulye",
+      "2 adet uzun yeşil biber",
+      "2 su bardağı ıspanak ya da su teresi",
+      "3 yemek kaşığı demirhindi ezmesi ya da 4 yemek kaşığı limon suyu",
+      "2 yemek kaşığı balık sosu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Suyu dörde bölünmüş soğan ve domatesle kaynatıp 10 dakika pişirin.",
+      "Turpu ekleyip 5 dakika, patlıcan ve börülceyi ekleyip 5 dakika daha pişirin.",
+      "Demirhindi ezmesini bir kepçe çorba suyunda açıp tencereye ekleyin.",
+      "Karidesleri ve biberleri ekleyip 3 dakika pişirin; ıspanağı ekleyip ocağı kapatın.",
+      "Balık sosu ve tuzla ekşi-tuzlu dengesini ayarlayıp sıcak pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Filipinler'in ekşi çorbasıdır; ekşiliğini demirhindiden alır."
+  },
+  {
+    "id": "corba-147",
+    "baslik": "Köri Laksa",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "malezya",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "300 gr pirinç eriştesi ya da sarı yumurtalı erişte",
+      "300 gr karides",
+      "300 gr tavuk göğsü (ince dilimlenmiş)",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "3 su bardağı tavuk suyu",
+      "4 yemek kaşığı laksa ezmesi ya da kırmızı köri ezmesi",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı balık sosu",
+      "1 çay kaşığı şeker",
+      "100 gr kızartılmış tofu (küp)",
+      "Servis için:",
+      "2 adet haşlanmış yumurta (ikiye kesilmiş)",
+      "Fasulye filizi, nane ya da Vietnam kişnişi",
+      "Sambal, misket limonu"
+    ],
+    "yapilis": [
+      "Yağda laksa ezmesini 3 dakika kokusu çıkana kadar kavurun.",
+      "Tavuk suyu ve hindistan cevizi sütünü ekleyip kaynatın; balık sosu ve şekerle tatlandırın.",
+      "Tavukları ekleyip 5 dakika, karidesleri ve tofuyu ekleyip 3 dakika daha pişirin.",
+      "Erişteleri ayrı haşlayıp kâselere paylaştırın.",
+      "Üzerine çorbayı dökün; yumurta, fasulye filizi, nane, sambal ve limonla servis edin. Afiyet olsun!"
+    ],
+    "not": "Malezya ve Singapur'un Çin-Malay 'Peranakan' mutfağından gelen baharatlı erişte çorbasıdır."
+  },
+  {
+    "id": "corba-148",
+    "baslik": "Sambar",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 su bardağı sarı mercimek (toor dal) ya da kırmızı mercimek",
+      "1 adet soğan",
+      "2 adet domates",
+      "1 adet havuç",
+      "1 adet patlıcan ya da kabak",
+      "1 su bardağı bamya ya da taze fasulye",
+      "2 yemek kaşığı sambar baharatı (kişniş, kimyon, çemen, kuru biber karışımı)",
+      "2 yemek kaşığı demirhindi ezmesi",
+      "Yarım çay kaşığı zerdeçal",
+      "Tavlamak için:",
+      "2 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı hardal tohumu",
+      "2 adet kuru kırmızı biber",
+      "10 yaprak köri yaprağı",
+      "Bir tutam asafoetida (isteğe bağlı)",
+      "Kişniş, tuz"
+    ],
+    "yapilis": [
+      "Mercimeği zerdeçal ve 3 su bardağı suyla 25 dakika, tamamen dağılana kadar pişirip ezin.",
+      "Doğranmış sebzeleri ve soğanı 2 su bardağı suyla 10 dakika haşlayın.",
+      "Domatesi, sambar baharatını, demirhindiyi ve tuzu ekleyip 5 dakika pişirin; mercimeği ekleyip 10 dakika birlikte kaynatın.",
+      "Küçük tavada yağı kızdırıp hardal tohumlarını patlatın; kuru biber, köri yaprakları ve asafoetidayı ekleyip 30 saniye kavurun.",
+      "Tavlamayı çorbaya döküp kişniş serpin; pilav, idli ya da dosa ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Hindistan'da hemen her öğünün parçası olan sebzeli, ekşimsi mercimek çorbasıdır."
+  },
+  {
+    "id": "corba-149",
+    "baslik": "Tavuklu Gumbo",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "800 gr tavuk but (kemiksiz, küp)",
+      "250 gr dana sucuk ya da dana sosis (halka)",
+      "300 gr karides",
+      "Yarım su bardağı sıvı yağ",
+      "Yarım su bardağı un",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "2 sap kereviz",
+      "4 diş sarımsak",
+      "1 kutu domates (400 gr)",
+      "1,5 litre tavuk suyu",
+      "1 su bardağı bamya (dilimlenmiş)",
+      "2 çay kaşığı Cajun baharatı",
+      "2 adet defne yaprağı",
+      "1 çay kaşığı kekik",
+      "Tuz, karabiber, acı sos",
+      "Yeşil soğan ve beyaz pilav (servis için)"
+    ],
+    "yapilis": [
+      "Döküm tencerede yağ ve unu kısık ateşte sürekli karıştırarak 25-30 dakika, çikolata rengi bir 'roux' olana kadar kavurun.",
+      "Doğranmış soğan, biber ve kereviz ('kutsal üçlü') ile sarımsağı ekleyip 8 dakika kavurun.",
+      "Tavuk suyunu azar azar ekleyip pürüzsüz olana kadar karıştırın; domates, baharatlar, tavuk ve sucuğu ekleyip 1 saat kaynatın.",
+      "Bamyayı ekleyip 15 dakika, karidesleri ekleyip 5 dakika daha pişirin; tuz ve acı sosla tatlandırın.",
+      "Kâselere bir kepçe pilav koyup gumboyu dökün; yeşil soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Louisiana'nın Kreol ve Cajun mutfaklarının simgesidir; özgün tarifteki domuz sosisi (andouille) yerine dana sucuk kullanılmıştır."
+  },
+  {
+    "id": "corba-150",
+    "baslik": "Harço (Cevizli Gürcü Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "kafkas",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr kemikli dana döş ya da incik",
+      "Yarım su bardağı pirinç",
+      "2 adet soğan",
+      "4 diş sarımsak",
+      "1 su bardağı ceviz içi (dövülmüş)",
+      "3 yemek kaşığı tkemali (ekşi erik sosu) ya da 2 yemek kaşığı nar ekşisi",
+      "2 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "1 çay kaşığı hmeli suneli ya da çemen ve kişniş karışımı",
+      "1 çay kaşığı tatlı toz biber",
+      "1 adet kırmızı acı biber",
+      "1 demet kişniş",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Eti 2,5 litre suda 1,5 saat haşlayıp küçük parçalara ayırın; suyunu süzün.",
+      "Tereyağında doğranmış soğanları yumuşatıp salçayı ekleyerek 2 dakika kavurun.",
+      "Pirinci, kavrulmuş soğanı ve eti et suyuna ekleyip 15 dakika pişirin.",
+      "Dövülmüş cevizi, tkemaliyi, baharatları ve acı biberi ekleyip 10 dakika kaynatın.",
+      "Ezilmiş sarımsak ve kıyılmış kişnişi ekleyip ocağı kapatın; 10 dakika demlendirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Gürcistan'ın ekşi erik ve cevizle koyulaşan etli pirinç çorbasıdır."
+  },
+  {
+    "id": "corba-151",
+    "baslik": "Seolleongtang (Kemik Suyu Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 480,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 kg dana kemiği (ilik ve diz kemiği)",
+      "500 gr dana döş ya da incik",
+      "1 adet soğan",
+      "1 parça zencefil",
+      "6 diş sarımsak",
+      "Servis için:",
+      "Haşlanmış ince pirinç eriştesi ya da şehriye (isteğe bağlı)",
+      "4 dal yeşil soğan (bolca, ince doğranmış)",
+      "Tuz, karabiber",
+      "Beyaz pilav",
+      "Kimçi ve turp kimçisi (kkakdugi)"
+    ],
+    "yapilis": [
+      "Kemikleri 2 saat soğuk suda bekletip kanını alın; kaynar suda 10 dakika haşlayıp yıkayın.",
+      "Kemikleri 5 litre suyla en az 6-8 saat, gerektikçe su ekleyerek, çorba süt beyazı olana kadar kaynatın.",
+      "Son 2 saatte eti, soğanı, zencefili ve sarımsağı ekleyin; eti çıkarıp ince dilimleyin.",
+      "Suyu süzüp yağını alın.",
+      "Kâselere et dilimlerini ve isteğe göre eriştesini koyup sıcak suyu dökün; masada tuz, karabiber ve bolca yeşil soğanla tatlandırarak pilav ve kimçiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Seul'ün süt beyazı kemik suyu çorbasıdır; tuz kâsede, her kişinin kendi damak tadına göre eklenir."
+  },
+  {
+    "id": "corba-152",
+    "baslik": "Doenjang Jjigae",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 yemek kaşığı doenjang (Kore soya fasulyesi ezmesi) ya da miso",
+      "1 yemek kaşığı gochujang (isteğe bağlı)",
+      "3 su bardağı sebze suyu ya da pirinç yıkama suyu",
+      "200 gr tofu (küp)",
+      "1 adet kabak (küp)",
+      "1 adet patates (küp)",
+      "1 adet soğan",
+      "100 gr istiridye ya da şitake mantarı",
+      "2 diş sarımsak",
+      "1 adet kırmızı ve 1 adet yeşil acı biber (dilimlenmiş)",
+      "1 avuç ıspanak",
+      "2 dal yeşil soğan"
+    ],
+    "yapilis": [
+      "Toprak güveç ya da küçük tencerede suyu kaynatıp doenjang ve gochujangı süzgeç yardımıyla eritin.",
+      "Patates ve soğanı ekleyip 5 dakika pişirin.",
+      "Kabak, mantar ve sarımsağı ekleyip 5 dakika daha pişirin.",
+      "Tofu, acı biber ve ıspanağı ekleyip 3 dakika kaynatın.",
+      "Yeşil soğan serpip güveçte fokurdarken pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kore ev sofralarının en sık pişen yahnisidir; fermente soya ezmesi derin bir umami tadı verir."
+  },
+  {
+    "id": "corba-153",
+    "baslik": "Soto Ayam",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk (parçalanmış)",
+      "2 litre su",
+      "2 sap limon otu",
+      "4 adet kafir limon yaprağı",
+      "1 parça galangal ya da zencefil",
+      "2 yemek kaşığı sıvı yağ",
+      "Baharat ezmesi için:",
+      "6 adet arpacık soğan",
+      "4 diş sarımsak",
+      "1 parça zerdeçal kökü ya da 1 çay kaşığı toz zerdeçal",
+      "1 çay kaşığı kişniş tohumu",
+      "4 adet şam fıstığı ya da badem",
+      "Servis için:",
+      "Haşlanmış ince pirinç eriştesi ya da pilav",
+      "2 adet haşlanmış yumurta",
+      "Fasulye filizi, domates dilimleri, kızarmış arpacık soğan",
+      "Karides cipsi (krupuk), misket limonu, sambal"
+    ],
+    "yapilis": [
+      "Tavukları su, limon otu, limon yaprakları ve galangalla 40 dakika haşlayıp didikleyin; suyunu saklayın.",
+      "Baharat ezmesi malzemelerini robotta çekip yağda 5 dakika kavurun ve tavuk suyuna ekleyin.",
+      "Çorbayı 15 dakika kaynatıp tuzla tatlandırın.",
+      "Kâselere erişte, didiklenmiş tavuk, fasulye filizi, yumurta ve domatesi yerleştirin.",
+      "Sarı çorba suyunu üzerine döküp kızarmış soğan, krupuk, limon ve samballa servis edin. Afiyet olsun!"
+    ],
+    "not": "Endonezya'nın sarı, zerdeçallı tavuk çorbasıdır; her bölgenin kendine özgü bir 'soto'su vardır."
+  },
+  {
+    "id": "corba-154",
+    "baslik": "Yeşil Tavuklu Pozole",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk göğsü ve but",
+      "2 kutu haşlanmış iri beyaz mısır (hominy, süzülmüş) ya da haşlanmış nohut",
+      "1 adet soğan",
+      "4 diş sarımsak",
+      "500 gr tomatillo ya da yeşil domates",
+      "2 adet jalapeno",
+      "Yarım su bardağı kabak çekirdeği içi",
+      "1 demet kişniş",
+      "1 çay kaşığı kekik",
+      "Tuz",
+      "Servis için:",
+      "İnce doğranmış beyaz soğan, kırmızı turp, marul",
+      "Toz kırmızı biber, kekik, misket limonu, kızarmış tostada"
+    ],
+    "yapilis": [
+      "Tavukları yarım soğan, 2 diş sarımsak ve tuzla 2 litre suda 35 dakika haşlayıp didikleyin.",
+      "Tomatillo ve jalapenoları 10 dakika haşlayın; kalan soğan, sarımsak, kavrulmuş kabak çekirdeği ve kişnişle blenderdan geçirin.",
+      "Yeşil sosu tencerede 5 dakika kavurup tavuk suyuna ekleyin.",
+      "Mısırı ve tavukları ekleyip 20 dakika kaynatın; kekik ve tuzla tatlandırın.",
+      "Beyaz soğan, turp, marul, toz biber ve limonla, yanında tostadayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Guerrero eyaletinin yeşil pozolesidir; özgün pozole çoğunlukla domuz etiyle yapılır, burada tavuk kullanılmıştır."
+  },
+  {
+    "id": "corba-155",
+    "baslik": "Canh Chua (Vietnam Ekşi Balık Çorbası)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "vietnam",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr beyaz etli balık (yayın ya da levrek; kalın dilim)",
+      "200 gr iri karides",
+      "1,5 litre su",
+      "3 yemek kaşığı demirhindi ezmesi",
+      "2 adet domates (dilim)",
+      "1 su bardağı ananas (küçük üçgen dilim)",
+      "1 su bardağı fasulye filizi",
+      "2 sap kereviz ya da bamya",
+      "2 yemek kaşığı balık sosu",
+      "1 yemek kaşığı şeker",
+      "2 diş sarımsak (kızartılmış)",
+      "Tay fesleğeni ve kişniş",
+      "1 adet kırmızı acı biber"
+    ],
+    "yapilis": [
+      "Balıkları biraz balık sosu ve karabiberle 15 dakika marine edin.",
+      "Suyu kaynatıp demirhindi ezmesini eritin; şeker ve balık sosuyla ekşi-tatlı-tuzlu dengesini ayarlayın.",
+      "Ananas ve domatesi ekleyip 3 dakika kaynatın.",
+      "Balık dilimlerini ekleyip 5 dakika, karidesleri ekleyip 2 dakika pişirin; kereviz ve fasulye filizini ekleyip 1 dakika daha pişirin.",
+      "Kızarmış sarımsak, fesleğen, kişniş ve acı biber serpip pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Mekong Deltası'nın ekşi-tatlı balık çorbasıdır."
+  },
+  {
+    "id": "corba-156",
+    "baslik": "Fanesca (Ekvador Paskalya Çorbası)",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "300 gr tuzlu morina (bir gece suda bekletilmiş)",
+      "1 su bardağı haşlanmış fava ya da taze bakla",
+      "1 su bardağı haşlanmış beyaz fasulye",
+      "1 su bardağı haşlanmış börülce",
+      "1 su bardağı mısır tanesi",
+      "1 su bardağı bezelye",
+      "1 su bardağı küp balkabağı",
+      "1 su bardağı küp kabak",
+      "Yarım su bardağı pirinç (haşlanmış)",
+      "1 su bardağı fıstık ezmesi ya da dövülmüş yer fıstığı",
+      "1 litre süt",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "2 yemek kaşığı tereyağı",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı tatlı toz biber",
+      "Servis için:",
+      "Haşlanmış yumurta, beyaz peynir, kızarmış muz, maydanoz, küçük börekler (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Morinayı sütün yarısında 10 dakika haşlayıp didikleyin; sütü saklayın.",
+      "Tereyağında soğan, sarımsak, kimyon ve toz biberi kavurun; balkabağı ve kabağı ekleyip 10 dakika pişirin.",
+      "Baklagilleri, mısırı, bezelyeyi, pirinci ve kalan sütü ekleyip 20 dakika kaynatın.",
+      "Fıstık ezmesini balık sütünde açıp morinayla birlikte çorbaya ekleyin; kısık ateşte 15 dakika koyulaşana kadar pişirin.",
+      "Haşlanmış yumurta, peynir, kızarmış muz ve maydanozla süsleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Ekvador'da yalnızca Paskalya'dan önceki Kutsal Hafta'da pişirilir; on iki tahıl ve baklagil on iki havariyi simgeler."
+  },
+  {
+    "id": "corba-157",
+    "baslik": "Pırasalı Tavuk Çorbası (Cock-a-leekie)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "iskoç",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but ve baget",
+      "4 adet pırasa",
+      "1 adet havuç",
+      "2 adet defne yaprağı",
+      "1 dal kekik",
+      "3 yemek kaşığı pirinç ya da arpa",
+      "8 adet kuru erik (çekirdeksiz, ikiye kesilmiş)",
+      "2 litre su",
+      "Tuz, karabiber",
+      "Maydanoz"
+    ],
+    "yapilis": [
+      "Tavukları su, pırasaların yeşil kısımları, havuç, defne ve kekikle 45 dakika haşlayın.",
+      "Tavukları çıkarıp didikleyin; suyu süzün.",
+      "Süzülmüş suya ince doğranmış pırasa beyazlarını ve pirinci ekleyip 20 dakika pişirin.",
+      "Tavukları ve kuru erikleri ekleyip 10 dakika daha pişirin.",
+      "Tuz, karabiber ve maydanozla tatlandırıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "İskoçya'nın ulusal çorbasıdır; kuru erik pırasanın tadına hafif tatlılık katar."
+  },
+  {
+    "id": "corba-158",
+    "baslik": "İskoç Arpa Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "iskoç",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "600 gr kuzu boyun ya da gerdan",
+      "Yarım su bardağı arpa (ıslatılmış)",
+      "Yarım su bardağı kuru bezelye ya da kırmızı mercimek",
+      "2 adet havuç",
+      "1 adet şalgam ya da yarım kereviz kökü",
+      "1 adet pırasa",
+      "1 adet soğan",
+      "Çeyrek beyaz lahana",
+      "2 litre su",
+      "Tuz, karabiber",
+      "Maydanoz"
+    ],
+    "yapilis": [
+      "Kuzu etini suyla kaynatıp köpüğünü alın; arpa ve bezelyeyi ekleyip 1 saat pişirin.",
+      "Eti çıkarıp kemiklerinden ayırın ve küçük doğrayıp tencereye geri koyun.",
+      "Küçük küp doğranmış havuç, şalgam, soğan ve pırasayı ekleyip 25 dakika pişirin.",
+      "İnce doğranmış lahanayı ekleyip 10 dakika daha pişirin.",
+      "Tuz, karabiber ve bolca maydanozla tatlandırıp servis edin. Afiyet olsun!"
+    ],
+    "not": "İskoçya'nın soğuk kış günlerinin doyurucu arpalı kuzu çorbasıdır."
+  },
+  {
+    "id": "corba-159",
+    "baslik": "Waterzooi (Belçika Tavuk Çorbası)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "belçika",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "800 gr tavuk göğsü ve but",
+      "1 litre tavuk suyu",
+      "2 adet havuç (jülyen)",
+      "2 adet pırasa (jülyen)",
+      "2 sap kereviz (jülyen)",
+      "2 adet patates (küp)",
+      "30 gr tereyağı",
+      "1 su bardağı krema",
+      "2 adet yumurta sarısı",
+      "1 yemek kaşığı limon suyu",
+      "Maydanoz",
+      "Tuz, beyaz biber"
+    ],
+    "yapilis": [
+      "Tereyağında jülyen sebzeleri 5 dakika renk almadan yumuşatın.",
+      "Tavuk suyunu, tavukları ve patatesleri ekleyip 25 dakika pişirin; tavukları çıkarıp didikleyin.",
+      "Kremayı yumurta sarılarıyla çırpın; birkaç kepçe sıcak suyla ılıtın.",
+      "Karışımı tencereye ekleyip kaynatmadan, sürekli karıştırarak koyulaşana kadar ısıtın; tavukları geri koyun.",
+      "Limon suyu, tuz ve beyaz biberle tatlandırıp bolca maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "Gent şehrinin çorba ile yahni arası kremalı yemeğidir; aslen balıkla yapılırdı."
+  },
+  {
+    "id": "corba-160",
+    "baslik": "Toskana Çorbası",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "300 gr baharatlı dana kıyma ya da dana sucuk içi",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı rezene tohumu",
+      "4 adet patates (ince yarım ay)",
+      "1,5 litre tavuk suyu",
+      "Çeyrek beyaz lahana ve birkaç yaprak karalahana (şerit)",
+      "1 su bardağı krema",
+      "Tuz, karabiber",
+      "Rendelenmiş parmesan"
+    ],
+    "yapilis": [
+      "Kıymayı rezene ve pul biberle tencerede kızarana kadar kavurup çıkarın.",
+      "Aynı yağda soğan ve sarımsağı yumuşatın.",
+      "Patatesleri ve tavuk suyunu ekleyip 15 dakika patatesler yumuşayana kadar pişirin.",
+      "Kıymayı, lahanayı ve kremayı ekleyip 8 dakika, lahana yumuşayana kadar pişirin.",
+      "Tuz ve karabiberle tatlandırıp parmesanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerika'daki İtalyan restoranlarında ünlenen, Toskana köy çorbalarından esinlenen bir tariftir; özgün tarifteki domuz sosisi yerine dana kıyma kullanılmıştır."
+  },
+  {
+    "id": "corba-161",
+    "baslik": "İtalyan Etli Yeşillik Çorbası (Minestra Maritata)",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr kemikli dana eti (döş ya da incik)",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 sap kereviz",
+      "2 litre su",
+      "1 demet karalahana",
+      "1 demet hindiba ya da kıvırcık",
+      "1 demet pazı ya da ıspanak",
+      "3 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "Bir tutam pul biber",
+      "Tuz, karabiber",
+      "Rendelenmiş parmesan ve köy ekmeği (servis için)"
+    ],
+    "yapilis": [
+      "Eti soğan, havuç ve kerevizle 1,5 saat haşlayın; eti iri parçalara ayırıp suyunu süzün.",
+      "Yeşillikleri iri doğrayıp kaynar tuzlu suda 3-4 dakika haşlayın ve süzün (acılığı gider).",
+      "Zeytinyağında sarımsak ve pul biberi kokutup yeşillikleri 3 dakika çevirin.",
+      "Yeşillikleri ve eti et suyuna ekleyip 20 dakika kaynatın; tuz ve karabiberle tatlandırın.",
+      "Parmesan ve kızarmış köy ekmeğiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Napoli'nin 'evli çorbası'dır; adı düğünden değil, yeşilliklerle etin 'evliliğinden' gelir. Amerika'da köfteli 'wedding soup' olarak bilinir."
+  },
+  {
+    "id": "corba-162",
+    "baslik": "Fasolada (Yunan Fasulye Çorbası)",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "yunan",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı kuru beyaz fasulye (bir gece ıslatılmış)",
+      "Yarım su bardağı zeytinyağı",
+      "1 adet soğan",
+      "2 adet havuç (halka)",
+      "2 sap kereviz",
+      "2 diş sarımsak",
+      "2 yemek kaşığı domates salçası",
+      "1 kutu rendelenmiş domates (400 gr)",
+      "1 adet defne yaprağı",
+      "1 çay kaşığı kekik",
+      "Tuz, karabiber",
+      "Maydanoz, limon"
+    ],
+    "yapilis": [
+      "Fasulyeleri 10 dakika haşlayıp süzün.",
+      "Zeytinyağının yarısında soğan, havuç, kereviz ve sarımsağı 8 dakika yumuşatın; salçayı ekleyip kavurun.",
+      "Fasulye, domates, defne, kekik ve 2 litre sıcak suyu ekleyip kapağı aralık 1-1,5 saat, fasulyeler yumuşayana kadar pişirin.",
+      "Kalan zeytinyağını, tuz ve karabiberi ekleyip 10 dakika daha kaynatın.",
+      "Maydanoz serpip limon, zeytin ve köy ekmeğiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Yunanistan'da 'ulusal yemek' sayılan, oruç günlerinin zeytinyağlı fasulye çorbasıdır."
+  },
+  {
+    "id": "corba-163",
+    "baslik": "Deniz Taraklı Chowder (New England Usulü)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "1 kg taze kum midyesi ya da deniz tarağı (ya da 300 gr ayıklanmış konserve)",
+      "2 yemek kaşığı tereyağı",
+      "1 adet soğan (ince doğranmış)",
+      "2 sap kereviz sapı (ince doğranmış)",
+      "2 yemek kaşığı un",
+      "3 adet patates (küp doğranmış)",
+      "2 su bardağı balık suyu ya da tarak haşlama suyu",
+      "1 su bardağı süt",
+      "1 su bardağı krema",
+      "1 adet defne yaprağı",
+      "Yarım çay kaşığı kekik",
+      "Tuz, karabiber",
+      "Servis için kıyılmış maydanoz ve tuzlu kraker"
+    ],
+    "yapilis": [
+      "Taze tarakları az suyla kapağı kapalı tencerede ağızları açılana kadar haşlayın; etlerini ayırıp suyunu süzerek saklayın.",
+      "Tereyağında soğan ve kerevizi yumuşayana kadar kavurun; unu ekleyip 1 dakika çevirin.",
+      "Tarak suyu ya da balık suyu, patates, defne yaprağı ve kekiği ekleyip patatesler yumuşayana kadar 15 dakika pişirin.",
+      "Süt ve kremayı ekleyin; kaynatmadan ısıtıp tarak etlerini katın, tuz ve karabiberle tatlandırın.",
+      "Kâselere paylaştırıp maydanoz serpin ve yanında tuzlu krakerle servis edin. Afiyet olsun!"
+    ],
+    "not": "Boston ve New England kıyılarının kremalı çorbasıdır; yöresel tarifte domuz yağında kavrulan tuzlu et kullanılır, burada tereyağı tercih edilmiştir."
+  },
+  {
+    "id": "corba-164",
+    "baslik": "Bourride (Aioli Soslu Provence Balık Çorbası)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "balık",
+      "çorba"
+    ],
+    "malzemeler": [
+      "800 gr beyaz etli balık filetosu (fener, levrek ya da mezgit)",
+      "1 adet soğan ve 1 sap pırasa (doğranmış)",
+      "2 adet havuç (halka doğranmış)",
+      "2 adet patates (dilimlenmiş)",
+      "1 portakalın kabuğu (şerit), 1 dal rezene, 1 defne yaprağı ve kekik",
+      "1 litre balık suyu",
+      "3 yemek kaşığı zeytinyağı",
+      "Aioli için:",
+      "4 diş sarımsak (ezilmiş)",
+      "2 adet yumurta sarısı",
+      "1 su bardağı zeytinyağı",
+      "1 yemek kaşığı limon suyu",
+      "Tuz",
+      "Servis için kızarmış ekmek dilimleri"
+    ],
+    "yapilis": [
+      "Sarımsak, sarı ve tuzu çırpıp zeytinyağını damla damla ekleyerek koyu bir aioli hazırlayın; limon suyunu katın.",
+      "Zeytinyağında soğan, pırasa ve havucu yumuşatın; patatesleri, otları, portakal kabuğunu ve balık suyunu ekleyip 15 dakika pişirin.",
+      "Balık parçalarını ekleyip 6-8 dakika, pişene kadar haşlayın; balık ve sebzeleri sıcak bir tabağa alın.",
+      "Aiolinin yarısını bir kâseye alıp 2 kepçe sıcak et suyunu azar azar çırparak ekleyin; tencereye dökerek kısık ateşte kaynatmadan kremamsı bir kıvama gelene kadar karıştırın.",
+      "Kızarmış ekmekleri kâselere koyup balık ve sebzeleri yerleştirin, kremalı çorbayı üzerine dökün ve kalan aioli ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Bouillabaisse'in daha sade kuzeni sayılan, Sète ve Provence kıyılarının aioliyle koyulaştırılmış beyaz balık çorbasıdır."
   }
 ]

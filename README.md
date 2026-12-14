@@ -1,6 +1,8 @@
-# 🍳 Tarif Agent
+# 🍳 SofrAI — Dolapta Ne Var?
 
-Elindeki malzemeleri Türkçe yazarsın, elle derlenmiş Türk mutfağı tariflerinden sana en uygun 5 tarif önerilir.
+Elindeki malzemeleri Türkçe yazarsın, elle derlenmiş 1791 tarif arasından sana en uygun 5 tarif önerilir:
+Türk mutfağı ve Türk damak tadına uygun dünya mutfağı (İtalyan makarnaları, Fransız ve Amerikan dana
+yemekleri, Asya mutfağı, Avrupa tatlıları…).
 Tamamen ücretsiz çalışır. Gemini, ücretsiz kotası içinde iki iş için kullanılır: yazdığın metinden
 malzemeleri ayıklamak ve tarifleri anlamına göre aramak (Gemini embedding). Gemini anahtarı yoksa
 ya da Gemini'ye ulaşılamazsa uygulama yine çalışır: malzemeler sözlükle ayıklanır, arama
@@ -53,36 +55,62 @@ Anlamsal benzerlik bazen malzemesi birebir tutan tarifleri kaçırdığı için 
 embedding'in ve TF-IDF'in en iyi 300'er adayı birleştirilip birlikte puanlanır. Gemini'ye
 ulaşılamazsa (kota, bağlantı) arama TF-IDF ile yapılır ve arayüzde bu yazılır.
 
-Test setinde (25 sorgu, tam sistem) İsabet@5: TF-IDF %62, yerel MiniLM %64, Gemini
-embedding-001 %70, **Gemini embedding-2 %71**. Yalnızca benzerliğe göre sıralanınca fark büyür:
-TF-IDF %49, MiniLM %30, Gemini embedding-2 %82. Ayrıntılar: `reports/degerlendirme.md`.
+**Başarı (tam sistem, İsabet@5 = ilk 5 sonucun kaçı beklenen yemeklerden):**
+
+| Yöntem | Ayar seti (25 sorgu, ağırlıklar burada seçildi) | Ölçüm seti (38 sorgu, hiç görülmedi) | Tarif testi Bulma@5 (1791 sorgu) |
+|---|---|---|---|
+| TF-IDF | %75 | %47 | %92 |
+| Yerel MiniLM | %77 | %47 | %81 |
+| Gemini embedding-2 | %90 \* | %55 \* | henüz ölçülmedi |
+
+Sistemin gerçek başarısını **ölçüm seti** gösterir: ağırlıklar ayar setine bakılarak seçildiği için
+oradaki sayı yüksek çıkar. Tarif testi her tarifi kendi malzemeleriyle arar; sorgu tarifin kendisinden
+geldiği için kolay bir testtir. TF-IDF ve MiniLM satırları 1791 tarifle ölçüldü.
+\* Gemini satırı **1000 tarifle** ölçüldü; 1791 tarifle ölçüm, Gemini'nin ücretsiz günlük kotası
+(günde 1000 embedding isteği) dolduğu için sonraya kaldı. Ayrıntılar: `reports/degerlendirme.md`.
 
 ## Tarifler
 
-Tarifler elle derlenir ve 12 kategoride tutulur: Çorbalar, Kırmızı Et Yemekleri, Tavuk Yemekleri,
+1791 tarif elle derlenir ve 12 kategoride tutulur: Çorbalar, Kırmızı Et Yemekleri, Tavuk Yemekleri,
 Balık ve Deniz Ürünleri, Sebze Yemekleri, Zeytinyağlılar, Bakliyat ve Pilavlar, Makarnalar,
 Hamur İşleri, Kahvaltılık, Salata ve Soğuk Mezeler, Tatlılar (kek, kurabiye ve pastalar dahil).
 
 - Her kategori `data/recipes/<kod>.json` dosyasındadır; biçim ve hedef sayılar
   [data/recipes/README.md](data/recipes/README.md) içinde. Kategoriler `src/categories.py`'de tanımlıdır.
-- Her tarifin sabit bir kimliği vardır (`et-001`). Fotoğraf bu kimlikle bağlanır, böylece bir
-  tarif hiçbir zaman başka bir tarifin fotoğrafını almaz.
+- Her tarifin sabit bir kimliği vardır (`et-001`). Fotoğraf bu kimlikle bağlanır, böylece tarif
+  sırası değişse de fotoğraflar karışmaz.
 - Ön işleme tarifleri doğrular, malzeme satırlarını çekirdek adlara indirger
   ("2 adet orta boy kuru soğan" → "kuru soğan") ve arama indekslerini kurar.
-- Tarifler istenirse etiketlenir (vejetaryen, fırın, misafir sofrası…); etiketler kartta görünür.
+- Tarifler istenirse etiketlenir (vejetaryen, fırın, misafir sofrası, yöresel…); etiketler kartta görünür.
+- **Yöresel:** Bir şehre ya da bölgeye özgü 274 tarif `yöresel` etiketi taşır (ör. Ali Nazik → Gaziantep,
+  Ankara Tava → Ankara, İzmir Boyozu → İzmir, Akçaabat Köftesi → Trabzon). Türkiye'nin 81 ilinin her
+  birinden en az bir tarif vardır; sonradan eklenen il tariflerinin notunda il ve kaynak (çoğunlukla
+  Türk Patent coğrafi işaret kaydı) yazar. "Yemek türü" listesinin son seçeneği **Yöresel**,
+  bu tarifleri her kategoriden getirir; süre filtresi yine uygulanır.
+- **Dünya mutfağı:** 791 tarif Türk damak tadına uygun dünya yemeğidir (İtalyan, Fransız, Alman,
+  Amerikan, Meksika, Japon, Kore, Çin, Hint, Tayland, Vietnam, Endonezya, Filipin, Orta Doğu,
+  Afrika, İskandinav, Latin Amerika…). Bu tarifler `dünya mutfağı` etiketi ve mutfağın adını taşır. Hepsi Türkçedir, domuz eti ve alkol içermez;
+  özgün tarifteki jambon, domuz pastırması, şarap ya da mirin yerine dana pastırma, hindi füme,
+  üzüm suyu, elma suyu ya da et suyu kullanılır. Her birinin yemeğin kendisini gösteren, gözle
+  kontrol edilmiş bir Commons fotoğrafı vardır.
 
 ## Fotoğraflar
 
 Bir tarifin fotoğrafı iki yerden gelir; ilk bulunan kullanılır (`src/images.py`):
 
 1. **Kendi fotoğrafın:** `assets/images/<id>.jpg` (ör. `et-001.jpg`; `.jpeg`, `.png`, `.webp` de olur).
-2. **Wikimedia Commons arşivi:** `assets/images/commons/` içinde 266 ücretsiz lisanslı fotoğraf
+2. **Wikimedia Commons arşivi:** `assets/images/commons/` içinde 1810 ücretsiz lisanslı fotoğraf
    vardır (CC BY, CC BY-SA, CC0, kamu malı). Hangi tarifin hangi arşiv fotoğrafını kullandığı
-   `data/foto_eslesme.json` dosyasındadır. Yalnızca aynı yemeği gösteren fotoğraf eşleştirilir
+   `data/foto_eslesme.json` dosyasındadır. Önce aynı yemeği gösteren fotoğraf eşleştirilir
    (ör. üç kuru fasulye tarifi → `kuru_fasulye.jpg`). Lisans gereği fotoğrafın altında fotoğrafçı
    ve lisans yazılır (`assets/images/commons/credits.json`).
 
-Fotoğrafı olmayan tarifte kategori simgesi gösterilir; hiçbir tarif başka bir yemeğin fotoğrafını almaz.
+**Temsili fotoğraf:** Commons'ta aynı yemeğin fotoğrafı yoksa en yakın yemeğin (ya da ana
+malzemenin) fotoğrafı kullanılır, ör. "Tavuk Sote" → tavuk yahnisi fotoğrafı. Böyle eşleşmeler
+`data/foto_eslesme.json` içinde `"temsili": true` ile işaretlidir ve kartta fotoğrafın altında
+"Temsili fotoğraf (benzer yemek)" yazar. Yalnızca temsili kullanılan arşiv fotoğrafları
+`credits.json` içinde de `"temsili": true` taşır. Şu an 1320 tarif aynı yemeğin, 471 tarif temsili
+fotoğrafı kullanıyor; kendi fotoğrafını yüklediğin tarifte temsili fotoğraf görünmez.
 
 **Fotoğraf kontrolü:** Tüm tarifleri fotoğraflarıyla görmek ve yanlış eşleşmeleri düzeltmek için:
 
@@ -90,7 +118,7 @@ Fotoğrafı olmayan tarifte kategori simgesi gösterilir; hiçbir tarif başka b
 .\.venv\Scripts\python.exe -m streamlit run review_photos.py
 ```
 
-Kategoriye, fotoğraflı/fotoğrafsız durumuna ya da ada göre süzülür. Her kartta arşiv fotoğrafı
+Kategoriye, fotoğraflı/temsili/fotoğrafsız durumuna ya da ada göre süzülür. Her kartta arşiv fotoğrafı
 açılır listeden değiştirilir ya da kaldırılır; 📤 ile tarife kendi fotoğrafın yüklenir. Değişiklikler
 anında kaydedilir. "Fotoğraf arşivi" görünümü her arşiv fotoğrafını ve onu kullanan tarifleri gösterir.
 
@@ -115,13 +143,23 @@ anında kaydedilir. "Fotoğraf arşivi" görünümü her arşiv fotoğrafını v
    ```powershell
    .\.venv\Scripts\python.exe -m streamlit run app.py
    ```
+   Arayüzün renkleri ve yazı tipleri (kiremit kırmızısı tema) `.streamlit/config.toml` dosyasındadır.
 
 ### Yardımcı komutlar
 
 - Demo sorgularıyla sonuçları kontrol et (Gemini kotası harcamaz): `python -m src.check`
   (kendi sorguların için: `python -m src.check "kıyma, patlıcan" "mercimek, soğan"`)
 - Sistemi test setiyle değerlendir: `python -m src.evaluate` (sonuç: `reports/degerlendirme.md`)
+- Her tarifi kendi malzemeleriyle aratıp sistemin o tarifi bulup bulmadığını ölç: `python -m src.tarif_testi`
+  (1791 sorgu, Gemini kotası harcamaz; `--gemini` ile Gemini embedding de test edilir, ~20 toplu istek;
+  sonuç: `reports/tarif_testi.md`)
+- Sıralama ağırlıklarını ayar setinde yeniden seç: `python -m src.tune` (sonuç: `reports/agirlik_ayari.md`)
 - Hesabında kullanılabilen Gemini modellerini listele: `python -m src.llm`
+- Testleri çalıştır (Gemini gerekmez, ~3 sn): `pip install -r requirements-dev.txt` sonra
+  `python -m pytest`. Testler malzeme temizleme ve eşleştirme kurallarını, sözlükle ayıklamayı
+  ("Elimde … var" cümlesinden "el" çıkmaması dahil), tarif verisinin kurallarını (benzersiz kimlik,
+  her tarifin fotoğrafı, malzemelerde domuz eti ve alkol olmaması) ve öneri motorunu (filtreler,
+  bilinen yemeklerin ilk 5'e girmesi) denetler.
 
 ## Değerlendirme
 

@@ -29,6 +29,8 @@ EMBED_MODEL = os.getenv("EMBED_MODEL", "sentence-transformers/paraphrase-multili
 # Gemini embedding modeli (API üzerinden; anahtar gerekir). Karşılaştırma: reports/degerlendirme.md
 GEMINI_EMBED_MODEL = os.getenv("GEMINI_EMBED_MODEL", "gemini-embedding-2").strip()
 TOP_K = 5
+# Gemini ile yeniden sıralamada Gemini'ye gönderilen aday sayısı (skoru en iyi olanlar)
+RERANK_N = int(os.getenv("RERANK_N", "20"))
 
 
 def gemini_emb_path(model: str) -> Path:

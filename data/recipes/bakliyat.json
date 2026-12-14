@@ -95,7 +95,8 @@
     "porsiyon": 6,
     "sure_dk": 55,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "Köftesi için:",
@@ -167,7 +168,8 @@
     "porsiyon": 6,
     "sure_dk": 75,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "400 gr kuzu kuşbaşı",
@@ -779,7 +781,8 @@
     "porsiyon": 4,
     "sure_dk": 40,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "Köftesi için:",
@@ -853,7 +856,8 @@
     "porsiyon": 4,
     "sure_dk": 50,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "Köftesi için:",
@@ -890,7 +894,8 @@
     "porsiyon": 6,
     "sure_dk": 45,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "2,5 su bardağı köftelik bulgur",
@@ -1041,7 +1046,8 @@
     "porsiyon": 4,
     "sure_dk": 25,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "yöresel"
     ],
     "malzemeler": [
       "1,5 su bardağı firik",
@@ -1175,7 +1181,8 @@
     "porsiyon": 6,
     "sure_dk": 25,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "Köftesi için:",
@@ -1399,7 +1406,8 @@
     "porsiyon": 6,
     "sure_dk": 85,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "1 su bardağı yeşil mercimek",
@@ -1434,7 +1442,8 @@
     "porsiyon": 4,
     "sure_dk": 110,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "Nohudu haşlamak için:",
@@ -1508,7 +1517,8 @@
     "sure_dk": 110,
     "etiketler": [
       "kırmızı et",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "2 su bardağı kuru fasulye (İspir fasulyesi)",
@@ -1541,7 +1551,8 @@
     "porsiyon": 6,
     "sure_dk": 35,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1638,7 +1649,8 @@
     "porsiyon": 8,
     "sure_dk": 30,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "4 su bardağı ince bulgur",
@@ -1981,5 +1993,2147 @@
       "Üzerini bir parmak geçecek kadar kaynar su ekleyin, kapağı kapalı pişirin.",
       "Pilav pişince ton balığını ve limon suyunu ekleyip nazikçe karıştırın. Tatlı kaşığıyla porsiyonlayıp limonla süsleyin, bol limon sıkarak servis edin. Afiyet olsun."
     ]
+  },
+  {
+    "id": "bakliyat-062",
+    "baslik": "Isparta Kabune Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "500 gr kuzu kuşbaşı eti",
+      "2 adet kuru soğan",
+      "1,5 su bardağı haşlanmış nohut",
+      "2 su bardağı pirinç",
+      "3 yemek kaşığı tereyağı",
+      "3 su bardağı sıcak et suyu ya da su",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Pirinci yıkayıp 20 dakika ılık tuzlu suda bekletin ve süzün.",
+      "Tereyağında etleri suyunu çekene kadar kavurun. Doğranmış soğanları ekleyip pembeleşene kadar çevirin.",
+      "Yarım su bardağı sıcak su ekleyip kapağı kapalı olarak etler yumuşayana kadar 30 dakika pişirin.",
+      "Nohudu ve pirinci ekleyip 2 dakika kavurun. Sıcak et suyunu, tuzu ve karabiberi ekleyin.",
+      "Kaynayınca altını kısıp pirinç suyunu çekene kadar pişirin; 15 dakika demlendirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Isparta yöresine aittir; \"Isparta Kabune Pilavı\" adıyla Isparta Ticaret ve Sanayi Odası adına coğrafi işaret tescillidir (2018)."
+  },
+  {
+    "id": "bakliyat-063",
+    "baslik": "İskilip Dolması",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "kırmızı et",
+      "misafir sofrası",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "800 gr kemikli kuzu eti",
+      "2 su bardağı pirinç",
+      "3 adet kuru soğan",
+      "4 yemek kaşığı tereyağı",
+      "Tuz",
+      "Karabiber",
+      "4 su bardağı et suyu (etin haşlama suyu)"
+    ],
+    "yapilis": [
+      "Etleri tuzlu suda köpüğünü alarak kısık ateşte 1 saat haşlayın; suyunu süzüp ayırın.",
+      "Soğanları ince doğrayıp tereyağında kısık ateşte koyu renk alıp karamelleşene kadar 15 dakika kavurun.",
+      "Pirinci yıkayıp süzün; tuz, karabiber ve soğanın yarısıyla karıştırıp temiz bir tülbente gevşekçe sarın ve ağzını bağlayın.",
+      "Tencerenin dibine etleri ve kalan soğanı yerleştirin, pirinç bohçasını üzerine koyun. Sıcak et suyunu ekleyip kapağı kapalı olarak kısık ateşte 40 dakika pişirin.",
+      "Bohçayı açıp pilavı servis tabağına ters çevirin, etleri yanına dizin. Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Çorum'un İskilip ilçesine aittir; düğün ve mevlit yemeğidir, bakır kazanda bez torba içinde pişirilir. \"İskilip Dolması\" adıyla coğrafi işaret tescillidir (2009)."
+  },
+  {
+    "id": "bakliyat-064",
+    "baslik": "Yufkalı Konuralp Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "misafir sofrası",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "600 gr kemikli dana ya da kuzu eti",
+      "2 su bardağı pirinç (Konuralp pirinci)",
+      "3 yemek kaşığı tereyağı",
+      "3 su bardağı et suyu (etin haşlama suyu)",
+      "2 adet yufka",
+      "1 adet yumurta sarısı",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Etleri tuzlu suda kısık ateşte 1 saat haşlayın. Kemiklerinden ayırıp didikleyin, suyunu süzün.",
+      "Pirinci yıkayıp 2 yemek kaşığı tereyağında kavurun. Sıcak et suyunu, tuzu ve karabiberi ekleyip suyunu çekene kadar pişirin.",
+      "Pilava didiklenmiş etleri karıştırın.",
+      "Kalan tereyağıyla yağlanmış yuvarlak bir kaba bir yufkayı kenarları taşacak şekilde serin. Pilavı doldurup ikinci yufkayla kapatın, kenarları içe kıvırın.",
+      "Üzerine yumurta sarısı sürüp 180 derece fırında 25 dakika, yufka kızarana kadar pişirin. Ters çevirip dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Düzce'nin Konuralp beldesine aittir; Konuralp pirinciyle yapılır. \"Yufkalı Konuralp Pilavı\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "bakliyat-065",
+    "baslik": "Çatal Aşı",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 su bardağı yeşil mercimek",
+      "1 su bardağı yarma (dövme buğday)",
+      "1 adet soğan",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "6 su bardağı sıcak su",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Yarmayı bir gece önceden ıslatıp süzün.",
+      "Soğanı tereyağında kavurup naneyi ekleyin.",
+      "3 su bardağı sıcak suyu ve yıkanmış mercimeği ekleyip 20 dakika kaynatın.",
+      "Kalan 3 su bardağı sıcak suyu ve yarmayı ekleyip 20 dakika daha kaynatın, tuzunu ekleyin.",
+      "Kısık ateşte bir süre daha pişirip iyice koyulaştırın, pul biberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Yeşil mercimek, yarma ve soğanla yapılan, çorbadan koyu kıvamlı bir Anadolu aşıdır; tereyağında kavrulan soğan ve naneyle tatlandırılır."
+  },
+  {
+    "id": "bakliyat-066",
+    "baslik": "Dutlu Bulgur Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı pilavlık bulgur",
+      "Yarım su bardağı kuru dut",
+      "3 yemek kaşığı tereyağı",
+      "3,5 su bardağı sıcak su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Kuru dutları ılık suda 10 dakika bekletip süzün.",
+      "Tereyağını tencerede eritip bulguru 3-4 dakika kavurun.",
+      "Dutları ekleyip bir dakika daha çevirin.",
+      "Sıcak suyu ve tuzu ekleyip kaynayınca kısık ateşte suyunu çekene kadar 15 dakika pişirin.",
+      "Kapağın altına kâğıt havlu koyup 10 dakika demlendirin, karıştırıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuru dut, sarı yağ ve bulgurla yapılan bir pilavdır; Evliya Çelebi Seyahatnâme'sinde Bitlis Hanı'nın verdiği ziyafetteki pilavlar arasında anılır."
+  },
+  {
+    "id": "bakliyat-067",
+    "baslik": "Antep Meyhane Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı pilavlık bulgur",
+      "250 gr kuşbaşı dana ya da kuzu eti",
+      "2 adet domates",
+      "1 adet soğan",
+      "2 adet sivri biber",
+      "1 yemek kaşığı biber salçası",
+      "3 yemek kaşığı tereyağı",
+      "3 su bardağı sıcak et suyu",
+      "Tuz, karabiber, pul biber"
+    ],
+    "yapilis": [
+      "Eti tereyağında suyunu çekene kadar kavurun.",
+      "Doğranmış soğan ve biberi ekleyip yumuşatın, salçayı katın.",
+      "Küp doğranmış domatesleri ekleyip 5 dakika pişirin.",
+      "Bulguru, baharatları ve sıcak et suyunu ekleyin; kaynayınca kısık ateşte suyunu çekene kadar pişirin.",
+      "10 dakika demlendirip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Gaziantep mutfağı kökenli, sebzeli ve genellikle etli bir bulgur pilavıdır; bazı meyhanelerde içki ve mezelerden sonra taze pişirilip sunulur."
+  },
+  {
+    "id": "bakliyat-068",
+    "baslik": "Muzaffer Pilav (Safranlı Tavuklu Pilav)",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "tavuk",
+      "glutensiz",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "2 adet tavuk but",
+      "1 çay kaşığı safran",
+      "4 yemek kaşığı tereyağı",
+      "2 yemek kaşığı dolmalık fıstık",
+      "3 su bardağı tavuk suyu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavuk butlarını haşlayıp suyunu ayırın, etlerini didikleyin.",
+      "Safranı yarım su bardağı ılık suda 20 dakika bekletin; pirinci yıkayıp ılık tuzlu suda bekletin.",
+      "Tereyağında fıstığı kavurup süzülmüş pirinci ekleyin ve 3-4 dakika çevirin.",
+      "Tavuk suyunu, safranlı suyu, tavuk etlerini, tuz ve karabiberi ekleyip kısık ateşte suyunu çekene kadar pişirin.",
+      "15 dakika demlendirip sarı renkli pilavı servis edin. Afiyet olsun!"
+    ],
+    "not": "Osmanlıca 'muza'fer', safran ve tavukla hazırlanan bir pirinç pilavıdır; Evliya Çelebi Seyahatnâme'sinde Bitlis Hanı'nın ziyafet pilavları arasında anılır."
+  },
+  {
+    "id": "bakliyat-069",
+    "baslik": "Hoşik Pilavı (Yarma Pilavı)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı yarma (dövme buğday)",
+      "3 yemek kaşığı tereyağı",
+      "4 su bardağı sıcak su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Yarmayı bir gece önceden ıslatıp süzün.",
+      "Tereyağını tencerede eritip yarmayı 5 dakika kavurun.",
+      "Sıcak suyu ve tuzu ekleyip kaynatın.",
+      "Kısık ateşte yarma yumuşayıp suyunu çekene kadar 40 dakika pişirin.",
+      "Demlendirip üzerine eritilmiş tereyağı gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Yarma, sarı yağ ve sudan yapılan sade bir buğday pilavıdır; Osmanlı mutfağında yer alır ve Ağrı mutfağında yapılır. Evliya Çelebi'nin Seyahatnâme'sinde de adı geçer."
+  },
+  {
+    "id": "bakliyat-070",
+    "baslik": "Kükü Pilav (Yumurtalı Bulgur Pilavı)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı pilavlık bulgur",
+      "3 adet yumurta",
+      "3 yemek kaşığı tereyağı",
+      "3,5 su bardağı sıcak su",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Bulguru 2 yemek kaşığı tereyağında 3-4 dakika kavurun.",
+      "Sıcak suyu ve tuzu ekleyip kısık ateşte suyunu çekene kadar pişirin.",
+      "Yumurtaları tuz ve karabiberle çırpın.",
+      "Kalan tereyağını tavada eritip yumurtaları ekleyin, iri parçalar hâlinde pişirin.",
+      "Yumurtayı demlenen pilava katıp karıştırarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Yumurtalı pilav olarak da bilinir; bulgur, yumurta ve sarı yağla yapılan bir Osmanlı pilavıdır ve Seyahatnâme'de adı geçer."
+  },
+  {
+    "id": "bakliyat-071",
+    "baslik": "Acem Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "400 gr kuşbaşı kuzu ya da dana eti",
+      "1 adet soğan",
+      "3 yemek kaşığı çam fıstığı",
+      "3 yemek kaşığı kuş üzümü",
+      "1 çay kaşığı tarçın",
+      "3-4 adet karanfil",
+      "2 adet kakule",
+      "4 yemek kaşığı tereyağı",
+      "3 su bardağı sıcak et suyu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Eti biraz suyla haşlayıp yumuşayana kadar 45 dakika pişirin, suyunu ayırın.",
+      "Pirinci ılık tuzlu suda 20 dakika bekletip süzün.",
+      "Tereyağında soğanı ve çam fıstığını kavurup eti ekleyin.",
+      "Pirinci, kuş üzümünü, tarçını, karanfili, kakuleyi, tuz ve karabiberi ekleyip 3 dakika çevirin.",
+      "Sıcak et suyunu ekleyip kısık ateşte suyunu çekene kadar pişirin, 15 dakika demlendirin. Afiyet olsun!"
+    ],
+    "not": "Koyun ya da dana etiyle hazırlanan, çam fıstığı, üzüm, tarçın, karanfil ve kakuleyle tatlandırılan bir pirinç pilavıdır."
+  },
+  {
+    "id": "bakliyat-072",
+    "baslik": "Dereotlu Bakla Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "1,5 su bardağı ayıklanmış iç bakla (taze ya da dondurulmuş)",
+      "1 demet dereotu",
+      "3 yemek kaşığı tereyağı",
+      "3 su bardağı sıcak su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pirinci ılık tuzlu suda 20 dakika bekletip süzün.",
+      "İç baklaları tereyağında 3 dakika çevirin.",
+      "Pirinci ekleyip 3 dakika daha kavurun.",
+      "Sıcak suyu ve tuzu ekleyip kısık ateşte suyunu çekene kadar pişirin.",
+      "İnce kıyılmış dereotunu ekleyip 10 dakika demlendirin ve servis edin. Afiyet olsun!"
+    ],
+    "not": "Bakla ve dereotuyla hazırlanan bir pirinç pilavıdır; İran mutfağında da benzeri vardır."
+  },
+  {
+    "id": "bakliyat-073",
+    "baslik": "Divriği Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "500 gr dana eti (kuşbaşı)",
+      "1 su bardağı haşlanmış nohut",
+      "3 yemek kaşığı kuru üzüm",
+      "1 adet soğan",
+      "1 tatlı kaşığı iri dövülmüş karabiber",
+      "1 çay kaşığı iri dövülmüş yenibahar",
+      "4 yemek kaşığı tereyağı",
+      "3 su bardağı sıcak et suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Eti suyla haşlayıp yumuşayana kadar 1 saat pişirin, suyunu ayırın.",
+      "Pirinci ılık tuzlu suda bekletip süzün.",
+      "Tereyağında soğanı kavurup eti, nohudu ve üzümü ekleyin.",
+      "Pirinci, karabiberi ve yenibaharı ekleyip birkaç dakika çevirin.",
+      "Et suyunu ve tuzu ekleyip kısık ateşte suyunu çekene kadar pişirin, demlendirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Sivas'ın Divriği ilçesine özgü bir pirinç pilavıdır; dana eti, nohut, kuru üzüm, iri dövülmüş karabiber ve yenibaharla yapılır."
+  },
+  {
+    "id": "bakliyat-074",
+    "baslik": "Van Ayva Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 adet ayva",
+      "1 su bardağı yeşil mercimek",
+      "200 gr kavurma",
+      "1 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı tereyağı",
+      "4 su bardağı sıcak su",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Mercimeği yıkayıp 15 dakika haşlayın ve süzün.",
+      "Tereyağında soğanı kavurup salçayı ekleyin.",
+      "Kavurmayı ekleyip birkaç dakika çevirin.",
+      "Ayvaları soyup iri küp doğrayın, mercimek ve sıcak suyla birlikte tencereye ekleyin.",
+      "Tuz ve pul biberle kısık ateşte ayvalar yumuşayana kadar 30 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Van yöresel mutfağında yer alan, ayva, yeşil mercimek ve kavurmayla hazırlanan ayvalı bir et yemeğidir."
+  },
+  {
+    "id": "bakliyat-075",
+    "baslik": "Hünkâr Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "300 gr kuşbaşı kuzu eti",
+      "200 gr kuzu kıyması",
+      "3 yemek kaşığı dolmalık fıstık",
+      "3 yemek kaşığı kuş üzümü",
+      "1 tatlı kaşığı yenibahar",
+      "4 yemek kaşığı tereyağı",
+      "3 su bardağı sıcak et suyu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Kuşbaşı eti suyla haşlayıp yumuşayana kadar pişirin, suyunu ayırın.",
+      "Kıymayı tuz ve karabiberle yoğurup fındık büyüklüğünde köfteler yapın, tereyağında kızartın.",
+      "Aynı yağda fıstığı kavurup yıkanmış pirinci ve kuş üzümünü ekleyin.",
+      "Kuşbaşı eti, köfteleri, yenibaharı ve sıcak et suyunu ekleyin.",
+      "Kısık ateşte suyunu çekene kadar pişirip 15 dakika demlendirin. Afiyet olsun!"
+    ],
+    "not": "Osmanlı mutfağında yapılan pilavlardandır; koyun eti, koyun kıyması, dolmalık fıstık, kuş üzümü ve yenibaharla hazırlanır."
+  },
+  {
+    "id": "bakliyat-076",
+    "baslik": "Karadeniz Kabak Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı pirinç",
+      "400 gr bal kabağı",
+      "2 yemek kaşığı tereyağı",
+      "1,5 su bardağı su",
+      "Tuz",
+      "Üzeri için 2 yemek kaşığı toz şeker ya da pekmez"
+    ],
+    "yapilis": [
+      "Pirinci tereyağında hafifçe kavurun.",
+      "Suyu ve tuzu ekleyip 5 dakika kaynatın.",
+      "Kabağı soyup tavla zarı büyüklüğünde doğrayın ve pilava ekleyin.",
+      "Kısık ateşte pirinçler göz göz olana kadar pişirin, bir kez karıştırıp yarım saat dinlendirin.",
+      "Servis etmeden önce üzerine şeker ya da pekmez serpin. Afiyet olsun!"
+    ],
+    "not": "Kabaklı pilav olarak da bilinir; Rize, Trabzon ve Artvin'e özgüdür. Geleneksel olarak geniş bir pilekide pişirilir ve üzerine şeker, pekmez ya da bal dökülerek sunulur."
+  },
+  {
+    "id": "bakliyat-077",
+    "baslik": "Kavurmalı Pilav",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "250 gr kavurma",
+      "2 yemek kaşığı tereyağı",
+      "3 su bardağı sıcak su",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Pirinci ılık tuzlu suda 20 dakika bekletip süzün.",
+      "Kavurmayı tencerede kendi yağında ısıtıp tereyağını ekleyin.",
+      "Pirinci ekleyip 3-4 dakika kavurun.",
+      "Sıcak suyu, tuz ve karabiberi ekleyip kısık ateşte suyunu çekene kadar pişirin.",
+      "15 dakika demlendirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Kalya-i Birinci adıyla da bilinen, Selçuklu mutfağında yapılan bir pirinç pilavıdır; kavurma etiyle hazırlanır."
+  },
+  {
+    "id": "bakliyat-078",
+    "baslik": "Iğdır Sütlü Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "3,5 su bardağı süt",
+      "Yarım su bardağı su",
+      "2 yemek kaşığı tereyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pirinci yıkayıp süzün.",
+      "Süt, su, tereyağı ve tuzu tencereye alıp kaynatın.",
+      "Kaynayan süte pirinci ekleyin.",
+      "Kısık ateşte, ara ara karıştırarak pirinç suyunu çekene kadar pişirin.",
+      "Ocaktan alıp bir süre dinlendirdikten sonra servis edin. Afiyet olsun!"
+    ],
+    "not": "Iğdır'ın yöresel yemeklerindendir; pirinç süt, su ve yağla pişirilerek tuzlu bir pilav olarak hazırlanır."
+  },
+  {
+    "id": "bakliyat-079",
+    "baslik": "Gelibolu Tarak Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "300 gr temizlenmiş deniz tarağı içi",
+      "1 adet soğan",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı zeytinyağı",
+      "3 su bardağı sıcak su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pirinci ılık tuzlu suda 20 dakika bekletip süzün.",
+      "Soğanı zeytinyağı ve tereyağında kavurun.",
+      "Tarak içlerini ekleyip 2 dakika çevirin.",
+      "Pirinci ekleyip 3 dakika kavurun, sıcak suyu ve tuzu katın.",
+      "Kısık ateşte suyunu çekene kadar pişirip 10 dakika demlendirin. Afiyet olsun!"
+    ],
+    "not": "Deniz tarağıyla hazırlanan bir pirinç pilavıdır; Gelibolu mutfağında yapılır."
+  },
+  {
+    "id": "bakliyat-080",
+    "baslik": "Fasulye Pilaki",
+    "porsiyon": 6,
+    "sure_dk": 80,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı iri kuru fasulye (bombay)",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 adet patates",
+      "4 diş sarımsak",
+      "1 yemek kaşığı domates salçası",
+      "Yarım su bardağı zeytinyağı",
+      "1 tatlı kaşığı toz şeker",
+      "1 adet limon",
+      "Yarım demet maydanoz",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Fasulyeleri bir gece ıslatıp ertesi gün yarı yumuşayana kadar haşlayın ve süzün.",
+      "Soğanı ve sarımsağı zeytinyağında kavurup salçayı ekleyin.",
+      "Küp doğranmış havuç ve patatesi ekleyip 5 dakika çevirin.",
+      "Fasulyeleri, şekeri, tuzu ve üzerini geçecek kadar sıcak suyu ekleyip kısık ateşte 40 dakika pişirin.",
+      "Soğuyunca limon dilimleri ve maydanozla soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Başta bombay fasulyesi ve zeytinyağıyla yapılan, soğuk yenen bir fasulye yemeğidir; Osmanlı mutfağında da bulunur."
+  },
+  {
+    "id": "bakliyat-081",
+    "baslik": "Antep Maş Piyazı",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı maş fasulyesi",
+      "4 dal taze soğan",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı kırmızı pul biber",
+      "4 yemek kaşığı zeytinyağı",
+      "3 yemek kaşığı nar ekşisi",
+      "Tuz",
+      "Üzeri için ceviz içi ve nar taneleri"
+    ],
+    "yapilis": [
+      "Maş fasulyelerini ayıklayıp yıkayın.",
+      "Bol suda tanelerini dağıtmadan yumuşayana kadar 30-35 dakika haşlayıp süzün.",
+      "Taze soğan ve maydanozu ince kıyın.",
+      "Ilık maşı yeşillikler, pul biber, zeytinyağı, nar ekşisi ve tuzla karıştırın.",
+      "Üzerini ceviz ve nar taneleriyle süsleyip servis edin. Afiyet olsun!"
+    ],
+    "not": "Gaziantep/Antep Maş Piyazı 2021'de coğrafi işaret almıştır; eskiden hamama giderken atıştırmalık olarak yapılırdı. Nar ekşisi yerine koruk ekşisi ya da limon kullanılabilir."
+  },
+  {
+    "id": "bakliyat-082",
+    "baslik": "Kuru Börülce Piyazı",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı kuru börülce",
+      "1 adet kırmızı soğan",
+      "2 adet domates",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı sumak",
+      "4 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı sirke",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Börülceleri 3-4 saat ıslatıp süzün.",
+      "Bol suda tanelerini dağıtmadan 30-35 dakika haşlayıp süzün ve soğutun.",
+      "Kırmızı soğanı piyazlık doğrayıp sumak ve tuzla ovun.",
+      "Domatesleri küp doğrayıp maydanozu kıyın.",
+      "Tüm malzemeleri zeytinyağı ve sirkeyle karıştırıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuru börülceyle yapılan bir piyaz çeşididir."
+  },
+  {
+    "id": "bakliyat-083",
+    "baslik": "Fasulye Piyazı",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı haşlanmış kuru fasulye",
+      "1 adet kuru soğan",
+      "2 adet domates",
+      "1 adet sivri biber",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı sumak",
+      "4 yemek kaşığı zeytinyağı",
+      "1 adet limonun suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Soğanı piyazlık doğrayıp sumak ve tuzla ovun.",
+      "Domates ve biberi küçük doğrayın, maydanozu kıyın.",
+      "Haşlanmış fasulyeyi süzüp geniş bir kaba alın.",
+      "Soğan, domates, biber ve maydanozu fasulyeye ekleyin.",
+      "Zeytinyağı ve limon suyuyla karıştırıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Farsça soğan anlamındaki 'piyaz'dan gelir; Türk mutfağının başlıca yan yemeklerindendir ve özellikle köftenin yanında sunulur."
+  },
+  {
+    "id": "bakliyat-084",
+    "baslik": "Taşeli Nohutlu Yahni",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı nohut",
+      "800 gr kemikli keçi ya da koyun eti",
+      "2 adet kuru soğan",
+      "2 yemek kaşığı biber salçası",
+      "4 yemek kaşığı sıvı yağ",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Nohudu bir gece ıslatıp ertesi gün haşlayın.",
+      "Kemikli eti iri parçalar hâlinde yumuşayana kadar haşlayın, suyunu ayırın.",
+      "Eti başka bir tencereye alıp yağ, ince doğranmış soğan ve salçayla kavurun.",
+      "Et suyunu ve haşlanmış nohudu ekleyip tuzlayın.",
+      "Kısık ateşte 30 dakika kaynatıp keşkekle birlikte servis edin. Afiyet olsun!"
+    ],
+    "not": "Akdeniz Bölgesi'nin Taşeli yöresine ait bir yemektir; düğünlerde, bayramlarda ve asker uğurlamalarında büyük kazanlarda pişirilip çoğunlukla keşkekle sunulur."
+  },
+  {
+    "id": "bakliyat-085",
+    "baslik": "Tavuklu Sucuklu Jambalaya",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "400 gr tavuk but (kuşbaşı)",
+      "200 gr dana sucuk ya da dana sosis (halka doğranmış)",
+      "250 gr karides",
+      "2 su bardağı pirinç",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "2 sap kereviz",
+      "3 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 kutu küp doğranmış domates (400 gr)",
+      "3,5 su bardağı tavuk suyu",
+      "2 çay kaşığı Cajun baharatı (toz biber, kekik, sarımsak tozu, karabiber, kırmızı biber)",
+      "2 adet defne yaprağı",
+      "Tuz",
+      "Yeşil soğan"
+    ],
+    "yapilis": [
+      "Yağda sucuğu kızartıp çıkarın; aynı yağda baharatlanmış tavukları kavurup çıkarın.",
+      "Doğranmış soğan, biber, kereviz ve sarımsağı (Cajun 'kutsal üçlüsü') 5 dakika kavurun.",
+      "Pirinci ekleyip 2 dakika çevirin; domates, tavuk suyu, Cajun baharatı, defne, tuz, tavuk ve sucuğu ekleyin.",
+      "Kaynayınca kapağı kapatıp kısık ateşte 20 dakika pişirin; karidesleri pirincin üzerine bastırıp 5 dakika daha pişirin.",
+      "10 dakika demlendirip yeşil soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Louisiana'nın Kreol mutfağından gelir; özgün tarifteki domuz sosisi (andouille) yerine dana sucuk kullanılmıştır."
+  },
+  {
+    "id": "bakliyat-086",
+    "baslik": "Kedgeree (Balıklı Köri Pilavı)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr tütsülenmiş mezgit ya da somon fileto",
+      "1,5 su bardağı basmati pirinci",
+      "2 su bardağı süt",
+      "1 adet defne yaprağı",
+      "50 gr tereyağı",
+      "1 adet soğan",
+      "2 çay kaşığı köri tozu",
+      "Yarım çay kaşığı zerdeçal",
+      "3 adet kakule",
+      "4 adet haşlanmış yumurta",
+      "Yarım demet maydanoz ya da kişniş",
+      "1 adet limon",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Balığı süt ve defne yaprağıyla 6-8 dakika kaynatmadan haşlayın; balığı iri parçalara ayırıp sütü saklayın.",
+      "Tereyağında ince doğranmış soğanı 8 dakika yumuşatın; köri, zerdeçal ve kakuleyi ekleyip 1 dakika kavurun.",
+      "Yıkanmış pirinci ekleyip çevirin; balık sütü ve suyla toplam 3 su bardağı sıvı ekleyip kapağı kapalı 12 dakika pişirin.",
+      "Balık parçalarını ve kıyılmış yeşilliğin yarısını pilava nazikçe karıştırıp 5 dakika demlendirin.",
+      "Üzerine dörde bölünmüş haşlanmış yumurtaları dizip kalan yeşillik ve limon dilimleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Hint 'khichdi' yemeğinden esinlenen, Viktorya dönemi İngiliz kahvaltılarının klasiğidir."
+  },
+  {
+    "id": "bakliyat-087",
+    "baslik": "Deniz Ürünlü Paella",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı yuvarlak taneli pirinç (bomba ya da baldo)",
+      "300 gr karides",
+      "300 gr kalamar halkası",
+      "300 gr midye",
+      "1 su bardağı taze fasulye (yassı, doğranmış)",
+      "Yarım su bardağı bezelye",
+      "1 adet kırmızı biber",
+      "1 adet domates (rendelenmiş)",
+      "3 diş sarımsak",
+      "5 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı tatlı toz biber",
+      "Bir tutam safran",
+      "5 su bardağı sıcak balık suyu",
+      "Tuz",
+      "Limon dilimleri, maydanoz"
+    ],
+    "yapilis": [
+      "Geniş paella tavasında zeytinyağında kalamarı ve karidesleri kısa süre kavurup karidesleri çıkarın.",
+      "Biberi, taze fasulyeyi ve sarımsağı ekleyip 5 dakika kavurun; domatesi ve toz biberi ekleyip suyunu çekene kadar pişirin.",
+      "Pirinci ekleyip yağla kaplanana kadar çevirin; safranlı sıcak balık suyunu ve tuzu ekleyip pirinci tavaya eşit yayın; bundan sonra karıştırmayın.",
+      "Orta ateşte 10 dakika, ardından kısık ateşte 8 dakika pişirin; son 5 dakikada midyeleri, karidesleri ve bezelyeyi pirincin üzerine bastırın.",
+      "Ateşi son 1 dakika açıp tabanda çıtır 'socarrat' kabuğu oluşmasını sağlayın; 5 dakika dinlendirip limon ve maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "Valensiya kökenlidir; adı pişirildiği geniş, sığ tavadan gelir."
+  },
+  {
+    "id": "bakliyat-088",
+    "baslik": "Tavuklu Pilav (Arroz con Pollo)",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "6 adet tavuk baget ya da but",
+      "2 su bardağı uzun taneli pirinç",
+      "1 adet soğan",
+      "1 adet kırmızı biber",
+      "1 adet yeşil biber",
+      "3 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı domates salçası",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı zerdeçal ya da bir tutam safran",
+      "3,5 su bardağı sıcak tavuk suyu",
+      "1 su bardağı bezelye",
+      "Tuz, karabiber",
+      "Kişniş ya da maydanoz"
+    ],
+    "yapilis": [
+      "Tavukları kimyon, kekik, tuz ve karabiberle ovup zeytinyağında her yüzü kızarana kadar mühürleyip çıkarın.",
+      "Aynı tencerede doğranmış soğan, biberler ve sarımsağı 6 dakika kavurun; salçayı ekleyin.",
+      "Pirinci ekleyip 2 dakika çevirin; zerdeçalı, sıcak tavuk suyunu ve tuzu ekleyin.",
+      "Tavukları pirincin üzerine yerleştirip kapağı kapalı, kısık ateşte 25 dakika pişirin; son 5 dakikada bezelyeyi ekleyin.",
+      "10 dakika demlendirip kişniş ve kırmızı biber şeritleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "İspanya ve Latin Amerika'nın sarı renkli tavuklu pilavıdır."
+  },
+  {
+    "id": "bakliyat-089",
+    "baslik": "Makluba",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk (parçalanmış)",
+      "2,5 su bardağı uzun taneli pirinç (1 saat ıslatılmış)",
+      "1 adet karnabahar (çiçeklerine ayrılmış)",
+      "2 adet patlıcan (kalın halka)",
+      "2 adet patates (kalın halka)",
+      "1 adet havuç",
+      "2 adet domates (halka)",
+      "1 adet soğan",
+      "1 yemek kaşığı yedi baharat",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı tarçın",
+      "Kızartmak için sıvı yağ",
+      "Tuz",
+      "Yarım su bardağı kavrulmuş badem ve çam fıstığı",
+      "Yoğurt ya da Arap salatası (servis için)"
+    ],
+    "yapilis": [
+      "Tavukları soğan, yarım çay kaşığı baharat ve tuzla 4 su bardağı suda 30 dakika haşlayın; suyunu saklayın.",
+      "Karnabahar, patlıcan ve patatesleri yağda kızartıp kâğıt havluya alın.",
+      "Geniş tencerenin dibine domates halkalarını dizin; üzerine tavukları ve kızarmış sebzeleri katlar halinde yerleştirin.",
+      "Pirinci baharatlar ve tuzla karıştırıp sebzelerin üzerine yayın; tavuk suyunu pirinci 2 cm geçecek kadar ekleyip kapağı kapalı, kısık ateşte 35 dakika pişirin.",
+      "15 dakika dinlendirip büyük bir servis tabağını tencerenin üzerine kapatın ve tek hamlede ters çevirin; badem ve fıstık serpip yoğurtla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Arapça 'ters çevrilmiş' anlamına gelir; tencerenin masada ters çevrilmesi yemeğin şölenidir."
+  },
+  {
+    "id": "bakliyat-090",
+    "baslik": "Chana Masala",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı haşlanmış nohut",
+      "2 adet soğan",
+      "3 adet domates",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 adet yeşil sivri biber",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon tohumu",
+      "2 çay kaşığı chana masala ya da garam masala",
+      "1 çay kaşığı kişniş",
+      "Yarım çay kaşığı zerdeçal",
+      "1 çay kaşığı kırmızı toz biber",
+      "1 çay kaşığı amchur (mango tozu) ya da 1 yemek kaşığı limon suyu",
+      "Taze kişniş, domates dilimleri",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Yağda kimyonu çıtırdatıp ince doğranmış soğanı koyu altın rengi olana kadar kavurun.",
+      "Zencefil-sarımsak ezmesi ve sivri biberi ekleyip 1 dakika, ardından rendelenmiş domates ve baharatları ekleyip yağı ayrılana kadar 8 dakika pişirin.",
+      "Nohutları ve 1 su bardağı suyu ekleyin; nohutların bir kısmını kaşıkla ezerek sosu koyulaştırın.",
+      "Kısık ateşte 15 dakika pişirin; amchur ve tuzla tatlandırın.",
+      "Kişniş ve domates dilimleriyle, pilav ya da bhatura ile servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "bakliyat-091",
+    "baslik": "Dal Makhani",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 su bardağı siyah mercimek (urad, bir gece ıslatılmış)",
+      "Çeyrek su bardağı barbunya (bir gece ıslatılmış)",
+      "60 gr tereyağı",
+      "1 adet soğan",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 su bardağı domates püresi",
+      "1 çay kaşığı Kashmir biberi",
+      "1 çay kaşığı garam masala",
+      "1 çay kaşığı kuru çemen otu yaprağı",
+      "Yarım su bardağı krema",
+      "Tuz",
+      "Pilav ve dilimlenmiş salatalık (servis için)"
+    ],
+    "yapilis": [
+      "Mercimek ve barbunyayı 5 su bardağı suyla 1-1,5 saat, tamamen yumuşayana kadar haşlayın.",
+      "Tereyağının yarısında ince doğranmış soğanı kavurup zencefil-sarımsak ezmesini ekleyin.",
+      "Domates püresi ve Kashmir biberini ekleyip yağı ayrılana kadar 10 dakika pişirin.",
+      "Mercimekleri suyuyla ekleyip bazılarını ezin ve en kısık ateşte arada karıştırarak 30-40 dakika pişirin.",
+      "Kalan tereyağı, krema, garam masala ve çemen otunu ekleyip 5 dakika daha pişirin; soğan halkasıyla süsleyip pilav ve salatalıkla servis edin. Afiyet olsun!"
+    ],
+    "not": "Pencap mutfağının tereyağlı, kadifemsi mercimek yemeğidir; ne kadar uzun pişerse o kadar kremamsı olur."
+  },
+  {
+    "id": "bakliyat-092",
+    "baslik": "Ful Medames",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "vejetaryen",
+      "glutensiz",
+      "kahvaltılık"
+    ],
+    "malzemeler": [
+      "2 su bardağı haşlanmış kuru bakla (fava) ya da 2 kutu ful",
+      "3 diş sarımsak",
+      "1 çay kaşığı kimyon",
+      "1 adet limonun suyu",
+      "4 yemek kaşığı zeytinyağı",
+      "1 adet domates (küp)",
+      "Yarım kırmızı soğan (ince dilim)",
+      "Yarım demet maydanoz",
+      "1 çay kaşığı pul biber",
+      "2 adet haşlanmış yumurta (dilimlenmiş)",
+      "Limon dilimleri",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Baklaları suyuyla birlikte tencerede ısıtın.",
+      "Sarımsağı tuzla ezip kimyon ve limon suyuyla karıştırın.",
+      "Baklaların yarısını kaba ezip sarımsaklı limonlu karışımla harmanlayın.",
+      "Geniş bir tabağa yayıp üzerine zeytinyağı gezdirin.",
+      "Domates, soğan, maydanoz, pul biber, haşlanmış yumurta ve limon dilimleriyle süsleyip pide ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Mısır'ın binlerce yıllık kahvaltısıdır; Kahire sokaklarında büyük bakır kazanlarda satılır."
+  },
+  {
+    "id": "bakliyat-093",
+    "baslik": "Tavuklu Biryani",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but (parçalanmış)",
+      "2,5 su bardağı basmati pirinci (30 dakika ıslatılmış)",
+      "1 su bardağı yoğurt",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "2 çay kaşığı biryani masala ya da garam masala",
+      "1 çay kaşığı kırmızı toz biber",
+      "Yarım çay kaşığı zerdeçal",
+      "3 adet soğan (ince dilim, kızartılmış)",
+      "Yarım demet nane ve kişniş",
+      "4 yemek kaşığı sade yağ",
+      "Bir tutam safran (3 yemek kaşığı ılık sütte)",
+      "Pirinç için:",
+      "2 adet defne, 4 kakule, 4 karanfil, 1 tarçın çubuğu",
+      "Tuz",
+      "Servis için:",
+      "Raita (salatalıklı yoğurt), limon"
+    ],
+    "yapilis": [
+      "Tavukları yoğurt, zencefil-sarımsak ezmesi, baharatlar, kızarmış soğanın yarısı, nane, kişniş ve tuzla en az 1 saat marine edin.",
+      "Pirinci bütün baharatlar ve bol tuzla kaynar suda 6-7 dakika, %70 pişene kadar haşlayıp süzün.",
+      "Geniş tencereye yağı ve marine tavukları koyup 10 dakika orta ateşte pişirin.",
+      "Pirinci tavukların üzerine yayıp safranlı süt, kalan soğan, nane ve kişniş serpin; kapağı hamurla ya da folyoyla sıkıca kapatın.",
+      "Çok kısık ateşte ('dum') 30 dakika pişirip 10 dakika dinlendirin; katları karıştırmadan raita ve limonla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "bakliyat-094",
+    "baslik": "Etli Haydarabad Biryanisi",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg kuzu eti (kemikli, parçalanmış)",
+      "3 su bardağı basmati pirinci (30 dakika ıslatılmış)",
+      "1,5 su bardağı yoğurt",
+      "2 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 yemek kaşığı kırmızı toz biber",
+      "2 çay kaşığı garam masala",
+      "Yarım çay kaşığı zerdeçal",
+      "4 adet soğan (ince dilim, koyu kızartılmış)",
+      "1 demet nane, 1 demet kişniş",
+      "3 adet yeşil sivri biber",
+      "1 adet limonun suyu",
+      "6 yemek kaşığı sade yağ",
+      "Bir tutam safran (4 yemek kaşığı ılık sütte)",
+      "Pirinç için:",
+      "Defne, kakule, karanfil, tarçın, şahkimyon",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Eti yoğurt, zencefil-sarımsak ezmesi, baharatlar, kızarmış soğanın yarısı, nane, kişniş, sivri biber, limon, 3 yemek kaşığı yağ ve tuzla bir gece marine edin.",
+      "Marine eti kalın tabanlı tencerenin dibine yayın.",
+      "Pirinci bütün baharatlarla kaynar tuzlu suda 5 dakika, yarı pişene kadar haşlayıp süzün ve çiğ etin üzerine yayın.",
+      "Üzerine safranlı süt, kalan yağ, soğan ve yeşillikleri serpin; kapağı hamurla mühürleyin.",
+      "Orta ateşte 10 dakika, ardından tencerenin altına demir tava koyup en kısık ateşte 50 dakika pişirin ('kacchi' usulü); 15 dakika dinlendirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Haydarabad'ın 'kacchi' biryanisinde çiğ marine et ile yarı pişmiş pirinç aynı tencerede birlikte pişer."
+  },
+  {
+    "id": "bakliyat-095",
+    "baslik": "Jollof Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "afrika",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı uzun taneli pirinç",
+      "4 adet domates",
+      "2 adet kırmızı kapya biber",
+      "1 adet acı biber (scotch bonnet ya da Arnavut biberi)",
+      "2 adet soğan",
+      "Yarım su bardağı sıvı yağ",
+      "3 yemek kaşığı domates salçası",
+      "1 çay kaşığı köri tozu",
+      "1 çay kaşığı kekik",
+      "2 adet defne yaprağı",
+      "3 su bardağı sebze ya da tavuk suyu",
+      "Tuz",
+      "Servis için:",
+      "Lahana-havuç salatası, kızarmış muz"
+    ],
+    "yapilis": [
+      "Domates, kapya biber, acı biber ve bir soğanı blenderdan geçirin.",
+      "Yağda kalan soğanı doğrayıp kavurun; salçayı ekleyip 3 dakika rengi koyulaşana kadar kavurun.",
+      "Biber-domates püresini, köri, kekik ve defneyi ekleyip 20 dakika, sos koyulaşıp yağı ayrılana kadar pişirin.",
+      "Yıkanmış pirinci ve suyu ekleyip tuzlayın; kapağı folyo ve kapakla sıkıca kapatıp en kısık ateşte 30 dakika pişirin.",
+      "Karıştırıp 10 dakika dinlendirin; tabandaki hafif isli kabuk makbuldür. Salata ve kızarmış muzla servis edin. Afiyet olsun!"
+    ],
+    "not": "Batı Afrika'nın, özellikle Nijerya ve Gana'nın gurur yemeğidir; iki ülke 'en iyi jollof' konusunda şakalaşır."
+  },
+  {
+    "id": "bakliyat-096",
+    "baslik": "Tavuklu Kızarmış Pilav (Fried Rice)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 su bardağı soğuk pilav (bir gün önceden pişirilmiş)",
+      "300 gr tavuk göğsü (küçük küp)",
+      "3 adet yumurta",
+      "1 adet havuç (küçük küp)",
+      "Yarım su bardağı bezelye",
+      "4 dal yeşil soğan",
+      "3 diş sarımsak",
+      "3 yemek kaşığı sıvı yağ",
+      "3 yemek kaşığı soya sosu",
+      "1 çay kaşığı susam yağı",
+      "Beyaz biber, tuz",
+      "Domates ve salatalık dilimleri (servis için)"
+    ],
+    "yapilis": [
+      "Wok'u çok kızdırıp yağın bir kısmında yumurtaları çırparak pişirin ve çıkarın.",
+      "Tavukları biraz soya sosuyla tatlandırıp wokta 4-5 dakika pişirin.",
+      "Sarımsak, havuç ve bezelyeyi ekleyip 2 dakika çevirin.",
+      "Soğuk pilavı topak kalmayacak şekilde dağıtarak ekleyin; yüksek ateşte 3-4 dakika sürekli çevirin.",
+      "Soya sosu, susam yağı, beyaz biber, yumurta ve yeşil soğanı ekleyip karıştırın; domates ve salatalık dilimleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Taze pilav lapa olur; bir gün bekletilmiş soğuk pilav taneli ve çıtır sonuç verir."
+  },
+  {
+    "id": "bakliyat-097",
+    "baslik": "Nasi Goreng",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "4 su bardağı soğuk pilav",
+      "200 gr tavuk göğsü (küçük küp)",
+      "3 adet arpacık soğan",
+      "3 diş sarımsak",
+      "2 adet kırmızı acı biber",
+      "1 çay kaşığı karides ezmesi (isteğe bağlı)",
+      "3 yemek kaşığı kecap manis (tatlı soya sosu)",
+      "1 yemek kaşığı soya sosu",
+      "3 yemek kaşığı sıvı yağ",
+      "4 adet yumurta (servis için kızartılmış)",
+      "Servis için:",
+      "Karides cipsi (krupuk), salatalık, domates, kızarmış arpacık soğan",
+      "Sambal ve kızarmış balık (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Arpacık soğan, sarımsak, acı biber ve karides ezmesini havanda ezin.",
+      "Wokta yağda ezmeyi 2 dakika kavurun; tavukları ekleyip pişirin.",
+      "Pilavı ekleyip dağıtın; kecap manis ve soya sosunu ekleyip yüksek ateşte 4-5 dakika, pilav karamelize olana kadar çevirin.",
+      "Ayrı tavada yumurtaları kenarları çıtır olacak şekilde kızartın.",
+      "Pilavı kalıpla tabağa alıp yanına krupuk, salatalık, domates, sambal ve isteğe göre kızarmış balık koyun; üzerine kızarmış soğan serpin. Afiyet olsun!"
+    ],
+    "not": "Endonezya'nın ulusal yemeği sayılır; artan pilavla sabah kahvaltısında da yapılır."
+  },
+  {
+    "id": "bakliyat-098",
+    "baslik": "Bibimbap",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "4 su bardağı sıcak pirinç pilavı",
+      "200 gr dana bonfile (ince şerit)",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı şeker",
+      "2 su bardağı ıspanak",
+      "1 su bardağı fasulye filizi",
+      "1 adet havuç (jülyen)",
+      "1 adet kabak (jülyen)",
+      "150 gr şitake mantarı",
+      "4 adet yumurta (sarısı akışkan)",
+      "2 yemek kaşığı susam yağı",
+      "1 yemek kaşığı kavrulmuş susam",
+      "Sosu için:",
+      "3 yemek kaşığı gochujang",
+      "1 yemek kaşığı susam yağı",
+      "1 yemek kaşığı şeker",
+      "1 yemek kaşığı su"
+    ],
+    "yapilis": [
+      "Eti soya sosu ve şekerle marine edip tavada hızlıca soteleyin.",
+      "Ispanağı ve fasulye filizini ayrı ayrı 1'er dakika haşlayıp susam yağı, tuz ve susamla tatlandırın.",
+      "Havuç, kabak ve mantarı ayrı ayrı az yağda soteleyip tuzlayın.",
+      "Taş kâseleri ısıtıp susam yağı sürün; pirinci koyup üzerine sebzeleri ve eti renk renk dizin, ortasına yumurta koyun.",
+      "Gochujang sosunu karıştırıp yanında servis edin; yemeden önce her şeyi kâsede iyice karıştırın. Afiyet olsun!"
+    ],
+    "not": "Adı 'karıştırılmış pilav' demektir; sıcak taş kâsede (dolsot) tabandaki pirinç çıtırlaşır."
+  },
+  {
+    "id": "bakliyat-099",
+    "baslik": "Kimchili Pilav",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "vejetaryen",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 su bardağı soğuk pilav",
+      "1 su bardağı olgun kimchi (doğranmış) ve 3 yemek kaşığı suyu",
+      "1 adet küçük soğan",
+      "1 yemek kaşığı gochujang",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı susam yağı",
+      "2 adet yumurta",
+      "2 dal yeşil soğan",
+      "Kavrulmuş susam, nori şeritleri"
+    ],
+    "yapilis": [
+      "Yağda ince doğranmış soğanı 2 dakika soteleyin; kimchiyi ekleyip 3-4 dakika kavurun.",
+      "Gochujang ve kimchi suyunu ekleyip karıştırın.",
+      "Pilavı ekleyip dağıtın ve 4-5 dakika yüksek ateşte çevirin; soya sosu ve susam yağıyla tatlandırın.",
+      "Ayrı tavada yumurtaları sarısı akışkan kalacak şekilde pişirin.",
+      "Pilavı tabağa alıp üzerine yumurtayı koyun; yeşil soğan, susam ve nori serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Fazla ekşimiş kimchiyi değerlendirmenin en lezzetli yoludur."
+  },
+  {
+    "id": "bakliyat-100",
+    "baslik": "Müceddere (Mercimekli Pilav)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 su bardağı yeşil ya da kahverengi mercimek",
+      "1 su bardağı pirinç ya da iri bulgur",
+      "4 adet soğan (ince yarım ay)",
+      "Yarım su bardağı zeytinyağı",
+      "1 çay kaşığı kimyon",
+      "Yarım çay kaşığı tarçın",
+      "Tuz, karabiber",
+      "Yoğurt ve salata (servis için)"
+    ],
+    "yapilis": [
+      "Mercimeği 3 su bardağı suda 15 dakika, diri kalacak şekilde haşlayın.",
+      "Zeytinyağında soğanları 25-30 dakika, koyu kahverengi ve çıtır olana kadar kavurun; yarısını süsleme için ayırın.",
+      "Kalan soğanlı yağa kimyon ve tarçını ekleyip pirinci kavurun.",
+      "Mercimeği suyuyla birlikte ekleyip gerekirse su tamamlayın (toplam 2 su bardağı sıvı); tuzlayıp kapağı kapalı, kısık ateşte 18 dakika pişirin.",
+      "10 dakika demlendirip üzerine çıtır soğanları yığın; yoğurt ve salatayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Levant'ın en eski yemeklerindendir; adı Arapça 'çiçek bozuğu' anlamına gelir, mercimeklerin pirinçteki görüntüsünden."
+  },
+  {
+    "id": "bakliyat-101",
+    "baslik": "Koşari",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "vegan"
+    ],
+    "malzemeler": [
+      "1 su bardağı pirinç",
+      "1 su bardağı kahverengi mercimek",
+      "1 su bardağı dirsek makarna",
+      "1 su bardağı haşlanmış nohut",
+      "4 adet soğan (ince yarım ay)",
+      "Yarım su bardağı sıvı yağ",
+      "1 çay kaşığı kimyon",
+      "Domates sosu için:",
+      "4 diş sarımsak",
+      "1 kutu domates püresi (400 gr)",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı elma sirkesi",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı kimyon",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Soğanları yağda koyu kahverengi ve çıtır olana kadar kızartıp kâğıt havluya alın; yağı saklayın.",
+      "Mercimeği 20 dakika haşlayıp süzün; pirinci soğan yağında kavurup mercimek ve 2 su bardağı suyla 15 dakika pişirin.",
+      "Makarnayı tuzlu suda haşlayıp süzün.",
+      "Soğan yağında sarımsağı kavurup domates püresi, salça, kimyon ve pul biberi ekleyip 15 dakika pişirin; sirke ve tuzla tatlandırın.",
+      "Kâselere sırasıyla mercimekli pilav, makarna ve nohut koyup üzerine domates sosu ve bolca çıtır soğan ekleyin. Afiyet olsun!"
+    ],
+    "not": "Mısır'ın ulusal sokak yemeğidir; Kahire'de dükkânlarda kepçelerle katman katman servis edilir."
+  },
+  {
+    "id": "bakliyat-102",
+    "baslik": "Kiçdi (Mercimekli Hint Lapası)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 su bardağı pirinç",
+      "Yarım su bardağı sarı mercimek (moong dal)",
+      "2 yemek kaşığı sade yağ",
+      "1 çay kaşığı kimyon tohumu",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "Yarım çay kaşığı zerdeçal",
+      "1 adet domates (isteğe bağlı)",
+      "1 su bardağı bezelye ve havuç (isteğe bağlı)",
+      "5 su bardağı su",
+      "Tuz",
+      "Servis için:",
+      "Sade yağ, yoğurt, turşu, papad"
+    ],
+    "yapilis": [
+      "Pirinci ve mercimeği birlikte yıkayıp 20 dakika ıslatın.",
+      "Sade yağda kimyonu çıtırdatıp zencefili ve zerdeçalı ekleyin.",
+      "Domates ve sebzeleri ekleyip 2 dakika çevirin.",
+      "Pirinç, mercimek, su ve tuzu ekleyip kapağı kapalı, kısık ateşte 25 dakika, lapa kıvamına gelene kadar karıştırarak pişirin.",
+      "Üzerine bir kaşık sade yağ gezdirip yoğurt, turşu ve papad ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Hindistan'ın 'ev yemeği'dir; hasta ve bebek beslenmesinde de ilk tercih edilen yumuşak bir lapadır."
+  },
+  {
+    "id": "bakliyat-103",
+    "baslik": "Gallo Pinto (Fasulyeli Pilav)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "vegan",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "3 su bardağı soğuk pilav",
+      "2 su bardağı haşlanmış siyah fasulye ve yarım su bardağı haşlama suyu",
+      "1 adet soğan",
+      "1 adet kırmızı biber",
+      "2 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı Worcestershire sosu ya da Salsa Lizano",
+      "Yarım demet kişniş",
+      "Tuz",
+      "Servis için:",
+      "Sahanda yumurta, kızarmış muz, beyaz peynir dilimi (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Yağda doğranmış soğan, biber ve sarımsağı 5 dakika soteleyin.",
+      "Fasulyeyi haşlama suyuyla ekleyip 3 dakika kaynatın.",
+      "Soğuk pilavı ekleyip fasulye suyu pirince geçip renklenene kadar karıştırın.",
+      "Sosu ve kıyılmış kişnişi ekleyip tuzla tatlandırın.",
+      "Bir dilim beyaz peynir, sahanda yumurta ve kızarmış muzla kahvaltı tabağı olarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kosta Rika ve Nikaragua'nın ulusal kahvaltısıdır; adı 'benekli horoz' anlamına gelir."
+  },
+  {
+    "id": "bakliyat-104",
+    "baslik": "Kırmızı Fasulyeli Pilav",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı kırmızı barbunya (bir gece ıslatılmış)",
+      "200 gr dana sucuk ya da dana füme sosis (halka)",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "2 sap kereviz",
+      "4 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "2 adet defne yaprağı",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı Cajun baharatı",
+      "Tuz, karabiber, acı sos",
+      "Beyaz pilav ve yeşil soğan (servis için)"
+    ],
+    "yapilis": [
+      "Yağda sucuğu kızartıp çıkarın; aynı yağda soğan, biber, kereviz ve sarımsağı 8 dakika kavurun.",
+      "Fasulyeyi, defneyi, kekiği, baharatı ve fasulyeyi 5 cm geçecek kadar suyu ekleyin.",
+      "Kapağı aralık, kısık ateşte 2 saat, arada karıştırarak fasulyeler kremamsı olana kadar pişirin.",
+      "Fasulyelerin bir kısmını kaşıkla ezip sucuğu ekleyin; 15 dakika daha pişirin ve tuz, karabiber ve acı sosla tatlandırın.",
+      "Beyaz pilavın üzerine kepçeleyip yeşil soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "New Orleans'ta geleneksel olarak pazartesi, yani çamaşır günü pişirilirdi; özgün tarifteki domuz eti yerine dana sucuk kullanılmıştır."
+  },
+  {
+    "id": "bakliyat-105",
+    "baslik": "Hoppin' John (Börülceli Pilav)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı haşlanmış börülce",
+      "1,5 su bardağı uzun taneli pirinç",
+      "100 gr dana füme et ya da hindi füme (küçük küp)",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "2 sap kereviz",
+      "2 diş sarımsak",
+      "2 yemek kaşığı tereyağı",
+      "3 su bardağı tavuk suyu",
+      "1 adet defne yaprağı",
+      "Yarım çay kaşığı pul biber",
+      "Tuz, karabiber",
+      "Yeşil soğan"
+    ],
+    "yapilis": [
+      "Tereyağında füme eti 3 dakika kavurun.",
+      "Soğan, biber, kereviz ve sarımsağı ekleyip 6 dakika yumuşatın.",
+      "Pirinci ekleyip 2 dakika çevirin.",
+      "Tavuk suyu, börülce, defne, pul biber, tuz ve karabiberi ekleyip kapağı kapalı, kısık ateşte 18 dakika pişirin.",
+      "10 dakika demlendirip yeşil soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerika'nın güneyinde yılbaşı günü bolluk getirsin diye yenir; özgün tarifteki domuz eti yerine füme dana kullanılmıştır."
+  },
+  {
+    "id": "bakliyat-106",
+    "baslik": "Rajma (Hint Usulü Barbunya)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı haşlanmış kırmızı barbunya",
+      "2 adet soğan",
+      "3 adet domates",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 adet yeşil sivri biber",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon tohumu",
+      "1 adet defne yaprağı",
+      "1 çay kaşığı kişniş",
+      "1 çay kaşığı kırmızı toz biber",
+      "1 çay kaşığı garam masala",
+      "Yarım çay kaşığı zerdeçal",
+      "Kişniş, tuz",
+      "Beyaz pilav ya da paratha (servis için)"
+    ],
+    "yapilis": [
+      "Yağda kimyon ve defneyi kokutup ince doğranmış soğanı koyu altın rengi olana kadar kavurun.",
+      "Zencefil-sarımsak ezmesini ve sivri biberi ekleyip 1 dakika kavurun.",
+      "Domates püresini ve baharatları ekleyip yağı ayrılana kadar 10 dakika pişirin.",
+      "Fasulyeleri ve 2 su bardağı suyu ekleyip kısık ateşte 25 dakika, fasulyelerin bir kısmını ezerek koyulaştırın.",
+      "Garam masala, tuz ve kişnişle tatlandırıp pilav ya da sıcak parathayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuzey Hindistan'da pazar öğlelerinin vazgeçilmez ev yemeğidir."
+  },
+  {
+    "id": "bakliyat-107",
+    "baslik": "Domates Soslu Fasulye (Baked Beans)",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı kuru beyaz fasulye (bir gece ıslatılmış)",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 kutu domates püresi (400 gr)",
+      "2 yemek kaşığı domates salçası",
+      "2 yemek kaşığı esmer şeker ya da pekmez",
+      "1 yemek kaşığı elma sirkesi",
+      "1 çay kaşığı hardal",
+      "1 çay kaşığı tatlı toz biber",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Fasulyeleri 1 saat, yumuşayana kadar haşlayıp süzün; 1 su bardağı suyunu saklayın.",
+      "Yağda doğranmış soğan ve sarımsağı yumuşatıp salçayı kavurun.",
+      "Domates püresi, şeker, sirke, hardal, toz biber ve fasulye suyunu ekleyip 10 dakika kaynatın.",
+      "Fasulyeleri sosla karıştırıp fırın kabına alın; üzeri kapalı 160 °C fırında 1 saat, sos koyulaşana kadar pişirin.",
+      "Tuz ve karabiberle tatlandırıp kızarmış ekmek üzerinde ya da kahvaltı tabağında servis edin. Afiyet olsun!"
+    ],
+    "not": "İngiliz kahvaltısının ve 'beans on toast'un vazgeçilmezidir."
+  },
+  {
+    "id": "bakliyat-108",
+    "baslik": "Kuzu Etli Cassoulet",
+    "porsiyon": 8,
+    "sure_dk": 240,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr kuru beyaz fasulye (bir gece ıslatılmış)",
+      "600 gr kuzu omuz (iri küp)",
+      "4 adet ördek but konfi ya da tavuk but",
+      "300 gr dana sucuk ya da kalın dana sosis",
+      "2 adet soğan",
+      "2 adet havuç",
+      "6 diş sarımsak",
+      "3 yemek kaşığı domates salçası",
+      "1 litre et suyu",
+      "1 demet buket garni (kekik, defne, maydanoz sapı)",
+      "1 su bardağı galeta unu",
+      "3 yemek kaşığı tereyağı ya da ördek yağı",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Fasulyeleri yarım soğan, havuç ve buket garniyle 1 saat haşlayıp süzün; suyunu saklayın.",
+      "Kuzu etini tereyağında kızartın; doğranmış soğan, sarımsak ve salçayı ekleyip kavurun, et suyunu ekleyip 1 saat pişirin.",
+      "Ördek ya da tavuk butlarını ve sucuğu tavada kızartın.",
+      "Toprak güvece fasulyelerin yarısını, etleri ve sucuğu, kalan fasulyeleri katlar halinde dizin; kuzu suyunu ve gerekirse fasulye suyunu üzerini örtecek kadar ekleyin.",
+      "Galeta unu serpip 160 °C fırında 2 saat pişirin; üstte oluşan kabuğu 2-3 kez kırıp içine bastırın. Afiyet olsun!"
+    ],
+    "not": "Güneybatı Fransa'nın Castelnaudary kasabasının ağır kış yemeğidir; özgün tarifteki domuz eti ve sosis yerine kuzu ve dana sucuk kullanılmıştır."
+  },
+  {
+    "id": "bakliyat-109",
+    "baslik": "Onigiri (Japon Pilav Topu)",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı Japon pirinci (suşi pirinci)",
+      "3,5 su bardağı su",
+      "1 çay kaşığı tuz",
+      "3 yaprak nori (şeritler halinde)",
+      "İç harcı için:",
+      "1 kutu ton balığı ve 2 yemek kaşığı mayonez",
+      "ya da 100 gr ızgara somon (didiklenmiş)",
+      "ya da 3 adet umeboşi (Japon tuzlu eriği)",
+      "Kavrulmuş susam (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Pirinci su berraklaşana kadar yıkayıp 30 dakika bekletin; suyla kapağı kapalı 15 dakika pişirip 10 dakika demlendirin.",
+      "Ton balığını mayonezle karıştırın; somonu tuzlayıp didikleyin.",
+      "Ellerinizi ıslatıp tuzlayın; avucunuza yarım su bardağı sıcak pirinç alın ve ortasına bir tatlı kaşığı iç koyun.",
+      "Pirinci içi kapatacak şekilde sıkıştırarak üçgen şekil verin.",
+      "Altına bir şerit nori sarıp hemen ya da streçe sarıp gün içinde servis edin. Afiyet olsun!"
+    ],
+    "not": "Japonya'nın en sevilen azık yemeğidir; marketlerde onlarca farklı iç harcıyla satılır."
+  },
+  {
+    "id": "bakliyat-110",
+    "baslik": "Omurice (Omletli Pilav)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 su bardağı soğuk pilav",
+      "150 gr tavuk göğsü (küçük küp)",
+      "1 adet küçük soğan",
+      "Yarım su bardağı bezelye ve havuç",
+      "4 yemek kaşığı ketçap",
+      "1 yemek kaşığı soya sosu",
+      "4 adet yumurta",
+      "2 yemek kaşığı süt",
+      "2 yemek kaşığı tereyağı",
+      "Tuz, karabiber",
+      "Servis için ketçap ya da demi-glace sosu"
+    ],
+    "yapilis": [
+      "Tereyağının yarısında soğan ve tavuğu 5 dakika pişirin; sebzeleri ekleyin.",
+      "Pilavı ekleyip dağıtın; ketçap ve soya sosuyla karıştırarak pembeleşene kadar 3 dakika çevirin; tuzlayıp ikiye bölün.",
+      "Her porsiyon için 2 yumurtayı 1 kaşık sütle çırpın; küçük tavada kalan tereyağını eritip yumurtayı dökün ve kenarları pişip ortası hâlâ kremamsıyken ocaktan alın.",
+      "Ketçaplı pilavı tabakta oval şekil verip omleti üzerine örtün ya da pilavı omletin ortasına koyup ikiye katlayarak tabağa ters çevirin.",
+      "Üzerine ketçap ya da demi-glace sosu gezdirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Japonya'nın 'yoshoku', yani Batı esintili mutfağının en sevilen yemeklerindendir."
+  },
+  {
+    "id": "bakliyat-111",
+    "baslik": "Katsudon",
+    "porsiyon": 2,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet tavuk göğsü (dövülerek inceltilmiş) ya da dana pirzola",
+      "Kaplamak için un, 1 yumurta, 1 su bardağı panko",
+      "Kızartmak için sıvı yağ",
+      "1 adet soğan (ince dilim)",
+      "1 su bardağı dashi ya da tavuk suyu",
+      "3 yemek kaşığı soya sosu",
+      "1 yemek kaşığı şeker",
+      "2 yemek kaşığı elma suyu",
+      "3 adet yumurta",
+      "2 su bardağı sıcak Japon pirinci pilavı",
+      "Yeşil soğan ya da mitsuba"
+    ],
+    "yapilis": [
+      "Etleri tuzlayıp una, yumurtaya ve pankoya bulayın; 170 °C yağda her yüzünü 3-4 dakika kızartıp şeritler halinde kesin.",
+      "Küçük tavada dashi, soya sosu, şeker ve elma suyunu kaynatın; soğanı ekleyip 3 dakika pişirin.",
+      "Kesilmiş katsuyu sosun üzerine yerleştirin.",
+      "Yumurtaları hafifçe çırpıp katsunun etrafına ve üzerine dökün; kapağı kapatıp 1 dakika, yumurta yarı pişene kadar pişirin.",
+      "Sıcak pilavın üzerine tavadaki her şeyi kaydırıp yeşil soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Japon öğrenciler sınav öncesi 'katsu' kelimesinin 'kazanmak' anlamına gelmesi nedeniyle uğur olsun diye yer."
+  },
+  {
+    "id": "bakliyat-112",
+    "baslik": "Tavuklu Congee (Pirinç Lapası)",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 su bardağı pirinç",
+      "2 litre tavuk suyu",
+      "300 gr tavuk göğsü ya da but",
+      "1 parça zencefil (4 cm, jülyen)",
+      "1 çay kaşığı tuz",
+      "Servis için:",
+      "Yeşil soğan, kişniş",
+      "Soya sosu, susam yağı, beyaz biber",
+      "Kızarmış soğan ya da kızarmış hamur çubukları (youtiao)",
+      "Haşlanmış yumurta (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Pirinci yıkayıp tuz ve birkaç damla yağla karıştırarak 30 dakika bekletin.",
+      "Tavuk suyunu kaynatıp pirinci, tavuğu ve zencefilin yarısını ekleyin.",
+      "Kısık ateşte arada karıştırarak 1-1,5 saat, pirinç tamamen dağılıp kremamsı bir lapa olana kadar pişirin; tavuğu 25. dakikada çıkarıp didikleyin.",
+      "Didiklenmiş tavuğu lapaya geri koyup tuzla tatlandırın.",
+      "Kâselere alıp üzerine kızarmış soğan, yeşil soğan, kişniş, kalan zencefil, soya sosu, susam yağı ve beyaz biber ekleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Çin ve Hong Kong'un sabah kahvaltısıdır; hasta olunca da ilk akla gelen yemektir."
+  },
+  {
+    "id": "bakliyat-113",
+    "baslik": "Küba Usulü Domatesli Pilav",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç",
+      "2 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "4 adet yumurta",
+      "2 adet olgun muz (boyuna dilimlenmiş)",
+      "1 su bardağı haşlanmış siyah fasulye",
+      "Domates sosu için:",
+      "1 kutu domates püresi (400 gr)",
+      "1 adet soğan",
+      "1 çay kaşığı şeker",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Zeytinyağında sarımsağı kokutup pirinci kavurun; 3 su bardağı su ve tuzla 15 dakika pişirip demlendirin.",
+      "Soğanı yağda yumuşatıp domates püresi, şeker ve tuzla 15 dakika koyulaşana kadar pişirin.",
+      "Muz dilimlerini tavada her yüzü karamelize olana kadar kızartın.",
+      "Yumurtaları bol yağda kenarları çıtır, sarısı akışkan kalacak şekilde pişirin.",
+      "Pilavı domates sosu ve siyah fasulyeyle harmanlayıp tabağa alın; yanına kızarmış muz ve yumurtayı koyun. Afiyet olsun!"
+    ],
+    "not": "İspanya ve Filipinler'de sevilen, adını Küba'dan alan basit ama doyurucu bir tabaktır."
+  },
+  {
+    "id": "bakliyat-114",
+    "baslik": "Kabil Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "afgan",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg kuzu eti (kemikli, iri parça)",
+      "3 su bardağı basmati pirinci (1 saat ıslatılmış)",
+      "2 adet soğan",
+      "Yarım su bardağı sıvı yağ",
+      "2 adet havuç (jülyen)",
+      "1 su bardağı çekirdeksiz siyah kuru üzüm",
+      "1 yemek kaşığı şeker",
+      "2 çay kaşığı kimyon",
+      "1 çay kaşığı kakule",
+      "1 çay kaşığı tarçın",
+      "Yarım çay kaşığı karabiber",
+      "Yarım su bardağı badem ve şam fıstığı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Yağda doğranmış soğanları koyu kahverengi olana kadar kavurun; eti ekleyip kızartın.",
+      "Suyu eti örtecek kadar ekleyip 1 saat pişirin; kimyon, kakule, tarçın, karabiber ve tuzu ekleyin.",
+      "Havuçları ve kuru üzümleri ayrı tavada şekerle karamelize olana kadar soteleyin; bademleri de kızartın.",
+      "Pirinci 5 dakika haşlayıp süzün; et ve suyunun üzerine yayın (su pirinci 1 cm geçmeli) ve kapağı bezle sarılı olarak kısık ateşte 35 dakika demlendirin.",
+      "Pilavı geniş tabağa alıp ortasına eti yerleştirin; üzerini havuç, kuru üzüm ve bademlerle kaplayın. Afiyet olsun!"
+    ],
+    "not": "Afganistan'ın ulusal yemeğidir; bizim Özbek pilavımızın akrabasıdır."
+  },
+  {
+    "id": "bakliyat-115",
+    "baslik": "Tahdig (Çıtır Tabanlı İran Pilavı)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "iran",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı basmati pirinci (2 saat tuzlu suda ıslatılmış)",
+      "Yarım su bardağı yoğurt",
+      "1 adet yumurta sarısı",
+      "Bir tutam safran (3 yemek kaşığı sıcak suda demlenmiş)",
+      "6 yemek kaşığı sıvı yağ",
+      "3 yemek kaşığı tereyağı",
+      "2 yemek kaşığı tuz"
+    ],
+    "yapilis": [
+      "Pirinci bol tuzlu kaynar suda 6-7 dakika, dışı yumuşayıp içi diri kalana kadar haşlayıp süzün ve soğuk suyla durulayın.",
+      "Bir kepçe pirinci yoğurt, yumurta sarısı ve safranın yarısıyla karıştırın.",
+      "Yapışmaz tencerenin tabanına yağı koyup safranlı pirinci bastırarak yayın; üzerine kalan pirinci piramit şeklinde yığın ve sapla 5-6 delik açın.",
+      "Kapağı bezle sarıp orta ateşte 10 dakika, ardından en kısık ateşte 45-50 dakika pişirin; son 10 dakikada tereyağı ve kalan safranı gezdirin.",
+      "Tencereyi büyük bir tabağa ters çevirip altın rengi çıtır kabuğu bütün halde çıkarın; dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Farsça 'tencerenin dibi' anlamına gelir; sofrada en çok kapışılan kısımdır."
+  },
+  {
+    "id": "bakliyat-116",
+    "baslik": "Kızılcıklı Pilav (Zereşk Polo)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "iran",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı basmati pirinci (2 saat ıslatılmış)",
+      "6 adet tavuk but",
+      "2 adet soğan",
+      "1 çay kaşığı zerdeçal",
+      "1 su bardağı kuru kadıntuzluğu (zereşk) ya da kurutulmuş kızılcık",
+      "2 yemek kaşığı şeker",
+      "3 yemek kaşığı tereyağı",
+      "Bir tutam safran (4 yemek kaşığı sıcak suda)",
+      "3 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı dövülmüş şam fıstığı ve badem",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları soğan, zerdeçal, tuz, karabiber ve biraz suyla 40 dakika pişirin; sonunda safranın yarısını ekleyin.",
+      "Pirinci bol tuzlu suda 6-7 dakika haşlayıp süzün; yağlı tencereye yığıp kapağı bezle sararak kısık ateşte 40 dakika demlendirin.",
+      "Kadıntuzluğunu yıkayıp tereyağında şekerle 2 dakika, yanmadan çevirin.",
+      "Pilavın bir kısmını kalan safranla karıştırın.",
+      "Beyaz pilavı tabağa alıp üzerine safranlı pilav ve kadıntuzluğu serpin; fıstıkla süsleyip tavukla servis edin. Afiyet olsun!"
+    ],
+    "not": "İran düğünlerinin parlak kırmızı benekli, mayhoş pilavıdır."
+  },
+  {
+    "id": "bakliyat-117",
+    "baslik": "Tavuk Mandi",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet bütün piliç (1 kg'lık)",
+      "3 su bardağı basmati pirinci (30 dakika ıslatılmış)",
+      "Mandi baharatı için:",
+      "1 yemek kaşığı kimyon",
+      "1 yemek kaşığı kişniş",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı kakule",
+      "1 çay kaşığı karabiber",
+      "Yarım çay kaşığı karanfil",
+      "1 çay kaşığı tarçın",
+      "2 adet kurutulmuş limon (loomi) ya da 1 limonun kabuğu",
+      "1 adet soğan",
+      "4 yemek kaşığı sade yağ",
+      "Tuz",
+      "Kavrulmuş badem ve kuru üzüm, domates sosu (servis için)"
+    ],
+    "yapilis": [
+      "Piliçleri baharat karışımının yarısı, tuz ve yağla içli dışlı ovup 2 saat bekletin.",
+      "Pirinci kalan baharat, kurutulmuş limon, doğranmış soğan, tuz ve 4,5 su bardağı suyla geniş bir tencerede kaynatın.",
+      "Tencerenin üzerine tel ızgara koyup piliçleri yerleştirin ya da asın; her şeyi kapağı sıkıca kapalı 200 °C fırında ya da tandırda 1 saat pişirin, piliçlerin suyu pirince damlasın.",
+      "Piliçleri fırın ızgarasında 10 dakika kızartın; isterseniz kapalı kapta közlenmiş kömürle 5 dakika tütsüleyin.",
+      "Pilavı tepsiye yayıp piliçleri üzerine yerleştirin; badem, kuru üzüm ve domates sosuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Yemen'in Hadramut bölgesinin yemeğidir; geleneksel olarak et, pirincin üzerine asılarak yeraltı tandırında pişirilir."
+  },
+  {
+    "id": "bakliyat-118",
+    "baslik": "Mecbus",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet tavuk (parçalanmış)",
+      "3 su bardağı basmati pirinci (ıslatılmış)",
+      "2 adet soğan",
+      "3 adet domates",
+      "4 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "2 adet kurutulmuş limon (loomi)",
+      "2 yemek kaşığı bezar baharatı (kimyon, kişniş, tarçın, kakule, karabiber, zerdeçal)",
+      "4 yemek kaşığı sade yağ",
+      "1 demet kişniş",
+      "Yarım su bardağı kuru üzüm",
+      "Tuz",
+      "Daqqus (domates-sarımsak sosu) ya da yoğurt (servis için)"
+    ],
+    "yapilis": [
+      "Sade yağda soğanı koyu altın rengi olana kadar kavurun; sarımsak, zencefil ve baharatı ekleyin.",
+      "Tavukları ekleyip baharatla kaplayın; doğranmış domates, delinmiş kurutulmuş limonlar ve 5 su bardağı suyu ekleyip 40 dakika pişirin.",
+      "Tavukları çıkarıp fırın ızgarasında 10 dakika kızartın.",
+      "Tavuk suyuna pirinci, kuru üzümü ve kıyılmış kişnişin yarısını ekleyip kapağı kapalı 20 dakika pişirin.",
+      "Pilavı tabağa alıp tavukları üzerine yerleştirin; kişniş serpip daqqus sosuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuveyt, Bahreyn ve Katar'ın ulusal pilavıdır."
+  },
+  {
+    "id": "bakliyat-119",
+    "baslik": "Bezelyeli Pilav (Arroz con Gandules)",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı uzun taneli pirinç",
+      "1,5 su bardağı haşlanmış güvercin bezelyesi (gandules) ya da börülce",
+      "200 gr dana eti (küçük küp) ya da dana füme",
+      "Sofrito için:",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "1 adet kırmızı biber",
+      "4 diş sarımsak",
+      "1 demet kişniş",
+      "3 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı domates salçası",
+      "10 adet yeşil zeytin (dilimlenmiş)",
+      "1 yemek kaşığı kapari",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı zerdeçal",
+      "3 su bardağı sebze suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Soğan, biberler, sarımsak ve kişnişi robotta çekerek sofrito yapın.",
+      "Zeytinyağında eti kızartıp sofritoyu ekleyin ve 5 dakika kavurun; salça, zeytin, kapari, kimyon ve zerdeçalı ekleyin.",
+      "Pirinci ve bezelyeyi ekleyip 2 dakika çevirin.",
+      "Sebze suyu ve tuzu ekleyip su çekilene kadar pişirin; ardından pirinci bir kez çevirip kapağı kapalı, kısık ateşte 20 dakika pişirin.",
+      "Tabanda oluşan çıtır kabuk ('pegao') ile birlikte servis edin. Afiyet olsun!"
+    ],
+    "not": "Porto Riko'nun ulusal yemeğidir; Noel sofralarının vazgeçilmezidir. Özgün tarifteki domuz eti yerine dana kullanılmıştır."
+  },
+  {
+    "id": "bakliyat-120",
+    "baslik": "Fasulyeli Hindistan Cevizli Pilav",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "karayip",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı uzun taneli pirinç",
+      "1,5 su bardağı haşlanmış barbunya",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "1,5 su bardağı su",
+      "4 dal yeşil soğan",
+      "2 diş sarımsak",
+      "3 dal taze kekik",
+      "1 adet bütün acı biber (scotch bonnet ya da Arnavut biberi; delinmeden)",
+      "1 çay kaşığı yenibahar",
+      "1 yemek kaşığı tereyağı ya da hindistan cevizi yağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tencerede hindistan cevizi sütü, su, ezilmiş yeşil soğan, sarımsak, kekik, yenibahar ve tuzu kaynatın.",
+      "Fasulyeleri ve yıkanmış pirinci ekleyin.",
+      "Bütün acı biberi üzerine koyun; delmeyin, yalnızca kokusunu versin.",
+      "Kapağı kapalı, kısık ateşte 20-25 dakika suyunu çekene kadar pişirin.",
+      "Biberi, kekik saplarını ve yeşil soğanı çıkarıp tereyağıyla karıştırın; jerk tavuk ya da köri yanında servis edin. Afiyet olsun!"
+    ],
+    "not": "Jamaika'da 'bezelye' denen kırmızı fasulyelerle yapılan pazar pilavıdır."
+  },
+  {
+    "id": "bakliyat-121",
+    "baslik": "Feijão Tropeiro (Brezilya Fasulye Kavurması)",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "3 su bardağı haşlanmış barbunya ya da kahverengi fasulye (süzülmüş)",
+      "200 gr dana sucuk (küçük küp)",
+      "100 gr dana pastırma (küçük doğranmış)",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "3 adet yumurta",
+      "1 su bardağı manyok unu (farofa) ya da galeta unu",
+      "1 demet karalahana (ince şerit)",
+      "3 yemek kaşığı tereyağı",
+      "Yeşil soğan ve maydanoz",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Geniş tavada sucuk ve pastırmayı kızartın; soğan ve sarımsağı ekleyip yumuşatın.",
+      "Yumurtaları tavanın kenarına kırıp karıştırarak pişirin ve karışıma yedirin.",
+      "Fasulyeleri ekleyip 3 dakika çevirin.",
+      "Tereyağını ekleyip manyok ununu azar azar serperek fasulyelerle harmanlayın.",
+      "Ayrı tavada karalahanayı 2 dakika soteleyin; yeşillik serpip fasulye kavurmasıyla birlikte servis edin. Afiyet olsun!"
+    ],
+    "not": "Minas Gerais'in at sırtında yolculuk eden kervancılarının (tropeiro) azığıdır; özgün tarifteki domuz pastırması yerine dana kullanılmıştır."
+  },
+  {
+    "id": "bakliyat-122",
+    "baslik": "Frijoles Charros (Kovboy Fasulyesi)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı haşlanmış pinto ya da barbunya ve 2 su bardağı haşlama suyu",
+      "150 gr dana pastırma ya da dana füme (küçük doğranmış)",
+      "150 gr dana sucuk (küçük küp)",
+      "1 adet soğan",
+      "2 adet domates",
+      "2 adet jalapeno",
+      "3 diş sarımsak",
+      "1 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon",
+      "Yarım demet kişniş",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Yağda pastırma ve sucuğu kızartın.",
+      "Doğranmış soğan, sarımsak ve jalapenoyu ekleyip 5 dakika kavurun.",
+      "Doğranmış domatesleri ekleyip 5 dakika pişirin.",
+      "Fasulyeleri, haşlama suyunu ve kimyonu ekleyip 25 dakika kaynatın.",
+      "Kişniş ve tuzla tatlandırıp kâselerde, tortilla ve ızgara etlerle servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuzey Meksika'nın 'charro' kovboylarının fasulyesidir; özgün tarifteki domuz pastırması yerine dana kullanılmıştır."
+  },
+  {
+    "id": "bakliyat-123",
+    "baslik": "Frijoles Refritos (Fasulye Ezmesi)",
+    "porsiyon": 6,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "vegan",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "3 su bardağı haşlanmış siyah fasulye ya da barbunya ve 1 su bardağı haşlama suyu",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "1 çay kaşığı kimyon",
+      "Tuz",
+      "Servis için:",
+      "Ufalanmış beyaz peynir, tortilla cipsi"
+    ],
+    "yapilis": [
+      "Tavada yağı kızdırıp ince doğranmış soğanı altın rengi olana kadar kavurun.",
+      "Sarımsak ve kimyonu ekleyip 1 dakika kavurun.",
+      "Fasulyeleri ekleyip patates ezici ile ezin.",
+      "Haşlama suyunu azar azar ekleyerek kremamsı bir ezme olana kadar 8-10 dakika pişirin; tuzla tatlandırın.",
+      "Üzerine peynir serpip tortilla cipsi ile ya da taco, burrito ve kahvaltı tabaklarında servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'iyice kızartılmış fasulye' demektir; aslında bir kez pişirilip tavada ezilir."
+  },
+  {
+    "id": "bakliyat-124",
+    "baslik": "Meksika Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı uzun taneli pirinç",
+      "2 adet domates",
+      "Yarım soğan",
+      "2 diş sarımsak",
+      "3 yemek kaşığı sıvı yağ",
+      "2 su bardağı sebze ya da tavuk suyu",
+      "1 adet havuç (küçük küp)",
+      "Yarım su bardağı bezelye",
+      "1 adet jalapeno (bütün)",
+      "Yarım demet kişniş",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Domates, soğan ve sarımsağı blenderdan geçirin.",
+      "Yağda yıkanıp kurutulmuş pirinci 5-6 dakika, tanecikler altın rengi olana kadar kavurun.",
+      "Domates püresini ekleyip 2 dakika suyunu çektirin.",
+      "Suyu, havucu, bezelyeyi, jalapenoyu, kişniş saplarını ve tuzu ekleyip kapağı kapalı, kısık ateşte 18 dakika pişirin.",
+      "10 dakika demlendirip çatalla kabartın; kişniş serpip taco ve fasulye yanında servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "bakliyat-125",
+    "baslik": "Hindistan Cevizli Pilav",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "asya",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı yasemin pirinci",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "Yarım su bardağı su",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "1 sap limon otu ya da 2 pandan yaprağı (isteğe bağlı)",
+      "Servis için:",
+      "200 gr haşlanmış tavuk göğsü (didiklenmiş)",
+      "1 adet ince omlet (şerit) ya da kızarmış tofu",
+      "Sambal"
+    ],
+    "yapilis": [
+      "Pirinci su berraklaşana kadar yıkayıp süzün.",
+      "Tencerede hindistan cevizi sütü, su, şeker ve tuzu karıştırıp kaynatın.",
+      "Pirinci ve limon otunu ekleyin; kapağı kapalı, en kısık ateşte 15 dakika pişirin.",
+      "Ocağı kapatıp 10 dakika demlendirin.",
+      "Limon otunu çıkarıp çatalla kabartın; muz yaprağına alıp didiklenmiş tavuk, omlet ve samballa servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "bakliyat-126",
+    "baslik": "Limonlu Pilav (Hint Usulü)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "3 su bardağı soğuk basmati pilavı",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı hardal tohumu",
+      "1 yemek kaşığı nohut ya da maş mercimeği (chana dal, isteğe bağlı)",
+      "3 yemek kaşığı yer fıstığı",
+      "10 yaprak köri yaprağı",
+      "2 adet yeşil sivri biber",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "Yarım çay kaşığı zerdeçal",
+      "1 adet limonun suyu",
+      "Kişniş, tuz"
+    ],
+    "yapilis": [
+      "Yağda hardal tohumlarını patlatın; mercimek ve yer fıstığını ekleyip altın rengi olana kadar kavurun.",
+      "Köri yaprakları, yarılmış sivri biber ve zencefili ekleyip 30 saniye çevirin.",
+      "Zerdeçalı ekleyip hemen pilavı ilave edin.",
+      "Pilavı baharatlı yağla sarı renk alana kadar nazikçe karıştırın.",
+      "Ocaktan alıp limon suyu, tuz ve kişnişle tatlandırın; ılık ya da soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Hindistan'da yolculuk azığı ve tapınak sofralarının sade pilavıdır."
+  },
+  {
+    "id": "bakliyat-127",
+    "baslik": "Kimyonlu Pilav (Jeera Rice)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı basmati pirinci (20 dakika ıslatılmış)",
+      "2 yemek kaşığı sade yağ",
+      "1,5 çay kaşığı kimyon tohumu",
+      "1 adet defne yaprağı",
+      "3 adet kakule",
+      "4 adet karanfil",
+      "1 adet küçük tarçın çubuğu",
+      "2,5 su bardağı sıcak su",
+      "1 çay kaşığı tuz",
+      "Kişniş"
+    ],
+    "yapilis": [
+      "Sade yağda kimyon tohumlarını çıtırdayıp koyulaşana kadar kavurun.",
+      "Defne, kakule, karanfil ve tarçını ekleyip 30 saniye çevirin.",
+      "Süzülmüş pirinci ekleyip 2 dakika nazikçe kavurun.",
+      "Sıcak suyu ve tuzu ekleyip kapağı kapalı, kısık ateşte 12-15 dakika pişirin.",
+      "10 dakika demlendirip çatalla kabartın; kişniş serpip dal ya da köriyle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "bakliyat-128",
+    "baslik": "Mantarlı Risotto",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı risotto pirinci (arborio ya da carnaroli)",
+      "300 gr mantar (karışık, dilimlenmiş)",
+      "1 adet kuru soğan (ince doğranmış)",
+      "2 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "40 gr tereyağı",
+      "5-6 su bardağı sıcak sebze suyu",
+      "1 yemek kaşığı limon suyu",
+      "Yarım su bardağı rendelenmiş parmesan",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Mantarları bir kaşık zeytinyağı ve sarımsakla yüksek ateşte suyunu salıp çekene kadar soteleyip ayırın.",
+      "Tencerede kalan zeytinyağında soğanı şeffaflaşana kadar kavurun; pirinci ekleyip taneler parlayana kadar 2 dakika çevirin.",
+      "Limon suyunu ekleyip çektirin; sıcak suyu kepçe kepçe, her seferinde pirinç suyu çekince yenisini ekleyerek ve sürekli karıştırarak 18-20 dakika pişirin.",
+      "Pirinç dişe gelir kıvamda ve risotto akışkan olduğunda mantarları katın; ocaktan alıp tereyağı ve parmesanı ekleyerek kuvvetlice karıştırın (mantecatura).",
+      "Tuz ve karabiberle tatlandırıp 2 dakika dinlendirin; maydanoz serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuzey İtalya'nın kremamsı pirinç yemeğidir; yöresel tarifte pirinç beyaz şarapla tavlanır, burada limon suyu kullanılmıştır."
   }
 ]

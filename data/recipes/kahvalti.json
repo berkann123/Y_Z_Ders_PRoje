@@ -393,7 +393,8 @@
     "porsiyon": 2,
     "sure_dk": 15,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "2 yemek kaşığı tereyağı",
@@ -847,7 +848,9 @@
     "baslik": "Ayvalık Tostu",
     "porsiyon": 2,
     "sure_dk": 20,
-    "etiketler": [],
+    "etiketler": [
+      "yöresel"
+    ],
     "malzemeler": [
       "Ekmek (4 parça Ayvalık tost ekmeği)",
       "Kaşar peyniri (6 ince dilim)",
@@ -1016,5 +1019,1585 @@
       "Orta boy bir tavada yağı ısıtın, karışımı döküp kısık ateşte pişirin. Afiyet olsun!"
     ],
     "not": "Doyurucu, hafif bir kahvaltılıktır. Chia yumurtanın içinde piştiği için jel dokusu hissedilmez."
+  },
+  {
+    "id": "kahvalti-040",
+    "baslik": "Malay",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı mısır unu",
+      "5 su bardağı su",
+      "1 tatlı kaşığı tuz",
+      "3 yemek kaşığı tereyağı",
+      "Üzeri için:",
+      "4 yemek kaşığı üzüm pekmezi",
+      "Yarım su bardağı ceviz içi"
+    ],
+    "yapilis": [
+      "Suyu tuzla birlikte geniş bir tencerede kaynatın.",
+      "Mısır ununu yağmur gibi serperek ekleyin; topaklanmaması için tahta kaşıkla durmadan karıştırın.",
+      "Altını kısıp koyu bir bulamaç olana ve kaşıktan kolayca ayrılana kadar 15 dakika karıştırarak pişirin. Tereyağını ekleyip karıştırın.",
+      "Malayı geniş bir tabağa alın, ortasını kaşıkla çukurlaştırın.",
+      "Çukura pekmez dökün, üzerine iri kırılmış ceviz serpip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Zonguldak yöresine aittir; madenci sofralarının yemeğidir. \"Zonguldak Malay Yemeği\" adıyla coğrafi işaret tescillidir. Tuzlu olarak kaymak ve kavrulmuş soğanla da yenir."
+  },
+  {
+    "id": "kahvalti-041",
+    "baslik": "Ayva Reçeli",
+    "porsiyon": 12,
+    "sure_dk": 90,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg ayva",
+      "1 kg toz şeker",
+      "3 su bardağı su",
+      "Yarım limonun suyu",
+      "Ayva çekirdekleri"
+    ],
+    "yapilis": [
+      "Ayvaları yıkayıp soyun, rendenin kalın tarafıyla rendeleyin; çekirdekleri tülbente bağlayın.",
+      "Rendelenmiş ayvayı kararmaması için limonlu suda bekletip süzün.",
+      "Şeker ve suyu kaynatın, ayvayı ve çekirdek bohçasını ekleyin.",
+      "Kısık ateşte ara ara karıştırarak reçel pembeleşip koyulaşana kadar 1 saat pişirin.",
+      "Limon suyunu ekleyip 5 dakika daha kaynatın, çekirdekleri çıkarıp sıcakken kavanozlara doldurun. Afiyet olsun!"
+    ],
+    "not": "Ayva çekirdeklerindeki pektin reçele hem kıvam hem de kendine özgü pembe rengini verir; Türk kahvaltısının klasik reçellerindendir."
+  },
+  {
+    "id": "kahvalti-042",
+    "baslik": "Kayısı Reçeli",
+    "porsiyon": 12,
+    "sure_dk": 60,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg kayısı",
+      "800 gr toz şeker",
+      "Yarım limonun suyu"
+    ],
+    "yapilis": [
+      "Kayısıları yıkayıp ikiye bölün, çekirdeklerini çıkarın.",
+      "Kayısıları kat kat şekerle tencereye dizip suyunu salması için 6-8 saat bekletin.",
+      "Tencereyi orta ateşe alıp kaynayınca köpüğünü alın, kısık ateşte 30-35 dakika pişirin.",
+      "Limon suyunu ekleyip 5 dakika daha kaynatın; bir damlası tabakta akmıyorsa reçel olmuştur.",
+      "Sıcakken kavanozlara doldurup kapaklarını kapatın ve ters çevirerek soğutun. Afiyet olsun!"
+    ],
+    "not": "Kayısının kendi suyunda şekerle pişirildiği, Malatya kayısısıyla özdeşleşen bir kahvaltı reçelidir."
+  },
+  {
+    "id": "kahvalti-043",
+    "baslik": "Çilek Reçeli",
+    "porsiyon": 10,
+    "sure_dk": 50,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg çilek",
+      "800 gr toz şeker",
+      "Yarım limonun suyu"
+    ],
+    "yapilis": [
+      "Çilekleri yıkayıp saplarını ayıklayın, iriyse ikiye bölün.",
+      "Şekerle karıştırıp 4-5 saat bekletin.",
+      "Orta ateşte kaynatıp köpüğünü alın ve kısık ateşte 25-30 dakika pişirin.",
+      "Limon suyunu ekleyip 5 dakika daha kaynatın.",
+      "Sıcakken kavanozlara doldurun. Afiyet olsun!"
+    ],
+    "not": "Çileklerin bütün kalması için az karıştırılarak pişirilir; Türk kahvaltısının en sevilen reçellerindendir."
+  },
+  {
+    "id": "kahvalti-044",
+    "baslik": "Gül Reçeli",
+    "porsiyon": 8,
+    "sure_dk": 40,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "200 gr ilaçsız yenilebilir gül yaprağı",
+      "3 su bardağı toz şeker",
+      "2 su bardağı su",
+      "1 adet limonun suyu"
+    ],
+    "yapilis": [
+      "Gül yapraklarının beyaz uçlarını kesip hafifçe yıkayın.",
+      "Yaprakları bir kapta limon suyunun yarısı ve bir avuç şekerle ovarak ezin, rengi canlansın.",
+      "Kalan şeker ve suyu kaynatıp yaprakları ekleyin.",
+      "Kısık ateşte 20-25 dakika, şurup koyulaşana kadar pişirin; kalan limon suyunu ekleyin.",
+      "Sıcakken kavanozlara doldurun. Afiyet olsun!"
+    ],
+    "not": "Isparta'nın yağ gülü bahçeleriyle bilinen, kokulu gül yapraklarından pişirilen bir reçeldir."
+  },
+  {
+    "id": "kahvalti-045",
+    "baslik": "Turunç Reçeli",
+    "porsiyon": 12,
+    "sure_dk": 120,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "6 adet turunç",
+      "1 kg toz şeker",
+      "3 su bardağı su",
+      "1 adet limonun suyu"
+    ],
+    "yapilis": [
+      "Turunçların kabuklarını rendeyle hafifçe sıyırıp dilim dilim soyun.",
+      "Kabukları 3-4 kez su değiştirerek 10'ar dakika haşlayın ve acısı gitsin diye bir gece soğuk suda bekletin.",
+      "Kabukları rulo yapıp iğneyle ipe dizin ki pişerken açılmasın.",
+      "Şeker ve suyu kaynatıp kabukları ekleyin, kısık ateşte 40 dakika pişirin, limon suyunu katın.",
+      "Soğuyunca iplerinden çıkarıp şurubuyla kavanoza doldurun. Afiyet olsun!"
+    ],
+    "not": "Ege ve Akdeniz'de yetişen ekşi turuncun kabuklarından yapılır; kabuklar rulo yapılıp ipe dizilerek pişirilir."
+  },
+  {
+    "id": "kahvalti-046",
+    "baslik": "Taze Ceviz Reçeli",
+    "porsiyon": 15,
+    "sure_dk": 180,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg yeşil kabuklu taze ceviz",
+      "1,5 kg toz şeker",
+      "4 su bardağı su",
+      "10 adet karanfil",
+      "1 adet limonun suyu"
+    ],
+    "yapilis": [
+      "Kabuğu henüz sertleşmemiş cevizlerin yeşil kabuğunu eldivenle ince soyun.",
+      "Cevizleri soğuk suya koyup 7-10 gün boyunca suyunu günde iki kez değiştirerek acısını alın.",
+      "Cevizleri yumuşayana kadar 30-40 dakika haşlayıp süzün ve her birine bir karanfil batırın.",
+      "Şeker ve suyu kaynatıp cevizleri ekleyin; kısık ateşte 40-45 dakika, şurup koyulaşana kadar pişirin.",
+      "Limon suyunu ekleyip sıcakken kavanozlara doldurun. Afiyet olsun!"
+    ],
+    "not": "Haziran başında, kabuğu sertleşmemiş yeşil cevizden yapılır; günlerce su değiştirilerek acısı alınan cevizler simsiyah ve yumuşak olur."
+  },
+  {
+    "id": "kahvalti-047",
+    "baslik": "Yeşil İncir Reçeli",
+    "porsiyon": 12,
+    "sure_dk": 120,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg küçük ham yeşil incir",
+      "1 kg toz şeker",
+      "3 su bardağı su",
+      "1 adet limonun suyu"
+    ],
+    "yapilis": [
+      "İncirlerin sap uçlarını kesip her birine kürdanla birkaç delik açın.",
+      "İncirleri 15 dakika haşlayıp süzün; işlemi taze suyla bir kez daha tekrarlayın.",
+      "Haşlanmış incirleri soğuk suda 2 saat bekletip süzün.",
+      "Şeker ve suyu kaynatıp incirleri ekleyin, kısık ateşte incirler parlak yeşil ve yarı saydam olana kadar 1 saat pişirin.",
+      "Limon suyunu ekleyip 5 dakika kaynatın, kavanozlara doldurun. Afiyet olsun!"
+    ],
+    "not": "Olgunlaşmamış küçük yeşil incirlerden yapılır; Ege'de yazın son demlerinde hazırlanan bir reçeldir."
+  },
+  {
+    "id": "kahvalti-048",
+    "baslik": "Domates Reçeli",
+    "porsiyon": 8,
+    "sure_dk": 75,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg küçük, olgun domates",
+      "800 gr toz şeker",
+      "4-5 adet karanfil",
+      "Yarım limonun suyu"
+    ],
+    "yapilis": [
+      "Domatesleri kaynar suya 1 dakika atıp soyun.",
+      "Domatesleri bütün olarak tencereye alıp şekerle kat kat dizin ve 3-4 saat bekletin.",
+      "Karanfili ekleyip kaynatın, köpüğünü alarak kısık ateşte 50-60 dakika pişirin.",
+      "Limon suyunu katıp 5 dakika daha kaynatın.",
+      "Sıcakken kavanozlara doldurun. Afiyet olsun!"
+    ],
+    "not": "Türk mutfağında yer alan, domatesin bütün olarak şekerle pişirildiği sıra dışı bir reçeldir."
+  },
+  {
+    "id": "kahvalti-049",
+    "baslik": "Patlıcan Reçeli",
+    "porsiyon": 12,
+    "sure_dk": 150,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg küçük boy köz patlıcanı",
+      "1 kg toz şeker",
+      "3 su bardağı su",
+      "10 adet karanfil",
+      "1 adet limonun suyu"
+    ],
+    "yapilis": [
+      "Patlıcanların kabuklarını soyup saplarını kısaltın, her birine birkaç delik açın.",
+      "Patlıcanları birkaç saat su değiştirerek bekletip acısını alın.",
+      "Patlıcanları 15 dakika haşlayıp süzün, her birine bir karanfil batırın.",
+      "Şeker ve suyu kaynatıp patlıcanları ekleyin, kısık ateşte koyu kahve rengine dönene kadar 1,5 saat pişirin.",
+      "Limon suyunu ekleyip sıcakken kavanozlara doldurun. Afiyet olsun!"
+    ],
+    "not": "Anadolu'da özellikle Akdeniz Bölgesi'ne ve Iğdır'a ait yöresel bir reçeldir; küçük patlıcanlar bütün olarak pişirilir."
+  },
+  {
+    "id": "kahvalti-050",
+    "baslik": "Antalya Bergamot Kabuğu Reçeli",
+    "porsiyon": 12,
+    "sure_dk": 150,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "5 adet bergamot",
+      "1 kg toz şeker",
+      "3 su bardağı su",
+      "1 adet limonun suyu"
+    ],
+    "yapilis": [
+      "Bergamotların kabuklarını dilim dilim soyup iç beyaz kısmı hafifçe inceltin.",
+      "Kabukları 3 kez su değiştirerek haşlayın, sonra bir gece soğuk suda bekletip acısını alın.",
+      "Kabukları sıkıca rulo yapıp iğneyle ipe dizin.",
+      "Şeker ve suyu kaynatıp rulo kabukları ekleyin, kısık ateşte 45 dakika pişirin.",
+      "Limon suyunu katıp soğutun; iplerden çıkarıp şurubuyla kavanozlara doldurun. Afiyet olsun!"
+    ],
+    "not": "Osmanlı döneminden beri yapılan bir reçeldir; Antalya Bergamot Kabuğu Reçeli coğrafi işaret tescillidir."
+  },
+  {
+    "id": "kahvalti-051",
+    "baslik": "Sahanda Yumurta",
+    "porsiyon": 2,
+    "sure_dk": 10,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 yemek kaşığı tereyağı",
+      "4 adet yumurta",
+      "Tuz",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Tereyağını sahanda eritin.",
+      "Yumurtaları sarıları dağılmadan sahana kırın.",
+      "Akları beyazlayana kadar kısık ateşte 3-4 dakika pişirin; sarıları akışkan kalsın.",
+      "Tuz ve pul biber serpip sahanla birlikte sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Sahan denen küçük bakır tavada pişirilip aynı kapta sofraya getirilir; Türk kahvaltısının en yalın yumurtasıdır."
+  },
+  {
+    "id": "kahvalti-052",
+    "baslik": "Kıymalı Yumurta",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "150 gr kıyma",
+      "1 adet küçük soğan",
+      "1 adet sivri biber",
+      "1 adet domates",
+      "4 adet yumurta",
+      "1 yemek kaşığı tereyağı",
+      "Tuz, karabiber, pul biber"
+    ],
+    "yapilis": [
+      "Tereyağında ince doğranmış soğanı ve kıymayı suyunu çekip kavrulana kadar pişirin.",
+      "Doğranmış biberi ve rendelenmiş domatesi ekleyip 3-4 dakika pişirin, baharatları katın.",
+      "Kıymayı tavaya yayıp dört çukur açın ve yumurtaları kırın.",
+      "Kapağı kapalı kısık ateşte aklar pişene kadar 4-5 dakika bekletin.",
+      "Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kavrulmuş kıymanın üzerine yumurta kırılarak yapılan, doyurucu bir kahvaltı yemeğidir."
+  },
+  {
+    "id": "kahvalti-053",
+    "baslik": "Pastırmalı Yumurta",
+    "porsiyon": 2,
+    "sure_dk": 10,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 yemek kaşığı tereyağı",
+      "8 dilim pastırma",
+      "4 adet yumurta",
+      "Pul biber"
+    ],
+    "yapilis": [
+      "Tereyağını sahanda eritin, pastırma dilimlerini dizin ve 30 saniye çevirin.",
+      "Yumurtaları pastırmaların üzerine kırın.",
+      "Kısık ateşte aklar pişene kadar 3-4 dakika pişirin.",
+      "Pastırma tuzlu olduğu için tuz eklemeden pul biber serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Kayseri pastırmasıyla yapılan sahan yumurtasıdır; pastırmanın çemeni tereyağına karışarak yumurtaya tat verir."
+  },
+  {
+    "id": "kahvalti-054",
+    "baslik": "Kavurmalı Yumurta",
+    "porsiyon": 2,
+    "sure_dk": 10,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "150 gr hazır et kavurması",
+      "4 adet yumurta",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Kavurmayı sahanda kendi yağıyla ısıtın.",
+      "Kavurmayı yayıp yumurtaları üzerine kırın.",
+      "Kısık ateşte aklar pişene kadar 3-4 dakika pişirin.",
+      "Tuz ve pul biber serpip sahanında servis edin. Afiyet olsun!"
+    ],
+    "not": "Kış için hazırlanan et kavurmasının sahanda yumurtayla buluştuğu, Anadolu kahvaltılarının doyurucu klasiğidir."
+  },
+  {
+    "id": "kahvalti-055",
+    "baslik": "Yumurta Öccesi",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet yumurta",
+      "Yarım demet maydanoz",
+      "4 dal taze soğan",
+      "1 diş sarımsak",
+      "Birkaç dal taze nane",
+      "3 yemek kaşığı un",
+      "1 çay kaşığı toz kırmızı biber",
+      "Karabiber, kimyon, tuz",
+      "4 yemek kaşığı ayçiçek yağı"
+    ],
+    "yapilis": [
+      "Maydanoz, taze soğan ve naneyi çok ince kıyın, sarımsağı ezin.",
+      "Yumurtaları çırpıp yeşillikleri, sarımsağı, unu ve baharatları ekleyerek koyu bir karışım hazırlayın.",
+      "Tavada yağı kızdırıp karışımdan kaşık kaşık dökün.",
+      "İki yüzünü de kızarana kadar 2'şer dakika pişirin.",
+      "Kâğıt havluda yağını alıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Yumurta ve bol yeşillikle yapılan bir mücver çeşididir; maydanoz, taze soğan, nane ve kimyonla tatlandırılır."
+  },
+  {
+    "id": "kahvalti-056",
+    "baslik": "Van Murtuğası",
+    "porsiyon": 3,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 yemek kaşığı tereyağı",
+      "4 yemek kaşığı un",
+      "3 adet yumurta",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tereyağını tavada eritin, unu ekleyip kısık ateşte açık kahve rengi olana kadar 4-5 dakika kavurun.",
+      "Yumurtaları tuzla çırpın.",
+      "Yumurtayı kavrulmuş una dökün ve tahta kaşıkla sürekli karıştırarak tane tane olana kadar pişirin.",
+      "Tavada sıcak olarak, çayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Van ve Ağrı kahvaltılarında yer alır; tuzlu çeşidi kuymağa, tatlısı un helvasına benzer. Van'da yumurtayla yapılırken Ağrı'da yumurta konmaz."
+  },
+  {
+    "id": "kahvalti-057",
+    "baslik": "Ispanaklı Yumurta",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "300 gr ıspanak",
+      "1 adet küçük soğan",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı zeytinyağı",
+      "4 adet yumurta",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Ispanağı yıkayıp iri doğrayın.",
+      "Soğanı tereyağı ve zeytinyağında pembeleşene kadar kavurun.",
+      "Ispanağı ekleyip sönene kadar 3-4 dakika çevirin, tuzunu verin.",
+      "Ispanağın üzerine yumurtaları kırıp kapağı kapalı aklar pişene kadar pişirin.",
+      "Pul biber serpip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Ispanağın soğanla kavrulup üzerine yumurta kırılmasıyla yapılan pratik bir kahvaltı ve akşam yemeğidir."
+  },
+  {
+    "id": "kahvalti-058",
+    "baslik": "İspanyol Omleti (Tortilla Española)",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "5 adet patates (ince dilimlenmiş)",
+      "1 adet soğan (ince dilimlenmiş)",
+      "6 adet yumurta",
+      "1 su bardağı zeytinyağı",
+      "1 çay kaşığı tuz",
+      "Baget ekmek (servis için)"
+    ],
+    "yapilis": [
+      "Patates ve soğanı tuzlayıp ılık zeytinyağında kısık ateşte 20 dakika, kızartmadan yumuşayana kadar pişirin.",
+      "Süzgeçte yağını süzün (yağı saklayın).",
+      "Yumurtaları tuzla çırpıp sıcak patateslerle karıştırın ve 10 dakika bekletin.",
+      "Küçük tavada 2 yemek kaşığı yağı ısıtıp karışımı dökün; orta-kısık ateşte 5-6 dakika pişirin, kenarlarını spatulayla toplayın.",
+      "Tavanın üzerine tabak kapatıp ters çevirin, omleti tavaya geri kaydırıp diğer yüzünü 3-4 dakika pişirin; dilimleyip ekmek üzerinde ya da kürdanla tapas olarak servis edin. Afiyet olsun!"
+    ],
+    "not": "İspanya'nın her barında bulunan kalın patatesli omlettir; ortası hafif sulu kalması makbuldür."
+  },
+  {
+    "id": "kahvalti-059",
+    "baslik": "Zakuska (Romen Sebze Ezmesi)",
+    "porsiyon": 10,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "balkan",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 kg kırmızı kapya biber",
+      "1 kg patlıcan",
+      "500 gr soğan (ince doğranmış)",
+      "1 su bardağı ayçiçek yağı",
+      "3 yemek kaşığı domates salçası",
+      "2 adet defne yaprağı",
+      "1 yemek kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "Kızarmış ekmek (servis için)"
+    ],
+    "yapilis": [
+      "Biberleri ve patlıcanları közleyip kabuklarını soyun; biberlerin çekirdeklerini çıkarın.",
+      "Biber ve patlıcanları bıçakla ya da robotta kabaca kıyın.",
+      "Geniş tencerede yağda soğanları 15 dakika, karamelize olmadan yumuşatın.",
+      "Kıyılmış sebzeleri, salçayı, defne, tuz ve karabiberi ekleyip kısık ateşte sık sık karıştırarak 1,5-2 saat, koyu bir ezme olana kadar pişirin.",
+      "Sıcakken sterilize kavanozlara doldurun ya da soğutup kızarmış ekmek üzerinde servis edin. Afiyet olsun!"
+    ],
+    "not": "Romanya'da sonbaharda kışa hazırlık olarak büyük kazanlarda yapılır."
+  },
+  {
+    "id": "kahvalti-060",
+    "baslik": "Ayvar (Közlenmiş Biber Ezmesi)",
+    "porsiyon": 10,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "balkan",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 kg kırmızı kapya biber",
+      "1 adet patlıcan",
+      "4 diş sarımsak",
+      "Yarım su bardağı ayçiçek yağı",
+      "2 yemek kaşığı elma sirkesi",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "1 adet acı kırmızı biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Biberleri ve patlıcanı kömür ateşinde ya da fırın ızgarasında kabukları kararana kadar közleyin; bir kapta kapağı kapalı terletin.",
+      "Kabuklarını soyup biberlerin çekirdeklerini çıkarın; süzgeçte 30 dakika suyunu süzdürün.",
+      "Sebzeleri sarımsakla birlikte kıyma makinesinden ya da robottan geçirin.",
+      "Geniş tencerede yağı ısıtıp ezmeyi ekleyin; kısık ateşte sık sık karıştırarak 45-60 dakika, yağı ayrılıp koyulaşana kadar pişirin.",
+      "Sirke, şeker ve tuzu ekleyip 5 dakika daha pişirin; soğutup ekmek, peynir ve ızgara etlerle servis edin. Afiyet olsun!"
+    ],
+    "not": "Sırbistan ve Makedonya'nın 'kırmızı havyar' diye anılan ezmesidir; adı Türkçe 'havyar'dan gelir."
+  },
+  {
+    "id": "kahvalti-061",
+    "baslik": "Croque Monsieur",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "fırın"
+    ],
+    "malzemeler": [
+      "8 dilim tost ekmeği",
+      "8 dilim hindi füme",
+      "150 gr gravyer ya da kaşar (rendelenmiş)",
+      "2 yemek kaşığı tereyağı (yumuşak)",
+      "1 çay kaşığı Dijon hardalı",
+      "Beşamel için:",
+      "1 yemek kaşığı tereyağı",
+      "1 yemek kaşığı un",
+      "1 su bardağı süt",
+      "Bir tutam muskat, tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tereyağında unu kavurup sütü ekleyerek koyu bir beşamel yapın; muskat, tuz ve karabiberle tatlandırın.",
+      "Ekmeklerin dört dilimine ince hardal ve biraz beşamel sürün; üzerlerine hindi füme ve peynirin bir kısmını koyun.",
+      "Kalan ekmeklerle kapatıp dış yüzlerine tereyağı sürün ve tavada iki yüzünü hafif kızartın.",
+      "Sandviçlerin üstüne kalan beşameli yayıp peyniri serpin.",
+      "200 °C fırın ızgarasında 5-6 dakika, peynir kabarıp kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Paris kafelerinin klasiğidir; üzerine sahanda yumurta konursa 'croque madame' olur. Özgün tarifteki jambon yerine hindi füme kullanılmıştır."
+  },
+  {
+    "id": "kahvalti-062",
+    "baslik": "Brioş",
+    "porsiyon": 8,
+    "sure_dk": 240,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya (10 gr)",
+      "4 yemek kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "4 adet yumurta",
+      "Çeyrek su bardağı ılık süt",
+      "200 gr yumuşak tereyağı",
+      "1 adet yumurta sarısı ve 1 yemek kaşığı süt (üzeri için)"
+    ],
+    "yapilis": [
+      "Un, maya, şeker, tuz, yumurtalar ve sütü mikserin yoğurma ucuyla 10 dakika yoğurun.",
+      "Tereyağını parça parça ekleyip hamur parlak ve elastik olana kadar 10 dakika daha yoğurun.",
+      "Hamuru 1 saat oda sıcaklığında, ardından bir gece buzdolabında mayalandırın.",
+      "Soğuk hamuru 8 bezeye bölüp kek kalıbına yan yana dizin ya da tek kişilik kalıplarda başlıklı şekil verin; 2 saat ılık yerde kabarmaya bırakın.",
+      "Yumurta sarısı sürüp 180 °C fırında 30-35 dakika altın rengi olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Tereyağı ve yumurta oranı yüksek, pamuk gibi Fransız ekmeğidir."
+  },
+  {
+    "id": "kahvalti-063",
+    "baslik": "Scone",
+    "porsiyon": 8,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "1 yemek kaşığı kabartma tozu",
+      "2 yemek kaşığı şeker",
+      "Bir tutam tuz",
+      "60 gr soğuk tereyağı (küp)",
+      "Yarım su bardağı süt",
+      "1 adet yumurta",
+      "Yarım su bardağı kuru üzüm (isteğe bağlı)",
+      "Servis için:",
+      "Kaymak ya da krema, çilek reçeli"
+    ],
+    "yapilis": [
+      "Un, kabartma tozu, şeker ve tuzu karıştırıp soğuk tereyağını parmak uçlarıyla ufalayın.",
+      "Yumurtayı sütle çırpıp ortasını açtığınız una ekleyin (üzeri için birkaç kaşık ayırın); isterseniz kuru üzümü katın ve bıçakla karıştırarak toplayın.",
+      "Hamuru yoğurmadan 2,5 cm kalınlığında bastırın ve 6 cm'lik kalıpla kesin.",
+      "Tepsiye dizip üzerlerine kalan yumurtalı sütü sürün.",
+      "220 °C fırında 12-15 dakika kabarıp altın rengi olana kadar pişirin; ılık olarak kaymak ve reçelle servis edin. Afiyet olsun!"
+    ],
+    "not": "İngiliz 'cream tea' geleneğinin olmazsa olmazıdır; önce reçel mi kaymak mı sürüleceği Devon ve Cornwall arasında tartışma konusudur."
+  },
+  {
+    "id": "kahvalti-064",
+    "baslik": "İngiliz Muffini",
+    "porsiyon": 10,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3,5 su bardağı un",
+      "1 paket kuru maya",
+      "1 yemek kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "1 su bardağı ılık süt",
+      "Yarım su bardağı ılık su",
+      "2 yemek kaşığı tereyağı (eritilmiş)",
+      "3 yemek kaşığı irmik ya da mısır unu"
+    ],
+    "yapilis": [
+      "Un, maya, şeker, tuz, süt, su ve tereyağını yoğurup yumuşak bir hamur yapın; 1 saat mayalandırın.",
+      "Hamuru 2 cm kalınlığında açıp 8-9 cm'lik kalıpla yuvarlaklar kesin.",
+      "İrmik serpilmiş tepsiye dizip üzerlerine de irmik serpin ve 40 dakika kabarmaya bırakın.",
+      "Kuru döküm tavada kısık ateşte her yüzünü 6-8 dakika, altın rengi olana ve içleri pişene kadar pişirin.",
+      "Soğuyunca çatalla ikiye ayırıp kızartın; tereyağı ve reçelle ya da yumurtalı sandviç olarak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "kahvalti-065",
+    "baslik": "Amerikan Bisküvi Ekmeği",
+    "porsiyon": 8,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "fırın",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "1 yemek kaşığı kabartma tozu",
+      "Yarım çay kaşığı karbonat",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı şeker",
+      "100 gr çok soğuk tereyağı (rendelenmiş)",
+      "3/4 su bardağı soğuk ayran ya da limonlu süt",
+      "2 yemek kaşığı eritilmiş tereyağı (üzeri için)",
+      "Reçel ve tereyağı (servis için)"
+    ],
+    "yapilis": [
+      "Un, kabartma tozu, karbonat, tuz ve şekeri karıştırın; rendelenmiş soğuk tereyağını parmak uçlarıyla hızlıca ufalayın.",
+      "Ayranı ekleyip hamuru yoğurmadan, sadece toplanacak kadar karıştırın.",
+      "Hamuru 2 cm kalınlığında bastırıp ikiye katlayın; bunu 3 kez tekrarlayarak katlar oluşturun.",
+      "6 cm'lik kalıpla bastırarak (döndürmeden) kesin ve kenarları birbirine değecek şekilde tepsiye dizin.",
+      "230 °C fırında 12-14 dakika pişirip eritilmiş tereyağı sürün; sıcak olarak reçelle servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerika'nın güneyinde kahvaltının vazgeçilmezidir; adı bisküvi olsa da yumuşak, katmerli bir ekmektir."
+  },
+  {
+    "id": "kahvalti-066",
+    "baslik": "Club Sandviç",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "pratik"
+    ],
+    "malzemeler": [
+      "6 dilim tost ekmeği (kızartılmış)",
+      "200 gr ızgara tavuk göğsü (ince dilim)",
+      "4 dilim hindi füme",
+      "4 dilim cheddar",
+      "2 yaprak marul",
+      "1 adet domates (dilimlenmiş)",
+      "4 yemek kaşığı mayonez",
+      "Kürdan",
+      "Patates kızartması (servis için)"
+    ],
+    "yapilis": [
+      "Kızarmış ekmek dilimlerinin bir yüzüne mayonez sürün.",
+      "İlk dilimin üzerine marul, domates ve tavuk dilimlerini dizin; ikinci ekmekle kapatın.",
+      "Bu ekmeğin üzerine de mayonez sürüp hindi füme, cheddar ve marul koyun; üçüncü dilimle kapatın.",
+      "Sandviçi dört köşesinden kürdanla tutturun ve çapraz kesip dört üçgen elde edin.",
+      "Patates kızartmasıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "19. yüzyılda New York'taki beyefendi kulüplerinde doğduğu söylenen üç katlı sandviçtir; özgün tarifteki domuz pastırması yerine hindi füme kullanılmıştır."
+  },
+  {
+    "id": "kahvalti-067",
+    "baslik": "Dana Sosisli Hot Dog",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 adet sosisli sandviç ekmeği",
+      "4 adet uzun dana sosis",
+      "Hardal",
+      "Ketçap",
+      "İsteğe göre:",
+      "Turşu sosu (relish), ince doğranmış soğan, çıtır soğan, lahana turşusu"
+    ],
+    "yapilis": [
+      "Sosisleri kaynamaya yakın sıcak suda 5 dakika ısıtın ya da ızgarada her yüzünü kızartın.",
+      "Ekmekleri üstten yararak tavada ya da fırında hafifçe ısıtın.",
+      "Sosisleri ekmeklerin içine yerleştirin.",
+      "Üzerine dalgalı bir çizgi halinde hardal sıkın.",
+      "İsteğe göre ketçap, turşu sosu ve soğanla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Alman göçmenlerin Amerika'ya getirdiği frankfurter sosisinden doğmuştur; Chicago'da ketçap koymak neredeyse yasaktır!"
+  },
+  {
+    "id": "kahvalti-068",
+    "baslik": "Bánh Mì",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "vietnam",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "4 adet küçük baget ekmek",
+      "400 gr tavuk but (ince şerit)",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı bal",
+      "2 diş sarımsak",
+      "1 sap limon otu (ince kıyılmış)",
+      "1 yemek kaşığı sıvı yağ",
+      "Turşu için:",
+      "1 adet havuç ve yarım beyaz turp (jülyen)",
+      "Yarım su bardağı pirinç sirkesi",
+      "2 yemek kaşığı şeker",
+      "Servis için:",
+      "4 yemek kaşığı mayonez",
+      "1 adet salatalık (uzun ince dilim)",
+      "1 demet kişniş",
+      "2 adet jalapeno (ince dilim)",
+      "Sriracha"
+    ],
+    "yapilis": [
+      "Havuç ve turpu sirke, şeker ve bir tutam tuzla karıştırıp en az 30 dakika hızlı turşu olarak bekletin.",
+      "Tavukları soya sosu, bal, sarımsak ve limon otuyla 20 dakika marine edip tavada karamelize olana kadar pişirin.",
+      "Bagetleri fırında 3-4 dakika, kabukları çıtırlaşana kadar ısıtıp yandan açın.",
+      "İç yüzlerine mayonez sürüp tavukları yerleştirin.",
+      "Üzerine salatalık, süzülmüş turşu, kişniş, jalapeno ve sriracha ekleyip hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Fransız bageti ile Vietnam lezzetlerini buluşturan Saygon sokak sandviçidir; burada tavuklu çeşidi yapılmıştır."
+  },
+  {
+    "id": "kahvalti-069",
+    "baslik": "Peynirli Arepa",
+    "porsiyon": 6,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı haşlanmış beyaz mısır unu (masarepa)",
+      "2,5 su bardağı ılık su",
+      "1 çay kaşığı tuz",
+      "1 yemek kaşığı sıvı yağ",
+      "İç harcı için:",
+      "200 gr beyaz peynir ya da hellim (rendelenmiş)",
+      "1 adet avokado",
+      "Siyah fasulye ezmesi ya da didiklenmiş tavuk (isteğe bağlı)",
+      "Tereyağı"
+    ],
+    "yapilis": [
+      "Mısır ununu tuz ve suyla karıştırıp 5 dakika dinlendirin ve yumuşak bir hamur yoğurun.",
+      "Hamuru 6 parçaya bölüp 1,5 cm kalınlığında, avuç içi büyüklüğünde yassı daireler yapın.",
+      "Yağlanmış döküm tavada orta ateşte her yüzünü 5-6 dakika, kabuk oluşana kadar pişirin.",
+      "İsterseniz 180 °C fırında 10 dakika daha pişirin; vurduğunuzda boş ses gelmeli.",
+      "Sıcakken yandan cep gibi yarıp tereyağı sürün ve peynir, avokado ve istediğiniz harçla doldurun. Afiyet olsun!"
+    ],
+    "not": "Venezuela ve Kolombiya'nın günlük ekmeğidir; sabahtan akşama her öğünde yenir."
+  },
+  {
+    "id": "kahvalti-070",
+    "baslik": "Peynirli Ekmek Topları (Pão de Queijo)",
+    "porsiyon": 8,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "vejetaryen",
+      "glutensiz",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 su bardağı tapyoka nişastası (manyok unu)",
+      "1 su bardağı süt",
+      "Yarım su bardağı sıvı yağ",
+      "1 çay kaşığı tuz",
+      "2 adet yumurta",
+      "150 gr parmesan ve kaşar karışımı (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Süt, yağ ve tuzu kaynatıp tapyoka nişastasının üzerine dökün ve tahta kaşıkla karıştırın.",
+      "Hamur ılınınca yumurtaları birer birer ekleyip yedirin.",
+      "Peyniri ekleyip yapışkan, yumuşak bir hamur olana kadar yoğurun.",
+      "Yağlı ellerle ceviz büyüklüğünde toplar yapıp tepsiye dizin.",
+      "190 °C fırında 20-25 dakika, kabarıp altın rengi olana kadar pişirin; sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Brezilya'nın Minas Gerais eyaletinin dışı çıtır, içi uzayan peynirli ekmekleridir."
+  },
+  {
+    "id": "kahvalti-071",
+    "baslik": "Kaiser Ekmek",
+    "porsiyon": 8,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "avusturya",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı ekmeklik un",
+      "1 paket kuru maya",
+      "1 yemek kaşığı şeker",
+      "1,5 çay kaşığı tuz",
+      "2 yemek kaşığı sıvı yağ",
+      "1,5 su bardağı ılık su",
+      "Haşhaş tohumu ya da susam (üzeri için)"
+    ],
+    "yapilis": [
+      "Tüm malzemeleri 10 dakika yoğurup 1 saat mayalandırın.",
+      "Hamuru 8 eşit parçaya bölüp yuvarlayın ve 10 dakika dinlendirin.",
+      "Her parçayı uzun ip yapıp düğüm atın ve uçlarını düğümün içinden geçirerek beş yapraklı yıldız şekli verin (ya da özel kaiser damgasıyla bastırın).",
+      "Şekilli tarafı alta gelecek şekilde 30 dakika kabartın, ardından çevirip su sürün ve haşhaş serpin.",
+      "220 °C fırında buharla 18-20 dakika, altın rengi olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Viyana fırıncılarının imparator (Kaiser) adını taşıyan beş dilimli küçük ekmekleridir."
+  },
+  {
+    "id": "kahvalti-072",
+    "baslik": "Idli (Buharda Pirinç Keki)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı pirinç (idli pirinci ya da baldo)",
+      "Yarım su bardağı kabuksuz siyah mercimek (urad dal)",
+      "1 çay kaşığı çemen otu tohumu",
+      "1 çay kaşığı tuz",
+      "Sıvı yağ (kalıpları yağlamak için)",
+      "Servis için:",
+      "Sambar (sebzeli mercimek çorbası)",
+      "Hindistan cevizi çatnisi"
+    ],
+    "yapilis": [
+      "Pirinci ve mercimeği çemen otuyla birlikte ayrı kaplarda 6 saat suda bekletin.",
+      "Önce mercimeği az suyla köpüklü bir krema olana kadar, ardından pirinci hafif kumlu kalacak şekilde blenderdan geçirin; ikisini tuzla karıştırın.",
+      "Karışımı üzeri örtülü olarak ılık yerde 10-12 saat, iki katına çıkıp ekşimsi kokana kadar mayalandırın.",
+      "Yağlanmış idli kalıplarına (ya da küçük kek kalıplarına) hamuru dökün ve buharlıkta 10-12 dakika, kürdan temiz çıkana kadar pişirin.",
+      "Kalıptan çıkarıp sıcak sambar ve hindistan cevizi çatnisiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Hindistan'ın en yaygın kahvaltısıdır; mayalanma sayesinde yumuşacık ve hafiftir."
+  },
+  {
+    "id": "kahvalti-073",
+    "baslik": "Pastırmalı Benedict Yumurta",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "2 adet İngiliz muffini ya da yuvarlak ekmek (ikiye bölünmüş)",
+      "4 dilim dana füme ya da dana pastırma",
+      "4 adet çok taze yumurta",
+      "1 yemek kaşığı sirke",
+      "Hollandez sos için:",
+      "2 adet yumurta sarısı",
+      "100 gr tereyağı (eritilmiş, sıcak)",
+      "1 yemek kaşığı limon suyu",
+      "Tuz, bir tutam kırmızı toz biber",
+      "Maydanoz (süslemek için)"
+    ],
+    "yapilis": [
+      "Yumurta sarılarını limon suyuyla ısıya dayanıklı bir kâsede, kısık ateşte benmari usulü sürekli çırpın; sıcak tereyağını ince bir ipe halinde ekleyerek koyu ve parlak bir sos elde edin, tuzla tatlandırın.",
+      "Muffinleri kızartın; dana füme dilimlerini tavada her yüzünü 30 saniye ısıtın.",
+      "Kaynamaya yakın sirkeli suyu kaşıkla girdap haline getirip yumurtaları tek tek ortasına kırın ve 3 dakika poşe edin.",
+      "Muffin yarımlarının üzerine dana füme ve süzülmüş poşe yumurtayı koyun.",
+      "Üzerine bolca hollandez sos döküp kırmızı biber ve maydanozla süsleyerek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "New York'un 19. yüzyıldan kalma brunch klasiğidir; özgün tarifteki domuz pastırması yerine dana füme kullanılmıştır."
+  },
+  {
+    "id": "kahvalti-074",
+    "baslik": "Huevos Rancheros",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "4 adet mısır tortilla",
+      "4 adet yumurta",
+      "1 su bardağı fasulye ezmesi (frijoles refritos)",
+      "100 gr baharatlı dana kıyma ya da dana sucuk (ufalanmış)",
+      "Kırmızı sos için:",
+      "3 adet domates (rendelenmiş)",
+      "1 adet jalapeno",
+      "Yarım soğan",
+      "1 diş sarımsak",
+      "Yeşil sos (salsa verde) için:",
+      "4 adet yeşil sivri biber ya da tomatillo (közlenmiş, ezilmiş)",
+      "Servis için:",
+      "Taze kırmızı biber halkaları, yeşil soğan",
+      "Sıvı yağ, tuz"
+    ],
+    "yapilis": [
+      "Soğan, sarımsak ve jalapenoyu yağda yumuşatıp domatesi ekleyin ve 10 dakika pişirerek kırmızı sosu hazırlayın.",
+      "Kıymayı ayrı tavada kızarana kadar kavurun; fasulye ezmesini ısıtın.",
+      "Tortillaları az yağda iki yüzünü hafifçe kızartıp tabaklara dizin.",
+      "Yumurtaları sahanda, sarıları akışkan kalacak şekilde pişirip tortillaların üzerine koyun.",
+      "Yanlarına kırmızı ve yeşil sosu, fasulye ezmesini ve kıymayı yerleştirip biber halkalarıyla süsleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'çiftçi yumurtası' demektir; Meksika kırsalının doyurucu sabah kahvaltısıdır."
+  },
+  {
+    "id": "kahvalti-075",
+    "baslik": "Avokado Tost",
+    "porsiyon": 2,
+    "sure_dk": 10,
+    "etiketler": [
+      "dünya mutfağı",
+      "avustralya",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 dilim ekşi mayalı çavdar ekmeği",
+      "1 adet olgun avokado",
+      "Yarım limonun suyu",
+      "1 yemek kaşığı sızma zeytinyağı",
+      "Pul biber",
+      "Tuz, karabiber",
+      "Çiçek filizi ya da roka (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Ekmek dilimlerini tost makinesinde ya da tavada çıtır olana kadar kızartın.",
+      "Avokadoyu ikiye bölüp çekirdeğini çıkarın ve içini kaşıkla bir kâseye alın.",
+      "Limon suyu, tuz ve karabiberle çatalla iri parçalı kalacak şekilde ezin.",
+      "Avokadoyu sıcak ekmeklerin üzerine kalınca yayın.",
+      "Zeytinyağı gezdirip pul biber serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Avustralya kafe kültürüyle dünyaya yayılan modern bir kahvaltı klasiğidir."
+  },
+  {
+    "id": "kahvalti-076",
+    "baslik": "Yoğurtlu Ev Yapımı Granola",
+    "porsiyon": 8,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 su bardağı yulaf ezmesi",
+      "1 su bardağı iri kıyılmış badem ve ceviz",
+      "Yarım su bardağı ayçekirdeği içi ve kabak çekirdeği içi",
+      "4 yemek kaşığı bal",
+      "3 yemek kaşığı hindistan cevizi yağı ya da sıvı yağ",
+      "1 çay kaşığı tarçın",
+      "Bir tutam tuz",
+      "Yarım su bardağı kuru üzüm ve kuru kızılcık",
+      "Servis için:",
+      "Süzme yoğurt",
+      "Çilek, şeftali ya da mevsim meyveleri"
+    ],
+    "yapilis": [
+      "Yulaf, kuruyemiş, çekirdekler, tarçın ve tuzu geniş bir kapta karıştırın.",
+      "Bal ve yağı ılıtıp karışımın üzerine dökün ve her yeri kaplanana kadar harmanlayın.",
+      "Yağlı kâğıt serili tepsiye ince bir tabaka halinde yayın.",
+      "160 °C fırında 25 dakika, 10 dakikada bir karıştırarak altın rengi olana kadar pişirin; kuru meyveleri ekleyip tamamen soğumaya bırakın (soğudukça çıtırlaşır).",
+      "Kâselere yoğurt koyup üzerine granola ve doğranmış taze meyve ekleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Hava geçirmez kavanozda 2 hafta saklanabilir."
+  },
+  {
+    "id": "kahvalti-077",
+    "baslik": "Sütlü Yulaf Lapası",
+    "porsiyon": 2,
+    "sure_dk": 10,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "vejetaryen",
+      "pratik"
+    ],
+    "malzemeler": [
+      "1 su bardağı yulaf ezmesi",
+      "2 su bardağı süt",
+      "Bir tutam tuz",
+      "1 yemek kaşığı bal ya da esmer şeker",
+      "Yarım çay kaşığı tarçın (isteğe bağlı)",
+      "Muz, ceviz ya da meyve (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Yulaf ezmesi, süt ve tuzu küçük bir tencereye alın.",
+      "Orta ateşte sürekli karıştırarak kaynatın.",
+      "Ateşi kısıp 4-5 dakika, yulaf yumuşayıp lapa kıvamına gelene kadar karıştırarak pişirin.",
+      "Ocaktan alıp 1 dakika dinlendirin.",
+      "Kâselere paylaştırıp bal ve tarçınla, isterseniz muz ve cevizle servis edin. Afiyet olsun!"
+    ],
+    "not": "İskoçya'da geleneksel olarak sadece tuzla yenir ve tahta bir çubukla (spurtle) karıştırılır."
+  },
+  {
+    "id": "kahvalti-078",
+    "baslik": "Soslu Kahvaltılık Burrito",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet büyük un tortilla",
+      "4 adet yumurta",
+      "1 adet patates (küçük küp, kızartılmış)",
+      "Yarım su bardağı siyah fasulye (haşlanmış)",
+      "1 adet yeşil biber",
+      "100 gr cheddar (rendelenmiş)",
+      "Soslar için:",
+      "1 su bardağı kırmızı enchilada sosu ya da baharatlı domates sosu",
+      "Yarım su bardağı yeşil biber sosu (salsa verde)",
+      "Ekşi krema",
+      "Tuz, karabiber, kimyon"
+    ],
+    "yapilis": [
+      "Biberi yağda soteleyip yumurtaları ekleyin ve tuz, karabiber ve kimyonla yumuşak kıvamda çırpılmış yumurta yapın.",
+      "Tortillaların ortasına yumurta, kızarmış patates, fasulye ve peynirin yarısını koyun.",
+      "Yanlarını içe katlayıp sıkıca rulo yapın ve fırın kabına birleşim yeri altta olacak şekilde yerleştirin.",
+      "Burritoların bir yarısına kırmızı, diğer yarısına yeşil sosu dökün ve kalan peyniri serpin.",
+      "200 °C fırında 10-12 dakika, peynir eriyene kadar pişirip ekşi kremayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Üzeri soslu (smothered) bu çeşide New Mexico'da 'Christmas', yani kırmızı-yeşil sos denir."
+  },
+  {
+    "id": "kahvalti-079",
+    "baslik": "Tamagoyaki (Japon Rulo Omleti)",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "vejetaryen",
+      "pratik",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet yumurta",
+      "2 yemek kaşığı dashi ya da su",
+      "1 yemek kaşığı şeker",
+      "1 çay kaşığı soya sosu",
+      "Bir tutam tuz",
+      "1 yemek kaşığı sıvı yağ",
+      "Servis için:",
+      "4 yemek kaşığı rendelenmiş beyaz turp (daikon)",
+      "Birkaç damla soya sosu"
+    ],
+    "yapilis": [
+      "Yumurtaları dashi, şeker, soya sosu ve tuzla köpürtmeden çırpın.",
+      "Dikdörtgen tamagoyaki tavasını (ya da küçük yapışmaz tavayı) kısık-orta ateşte yağlayın ve karışımın dörtte birini ince bir tabaka halinde dökün.",
+      "Yumurta yarı piştiğinde spatula ile karşı kenardan size doğru rulo yapın; ruloyu tekrar karşı kenara itip boşalan yeri yağlayın.",
+      "Yeni bir kat yumurta döküp rulonun altına da akmasını sağlayın ve yarı pişince önceki ruloyla birlikte yeniden sarın; karışım bitene kadar tekrarlayın.",
+      "Ruloyu bambu matta sıkıp 5 dakika şekil almasını bekleyin; 2 cm'lik dilimler halinde rendelenmiş turp ve soya sosuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Japon kahvaltılarının ve bento kutularının vazgeçilmezidir."
+  },
+  {
+    "id": "kahvalti-080",
+    "baslik": "Chilaquiles",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "8 adet mısır tortilla (üçgen kesilmiş) ya da 3 avuç tortilla cipsi",
+      "Sıvı yağ (kızartmak için)",
+      "Sosu için:",
+      "4 adet domates",
+      "2 adet kuru kırmızı biber (ıslatılmış) ya da 1 yemek kaşığı biber salçası",
+      "Yarım soğan",
+      "1 diş sarımsak",
+      "1 su bardağı sebze suyu",
+      "Servis için:",
+      "2 adet sahanda yumurta (isteğe bağlı)",
+      "100 gr beyaz peynir (ufalanmış)",
+      "3 yemek kaşığı ekşi krema",
+      "Yarım kırmızı soğan (turşusu yapılmış, ince halka)",
+      "Kişniş"
+    ],
+    "yapilis": [
+      "Tortilla üçgenlerini kızgın yağda çıtır olana kadar kızartıp kâğıt havluya alın.",
+      "Domates, biber, soğan, sarımsak ve sebze suyunu blenderdan geçirip tavada 10 dakika koyulaşana kadar pişirin; tuzla tatlandırın.",
+      "Tortilla cipslerini sosa ekleyip 1-2 dakika, sosu çekip hafifçe yumuşayana kadar karıştırın.",
+      "Hemen tabağa alın.",
+      "Üzerine ekşi krema, ufalanmış peynir, soğan turşusu ve kişniş ekleyin; isterseniz sahanda yumurtayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Bayat tortillaları değerlendirmek için doğmuş bir Meksika kahvaltısıdır."
+  },
+  {
+    "id": "kahvalti-081",
+    "baslik": "Fırın Pankeki (Dutch Baby)",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 adet yumurta (oda sıcaklığında)",
+      "Yarım su bardağı un",
+      "Yarım su bardağı süt",
+      "1 yemek kaşığı şeker",
+      "Bir tutam tuz",
+      "1 çay kaşığı vanilya",
+      "3 yemek kaşığı tereyağı",
+      "Servis için:",
+      "Pudra şekeri, limon dilimleri, taze meyve ya da akçaağaç şurubu"
+    ],
+    "yapilis": [
+      "Fırını içinde 26 cm'lik döküm tava ile birlikte 220 °C'ye ısıtın.",
+      "Yumurta, un, süt, şeker, tuz ve vanilyayı blenderda 30 saniye pürüzsüz olana kadar çırpın.",
+      "Sıcak tavayı fırından alıp tereyağını eritin ve tavanın her yerine yayın.",
+      "Hamuru hemen tavaya döküp fırına geri koyun ve kapağı açmadan 18-20 dakika, kenarları kabarıp altın rengi olana kadar pişirin.",
+      "Fırından çıkar çıkmaz (sönmeye başlar) pudra şekeri serpip limon ve meyveyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Alman pankeklerinden esinlenen bu tarif, 1900'lerin başında Seattle'da bir restoranda adını almıştır."
+  },
+  {
+    "id": "kahvalti-082",
+    "baslik": "Ekmek İçinde Yumurta",
+    "porsiyon": 2,
+    "sure_dk": 10,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 dilim kalın kesilmiş ekmek",
+      "2 adet yumurta",
+      "1 yemek kaşığı tereyağı",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Çeri domates, salatalık, peynir"
+    ],
+    "yapilis": [
+      "Ekmek dilimlerinin ortasından bardak ağzıyla 6-7 cm'lik daireler kesin.",
+      "Tavada tereyağını eritip ekmekleri ve kesilen daireleri koyun.",
+      "Ekmeklerin ortasındaki deliklere birer yumurta kırın; tuz ve karabiber serpin.",
+      "Kısık ateşte 2-3 dakika pişirip spatula ile çevirin ve diğer yüzünü 1 dakika daha pişirin (sarısı akışkan kalsın).",
+      "Kızarmış daireler, domates ve peynirle servis edin. Afiyet olsun!"
+    ],
+    "not": "İngilizcede 'sepet içinde yumurta' ya da 'kurbağa deliği' gibi pek çok eğlenceli adı vardır."
+  },
+  {
+    "id": "kahvalti-083",
+    "baslik": "Domates Soslu Yumurta (Uova in Purgatorio)",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "5 adet yumurta",
+      "1 kutu küp doğranmış domates (400 gr)",
+      "1 adet kırmızı biber (küçük doğranmış)",
+      "1 adet küçük soğan",
+      "2 diş sarımsak",
+      "1 çay kaşığı pul biber",
+      "3 yemek kaşığı zeytinyağı",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber",
+      "Ekmek (servis için)"
+    ],
+    "yapilis": [
+      "Döküm tavada zeytinyağını ısıtıp soğan, biber, sarımsak ve pul biberi 5 dakika soteleyin.",
+      "Domatesi ekleyip tuz ve karabiberle 10 dakika koyulaşana kadar pişirin.",
+      "Sosta kaşıkla beş çukur açıp yumurtaları kırın.",
+      "Kapağı kapatıp kısık ateşte 5-6 dakika, beyazlar pişip sarılar akışkan kalana kadar pişirin.",
+      "Kıyılmış maydanoz serpip tavada, kızarmış ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'arafta yumurtalar' demektir; ateş kırmızısı sos içindeki beyaz yumurtalar araftaki ruhlara benzetilir."
+  },
+  {
+    "id": "kahvalti-084",
+    "baslik": "Köylü Kahvaltısı (Bauernfrühstück)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet haşlanmış patates (soğumuş, dilimlenmiş)",
+      "4 adet yumurta",
+      "100 gr dana füme ya da hindi füme (küp)",
+      "1 adet soğan",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı süt",
+      "Yarım demet maydanoz ya da frenk soğanı",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Kornişon turşusu, domates, yeşillik"
+    ],
+    "yapilis": [
+      "Geniş tavada tereyağını eritip patates dilimlerini her yüzü kızarana kadar 8-10 dakika kızartın.",
+      "Soğanı ve füme küplerini ekleyip 3 dakika daha kavurun.",
+      "Yumurtaları süt, tuz ve karabiberle çırpıp tavaya dökün.",
+      "Kısık ateşte yavaşça karıştırarak yumurtalar yumuşak kıvamda pişene kadar 3-4 dakika pişirin.",
+      "Maydanoz serpip turşu ve domatesle servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuzey Almanya'nın 'köylü kahvaltısı', aslında bir önceki günden kalan patatesleri değerlendirmenin lezzetli bir yoludur."
+  },
+  {
+    "id": "kahvalti-085",
+    "baslik": "Strammer Max",
+    "porsiyon": 2,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 dilim köy ekmeği ya da çavdar ekmeği",
+      "1 yemek kaşığı tereyağı",
+      "4 dilim hindi füme",
+      "2 adet yumurta",
+      "Tuz, karabiber",
+      "Frenk soğanı ya da maydanoz (süslemek için)",
+      "Kornişon turşusu (servis için)"
+    ],
+    "yapilis": [
+      "Ekmek dilimlerine tereyağı sürüp tavada iki yüzünü hafifçe kızartın.",
+      "Hindi füme dilimlerini aynı tavada 30 saniye ısıtıp ekmeklerin üzerine dizin.",
+      "Yumurtaları tereyağında sarıları akışkan kalacak şekilde sahanda pişirin.",
+      "Yumurtaları ekmeklerin üzerine kaydırın.",
+      "Tuz, karabiber ve frenk soğanı serperek turşuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Berlin ve Saksonya'nın hızlı ve doyurucu ekmek üstü yumurtasıdır; özgün tarifteki jambon yerine hindi füme kullanılmıştır."
+  },
+  {
+    "id": "kahvalti-086",
+    "baslik": "Yumurtalı Kahvaltı Sandviçi",
+    "porsiyon": 2,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 dilim tost ekmeği ya da köy ekmeği",
+      "2 yemek kaşığı tereyağı",
+      "4 dilim kalın hindi füme",
+      "2 adet yumurta",
+      "2 dilim cheddar",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Közlenmiş biber ya da jalapeno"
+    ],
+    "yapilis": [
+      "Ekmek dilimlerinin bir yüzüne tereyağı sürüp tavada altın rengi olana kadar kızartın.",
+      "Hindi füme dilimlerini aynı tavada her yüzü hafifçe kızarana kadar ısıtın.",
+      "Yumurtaları tereyağında sahanda, sarıları hafif akışkan kalacak şekilde pişirin; tuz ve karabiber serpin.",
+      "Ekmek dilimlerinin üzerine cheddar, hindi füme ve yumurtayı koyup diğer dilimle kapatın.",
+      "İkiye kesip biberle sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "kahvalti-087",
+    "baslik": "Crumpet",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "1 çay kaşığı kuru maya",
+      "1 çay kaşığı şeker",
+      "1 su bardağı ılık süt",
+      "Yarım su bardağı ılık su",
+      "Yarım çay kaşığı tuz",
+      "Yarım çay kaşığı karbonat",
+      "Sıvı yağ (tava ve halkalar için)",
+      "Tereyağı (servis için)"
+    ],
+    "yapilis": [
+      "Un, maya, şeker, süt ve suyu pürüzsüz, akışkan bir hamur olana kadar çırpın; üzerini örtüp 1 saat kabarcıklar oluşana kadar mayalandırın.",
+      "Tuz ve karbonatı 2 yemek kaşığı suda eritip hamura karıştırın ve 15 dakika dinlendirin.",
+      "Yağlanmış tavaya yağlanmış 9 cm'lik metal halkaları yerleştirip kısık-orta ateşte ısıtın.",
+      "Halkalara 1,5 cm yüksekliğinde hamur dökün; üstü delik deşik olup kuruyana kadar 7-8 dakika pişirin, halkayı çıkarıp çevirin ve 1 dakika daha pişirin.",
+      "Kızartıp sıcakken bolca tereyağı sürerek servis edin; tereyağı deliklere dolar. Afiyet olsun!"
+    ],
+    "not": "İngiltere'de ikindi çayının vazgeçilmezidir; üstündeki delikler tereyağını hapsetmek için 'yapılmıştır'."
+  },
+  {
+    "id": "kahvalti-088",
+    "baslik": "Sirniki (Lorlu Pankek)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "500 gr lor ya da süzme çökelek",
+      "2 adet yumurta",
+      "3 yemek kaşığı şeker",
+      "1 paket vanilin",
+      "Bir tutam tuz",
+      "5 yemek kaşığı un (ve bulamak için biraz daha)",
+      "3 yemek kaşığı sıvı yağ",
+      "Servis için:",
+      "Ekşi krema",
+      "Vişne ya da çilek reçeli"
+    ],
+    "yapilis": [
+      "Loru çatalla ezip yumurta, şeker, vanilin ve tuzla karıştırın.",
+      "Unu ekleyip yumuşak, hafif yapışkan bir hamur elde edin.",
+      "Unlu ellerle ceviz büyüklüğünde parçalar alıp yuvarlayın ve 1,5 cm kalınlığında yassı köfteler yapın; una bulayın.",
+      "Orta ateşte yağda her yüzünü 3-4 dakika, altın rengi olana kadar kızartın.",
+      "Ekşi krema ve reçelle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Rusya, Ukrayna ve Belarus'un sevilen kahvaltılık lor pankekleridir."
+  },
+  {
+    "id": "kahvalti-089",
+    "baslik": "Tereyağlı Karabuğday Lapası (Kaşa)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 su bardağı karabuğday",
+      "2 su bardağı su",
+      "Yarım çay kaşığı tuz",
+      "2 yemek kaşığı tereyağı",
+      "Süt ya da kavrulmuş soğan ve mantar (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Karabuğdayı yıkayıp süzün.",
+      "Kuru tencerede orta ateşte 3-4 dakika, hafif kızarıp fındık gibi kokana kadar kavurun.",
+      "Kaynar suyu ve tuzu ekleyip kapağı kapatın.",
+      "Kısık ateşte 15 dakika, suyunu çekene kadar pişirin; ocağı kapatıp 5 dakika demlendirin.",
+      "Tereyağıyla harmanlayıp kâselerde, isterseniz sütle ya da kavrulmuş mantar ve soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Rus atasözü der ki: 'Kaşa bizim annemizdir'; Rus mutfağının en temel yemeğidir."
+  },
+  {
+    "id": "kahvalti-090",
+    "baslik": "Upma (Sebzeli İrmik)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "1 su bardağı irmik",
+      "2,5 su bardağı sıcak su",
+      "1 adet soğan (ince doğranmış)",
+      "1 adet havuç (küçük küp)",
+      "Yarım su bardağı bezelye",
+      "1 adet yeşil acı biber",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "1 çay kaşığı hardal tohumu",
+      "8-10 adet köri yaprağı (isteğe bağlı)",
+      "1 yemek kaşığı kaju",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı tuz",
+      "Kişniş, limon"
+    ],
+    "yapilis": [
+      "İrmiği kuru tavada 4-5 dakika, hafif kokusu çıkana kadar kavurup bir kenara alın.",
+      "Yağda hardal tohumlarını patlatıp köri yaprağı, kaju, zencefil ve biberi ekleyin.",
+      "Soğan, havuç ve bezelyeyi ekleyip 5 dakika soteleyin.",
+      "Sıcak suyu ve tuzu ekleyip kaynatın; irmiği sürekli karıştırarak yavaşça ilave edin ve topaklanmadan koyulaşana kadar 2-3 dakika pişirin.",
+      "Kapağı kapatıp 2 dakika demlendirin; kişniş ve limonla, yanında hindistan cevizi çatnisiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Hindistan'ın pratik kahvaltısıdır; bizim irmik helvasının tuzlu, sebzeli bir akrabası gibidir."
+  },
+  {
+    "id": "kahvalti-091",
+    "baslik": "Uttapam (Sebzeli Hint Pankeki)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı mayalanmış idli ya da dosa hamuru (pirinç ve mercimekten)",
+      "1 adet soğan (çok ince kıyılmış)",
+      "1 adet domates (çok ince kıyılmış)",
+      "1 adet yeşil acı biber (ince kıyılmış)",
+      "Yarım havuç (rendelenmiş)",
+      "Yarım demet kişniş",
+      "Sıvı yağ",
+      "Tuz",
+      "Hindistan cevizi çatnisi ve sambar (servis için)"
+    ],
+    "yapilis": [
+      "Sebzeleri ve kişnişi karıştırın.",
+      "Döküm tavayı ya da sacı ısıtıp hafifçe yağlayın.",
+      "Bir kepçe hamuru dökün ve 1 cm kalınlığında, 15 cm çapında yayın.",
+      "Üzerine sebze karışımını serpip hafifçe bastırın; kenarlarına yağ gezdirip orta ateşte 3 dakika pişirin.",
+      "Çevirip sebzeli yüzü de 2 dakika kızartın; çatni ve sambarla servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Hindistan'ın kalın, sebzeli pankekidir; ince dosanın 'pizza'sı olarak da anılır."
+  },
+  {
+    "id": "kahvalti-092",
+    "baslik": "Gyeran-jjim (Kore Usulü Buharda Yumurta)",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 adet yumurta",
+      "1 su bardağı su ya da sebze suyu",
+      "Yarım çay kaşığı tuz",
+      "1 çay kaşığı susam yağı",
+      "2 dal yeşil soğan (ince kıyılmış)",
+      "Yarım havuç (çok ince kıyılmış)",
+      "Susam ve pul biber (süslemek için)"
+    ],
+    "yapilis": [
+      "Yumurtaları su ve tuzla iyice çırpıp süzgeçten geçirin.",
+      "Karışımı küçük bir toprak güveç (ttukbaegi) ya da kalın tabanlı küçük tencereye alın ve orta ateşte sürekli karıştırarak ısıtın.",
+      "Yumurta kenarlardan pıhtılaşmaya başlayınca havuç ve yeşil soğanın çoğunu ekleyip bir kez daha karıştırın.",
+      "Kapağı kapatıp en kısık ateşte 3-4 dakika, yumurta kabarıp sufle gibi taşana kadar pişirin.",
+      "Susam yağı gezdirip kalan yeşil soğan, susam ve pul biber serperek güvecinde sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kore barbekü restoranlarında ızgara etlerin yanında köpük köpük kabaran güveçlerde gelir."
+  },
+  {
+    "id": "kahvalti-093",
+    "baslik": "Migas (Sucuklu Ekmek Kavurması)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "500 gr bayat köy ekmeği (küçük küp doğranmış)",
+      "150 gr dana sucuk (küçük doğranmış)",
+      "6 diş sarımsak (bütün, ezilmiş)",
+      "1 adet yeşil biber",
+      "Yarım su bardağı zeytinyağı",
+      "1 çay kaşığı tatlı toz biber",
+      "Tuz",
+      "Servis için:",
+      "Portakal dilimleri ya da üzüm",
+      "Sahanda yumurta (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Ekmek küplerine tuzlu su serpiştirip nemlendirin ve bezle örterek birkaç saat ya da bir gece bekletin.",
+      "Geniş tavada zeytinyağında sarımsakları kızartıp çıkarın; sucuğu ve biberi aynı yağda kavurun.",
+      "Ekmekleri tavaya ekleyip toz biberi serpin.",
+      "Kısık-orta ateşte 15-20 dakika, sürekli çevirerek ekmekler altın rengi ve çıtır olana kadar kavurun; sarımsakları geri ekleyin.",
+      "Portakal dilimleri ya da üzümle, isterseniz sahanda yumurtayla servis edin. Afiyet olsun!"
+    ],
+    "not": "İspanyol çobanlarının bayat ekmeği değerlendirdiği köy yemeğidir; yanında meyveyle yenmesi gelenektir. Özgün tarifteki chorizo yerine dana sucuk kullanılmıştır."
+  },
+  {
+    "id": "kahvalti-094",
+    "baslik": "Domatesli Ekmek (Pan con Tomate)",
+    "porsiyon": 4,
+    "sure_dk": 10,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "1 adet baget ya da köy ekmeği (uzunlamasına dilimlenmiş)",
+      "3 adet olgun domates",
+      "1 diş sarımsak",
+      "4 yemek kaşığı sızma zeytinyağı",
+      "İri deniz tuzu"
+    ],
+    "yapilis": [
+      "Ekmek dilimlerini ızgarada ya da tost makinesinde çıtır olana kadar kızartın.",
+      "Sıcak ekmeklerin yüzeyine bütün sarımsağı hafifçe sürün.",
+      "Domatesleri ikiye kesip rendeleyin (ya da kesik yüzünü doğrudan ekmeğe sürün).",
+      "Domatesi ekmeklerin üzerine yayın.",
+      "Bolca zeytinyağı gezdirip iri tuz serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Katalonya'da 'pa amb tomàquet' denen bu basit ekmek, her öğünün başrolündedir."
   }
 ]

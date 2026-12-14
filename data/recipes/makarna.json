@@ -1110,5 +1110,2362 @@
       "Sıcak suyu ekleyip 2-3 dakika pişirin. Salça ve haşlama suyu tuzlu olduğundan sosa tuz eklemeden önce tadına bakın.",
       "Spagettiyi süzüp sosislere ekleyin, karıştırıp sıcak servis edin. Afiyet olsun!"
     ]
+  },
+  {
+    "id": "makarna-037",
+    "baslik": "Luhum Pilavı",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Hamuru için: 2 su bardağı un",
+      "1 adet yumurta",
+      "Yarım su bardağı su",
+      "1 çay kaşığı tuz",
+      "Üzeri için: 250 gr kıyma",
+      "1 adet soğan",
+      "2 yemek kaşığı tereyağı",
+      "4 su bardağı et suyu",
+      "Tuz, karabiber, pul biber"
+    ],
+    "yapilis": [
+      "Un, yumurta, su ve tuzla sert bir hamur yoğurup 15 dakika dinlendirin.",
+      "Hamuru ince açıp önce şeritler, sonra küçük kareler hâlinde kesin ve hafifçe kurutun.",
+      "Kıymayı tereyağında soğanla birlikte kavurup baharatlayın.",
+      "Kesme hamurları kaynayan et suyunda yumuşayana kadar 8-10 dakika pişirin.",
+      "Suyunu biraz çekmiş hamurları tabaklara alın, üzerine kavrulmuş kıymayı yayarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Haşlanmış küçük kesme hamur parçalarıyla yapılan bir erişte yemeğidir; et suyunda pişirilir ve üzerine kıyma konarak sunulur."
+  },
+  {
+    "id": "makarna-038",
+    "baslik": "Etli Makarna",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "400 gr kuşbaşı dana eti",
+      "250 gr kalın makarna (kesme ya da burgu)",
+      "1 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "3 yemek kaşığı tereyağı",
+      "5 su bardağı sıcak su",
+      "Tuz, karabiber",
+      "Servis için rendelenmiş eski kaşar"
+    ],
+    "yapilis": [
+      "Eti tereyağında suyunu salıp çekene kadar kavurun, doğranmış soğanı ekleyin.",
+      "Salçayı ekleyip kokusu çıkana kadar çevirin, sıcak suyu ilave edin.",
+      "Kapağı kapalı kısık ateşte et yumuşayana kadar 50 dakika pişirin.",
+      "Makarnayı ve tuzu ekleyip makarna suyunu çekene kadar 12-15 dakika pişirin.",
+      "Üzerine karabiber ve rendelenmiş kaşar serperek sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Et ve makarnanın birlikte pişirildiği bir yemektir; Osmanlı mutfağında da yer alır."
+  },
+  {
+    "id": "makarna-039",
+    "baslik": "Papara (Ekmek Makarnası)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "6 dilim bayat ekmek",
+      "3 su bardağı sıcak sebze suyu ya da su",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı pul biber",
+      "1 su bardağı yoğurt",
+      "2 diş sarımsak",
+      "100 gr ezilmiş beyaz peynir",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Bayat ekmekleri küp küp doğrayıp fırında ya da tavada hafifçe kurutun.",
+      "Tereyağında salçayı ve pul biberi kavurup sıcak suyu ve tuzu ekleyin, kaynatın.",
+      "Ekmekleri derin bir kaba yayıp üzerine kaynar sulu sosu dökün ve 5 dakika ıslanmaya bırakın.",
+      "Yoğurdu ezilmiş sarımsakla çırpıp ekmeklerin üzerine gezdirin.",
+      "Beyaz peyniri serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Batı Marmara'da papara, Doğu Marmara ve Batı Karadeniz'de ekmek makarnası ya da ekmek mantısı denir; bayat ekmeği değerlendirmenin kolay ve sevilen bir yoludur."
+  },
+  {
+    "id": "makarna-040",
+    "baslik": "Sarımsaklı Zeytinyağlı Spagetti (Aglio e Olio)",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Yarım paket spagetti",
+      "Su ve tuz (haşlamak için)",
+      "6 yemek kaşığı sızma zeytinyağı",
+      "5 diş sarımsak",
+      "1 çay kaşığı pul biber",
+      "Yarım demet maydanoz",
+      "Rendelenmiş parmesan (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Spagettiyi bol tuzlu suda paketteki süreden 1 dakika az haşlayın; bir kupa haşlama suyunu ayırıp süzün.",
+      "Geniş tavada zeytinyağını kısık ateşte ısıtın. İnce dilimlediğiniz sarımsakları ekleyip açık altın rengi alana kadar yavaşça pişirin; yakmayın.",
+      "Pul biberi ekleyip birkaç saniye çevirin, ardından spagettiyi ve yarım kupa haşlama suyunu tavaya alın.",
+      "Sos makarnayı sarıp parlak bir kıvam alana kadar 1-2 dakika harmanlayın; gerekirse biraz daha haşlama suyu ekleyin.",
+      "İnce kıyılmış maydanozu serpip hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-041",
+    "baslik": "Puttanesca Soslu Spagetti",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan"
+    ],
+    "malzemeler": [
+      "Yarım paket spagetti",
+      "Su ve tuz (haşlamak için)",
+      "4 yemek kaşığı zeytinyağı",
+      "3 diş sarımsak",
+      "4 adet hamsi fileto (konserve)",
+      "1 kutu küp doğranmış domates (400 gr)",
+      "1 su bardağı çekirdeksiz siyah zeytin",
+      "2 yemek kaşığı kapari",
+      "1 çay kaşığı pul biber",
+      "Yarım demet maydanoz"
+    ],
+    "yapilis": [
+      "Spagettiyi tuzlu suda al dente haşlayın, biraz haşlama suyu ayırıp süzün.",
+      "Tavada zeytinyağını ısıtıp ezilmiş sarımsağı, hamsi filetolarını ve pul biberi ekleyin; hamsiler eriyene kadar karıştırın.",
+      "Domatesi ekleyip 8-10 dakika kıvam alana kadar pişirin.",
+      "Halka doğranmış zeytinleri ve kapariyi ekleyip 2 dakika daha pişirin.",
+      "Spagettiyi sosa alıp birkaç kaşık haşlama suyuyla harmanlayın, kıyılmış maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "Hamsi ve kapari tuzlu olduğu için sosa ayrıca tuz eklemeden önce tadına bakın."
+  },
+  {
+    "id": "makarna-042",
+    "baslik": "Peynirli Karabiberli Spagetti (Cacio e Pepe)",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım paket spagetti",
+      "Su ve tuz (haşlamak için)",
+      "100 gr pecorino ya da eski kaşar (ince rendelenmiş)",
+      "2 çay kaşığı taze çekilmiş karabiber",
+      "1 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Spagettiyi az suda ve az tuzla haşlayın; nişastalı haşlama suyundan bir kupa ayırın.",
+      "Karabiberi geniş tavada kuru olarak 1 dakika kavurun, tereyağını ve yarım kupa haşlama suyunu ekleyin.",
+      "Rendelenmiş peyniri bir kâsede birkaç kaşık ılık haşlama suyuyla ezerek pürüzsüz bir krema haline getirin.",
+      "Süzdüğünüz spagettiyi tavaya alın, ocağı kapatın ve peynir kremasını ekleyip hızla karıştırın; sos koyulaşınca hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Peynir çok sıcakta topaklanır; sosu ocak kapalıyken karıştırın."
+  },
+  {
+    "id": "makarna-043",
+    "baslik": "Pastırmalı Karbonara",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Yarım paket spagetti",
+      "Su ve tuz (haşlamak için)",
+      "100 gr pastırma",
+      "3 adet yumurta sarısı",
+      "1 adet yumurta",
+      "60 gr parmesan (rendelenmiş)",
+      "1 çay kaşığı karabiber",
+      "1 yemek kaşığı zeytinyağı"
+    ],
+    "yapilis": [
+      "Yumurta sarılarını, bütün yumurtayı, parmesanı ve karabiberi bir kâsede çırpın.",
+      "Pastırmayı ince şeritler halinde kesip zeytinyağında hafifçe kızartın, ocağı kapatın.",
+      "Spagettiyi tuzlu suda al dente haşlayın; bir kupa haşlama suyunu ayırın.",
+      "Süzülen spagettiyi pastırmalı tavaya alın. Tava biraz soğuyunca yumurtalı karışımı ve birkaç kaşık haşlama suyunu ekleyip hızla karıştırın.",
+      "Sos kremamsı kıvam alınca üzerine karabiber ve parmesan serpip hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Orijinalindeki domuz yanağı (guanciale) yerine dana pastırması kullanılmıştır. Krema konmaz; kıvamı yumurta ve peynir verir."
+  },
+  {
+    "id": "makarna-044",
+    "baslik": "Patlıcanlı Makarna (Pasta alla Norma)",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım paket kısa makarna (rigatoni ya da penne)",
+      "Su ve tuz (haşlamak için)",
+      "2 adet patlıcan",
+      "Kızartmak için sıvı yağ",
+      "3 yemek kaşığı zeytinyağı",
+      "2 diş sarımsak",
+      "4 adet domates (rendelenmiş)",
+      "1 çay kaşığı tuz",
+      "Birkaç yaprak taze fesleğen",
+      "80 gr tuzsuz lor ya da ricotta (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Patlıcanları küp doğrayıp tuzlu suda 15 dakika bekletin, kurulayıp kızgın yağda kızartın ve kâğıt havluya alın.",
+      "Zeytinyağında sarımsakları kavurun, rendelenmiş domatesi ve tuzu ekleyip 10-12 dakika koyulaşana kadar pişirin.",
+      "Makarnayı tuzlu suda haşlayıp süzün.",
+      "Patlıcanların yarısını ve elle koparılmış fesleğeni sosa ekleyin, makarnayı da ekleyip harmanlayın.",
+      "Tabaklara alıp kalan patlıcanları ve rendelenmiş loru üzerine serperek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-045",
+    "baslik": "Sebzeli Makarna (Primavera)",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım paket makarna (fettuccine ya da penne)",
+      "Su ve tuz (haşlamak için)",
+      "1 adet kabak",
+      "1 adet kırmızı biber",
+      "1 adet havuç",
+      "1 su bardağı brokoli çiçeği",
+      "1 su bardağı bezelye",
+      "10 adet çeri domates",
+      "2 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı tereyağı",
+      "40 gr parmesan (rendelenmiş)",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Makarnayı tuzlu suda haşlayın; süzmeden 3 dakika önce brokoliyi ve bezelyeyi de tencereye ekleyin, birlikte süzün.",
+      "Geniş tavada zeytinyağını ısıtıp ince doğranmış havucu ve biberi 4 dakika soteleyin.",
+      "Yarım ay doğranmış kabağı ve sarımsağı ekleyip 3 dakika daha soteleyin, ikiye kesilmiş çeri domatesleri ekleyin.",
+      "Makarnayı ve sebzeleri tavaya alın, tereyağı, tuz ve karabiberle harmanlayın.",
+      "Parmesanı serpip sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-046",
+    "baslik": "Peynirli Ispanaklı Ravioli",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "3 adet yumurta",
+      "1 yemek kaşığı zeytinyağı",
+      "Yarım çay kaşığı tuz",
+      "İç harcı için:",
+      "250 gr ıspanak",
+      "200 gr lor peyniri",
+      "40 gr parmesan (rendelenmiş)",
+      "Tuz, karabiber",
+      "Sosu için:",
+      "50 gr tereyağı",
+      "8-10 yaprak adaçayı"
+    ],
+    "yapilis": [
+      "Un, yumurta, zeytinyağı ve tuzu yoğurup pürüzsüz bir hamur yapın; streç filme sarıp 30 dakika dinlendirin.",
+      "Ispanağı kısa süre haşlayıp suyunu sıkın, ince doğrayıp lor, parmesan, tuz ve karabiberle karıştırın.",
+      "Hamuru iki parça halinde ince açın. Birinin üzerine aralıklı olarak birer tatlı kaşığı harç koyun, kenarları suyla ıslatıp diğer yaprakla kapatın.",
+      "Harçların çevresini bastırıp havasını alın ve kare ya da yuvarlak kalıpla kesin.",
+      "Ravioliyi kaynar tuzlu suda yüzeye çıkana kadar 3-4 dakika haşlayın. Tereyağını adaçayıyla köpürterek eritip raviolinin üzerine gezdirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-047",
+    "baslik": "Kıymalı Tortellini",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "3 adet yumurta",
+      "Yarım çay kaşığı tuz",
+      "İç harcı için:",
+      "200 gr dana kıyma",
+      "1 adet küçük soğan",
+      "30 gr parmesan (rendelenmiş)",
+      "1 adet yumurta sarısı",
+      "Muskat, tuz, karabiber",
+      "Servis için:",
+      "1 litre tavuk suyu ya da et suyu"
+    ],
+    "yapilis": [
+      "Un, yumurta ve tuzu yoğurup sert bir hamur yapın ve 30 dakika dinlendirin.",
+      "Kıymayı rendelenmiş soğanla suyunu çekene kadar kavurun, soğuyunca parmesan, yumurta sarısı, muskat, tuz ve karabiberle karıştırın.",
+      "Hamuru ince açıp 4x4 cm karelere kesin. Her karenin ortasına biraz harç koyup üçgen şeklinde katlayın.",
+      "Üçgenin iki ucunu parmağınızın etrafında birleştirip bastırarak küçük halkalar yapın.",
+      "Tortellinileri kaynayan et suyunda 4-5 dakika pişirip suyuyla birlikte çorba gibi ya da süzüp tereyağı ve parmesanla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-048",
+    "baslik": "Bezelyeli Mantarlı Orecchiette",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "300 gr orecchiette makarna",
+      "Su ve tuz (haşlamak için)",
+      "250 gr kültür mantarı",
+      "1 su bardağı bezelye",
+      "3 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı tereyağı",
+      "2 diş sarımsak",
+      "2 dal taze soğan",
+      "30 gr parmesan (rendelenmiş)",
+      "Tuz, karabiber",
+      "Yarım demet maydanoz"
+    ],
+    "yapilis": [
+      "Makarnayı tuzlu suda haşlayın; son 3 dakikada bezelyeyi de ekleyip birlikte süzün ve biraz haşlama suyu ayırın.",
+      "Geniş tavada zeytinyağı ve tereyağını kızdırıp dilimlenmiş mantarları suyunu çekip kızarana kadar soteleyin.",
+      "Sarımsak ve doğranmış taze soğanı ekleyip 1 dakika çevirin, tuz ve karabiber serpin.",
+      "Makarna ve bezelyeyi tavaya alıp birkaç kaşık haşlama suyu ve parmesanla harmanlayın.",
+      "Kıyılmış maydanozla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-049",
+    "baslik": "Deniz Tarağı Soslu Spagetti (Vongole)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "Yarım paket spagetti",
+      "Su ve tuz (haşlamak için)",
+      "500 gr kum midyesi (akivades ya da vongole)",
+      "4 yemek kaşığı zeytinyağı",
+      "3 diş sarımsak",
+      "Yarım çay kaşığı pul biber",
+      "Yarım su bardağı balık suyu ya da su",
+      "Yarım limonun suyu",
+      "Yarım demet maydanoz"
+    ],
+    "yapilis": [
+      "Midyeleri tuzlu suda 1 saat bekletip kumunu bıraktırın, iyice yıkayın.",
+      "Spagettiyi tuzlu suda al dente haşlayın.",
+      "Geniş tavada zeytinyağında sarımsak ve pul biberi çevirin, midyeleri ve balık suyunu ekleyip kapağı kapatın; kabukları açılana kadar 3-4 dakika pişirin. Açılmayanları atın.",
+      "Spagettiyi tavaya alıp midye suyuyla 1-2 dakika harmanlayın, limon suyunu ekleyin.",
+      "Kıyılmış maydanozla hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Özgün tarifteki beyaz şarap yerine balık suyu ve limon kullanılmıştır."
+  },
+  {
+    "id": "makarna-050",
+    "baslik": "Pastırmalı Amatriciana",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Yarım paket bucatini ya da spagetti",
+      "Su ve tuz (haşlamak için)",
+      "100 gr pastırma",
+      "1 yemek kaşığı zeytinyağı",
+      "Yarım çay kaşığı pul biber",
+      "1 kutu soyulmuş domates (400 gr)",
+      "50 gr pecorino ya da eski kaşar (rendelenmiş)",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Pastırmayı şeritler halinde kesip zeytinyağında hafifçe çıtırlaşana kadar pişirin, yarısını kenara alın.",
+      "Pul biberi ve elle ezdiğiniz domatesleri tavaya ekleyip 12-15 dakika koyulaşana kadar pişirin.",
+      "Makarnayı tuzlu suda al dente haşlayıp süzün.",
+      "Makarnayı sosa ekleyin, ayırdığınız pastırmayı ve peynirin yarısını katıp harmanlayın.",
+      "Kalan peynir ve karabiberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Orijinalindeki domuz yanağı (guanciale) yerine dana pastırması kullanılmıştır."
+  },
+  {
+    "id": "makarna-051",
+    "baslik": "Pastırmalı Gricia",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Yarım paket rigatoni ya da spagetti",
+      "Su ve tuz (haşlamak için)",
+      "80 gr pastırma",
+      "1 yemek kaşığı zeytinyağı",
+      "60 gr pecorino ya da eski kaşar (rendelenmiş)",
+      "1 çay kaşığı taze çekilmiş karabiber"
+    ],
+    "yapilis": [
+      "Pastırmayı şeritler halinde kesip zeytinyağında kısık ateşte hafifçe kızartın.",
+      "Makarnayı az tuzlu suda haşlayın, bir kupa haşlama suyunu ayırın.",
+      "Karabiberi ve yarım kupa haşlama suyunu tavaya ekleyin, makarnayı da ekleyip ocağı kapatın.",
+      "Peyniri azar azar ekleyip hızla karıştırarak kremamsı bir sos elde edin.",
+      "Üzerine karabiber serpip hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Karbonara ve amatriciana'nın atası sayılan Roma makarnasıdır; domuz yanağı yerine dana pastırması kullanılmıştır."
+  },
+  {
+    "id": "makarna-052",
+    "baslik": "Fasulyeli Makarna (Pasta e Fagioli)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı haşlanmış barbunya ya da kuru fasulye",
+      "1 su bardağı küçük makarna (ditalini ya da yüksük)",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 sap kereviz",
+      "2 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı domates salçası",
+      "5 su bardağı sebze suyu",
+      "1 dal biberiye",
+      "Tuz, karabiber",
+      "Rendelenmiş parmesan (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Soğan, havuç ve kerevizi ince doğrayıp zeytinyağında yumuşayana kadar kavurun, sarımsak ve salçayı ekleyin.",
+      "Fasulyelerin yarısını, sebze suyunu ve biberiyeyi ekleyip 15 dakika kaynatın.",
+      "Kalan fasulyeyi çatalla ezip tencereye ekleyin; çorbaya kıvam verir.",
+      "Makarnayı ekleyip yumuşayana kadar 10 dakika pişirin, tuz ve karabiberle tatlandırın.",
+      "Biberiye dalını çıkarıp üzerine bir tutam zeytinyağı gezdirerek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-053",
+    "baslik": "Kabaklı Spagetti (Nerano)",
+    "porsiyon": 2,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Yarım paket spagetti",
+      "Su ve tuz (haşlamak için)",
+      "4 adet kabak",
+      "Kızartmak için ayçiçek yağı",
+      "1 yemek kaşığı tereyağı",
+      "60 gr provolone ya da kaşar (rendelenmiş)",
+      "30 gr parmesan (rendelenmiş)",
+      "Birkaç yaprak taze fesleğen",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Kabakları ince halkalar halinde doğrayıp kızgın yağda altın rengi alana kadar kızartın, tuzlayıp bir kâseye alın ve 1 saat dinlendirin.",
+      "Spagettiyi tuzlu suda al dente haşlayın; bir kupa suyunu ayırın.",
+      "Kabakların bir kısmını tavaya alıp birkaç kaşık haşlama suyuyla ezerek krema gibi yapın.",
+      "Spagettiyi ve tereyağını ekleyin, ocağı kapatıp peynirleri ve gerekirse haşlama suyunu ekleyerek kremamsı olana kadar karıştırın.",
+      "Kalan kabaklar, fesleğen ve karabiberle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-054",
+    "baslik": "Sardalyalı Makarna",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "Yarım paket bucatini ya da spagetti",
+      "Su ve tuz (haşlamak için)",
+      "300 gr taze sardalya (temizlenmiş fileto)",
+      "1 adet rezene (ya da 1 demet dereotu)",
+      "1 adet soğan",
+      "4 yemek kaşığı zeytinyağı",
+      "2 adet hamsi fileto (konserve)",
+      "2 yemek kaşığı kuş üzümü",
+      "2 yemek kaşığı çam fıstığı",
+      "Bir tutam safran",
+      "3 yemek kaşığı galeta unu"
+    ],
+    "yapilis": [
+      "Rezeneyi ince doğrayıp kaynar tuzlu suda 5 dakika haşlayın, çıkarın; makarnayı aynı suda haşlayacaksınız.",
+      "Zeytinyağında ince doğranmış soğanı yumuşatın, hamsileri ekleyip eritin.",
+      "Sardalyaları, rezeneyi, kuş üzümünü, çam fıstığını ve birkaç kaşık sıcak suda bekletilmiş safranı ekleyip sardalyalar parçalanana kadar 8-10 dakika pişirin.",
+      "Makarnayı rezene suyunda haşlayıp süzün ve sosla harmanlayın.",
+      "Galeta ununu kuru tavada kızartıp makarnanın üzerine serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Sicilya'nın en bilinen makarnasıdır; peynir yerine kavrulmuş galeta unu serpilir."
+  },
+  {
+    "id": "makarna-055",
+    "baslik": "Pad Thai",
+    "porsiyon": 2,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "tayland",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "200 gr yassı pirinç eriştesi",
+      "200 gr karides (ayıklanmış)",
+      "2 adet yumurta",
+      "100 gr sert tofu (isteğe bağlı)",
+      "2 diş sarımsak",
+      "3 yemek kaşığı sıvı yağ",
+      "1 su bardağı soya filizi",
+      "3 dal yeşil soğan",
+      "3 yemek kaşığı kavrulmuş yer fıstığı",
+      "1 adet misket limonu",
+      "Sosu için:",
+      "2 yemek kaşığı demirhindi ezmesi",
+      "2 yemek kaşığı balık sosu ya da soya sosu",
+      "1,5 yemek kaşığı esmer şeker",
+      "Yarım çay kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Erişteleri ılık suda 25-30 dakika bekletip süzün. Sos malzemelerini karıştırın.",
+      "Wokta yağı kızdırıp sarımsağı ve karidesleri 2 dakika soteleyin, kenara itin.",
+      "Yumurtaları wokun boş tarafına kırıp karıştırarak pişirin.",
+      "Erişteleri ve sosu ekleyip erişteler yumuşayıp sosu çekene kadar 2-3 dakika karıştırın.",
+      "Soya filizi ve doğranmış yeşil soğanı ekleyip 30 saniye çevirin. Dövülmüş yer fıstığı ve limon dilimleriyle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-056",
+    "baslik": "Karidesli Chow Mein",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "250 gr yumurtalı erişte (Çin eriştesi)",
+      "300 gr karides (ayıklanmış)",
+      "1 adet havuç",
+      "1 adet kırmızı biber",
+      "2 su bardağı beyaz lahana (ince doğranmış)",
+      "1 su bardağı soya filizi",
+      "3 dal yeşil soğan",
+      "2 diş sarımsak",
+      "1 parça zencefil (2 cm)",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "3 yemek kaşığı soya sosu",
+      "1 yemek kaşığı istiridye sosu",
+      "1 çay kaşığı susam yağı",
+      "1 çay kaşığı şeker"
+    ],
+    "yapilis": [
+      "Erişteyi paketteki gibi haşlayıp süzün ve bir kaşık yağla karıştırın. Sos malzemelerini çırpın.",
+      "Karidesleri kızgın wokta 2 dakika, pembeleşene kadar soteleyip çıkarın.",
+      "Aynı wokta sarımsak ve zencefili çevirin; jülyen havuç, biber ve lahanayı ekleyip 3 dakika yüksek ateşte soteleyin.",
+      "Erişteyi, karidesleri ve sosu ekleyip 2 dakika karıştırarak çevirin.",
+      "Soya filizi ve yeşil soğanı ekleyip hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-057",
+    "baslik": "Yakisoba",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "250 gr yakisoba ya da yumurtalı erişte",
+      "200 gr tavuk göğsü",
+      "2 su bardağı beyaz lahana (doğranmış)",
+      "1 adet havuç",
+      "1 adet soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı Worcestershire sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı ketçap",
+      "1 çay kaşığı şeker",
+      "Servis için:",
+      "Yeşil soğan ve susam (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Erişteyi paketteki gibi haşlayıp süzün. Sos malzemelerini karıştırın.",
+      "Tavuğu ince şeritler halinde kesip kızgın tavada yağla 4 dakika soteleyin.",
+      "Yarım ay doğranmış soğanı, jülyen havucu ve lahanayı ekleyip 3-4 dakika yüksek ateşte çevirin.",
+      "Erişteyi ve sosu ekleyip erişteler sosu çekene kadar 2 dakika karıştırın.",
+      "Doğranmış yeşil soğan ve susamla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-058",
+    "baslik": "Japchae (Kore Cam Eriştesi)",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "200 gr tatlı patates nişastalı cam erişte (dangmyeon)",
+      "150 gr dana bonfile",
+      "200 gr ıspanak",
+      "1 adet havuç",
+      "1 adet kırmızı biber",
+      "5-6 adet kültür ya da şitake mantarı",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "4 yemek kaşığı soya sosu",
+      "2 yemek kaşığı susam yağı",
+      "1,5 yemek kaşığı şeker",
+      "1 yemek kaşığı kavrulmuş susam"
+    ],
+    "yapilis": [
+      "Erişteyi 6 dakika haşlayıp soğuk sudan geçirin ve makasla birkaç yerinden kesin. Sos malzemelerini karıştırın.",
+      "Eti ince şeritler halinde kesip 1 kaşık sos ve sarımsakla marine edin.",
+      "Ispanağı 30 saniye haşlayıp sıkın ve biraz susam yağıyla tatlandırın.",
+      "Havuç, biber, mantar ve soğanı jülyen doğrayıp tavada ayrı ayrı kısa süre soteleyin; aynı tavada eti de pişirin.",
+      "Geniş kâsede erişteyi, sebzeleri, eti ve kalan sosu elinizle harmanlayın; susam serperek ılık ya da soğuk servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-059",
+    "baslik": "Dan Dan Erişte",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "250 gr buğday eriştesi",
+      "200 gr dana kıyma",
+      "1 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı beş baharat karışımı",
+      "1 demet pazı ya da ıspanak",
+      "Sosu için:",
+      "2 yemek kaşığı tahin",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı pirinç sirkesi",
+      "2 yemek kaşığı acı biber yağı",
+      "1 çay kaşığı şeker",
+      "1 diş sarımsak (ezilmiş)",
+      "Yarım çay kaşığı çekilmiş Sichuan biberi",
+      "Servis için:",
+      "Yeşil soğan, dövülmüş yer fıstığı"
+    ],
+    "yapilis": [
+      "Sos malzemelerini iki servis kâsesine paylaştırıp karıştırın.",
+      "Kıymayı yağda kurulaşana ve kızarana kadar kavurun, soya sosu ve beş baharatı ekleyin.",
+      "Erişteyi haşlayın, son 1 dakikada yeşillikleri de ekleyip birlikte süzün.",
+      "Erişte ve yeşillikleri sosun üzerine koyun, birkaç kaşık haşlama suyu ekleyin.",
+      "Üzerine kıymayı, yeşil soğanı ve yer fıstığını koyun; yemeden önce karıştırın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-060",
+    "baslik": "Singapur Usulü Erişte",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "asya",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "150 gr ince pirinç eriştesi",
+      "150 gr karides (ayıklanmış)",
+      "100 gr tavuk göğsü",
+      "2 adet yumurta",
+      "1 adet kırmızı biber",
+      "1 adet soğan",
+      "1 su bardağı soya filizi",
+      "3 dal yeşil soğan",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı köri tozu",
+      "2 yemek kaşığı soya sosu",
+      "1 çay kaşığı şeker"
+    ],
+    "yapilis": [
+      "Erişteyi sıcak suda 5 dakika bekletip süzün.",
+      "Yumurtaları çırpıp kızgın wokta ince omlet gibi pişirin, şeritler halinde kesin.",
+      "Wokta yağı kızdırıp ince doğranmış tavuk ve karidesi soteleyin, ardından jülyen soğan ve biberi ekleyin.",
+      "Köri tozunu ekleyip 30 saniye kavurun; erişteyi, soya sosunu ve şekeri ekleyip erişte sarı renk alana kadar karıştırın.",
+      "Soya filizi, yeşil soğan ve yumurta şeritlerini ekleyip hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-061",
+    "baslik": "Mie Goreng",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "250 gr yumurtalı erişte",
+      "200 gr tavuk göğsü",
+      "2 adet yumurta",
+      "2 su bardağı lahana ya da Çin lahanası",
+      "1 adet domates",
+      "2 diş sarımsak",
+      "2 adet arpacık soğan",
+      "3 yemek kaşığı sıvı yağ",
+      "3 yemek kaşığı tatlı soya sosu (kecap manis)",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı sambal ya da pul biber",
+      "Servis için:",
+      "Kızarmış soğan, salatalık dilimleri (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Erişteyi haşlayıp süzün.",
+      "Wokta yağda ezilmiş sarımsak ve arpacık soğanı kokusu çıkana kadar kavurun.",
+      "Şerit doğranmış tavuğu ekleyip pişirin; yumurtaları wokun kenarına kırıp karıştırarak pişirin.",
+      "Lahana ve domatesi ekleyip 2 dakika çevirin, ardından erişteyi, soya soslarını ve sambalı ekleyip iyice harmanlayın.",
+      "Kızarmış soğan ve salatalık dilimleriyle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-062",
+    "baslik": "Pad See Ew",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "tayland",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "250 gr geniş pirinç eriştesi",
+      "200 gr tavuk göğsü",
+      "1 demet Çin brokolisi ya da brokoli",
+      "2 adet yumurta",
+      "2 diş sarımsak",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı koyu soya sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı istiridye sosu",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı pirinç sirkesi"
+    ],
+    "yapilis": [
+      "Erişteleri ılık suda yumuşatıp süzün. Sos malzemelerini karıştırın.",
+      "Wokta yağı iyice kızdırıp sarımsak ve ince doğranmış tavuğu soteleyin.",
+      "Brokoliyi ekleyip 2 dakika çevirin; tavuk ve sebzeyi kenara itip yumurtaları pişirin.",
+      "Erişteyi ve sosu ekleyin; eriştelerin kenarları hafifçe karamelize olacak şekilde arada karıştırarak 3-4 dakika pişirin.",
+      "Sıcak servis edin; isteğe göre sirke ve pul biberle tatlandırın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-063",
+    "baslik": "Soğuk Soba Eriştesi (Zaru Soba)",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "200 gr soba (karabuğday eriştesi)",
+      "Daldırma sosu için:",
+      "1 su bardağı dashi ya da sebze suyu",
+      "4 yemek kaşığı soya sosu",
+      "1 yemek kaşığı elma suyu ve 1 çay kaşığı şeker",
+      "1 çay kaşığı şeker",
+      "Servis için:",
+      "2 dal yeşil soğan",
+      "1 çay kaşığı rendelenmiş taze zencefil ya da wasabi",
+      "1 yaprak nori (ince kesilmiş)"
+    ],
+    "yapilis": [
+      "Dashi, soya sosu, elma suyu ve şekeri kısa süre kaynatıp soğumaya bırakın.",
+      "Sobayı paketteki süre kadar haşlayın.",
+      "Süzdüğünüz eriştelerin nişastasını gitmesi için buzlu suda elinizle yıkayın ve iyice süzün.",
+      "Eriştenin üzerine nori şeritlerini serpip hasır tabakta ya da tabakta servis edin.",
+      "Sosu küçük kâselere koyun; yeşil soğan ve zencefili sosa ekleyip eriştesi sosa batırarak yiyin. Afiyet olsun!"
+    ],
+    "not": "Japonya'da yazın serinlemek için yenen soğuk karabuğday eriştesidir; özgün tarifteki mirin (pirinç şarabı) yerine elma suyu kullanılmıştır."
+  },
+  {
+    "id": "makarna-064",
+    "baslik": "Tereyağlı Spätzle",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "4 adet yumurta",
+      "Yarım su bardağı maden suyu ya da su",
+      "1 çay kaşığı tuz",
+      "Bir tutam muskat",
+      "Su ve tuz (haşlamak için)",
+      "3 yemek kaşığı tereyağı",
+      "Yarım demet maydanoz"
+    ],
+    "yapilis": [
+      "Un, yumurta, su, tuz ve muskatı tahta kaşıkla kabarcıklar oluşana kadar çırparak koyu ve akışkan bir hamur yapın; 15 dakika dinlendirin.",
+      "Hamuru spätzle rendesinden, iri delikli süzgeçten ya da ıslak bir tahtadan bıçakla sıyırarak kaynar tuzlu suya dökün.",
+      "Yüzeye çıkan spätzleleri kevgirle alıp süzün.",
+      "Geniş tavada tereyağını eritip spätzleleri hafifçe kızarana kadar çevirin.",
+      "Kıyılmış maydanozla, gulaş ya da sauerbraten gibi soslu et yemeklerinin yanında servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Almanya'nın yumurtalı hamur eriştesidir; üzerine peynir ve kızarmış soğan eklenip fırınlanırsa Käsespätzle olur."
+  },
+  {
+    "id": "makarna-065",
+    "baslik": "Pastitsio (Fırında Kıymalı Makarna)",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "yunan",
+      "kırmızı et",
+      "fırın",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "500 gr kalın kalem ya da bucatini makarna",
+      "Su ve tuz (haşlamak için)",
+      "2 adet yumurta akı",
+      "Kıymalı harcı için:",
+      "500 gr kıyma",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "1 kutu domates püresi (400 gr)",
+      "1 çay kaşığı tarçın",
+      "Tuz, karabiber",
+      "Beşamel için:",
+      "100 gr tereyağı",
+      "1 su bardağı un",
+      "1 litre süt",
+      "2 adet yumurta sarısı",
+      "Muskat",
+      "100 gr kaşar (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Makarnayı haşlayıp süzün, yumurta aklarıyla karıştırıp yağlı tepsinin tabanına yayın.",
+      "Zeytinyağında soğan ve sarımsağı kavurup kıymayı ekleyin; domates püresi, tarçın, tuz ve karabiberi ekleyip suyunu çekene kadar 20 dakika pişirin ve makarnanın üzerine yayın.",
+      "Tereyağında unu kavurup sütü ekleyerek koyu beşamel yapın; ocaktan alıp yumurta sarılarını, muskatı ve kaşarın yarısını karıştırın.",
+      "Beşameli kıymanın üzerine dökün, kalan kaşarı serpin.",
+      "180 °C fırında 45 dakika, üstü kızarana kadar pişirin. En az 20 dakika dinlendirip dilimleyin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-066",
+    "baslik": "Erişteli Fırın Kugel",
+    "porsiyon": 8,
+    "sure_dk": 70,
+    "etiketler": [
+      "dünya mutfağı",
+      "yahudi",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "350 gr yumurtalı erişte",
+      "Su ve tuz (haşlamak için)",
+      "250 gr lor peyniri",
+      "200 gr yoğurt ya da ekşi krema",
+      "4 adet yumurta",
+      "Yarım su bardağı şeker",
+      "60 gr tereyağı (eritilmiş)",
+      "1 paket vanilya",
+      "1 çay kaşığı tarçın",
+      "Yarım su bardağı kuru üzüm"
+    ],
+    "yapilis": [
+      "Erişteyi haşlayıp süzün ve tereyağıyla karıştırın.",
+      "Lor, yoğurt, yumurta, şeker ve vanilyayı pürüzsüz olana kadar çırpın.",
+      "Erişteyi, kuru üzümü ve peynirli karışımı birleştirip yağlanmış fırın kabına yayın.",
+      "Üzerine tarçın serpip 180 °C fırında 50 dakika, üstü kızarıp ortası pişene kadar pişirin.",
+      "Biraz ılıyınca dilimleyip ılık ya da soğuk servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-067",
+    "baslik": "Deniz Ürünlü Fideuà",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "300 gr tel şehriye (kalın)",
+      "300 gr karides",
+      "200 gr kalamar halkası",
+      "250 gr midye",
+      "5 yemek kaşığı zeytinyağı",
+      "3 diş sarımsak",
+      "1 adet domates (rendelenmiş)",
+      "1 çay kaşığı tatlı toz biber",
+      "Bir tutam safran",
+      "1 litre balık suyu",
+      "Tuz",
+      "Aioli ve limon (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Geniş tavada zeytinyağını kızdırıp karidesleri iki yüzünü mühürleyip alın.",
+      "Şehriyeyi aynı yağda altın rengi alana kadar kavurun.",
+      "Kalamarı, sarımsağı, domatesi ve toz biberi ekleyip 3 dakika çevirin.",
+      "Safranlı sıcak balık suyunu ve tuzu ekleyin; midyeleri ve karidesleri üzerine dizin, karıştırmadan 10-12 dakika suyunu çekene kadar pişirin.",
+      "Şehriyeler uçları yukarı kalkınca 5 dakika dinlendirin; limon ve aioli ile servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "makarna-068",
+    "baslik": "Haluşki",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "slovak",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet orta boy patates",
+      "1,5 su bardağı un",
+      "1 adet yumurta",
+      "1 çay kaşığı tuz",
+      "250 gr tuzsuz beyaz peynir ya da koyun peyniri (bryndza yerine)",
+      "2 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "Dereotu ya da frenk soğanı"
+    ],
+    "yapilis": [
+      "Patatesleri soyup ince rendeleyin ve suyunu hafifçe sıkın.",
+      "Patatese un, yumurta ve tuzu ekleyip yapışkan, koyu bir hamur elde edin.",
+      "Hamuru bir tahta üzerinden bıçakla küçük parçalar halinde ya da iri delikli süzgeçten kaynar tuzlu suya dökün; yüzeye çıkınca 2 dakika daha pişirip süzün.",
+      "Soğanı tereyağında kızartın; ufaladığınız peyniri sıcak haluşkiyle karıştırıp eritin.",
+      "Üzerine soğanlı tereyağını ve yeşillikleri ekleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Özgün tarifteki domuz pastırması (slanina) yerine kızarmış soğan kullanılmıştır."
+  },
+  {
+    "id": "makarna-069",
+    "baslik": "Bún Chả",
+    "porsiyon": 3,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "vietnam",
+      "kırmızı et",
+      "ızgara"
+    ],
+    "malzemeler": [
+      "300 gr pirinç eriştesi (vermicelli)",
+      "400 gr dana kıyma",
+      "300 gr dana antrikot (ince dilimlenmiş)",
+      "3 diş sarımsak",
+      "2 adet arpacık soğan",
+      "2 yemek kaşığı balık sosu ya da soya sosu",
+      "1 yemek kaşığı esmer şeker",
+      "Karabiber",
+      "Sosu için:",
+      "Yarım su bardağı ılık su",
+      "3 yemek kaşığı balık sosu ya da soya sosu",
+      "2 yemek kaşığı şeker",
+      "2 yemek kaşığı misket limonu suyu",
+      "1 diş sarımsak",
+      "1 adet acı biber",
+      "Servis için:",
+      "Marul, nane, kişniş, fesleğen"
+    ],
+    "yapilis": [
+      "Sarımsak ve arpacık soğanı ince kıyıp balık sosu, şeker ve karabiberle karıştırın; yarısını kıymaya, yarısını et dilimlerine katıp 30 dakika marine edin.",
+      "Kıymadan küçük yassı köfteler yapın.",
+      "Köfteleri ve et dilimlerini ızgarada ya da döküm tavada iki yüzü karamelize olana kadar pişirin.",
+      "Sos malzemelerini karıştırıp kâselere paylaştırın; ızgara etleri sosun içine koyun.",
+      "Haşlanıp soğutulmuş erişteyi ve yeşillikleri ayrı tabakta verin; erişte ve yeşillikleri sosa batırarak etlerle birlikte yiyin. Afiyet olsun!"
+    ],
+    "not": "Hanoi'nin ünlü yemeğidir; özgün tarifteki domuz eti yerine dana eti kullanılmıştır."
+  },
+  {
+    "id": "makarna-070",
+    "baslik": "Köfteli Spagetti (Spaghetti and Meatballs)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Köftesi için:",
+      "500 gr dana kıyma",
+      "1 adet yumurta",
+      "Yarım su bardağı galeta unu",
+      "1/4 su bardağı süt",
+      "1/4 su bardağı rendelenmiş parmesan",
+      "2 diş sarımsak (rendelenmiş)",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "Sosu için:",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet soğan (ince doğranmış)",
+      "2 diş sarımsak",
+      "800 gr konserve domates (ezilmiş)",
+      "1 çay kaşığı kuru fesleğen",
+      "1 çay kaşığı şeker",
+      "Tuz",
+      "400 gr spagetti",
+      "Servis için rendelenmiş parmesan ve maydanoz"
+    ],
+    "yapilis": [
+      "Köfte malzemelerini iyice yoğurup ceviz büyüklüğünden biraz iri 16 köfte yuvarlayın.",
+      "Geniş bir tencerede zeytinyağını ısıtıp köftelerin her yüzünü kızartın ve bir tabağa alın.",
+      "Aynı yağda soğan ve sarımsağı kavurun; domates, fesleğen, şeker ve tuzu ekleyip 10 dakika kaynatın, köfteleri sosa geri koyup kısık ateşte 20 dakika pişirin.",
+      "Bu sırada spagettiyi bol tuzlu suda al dente haşlayıp süzün.",
+      "Spagettiyi tabaklara alıp üzerine köfteli sosu paylaştırın; parmesan ve maydanoz serpip servis edin. Afiyet olsun!"
+    ],
+    "not": "İtalyan göçmenlerin New York'ta bulduğu bol etli bir yemektir; İtalya'da köfteler (polpette) genellikle makarnadan ayrı yenir."
+  },
+  {
+    "id": "makarna-071",
+    "baslik": "Alp Usulü Patatesli Makarna (Älplermagronen)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "isviçre",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "300 gr kısa makarna (dirsek ya da kalem)",
+      "3 adet patates (küp doğranmış)",
+      "2 adet soğan (ince halka doğranmış)",
+      "40 gr tereyağı",
+      "200 ml krema",
+      "Yarım su bardağı süt",
+      "150 gr rendelenmiş gravyer ya da kaşar peyniri",
+      "Bir tutam muskat",
+      "Tuz, karabiber",
+      "Servis için:",
+      "3 adet elma",
+      "2 yemek kaşığı şeker",
+      "Yarım çay kaşığı tarçın"
+    ],
+    "yapilis": [
+      "Elmaları soyup doğrayın; az su, şeker ve tarçınla yumuşayana kadar pişirip kaba bir elma püresi (kompot) yapın ve soğutun.",
+      "Patatesleri bol tuzlu suda 5 dakika haşlayın; makarnayı aynı suya ekleyip birlikte al dente pişirin ve süzün.",
+      "Tereyağında soğan halkalarını kısık ateşte karamelize olana kadar 15 dakika kavurun.",
+      "Krema ve sütü ısıtıp peynirin yarısını eritin; makarna ve patatesi ekleyip muskat, tuz ve karabiberle karıştırın, kalan peyniri serpin.",
+      "Üzerine karamelize soğanları yayıp yanında soğuk elma püresiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "İsviçre Alplerindeki yaz otlaklarında çobanların elindeki malzemelerle yaptığı yemektir; elma püresiyle birlikte yenmesi gelenektir."
+  },
+  {
+    "id": "makarna-072",
+    "baslik": "Cincinnati Usulü Chili Soslu Spagetti",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "500 gr dana kıyma",
+      "1 adet soğan (ince doğranmış)",
+      "2 diş sarımsak",
+      "2 yemek kaşığı domates salçası",
+      "1 yemek kaşığı acı toz biber",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı tarçın",
+      "Yarım çay kaşığı yenibahar",
+      "2 adet karanfil (dövülmüş)",
+      "1 kare bitter çikolata",
+      "1 yemek kaşığı elma sirkesi",
+      "1 adet defne yaprağı",
+      "3 su bardağı su",
+      "Tuz",
+      "400 gr spagetti",
+      "Servis için:",
+      "200 gr ince rendelenmiş cheddar",
+      "Doğranmış kuru soğan ve haşlanmış barbunya (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Kıymayı soğuk suyla tencerede ezerek karıştırın ve kaynatın; bu yöntem kıymayı ince ve tane tane yapar.",
+      "Soğan, sarımsak, salça, tüm baharatlar, çikolata, sirke, defne yaprağı ve tuzu ekleyin.",
+      "Kapağı aralık, kısık ateşte ara ara karıştırarak 1-1,5 saat, sos koyulaşana kadar pişirin.",
+      "Spagettiyi haşlayıp süzün ve tabaklara yayın.",
+      "Üzerine chili sosu, en üste bolca ince rendelenmiş cheddar koyup isterseniz soğan ve fasulye ekleyin. Afiyet olsun!"
+    ],
+    "not": "1922'de Makedon göçmeni Kiradjieff kardeşlerin Cincinnati'deki büfesinde doğmuştur; tarçın ve karanfil Balkan mutfağından gelir. Fasulye ve soğan eklenmesine göre 'üçlü', 'dörtlü', 'beşli' diye sipariş edilir."
+  },
+  {
+    "id": "makarna-073",
+    "baslik": "Ton Balıklı Fırın Makarna (Tuna Casserole)",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "balık",
+      "fırın"
+    ],
+    "malzemeler": [
+      "300 gr yumurtalı geniş erişte ya da kısa makarna",
+      "2 kutu ton balığı (süzülmüş)",
+      "1 su bardağı bezelye",
+      "200 gr mantar (dilimlenmiş)",
+      "1 adet soğan (ince doğranmış)",
+      "3 yemek kaşığı tereyağı",
+      "3 yemek kaşığı un",
+      "2,5 su bardağı süt",
+      "1 su bardağı rendelenmiş cheddar ya da kaşar",
+      "Tuz, karabiber",
+      "Üzeri için:",
+      "Yarım su bardağı galeta unu",
+      "1 yemek kaşığı eritilmiş tereyağı"
+    ],
+    "yapilis": [
+      "Makarnayı al dente haşlayıp süzün.",
+      "Tereyağında soğan ve mantarları soteleyin; unu ekleyip 1 dakika kavurun, sütü çırparak ekleyip koyulaşana kadar pişirin.",
+      "Sosu ocaktan alıp peynirin yarısını eritin; tuz ve karabiberle tatlandırın.",
+      "Makarna, ton balığı ve bezelyeyi sosla karıştırıp yağlanmış fırın kabına yayın; kalan peyniri ve tereyağlı galeta ununu serpin.",
+      "190 °C fırında 20-25 dakika, üstü kızarıp kenarları köpürene kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "1950'lerin Amerikan aile mutfağının en bilinen 'tek kap' fırın yemeklerindendir."
+  },
+  {
+    "id": "makarna-074",
+    "baslik": "Timballo (Fırında Kat Kat Makarna)",
+    "porsiyon": 8,
+    "sure_dk": 110,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr ziti ya da kalın kalem makarna",
+      "Ragu için:",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet soğan, 1 adet havuç (ince doğranmış)",
+      "400 gr dana kıyma",
+      "800 gr konserve domates",
+      "1 yemek kaşığı domates salçası",
+      "Tuz, karabiber, fesleğen",
+      "Arası için:",
+      "250 gr mozzarella (küp doğranmış)",
+      "1 su bardağı rendelenmiş parmesan",
+      "2 adet haşlanmış yumurta (dilimlenmiş)",
+      "1 su bardağı bezelye",
+      "Kalıp için tereyağı ve galeta unu"
+    ],
+    "yapilis": [
+      "Zeytinyağında soğan ve havucu kavurun; kıymayı ekleyip suyunu çekene kadar pişirin, domates, salça ve baharatları ekleyip kısık ateşte 40 dakika koyulaşana kadar pişirin.",
+      "Makarnayı normal süresinin yarısı kadar haşlayıp süzün ve raguyla, parmesanın yarısıyla ve bezelyeyle karıştırın.",
+      "Derin bir kalıbı tereyağıyla yağlayıp galeta unuyla kaplayın; makarnanın yarısını yayın, üzerine mozzarella ve yumurta dilimlerini dizin, kalan makarnayla kapatın.",
+      "Üzerine kalan parmesanı ve biraz galeta ununu serpip 180 °C fırında 40 dakika pişirin.",
+      "Kalıpta 15 dakika dinlendirip kare dilimler halinde servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney İtalya'nın bayram sofralarına yakışan gösterişli fırın makarnasıdır; adı davula benzeyen kalıbından gelir."
+  },
+  {
+    "id": "makarna-075",
+    "baslik": "Nohutlu Makarna (Pasta e Ceci)",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "bakliyat"
+    ],
+    "malzemeler": [
+      "300 gr kısa makarna (rigatoni ya da kalem)",
+      "2 su bardağı haşlanmış nohut",
+      "100 gr dana sucuk (küp doğranmış)",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet soğan (ince doğranmış)",
+      "2 diş sarımsak",
+      "400 gr konserve domates",
+      "1 dal biberiye",
+      "Yarım çay kaşığı pul biber",
+      "2 su bardağı sıcak su ya da et suyu",
+      "Tuz, karabiber",
+      "Servis için rendelenmiş parmesan"
+    ],
+    "yapilis": [
+      "Zeytinyağında sucuğu 2 dakika çevirip soğan, sarımsak ve biberiyeyi ekleyerek soğan yumuşayana kadar kavurun.",
+      "Domates ve pul biberi ekleyip 5 dakika pişirin; nohutları ve sıcak suyu ilave edip kaynatın.",
+      "Nohutların bir kısmını kaşığın arkasıyla ezerek sosu koyulaştırın.",
+      "Makarnayı ayrı haşlayıp al dente süzün ve sosa ekleyerek 2 dakika birlikte çevirin; tuz ve karabiberle tatlandırın.",
+      "Üzerine zeytinyağı gezdirip parmesan serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Roma ve Napoli'nin ucuz, doyurucu ev yemeğidir; çorbamsı da yapılabilir, burada fotoğraftaki gibi koyu soslu ve sucuklu hazırlanmıştır."
+  },
+  {
+    "id": "makarna-076",
+    "baslik": "Soğanlı Etli Makarna (Genovese Usulü)",
+    "porsiyon": 6,
+    "sure_dk": 210,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "500 gr dana döş ya da kol eti (iri parçalar)",
+      "1,5 kg kuru soğan (ince dilimlenmiş)",
+      "1 adet havuç ve 1 sap kereviz (ince doğranmış)",
+      "4 yemek kaşığı zeytinyağı",
+      "1 su bardağı et suyu",
+      "1 dal biberiye ve 2 defne yaprağı",
+      "Tuz, karabiber",
+      "500 gr ziti ya da kalın kalem makarna",
+      "Servis için rendelenmiş parmesan"
+    ],
+    "yapilis": [
+      "Zeytinyağında et parçalarının her yüzünü mühürleyin; havuç ve kerevizi ekleyip 3 dakika çevirin.",
+      "Soğanların tamamını, defne yaprağı, biberiye ve tuzu ekleyin; kapağı kapalı kısık ateşte soğanlar suyunu salana kadar 30 dakika pişirin.",
+      "Et suyunu ekleyip kapağı aralık, ara ara karıştırarak 2,5-3 saat, soğanlar koyu karamel rengi bir sos olana ve et dağılacak kıvama gelene kadar pişirin.",
+      "Eti çatalla didikleyip sosa geri katın; makarnayı haşlayıp süzün ve sosla karıştırın.",
+      "Bol karabiber ve parmesanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Cenova'yı çağrıştırsa da Napoli'nin pazar sofrası yemeğidir; özgün tarifte sos şarapla tavlanır, burada et suyu kullanılmıştır."
+  },
+  {
+    "id": "makarna-077",
+    "baslik": "Balkabaklı Tortelli (Adaçaylı Tereyağıyla)",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 su bardağı un",
+      "3 adet yumurta",
+      "Bir tutam tuz",
+      "İçi için:",
+      "500 gr bal kabağı (fırında pişirilip ezilmiş)",
+      "Yarım su bardağı rendelenmiş parmesan",
+      "4 adet amaretti bisküvisi ya da 2 yemek kaşığı badem unu",
+      "Bir tutam muskat",
+      "Tuz, karabiber",
+      "Sosu için:",
+      "80 gr tereyağı",
+      "8-10 adet taze adaçayı yaprağı",
+      "Servis için parmesan"
+    ],
+    "yapilis": [
+      "Un, yumurta ve tuzu pürüzsüz bir hamur olana kadar yoğurup streçe sararak 30 dakika dinlendirin.",
+      "Kabak püresi, parmesan, ufalanmış bisküvi, muskat, tuz ve karabiberi karıştırıp koyu bir iç harç hazırlayın.",
+      "Hamuru çok ince açıp 6 cm'lik kareler kesin; ortalarına birer çay kaşığı harç koyup üçgen ya da kare şeklinde kapatın ve kenarlarını bastırın.",
+      "Tortellileri kaynayan tuzlu suda yüzeye çıktıktan sonra 3 dakika haşlayın.",
+      "Tereyağını adaçayıyla köpürene kadar eritip süzdüğünüz tortellileri sosta çevirin; parmesan serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Mantova ve Emilia bölgesinin Noel arifesi yemeğidir; balkabağının tatlılığı amaretti bisküvisiyle dengelenir."
+  },
+  {
+    "id": "makarna-078",
+    "baslik": "Ispanaklı Lorlu Gnudi (Domates Soslu)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "400 gr ricotta ya da lor peyniri (süzülmüş)",
+      "300 gr ıspanak (haşlanıp suyu sıkılmış ve kıyılmış)",
+      "1 adet yumurta",
+      "Yarım su bardağı rendelenmiş parmesan",
+      "Yarım su bardağı un",
+      "Bir tutam muskat",
+      "Tuz, karabiber",
+      "Bulamak için irmik",
+      "Sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "1 su bardağı domates sosu",
+      "3 yemek kaşığı krema"
+    ],
+    "yapilis": [
+      "Ricotta, ıspanak, yumurta, parmesan, un, muskat, tuz ve karabiberi yumuşak bir hamur olana kadar karıştırın.",
+      "Hamurdan ceviz büyüklüğünde toplar yuvarlayıp irmiğe bulayın ve 30 dakika buzdolabında dinlendirin.",
+      "Tereyağında domates sosunu ısıtıp kremayı ekleyerek pembe bir sos hazırlayın.",
+      "Gnudileri hafif kaynayan tuzlu suda yüzeye çıktıktan sonra 2-3 dakika pişirip kevgirle alın.",
+      "Gnudileri sosun üzerine dizip parmesan serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Toskana'da 'çıplak' anlamına gelir; hamura sarılmamış ravioli içi olarak düşünülür."
+  },
+  {
+    "id": "makarna-079",
+    "baslik": "İrmikli Fırın Gnocchi (Alla Romana)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 litre süt",
+      "250 gr irmik",
+      "60 gr tereyağı",
+      "2 adet yumurta sarısı",
+      "1 su bardağı rendelenmiş parmesan",
+      "Bir tutam muskat",
+      "1 çay kaşığı tuz",
+      "Üzeri için 40 gr eritilmiş tereyağı",
+      "Servis için domates sosu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Sütü tuz ve muskatla kaynatıp irmiği yağmur gibi yavaşça ekleyerek sürekli karıştırın ve koyulaşana kadar 8-10 dakika pişirin.",
+      "Ocaktan alıp tereyağı, sarılar ve parmesanın yarısını katın.",
+      "Karışımı ıslatılmış tezgâha ya da tepsiye 1,5 cm kalınlıkta yayıp soğuyup sertleşmeye bırakın.",
+      "Islak bir bardak ağzıyla 5-6 cm'lik yuvarlaklar kesip yağlanmış fırın kabına balık pulu gibi üst üste dizin.",
+      "Eritilmiş tereyağını gezdirip kalan parmesanı serpin ve 200 °C fırında 20-25 dakika, üstü kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Patatesli gnocchiden farklı olarak irmik ve sütle yapılan, Roma'nın perşembe günleri pişirilen fırın yemeğidir."
+  },
+  {
+    "id": "makarna-080",
+    "baslik": "Passatelli (Et Suyunda Galeta Unlu Makarna)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "çorba"
+    ],
+    "malzemeler": [
+      "1 su bardağı ince galeta unu",
+      "1 su bardağı rendelenmiş parmesan",
+      "3 adet yumurta",
+      "1 limonun kabuğu rendesi",
+      "Bir tutam muskat",
+      "1 yemek kaşığı un",
+      "Tuz",
+      "1,5 litre tavuk ya da et suyu"
+    ],
+    "yapilis": [
+      "Galeta unu, parmesan, limon kabuğu, muskat, un ve tuzu karıştırın.",
+      "Yumurtaları ekleyip sıkı ama yumuşak bir hamur yoğurun; streçe sarıp 30 dakika dinlendirin.",
+      "Et suyunu geniş bir tencerede kaynatın.",
+      "Hamuru patates ezici ya da iri delikli rende/passatelli aletinden bastırarak 4-5 cm'lik silindirler halinde doğrudan kaynayan suya düşürün.",
+      "Yüzeye çıktıktan sonra 1-2 dakika pişirip suyuyla birlikte kâselere alın ve üzerine parmesan serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Emilia-Romagna ve Marche'nin kış çorbasıdır; bayat ekmeği değerlendirmek için ortaya çıkmıştır."
+  },
+  {
+    "id": "makarna-081",
+    "baslik": "Dana Sucuklu Malloreddus (Sardinya Makarnası)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "400 gr malloreddus ya da küçük deniz kabuğu makarna",
+      "200 gr dana sucuk (kabuğu soyulup ufalanmış)",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet soğan (ince doğranmış)",
+      "2 diş sarımsak",
+      "700 gr domates rendesi ya da passata",
+      "Bir tutam safran",
+      "1 çay kaşığı rezene tohumu (dövülmüş)",
+      "Birkaç yaprak fesleğen",
+      "Tuz, karabiber",
+      "Servis için rendelenmiş pecorino ya da eski kaşar"
+    ],
+    "yapilis": [
+      "Zeytinyağında soğan ve sarımsağı yumuşatın; ufalanmış sucuğu ve rezeneyi ekleyip 4-5 dakika kavurun.",
+      "Domatesi ve bir kaşık sıcak suda bekletilmiş safranı ekleyip kısık ateşte 25 dakika koyulaşana kadar pişirin.",
+      "Makarnayı bol tuzlu suda al dente haşlayıp süzün.",
+      "Makarnayı sosa ekleyip fesleğenle birlikte 1-2 dakika çevirin.",
+      "Bolca rendelenmiş peynir serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Sardinya'nın safranlı küçük irmik makarnasıdır; 'alla campidanese' denen bu soslu hali yörede domuz sosisiyle yapılır, burada dana sucuk kullanılmıştır."
+  },
+  {
+    "id": "makarna-082",
+    "baslik": "Kuzulu Arpa Şehriye Güveci (Giouvetsi)",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "yunan",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg kuzu but ya da gerdan (parçalanmış)",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet soğan (doğranmış)",
+      "3 diş sarımsak",
+      "2 yemek kaşığı domates salçası",
+      "400 gr konserve domates",
+      "1 çubuk tarçın ve 3 adet yenibahar tanesi",
+      "1 adet defne yaprağı",
+      "2 su bardağı arpa şehriye (kritharaki)",
+      "4 su bardağı sıcak et suyu",
+      "Tuz, karabiber",
+      "Servis için rendelenmiş kaşar ya da kefalotiri"
+    ],
+    "yapilis": [
+      "Zeytinyağında kuzu parçalarını kızartıp soğan ve sarımsağı ekleyerek kavurun.",
+      "Salça, domates, tarçın, yenibahar, defne yaprağı, tuz ve karabiberi ekleyin; bir su bardağı suyla kapağı kapalı 1 saat pişirin.",
+      "Eti sosuyla birlikte toprak güvece ya da derin fırın kabına aktarıp 180 °C fırında 30 dakika pişirin.",
+      "Arpa şehriyeyi ve sıcak et suyunu ekleyip karıştırın; şehriye suyunu çekip yumuşayana kadar 25-30 dakika daha pişirin, arada bir karıştırın.",
+      "Fırından alıp üzerine rendelenmiş peynir serperek sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Yunanistan'da pazar günleri pişen güveç yemeğidir; adı Türkçe 'güveç' sözcüğünden gelir."
+  },
+  {
+    "id": "makarna-083",
+    "baslik": "Schupfnudeln (Lahana Turşulu Patates Eriştesi)",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "600 gr unlu patates (kabuğuyla haşlanmış)",
+      "1 su bardağı un",
+      "1 adet yumurta",
+      "Bir tutam muskat",
+      "Tuz",
+      "3 yemek kaşığı tereyağı",
+      "1 adet soğan (ince doğranmış)",
+      "400 gr lahana turşusu (süzülmüş)",
+      "Yarım çay kaşığı kimyon",
+      "Karabiber",
+      "Servis için kıyılmış maydanoz"
+    ],
+    "yapilis": [
+      "Haşlanmış patatesleri sıcakken soyup ezin ve soğumaya bırakın.",
+      "Patates püresine un, yumurta, muskat ve tuzu ekleyip yumuşak bir hamur toplayın.",
+      "Hamurdan küçük parçalar alıp avuçta iki ucu sivri, parmak kalınlığında silindirler yuvarlayın; kaynayan tuzlu suda yüzeye çıkana kadar haşlayıp süzün.",
+      "Geniş tavada tereyağında soğanı yumuşatın; eriştelerin her yanını altın rengi olana kadar kızartın.",
+      "Lahana turşusu ve kimyonu ekleyip 5 dakika birlikte soteleyin; karabiber ve maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Almanya ve Avusturya'nın patatesli 'parmak eriştesi'dir; adı hamuru avuçta yuvarlama hareketinden gelir."
+  },
+  {
+    "id": "makarna-084",
+    "baslik": "Dana Etli Maultaschen (Et Suyunda Svabya Mantısı)",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "kırmızı et",
+      "çorba"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2,5 su bardağı un",
+      "3 adet yumurta",
+      "1 yemek kaşığı su",
+      "Bir tutam tuz",
+      "İçi için:",
+      "300 gr dana kıyma",
+      "200 gr ıspanak (haşlanıp sıkılmış ve kıyılmış)",
+      "1 adet soğan (ince doğranmış ve kavrulmuş)",
+      "1 dilim bayat ekmek (ıslatılıp sıkılmış)",
+      "1 adet yumurta",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "Bir tutam muskat, tuz, karabiber",
+      "Servis için:",
+      "1,5 litre et suyu",
+      "Kıyılmış frenk soğanı"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini pürüzsüz bir hamur olana kadar yoğurup 30 dakika dinlendirin.",
+      "İç malzemelerini iyice yoğurun.",
+      "Hamuru ince açıp 12 cm genişliğinde şeritler kesin; şeridin yarısına harcı yayıp üzerini diğer yarıyla kapatın ve kaşık sapıyla bastırarak 8 cm'lik dikdörtgenlere ayırıp kesin.",
+      "Et suyunu kaynatıp maultaschenleri ekleyin ve kısık ateşte 12-15 dakika pişirin.",
+      "Suyuyla birlikte derin tabaklara alıp frenk soğanı serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Svabya'nın büyük mantısıdır; oruç döneminde eti hamurun içine 'Tanrı'dan saklamak' için icat edildiği söylenir. Yöresel tarifteki domuz eti yerine dana kullanılmıştır."
+  },
+  {
+    "id": "makarna-085",
+    "baslik": "Lorlu Makarna (Túrós Csusza)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "macar",
+      "vejetaryen",
+      "pratik"
+    ],
+    "malzemeler": [
+      "400 gr geniş kare yufka makarna ya da kırık erişte",
+      "250 gr lor peyniri",
+      "1 su bardağı ekşi krema ya da süzme yoğurt-krema karışımı",
+      "3 yemek kaşığı tereyağı",
+      "Tuz",
+      "50 gr dana pastırma (ince doğranmış, isteğe bağlı)",
+      "Servis için kıyılmış dereotu"
+    ],
+    "yapilis": [
+      "Makarnayı bol tuzlu suda haşlayıp süzün.",
+      "Sıcak makarnayı tereyağıyla karıştırıp tuzunu ayarlayın.",
+      "İsterseniz pastırmayı kuru tavada çıtırlaşana kadar kavurun.",
+      "Makarnayı tabaklara alıp üzerine ufalanmış lor peynirini serpin.",
+      "Tepesine bolca ekşi krema koyup pastırma kırıntıları ve dereotuyla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Macaristan'ın en sevilen ev yemeklerindendir; yöresel tarifte üzeri domuz yağı kızartmalarıyla süslenir, burada isteğe bağlı dana pastırma önerilmiştir."
+  },
+  {
+    "id": "makarna-086",
+    "baslik": "Karidesli Char Kway Teow (Malezya Usulü Geniş Pirinç Eriştesi)",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "malezya",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "400 gr taze geniş pirinç eriştesi (ya da kuru eriştenin haşlanmışı)",
+      "200 gr karides (ayıklanmış)",
+      "2 adet yumurta",
+      "1 su bardağı fasulye filizi",
+      "4 dal frenk soğanı ya da yeşil soğan (doğranmış)",
+      "3 diş sarımsak (ezilmiş)",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı koyu soya sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı istiridye sosu",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı acı biber salçası (sambal)"
+    ],
+    "yapilis": [
+      "Sos malzemelerini bir kapta karıştırın.",
+      "Wok'u dumanı tütene kadar ısıtıp yağı ekleyin; sarımsak ve karidesleri 1 dakika soteleyin.",
+      "Erişteleri ekleyip sosu gezdirin ve yüksek ateşte erişteler hafif kavrulana kadar karıştırarak çevirin.",
+      "Erişteleri kenara itip boşalan yere yumurtaları kırın, hafifçe karıştırıp erişteyle birleştirin.",
+      "Fasulye filizi ve yeşil soğanı ekleyip 30 saniye çevirin ve hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Penang ve Singapur sokak tezgâhlarının 'wok nefesi' ile pişen eriştesidir; yöresel tarifteki Çin sucuğu ve domuz yağı yerine karides ve bitkisel yağ kullanılmıştır."
+  },
+  {
+    "id": "makarna-087",
+    "baslik": "Karidesli Hokkien Mee (Sambal Soslu Erişte)",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "singapur",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "200 gr sarı yumurtalı erişte",
+      "150 gr ince pirinç eriştesi",
+      "300 gr karides (kabuklu)",
+      "150 gr kalamar halkası",
+      "2 adet yumurta",
+      "1 su bardağı fasulye filizi",
+      "3 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1,5 su bardağı karides kabuğu ya da tavuk suyu",
+      "1 yemek kaşığı balık sosu",
+      "1 yemek kaşığı soya sosu",
+      "Servis için misket limonu ve sambal (acı biber sosu)"
+    ],
+    "yapilis": [
+      "Karideslerin kabuklarını ayıklayın; kabukları 2 su bardağı suda 15 dakika kaynatıp süzerek aromalı bir su hazırlayın.",
+      "Pirinç eriştesini ılık suda yumuşatın, yumurtalı erişteyi haşlayıp süzün.",
+      "Wok'ta yağı ısıtıp yumurtaları çırpıp dökün ve hafif pişince sarımsağı ekleyin; iki tür erişteyi katıp karıştırın.",
+      "Karides suyunu, balık sosu ve soya sosunu ekleyin; karides ve kalamarı yerleştirip kapağı kapalı 3-4 dakika, erişteler suyu çekene kadar pişirin.",
+      "Fasulye filizini katıp çevirin; misket limonu ve sambal ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Singapur'un Fujian kökenli göçmenlerinden kalma eriştesidir; karides suyuyla emdirilerek pişirilen bu 'ıslak' tarzına Singapur Hokkien mee denir."
+  },
+  {
+    "id": "makarna-088",
+    "baslik": "Mee Siam (Tatlı Ekşi Soslu Pirinç Eriştesi)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "malezya",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "250 gr ince pirinç eriştesi",
+      "200 gr karides",
+      "200 gr sert tofu (küp doğranıp kızartılmış)",
+      "2 adet haşlanmış yumurta",
+      "1 su bardağı fasulye filizi",
+      "Baharat ezmesi için:",
+      "6 adet arpacık soğan",
+      "3 diş sarımsak",
+      "4 adet kuru kırmızı biber (ıslatılmış)",
+      "1 yemek kaşığı karides ezmesi (isteğe bağlı)",
+      "Sosu için:",
+      "2 yemek kaşığı demirhindi ezmesi",
+      "1 yemek kaşığı fermente soya fasulyesi ezmesi",
+      "2 yemek kaşığı şeker",
+      "3 su bardağı su",
+      "Servis için misket limonu ve frenk soğanı"
+    ],
+    "yapilis": [
+      "Baharat ezmesi malzemelerini robotta çekip 3 yemek kaşığı yağda kokusu çıkana kadar 8 dakika kavurun.",
+      "Ezmenin yarısını ayırın; kalan yarıya demirhindi, soya ezmesi, şeker ve suyu ekleyip 10 dakika kaynatarak ekşi-tatlı bir sos yapın.",
+      "Pirinç eriştesini ılık suda yumuşatıp ayırdığınız ezmeyle ve fasulye filizinin yarısıyla wok'ta soteleyin.",
+      "Karidesleri sosun içinde 3 dakika haşlayın.",
+      "Erişteyi kâselere alıp karides, tofu, yumurta dilimleri ve kalan filizleri dizin; üzerine sıcak sos dökün, misket limonu ve frenk soğanıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'Siyam eriştesi' demektir; Tay etkisinin Malay ve Peranakan mutfağıyla buluştuğu ekşimsi bir sokak yemeğidir."
+  },
+  {
+    "id": "makarna-089",
+    "baslik": "Mee Rebus (Tatlı Patates Soslu Erişte)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "malezya",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "500 gr sarı yumurtalı erişte (haşlanmış)",
+      "Sosu için:",
+      "250 gr dana eti (küçük doğranmış)",
+      "2 adet tatlı patates (haşlanıp ezilmiş)",
+      "2 yemek kaşığı fermente soya fasulyesi ezmesi",
+      "1 yemek kaşığı köri tozu",
+      "6 adet arpacık soğan ve 3 diş sarımsak (ezilmiş)",
+      "3 adet kuru kırmızı biber (ıslatılıp ezilmiş)",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "1 litre et suyu",
+      "1 yemek kaşığı şeker ve tuz",
+      "Servis için:",
+      "2 adet haşlanmış yumurta",
+      "Kızarmış tofu, fasulye filizi, yeşil acı biber, kızarmış soğan ve misket limonu"
+    ],
+    "yapilis": [
+      "3 yemek kaşığı yağda arpacık, sarımsak, biber ve zencefili kavurun; köri tozu ve soya ezmesini ekleyip 2 dakika çevirin.",
+      "Eti ekleyip renk alana kadar soteleyin; et suyunu ekleyip 25 dakika pişirin.",
+      "Tatlı patates püresini, şekeri ve tuzu ekleyip sos koyu ve kremamsı olana kadar 10 dakika kaynatın.",
+      "Haşlanmış erişteleri sıcak suda ısıtıp kâselere paylaştırın ve üzerine bolca sos dökün.",
+      "Yumurta, tofu, filiz, biber dilimleri, kızarmış soğan ve misket limonuyla süsleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Malezya, Singapur ve Endonezya'nın koyu soslu kahvaltılık eriştesidir; sosu tatlı patatesle koyulaştırılır."
+  },
+  {
+    "id": "makarna-090",
+    "baslik": "Tavuklu Khao Soi (Kuzey Tayland Köri Eriştesi)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "tay",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "4 adet tavuk but (kemikli)",
+      "400 gr yumurtalı erişte",
+      "800 ml hindistan cevizi sütü",
+      "2 su bardağı tavuk suyu",
+      "3 yemek kaşığı kırmızı köri ezmesi",
+      "1 çay kaşığı köri tozu ve 1 çay kaşığı zerdeçal",
+      "2 yemek kaşığı balık sosu",
+      "1 yemek kaşığı esmer şeker",
+      "Servis için:",
+      "Kızartılmış çıtır erişte (eriştenin bir kısmından)",
+      "Doğranmış arpacık soğan ve turşu hardal yaprağı",
+      "Misket limonu, kişniş ve acı biber yağı"
+    ],
+    "yapilis": [
+      "Hindistan cevizi sütünün koyu kısmını tencerede yağı ayrılana kadar kaynatıp köri ezmesi, köri tozu ve zerdeçalı ekleyerek kokusu çıkana kadar kavurun.",
+      "Tavukları ekleyip sosla kaplayın; kalan hindistan cevizi sütü, tavuk suyu, balık sosu ve şekeri ekleyip 30 dakika pişirin.",
+      "Eriştenin bir avucunu kızgın yağda çıtırlaşana kadar kızartıp ayırın, kalanını haşlayıp süzün.",
+      "Haşlanmış erişteyi kâselere paylaştırın, üzerine birer tavuk but ve bolca köri sosu koyun.",
+      "Tepesine çıtır erişte yerleştirip yanında arpacık, turşu, misket limonu ve kişnişle servis edin. Afiyet olsun!"
+    ],
+    "not": "Chiang Mai'nin imza yemeğidir; aynı kâsede hem haşlanmış hem kızartılmış erişte bulunur."
+  },
+  {
+    "id": "makarna-091",
+    "baslik": "Pad Kee Mao (Acı Fesleğenli Geniş Erişte)",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "tay",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "300 gr geniş pirinç eriştesi",
+      "250 gr tavuk göğsü (ince dilimlenmiş)",
+      "4 diş sarımsak ve 3 adet kırmızı acı biber (birlikte dövülmüş)",
+      "1 adet kırmızı biber (şerit)",
+      "1 adet soğan (dilimlenmiş)",
+      "1 su bardağı brokoli çiçeği ya da Çin lahanası",
+      "1 avuç taze fesleğen (Tay fesleğeni)",
+      "2 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı istiridye sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı koyu soya sosu",
+      "1 yemek kaşığı balık sosu",
+      "1 çay kaşığı şeker"
+    ],
+    "yapilis": [
+      "Erişteleri paket tarifine göre yumuşatıp süzün; sos malzemelerini karıştırın.",
+      "Wok'ta yağı kızdırıp sarımsak-biber ezmesini 30 saniye kavurun.",
+      "Tavuğu ekleyip renk değiştirene kadar soteleyin; soğan, biber ve brokoliyi ekleyip 2 dakika çevirin.",
+      "Erişte ve sosu ekleyip yüksek ateşte erişteler sosu çekip hafifçe kavrulana kadar karıştırın.",
+      "Fesleğeni ekleyip solana kadar çevirin ve hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "İngilizce adı 'sarhoş eriştesi'dir ama içinde alkol yoktur; adın, gece eğlencesinden dönenlerin bu acı eriştenin peşine düşmesinden geldiği anlatılır."
+  },
+  {
+    "id": "makarna-092",
+    "baslik": "Rad Na (Soslu Geniş Pirinç Eriştesi)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "tay",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "300 gr geniş pirinç eriştesi",
+      "1 yemek kaşığı koyu soya sosu",
+      "250 gr tavuk göğsü (ince dilimlenmiş)",
+      "200 gr Çin brokolisi (gai lan) ya da brokoli",
+      "3 diş sarımsak (ezilmiş)",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "2 su bardağı tavuk suyu",
+      "2 yemek kaşığı istiridye sosu",
+      "1 yemek kaşığı fermente soya fasulyesi ezmesi (isteğe bağlı)",
+      "1 çay kaşığı şeker",
+      "2 yemek kaşığı mısır nişastası (3 yemek kaşığı suyla açılmış)",
+      "Servis için beyaz karabiber, pul biber ve sirkede acı biber"
+    ],
+    "yapilis": [
+      "Erişteleri koyu soya sosuyla karıştırıp kızgın wok'ta bir kaşık yağla hafif kavrulana kadar çevirip tabaklara alın.",
+      "Kalan yağda sarımsağı kavurun, tavuğu ekleyip pişirin.",
+      "Brokoliyi ekleyip 1 dakika çevirin; tavuk suyu, istiridye sosu, soya ezmesi ve şekeri ekleyip kaynatın.",
+      "Nişastalı suyu ekleyip sos koyulaşıp parlayana kadar karıştırın.",
+      "Sosu erişte tabaklarının üzerine dökün; beyaz karabiber ve sirkeli biberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Tayca 'üzerine dökülmüş' demektir; Çin kökenli bu yemeğin koyu sosu eriştenin üzerine dökülerek sunulur."
+  },
+  {
+    "id": "makarna-093",
+    "baslik": "Mi Quang (Karidesli Tavuklu Zerdeçallı Erişte)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "vietnam",
+      "tavuk",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "400 gr geniş pirinç eriştesi",
+      "300 gr tavuk but (doğranmış)",
+      "250 gr karides",
+      "1 çay kaşığı zerdeçal",
+      "4 adet arpacık soğan ve 3 diş sarımsak (ince kıyılmış)",
+      "2 yemek kaşığı balık sosu",
+      "1 yemek kaşığı şeker",
+      "1 litre tavuk suyu",
+      "2 adet haşlanmış yumurta",
+      "Servis için:",
+      "Kavrulmuş yer fıstığı",
+      "Pirinç krakeri ya da susamlı kraker",
+      "Marul, nane, kişniş, fasulye filizi ve misket limonu"
+    ],
+    "yapilis": [
+      "Tavuğu ve karidesleri zerdeçal, balık sosu, şeker, arpacık ve sarımsakla 20 dakika marine edin.",
+      "Tencerede biraz yağda tavuğu kavurun, karidesleri ekleyip 2 dakika çevirin.",
+      "Tavuk suyunu ekleyip 15 dakika kısık ateşte pişirin; az ama yoğun bir et suyu kalmalı.",
+      "Erişteleri haşlayıp kâselere yeşilliklerin üzerine paylaştırın; tavuk, karides ve yumurta yarımlarını dizip birkaç kepçe suyunu dökün.",
+      "Üzerine yer fıstığı serpip krakeri kırarak ekleyin; misket limonuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Orta Vietnam'ın Quang Nam eyaletinin eriştesidir; çorba değil, az suyla ıslatılmış bir erişte yemeğidir. Yöresel tarifteki domuz eti yerine tavuk kullanılmıştır."
+  },
+  {
+    "id": "makarna-094",
+    "baslik": "Biangbiang Erişte (Kızgın Yağlı Geniş Çin Eriştesi)",
+    "porsiyon": 2,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 su bardağı un",
+      "Yarım çay kaşığı tuz",
+      "Yaklaşık 3/4 su bardağı ılık su",
+      "Sıvı yağ (hamuru yağlamak için)",
+      "Üzeri için:",
+      "4 diş sarımsak (ince kıyılmış)",
+      "2 dal yeşil soğan (doğranmış)",
+      "2 yemek kaşığı pul biber",
+      "1 çay kaşığı öğütülmüş Sichuan biberi ya da karabiber",
+      "Yarım çay kaşığı kimyon",
+      "3 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı siyah sirke ya da üzüm sirkesi",
+      "Birkaç yaprak ıspanak ya da Çin lahanası (haşlanmış)"
+    ],
+    "yapilis": [
+      "Un, tuz ve suyu pürüzsüz bir hamur olana kadar yoğurup 30 dakika dinlendirin; 6 parçaya bölüp oval yapın, yağlayıp streçle kapatarak 1 saat daha bekletin.",
+      "Her parçayı oklavayla 25x7 cm açın, ortasından bir çubukla iz yapıp iki ucundan tutarak tezgâha vurur gibi uzatın ve izden ikiye yırtarak uzun geniş şeritler elde edin.",
+      "Erişteleri kaynayan suda 2 dakika haşlayıp sebzelerle birlikte süzün ve kâselere alın.",
+      "Üzerine sarımsak, yeşil soğan, pul biber, Sichuan biberi ve kimyonu yığın; dumanı tüten kızgın yağı baharatların üzerine dökün.",
+      "Soya sosu ve sirkeyi ekleyip iyice karıştırarak hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Şaanşi eyaletinin kemer kalınlığındaki eriştesidir; 'biang' sözcüğünün Çince karakteri 58 çizgiyle en karmaşık karakterlerden biridir."
+  },
+  {
+    "id": "makarna-095",
+    "baslik": "Liangpi (Soğuk Hamur Eriştesi)",
+    "porsiyon": 3,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Eriştesi için:",
+      "1,5 su bardağı un",
+      "1 su bardağı su",
+      "Bir tutam tuz",
+      "Fırçalamak için sıvı yağ",
+      "Sosu için:",
+      "3 yemek kaşığı soya sosu",
+      "2 yemek kaşığı siyah sirke ya da üzüm sirkesi",
+      "2 yemek kaşığı acı biber yağı",
+      "1 yemek kaşığı susam ezmesi (tahin)",
+      "2 diş sarımsak (rendelenmiş)",
+      "1 çay kaşığı şeker",
+      "Üzeri için:",
+      "1 adet salatalık (jülyen doğranmış)",
+      "1 avuç fasulye filizi (haşlanmış)",
+      "Kişniş ve kavrulmuş susam"
+    ],
+    "yapilis": [
+      "Un, su ve tuzu pürüzsüz ve akışkan bir hamur olana kadar çırpın.",
+      "Yağlanmış yuvarlak düz bir tepsiye 2-3 mm kalınlıkta hamur dökün ve kaynayan su dolu tencerenin üzerine kapağı kapalı oturtarak 2-3 dakika, hamur saydamlaşıp kabarana kadar buharda pişirin.",
+      "Tepsiyi soğuk suya oturtup hamuru soğutun, üzerini yağlayıp soyarak çıkarın; aynı işlemi kalan hamurla tekrarlayın.",
+      "Katmanları üst üste koyup 1 cm genişliğinde şeritler halinde kesin.",
+      "Sos malzemelerini karıştırıp eriştelerin üzerine dökün; salatalık, filiz, kişniş ve susamla karıştırarak soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Şian'ın yaz aylarının serinletici sokak yemeğidir; adı 'soğuk deri' demektir."
+  },
+  {
+    "id": "makarna-096",
+    "baslik": "Dana Kıymalı Zhajiangmian (Pekin Usulü Soslu Erişte)",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "400 gr kalın buğday eriştesi",
+      "300 gr dana kıyma",
+      "2 yemek kaşığı sıvı yağ",
+      "2 diş sarımsak ve 1 yemek kaşığı zencefil (ince kıyılmış)",
+      "3 yemek kaşığı tatlı fasulye ezmesi (tianmianjiang) ya da hoisin sosu",
+      "2 yemek kaşığı fermente soya fasulyesi ezmesi",
+      "1 çay kaşığı şeker",
+      "Yarım su bardağı su",
+      "Üzeri için:",
+      "1 adet salatalık (jülyen)",
+      "1 avuç fasulye filizi",
+      "2 dal yeşil soğan (doğranmış)"
+    ],
+    "yapilis": [
+      "Yağda sarımsak ve zencefili kavurun, kıymayı ekleyip suyunu çekip hafif kızarana kadar pişirin.",
+      "Fasulye ezmelerini ve şekeri ekleyip 2 dakika kavurun.",
+      "Suyu ekleyip kısık ateşte 10 dakika, sos koyulaşıp parlayana kadar pişirin.",
+      "Erişteleri haşlayıp süzün ve kâselere paylaştırın.",
+      "Üzerine birkaç kaşık sos koyup salatalık, filiz ve yeşil soğanla süsleyin; yemeden önce karıştırın. Afiyet olsun!"
+    ],
+    "not": "Pekin'in 'kızarmış soslu eriştesi'dir; yöresel tarifteki domuz kıyması yerine dana kıyma kullanılmıştır."
+  },
+  {
+    "id": "makarna-097",
+    "baslik": "Wuhan Susamlı Erişte (Re Gan Mian)",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "250 gr alkali buğday eriştesi ya da yumurtasız erişte",
+      "1 yemek kaşığı susam yağı",
+      "Sosu için:",
+      "3 yemek kaşığı susam ezmesi (tahin)",
+      "2 yemek kaşığı ılık su",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı koyu soya sosu",
+      "1 yemek kaşığı siyah sirke",
+      "1 yemek kaşığı acı biber yağı",
+      "Yarım çay kaşığı şeker",
+      "Üzeri için:",
+      "2 yemek kaşığı turşu sebze (doğranmış)",
+      "1 dal yeşil soğan",
+      "Kavrulmuş susam"
+    ],
+    "yapilis": [
+      "Erişteleri haşlayıp tam pişmeden süzün; susam yağıyla karıştırıp yayarak soğutun (Wuhan'da erişte bir gün önceden böyle hazırlanır).",
+      "Susam ezmesini ılık suyla açıp soya sosları, sirke, biber yağı ve şekerle pürüzsüz bir sos yapın.",
+      "Servis öncesi erişteleri kaynar suda 30 saniye ısıtıp iyice süzün.",
+      "Kâselere alıp sosu üzerine dökün.",
+      "Turşu, yeşil soğan ve susam serpip iyice karıştırarak sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Wuhan'ın kahvaltı simgesidir; suyu olmayan 'sıcak kuru erişte' sokakta sabah işe giderken yenir."
+  },
+  {
+    "id": "makarna-098",
+    "baslik": "Kıymalı Cam Erişte (Ağaca Tırmanan Karıncalar)",
+    "porsiyon": 3,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "150 gr cam erişte (maş fasulyesi nişastalı)",
+      "200 gr dana kıyma",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı acı fasulye ezmesi (doubanjiang)",
+      "2 diş sarımsak ve 1 tatlı kaşığı zencefil (ince kıyılmış)",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı koyu soya sosu",
+      "1 su bardağı tavuk suyu",
+      "2 dal yeşil soğan (doğranmış)"
+    ],
+    "yapilis": [
+      "Cam erişteyi ılık suda 15 dakika bekletip süzün ve makasla biraz kısaltın.",
+      "Kızgın yağda kıymayı ufalayarak kızarana kadar kavurun.",
+      "Doubanjiang, sarımsak ve zencefili ekleyip yağ kırmızılaşana kadar 1 dakika çevirin.",
+      "Erişte, soya sosları ve tavuk suyunu ekleyip erişteler suyu çekene kadar 4-5 dakika pişirin.",
+      "Yeşil soğan serpip hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Sichuan'ın şiirsel adlı yemeğidir; eriştelere yapışan kıyma taneleri dallara tırmanan karıncalara benzetilir."
+  },
+  {
+    "id": "makarna-099",
+    "baslik": "Dana Etli Chow Fun (Kanton Usulü Geniş Erişte)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "400 gr taze geniş pirinç eriştesi",
+      "250 gr dana bonfile ya da antrikot (ince dilimlenmiş)",
+      "1 yemek kaşığı soya sosu ve 1 çay kaşığı mısır nişastası (marinasyon için)",
+      "2 su bardağı fasulye filizi",
+      "1 adet soğan (ince dilimlenmiş)",
+      "4 dal yeşil soğan (5 cm boyunda)",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı koyu soya sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı istiridye sosu",
+      "1 çay kaşığı şeker"
+    ],
+    "yapilis": [
+      "Eti soya sosu ve nişastayla 15 dakika marine edin; sos malzemelerini karıştırın.",
+      "Wok'u dumanı tütene kadar ısıtıp bir kaşık yağda eti yüksek ateşte 1 dakika mühürleyip alın.",
+      "Kalan yağda soğanı 1 dakika çevirin; erişteleri ekleyip dağıtarak kavurun.",
+      "Sosu gezdirip erişteleri renk alana kadar çevirin; eti, filizi ve yeşil soğanı ekleyin.",
+      "Yüksek ateşte 1 dakika daha karıştırıp hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Kanton mutfağında aşçının ustalığı bu yemekle ölçülür: erişteler dağılmadan ve yağlanmadan wok'un isli aromasını almalıdır."
+  },
+  {
+    "id": "makarna-100",
+    "baslik": "Naengmyeon (Kore Soğuk Et Sulu Eriştesi)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "200 gr karabuğday eriştesi (naengmyeon ya da soba)",
+      "Suyu için:",
+      "3 su bardağı soğuk dana et suyu (yağı alınmış)",
+      "1 su bardağı turp turşusu suyu",
+      "2 yemek kaşığı pirinç sirkesi",
+      "1 yemek kaşığı şeker",
+      "1 yemek kaşığı soya sosu",
+      "Tuz",
+      "Üzeri için:",
+      "100 gr haşlanmış dana döş (ince dilimlenmiş)",
+      "1 adet haşlanmış yumurta (ikiye bölünmüş)",
+      "Yarım salatalık (jülyen)",
+      "Yarım armut (ince dilimlenmiş)",
+      "Turp turşusu dilimleri",
+      "Hardal ve sirke (servis için)"
+    ],
+    "yapilis": [
+      "Et suyu, turşu suyu, sirke, şeker, soya sosu ve tuzu karıştırıp buzlanmaya yakın olana kadar 1-2 saat dondurucuda soğutun.",
+      "Erişteleri paket tarifine göre haşlayıp buzlu suda ovalayarak yıkayın ve süzün.",
+      "Erişteleri top halinde derin kâselere yerleştirin.",
+      "Üzerine et, salatalık, armut, turşu ve yumurta yarısını dizin.",
+      "Buz gibi suyu kâselere döküp yanında hardal ve sirkeyle hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuzey Kore kökenli yaz eriştesidir; çok uzun erişteler masada makasla kesilerek yenir."
+  },
+  {
+    "id": "makarna-101",
+    "baslik": "Jajangmyeon (Siyah Fasulye Soslu Kore Eriştesi)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "400 gr kalın buğday eriştesi",
+      "250 gr dana eti (küçük küp doğranmış)",
+      "1 adet patates ve 1 adet kabak (küçük küp)",
+      "1 adet büyük soğan (küp doğranmış)",
+      "4 yemek kaşığı siyah fasulye ezmesi (chunjang)",
+      "4 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı şeker",
+      "1,5 su bardağı su",
+      "2 yemek kaşığı patates nişastası (4 yemek kaşığı suyla açılmış)",
+      "Üzeri için jülyen salatalık"
+    ],
+    "yapilis": [
+      "Chunjang'ı 3 yemek kaşığı yağda kısık ateşte 2-3 dakika kızartıp ayırın.",
+      "Kalan yağda eti kavurun; patates, kabak ve soğanı ekleyip 5 dakika soteleyin.",
+      "Kızartılmış fasulye ezmesini ve şekeri ekleyip karıştırın; suyu ekleyip sebzeler yumuşayana kadar 10 dakika pişirin.",
+      "Nişastalı suyu ekleyip sos koyulaşıp parlayana kadar karıştırın.",
+      "Haşlanmış erişteleri kâselere alıp sosu üzerine dökün ve salatalıkla süsleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Çinli göçmenlerin Kore'ye getirdiği, bugün Kore'nin en çok sipariş edilen yemeklerinden biri olan eriştedir; 14 Nisan'da bekârların 'Siyah Günü'nde yenir. Yöresel tarifteki domuz eti yerine dana kullanılmıştır."
+  },
+  {
+    "id": "makarna-102",
+    "baslik": "Bibim Guksu (Acı Soslu Soğuk Erişte)",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "vejetaryen",
+      "pratik"
+    ],
+    "malzemeler": [
+      "200 gr ince buğday eriştesi (somen)",
+      "Sosu için:",
+      "2 yemek kaşığı gochujang (Kore acı biber ezmesi)",
+      "1 yemek kaşığı pul biber",
+      "2 yemek kaşığı elma sirkesi",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı şeker ya da bal",
+      "1 yemek kaşığı susam yağı",
+      "1 diş sarımsak (rendelenmiş)",
+      "Üzeri için:",
+      "Yarım salatalık (jülyen)",
+      "1 su bardağı olgunlaşmış kimchi (doğranmış)",
+      "1 adet haşlanmış yumurta",
+      "Kavrulmuş susam"
+    ],
+    "yapilis": [
+      "Sos malzemelerini pürüzsüz olana kadar karıştırın.",
+      "Erişteleri paket tarifine göre haşlayın.",
+      "Haşlanan erişteleri soğuk suda ellerinizle ovalayarak nişastasını giderin ve iyice süzün.",
+      "Erişteleri sos ve kimchiyle karıştırın.",
+      "Tabaklara alıp salatalık, yumurta yarısı ve susamla süsleyerek soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Kore'nin yaz günlerinin ekşi, tatlı ve acı soğuk eriştesidir; ızgara etin yanında da sunulur."
+  },
+  {
+    "id": "makarna-103",
+    "baslik": "Mie Ayam (Endonezya Usulü Tavuklu Erişte)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "400 gr yumurtalı erişte",
+      "400 gr tavuk but (küçük doğranmış)",
+      "200 gr mantar (doğranmış)",
+      "3 diş sarımsak ve 4 adet arpacık soğan (ince kıyılmış)",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "3 yemek kaşığı tatlı soya sosu (kecap manis)",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı istiridye sosu",
+      "2 yemek kaşığı sıvı yağ",
+      "Servis için:",
+      "1 demet Çin lahanası (haşlanmış)",
+      "4 su bardağı sıcak tavuk suyu",
+      "Kızarmış arpacık soğan, yeşil soğan ve acı biber sosu"
+    ],
+    "yapilis": [
+      "Yağda sarımsak, arpacık ve zencefili kavurun; tavuğu ekleyip renk değiştirene kadar soteleyin.",
+      "Mantarı ve sosları ekleyip yarım su bardağı suyla tavuk pişip sos koyulaşana kadar 15 dakika pişirin.",
+      "Erişteleri haşlayıp süzün ve her kâsenin dibine bir çay kaşığı yağ ve soya sosu koyarak erişteyle karıştırın.",
+      "Eriştelerin üzerine tavuklu mantarlı karışımı ve haşlanmış lahanayı yerleştirin.",
+      "Yanında bir kâse sıcak tavuk suyu, kızarmış soğan ve acı sosla servis edin. Afiyet olsun!"
+    ],
+    "not": "Endonezya'nın her köşesinde seyyar arabalarda satılan Çin kökenli tavuklu eriştedir."
+  },
+  {
+    "id": "makarna-104",
+    "baslik": "Pancit (Filipin Usulü Sebzeli Tavuklu Erişte)",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "filipin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "400 gr yumurtalı erişte (pancit canton) ya da ince pirinç eriştesi",
+      "300 gr tavuk göğsü (ince dilimlenmiş)",
+      "150 gr karides (isteğe bağlı)",
+      "1 adet havuç (jülyen)",
+      "2 su bardağı lahana (ince doğranmış)",
+      "1 su bardağı taze fasulye ya da bezelye kabuğu (doğranmış)",
+      "1 adet soğan ve 3 diş sarımsak",
+      "3 yemek kaşığı soya sosu",
+      "2 yemek kaşığı istiridye sosu",
+      "2 su bardağı tavuk suyu",
+      "2 yemek kaşığı sıvı yağ",
+      "Servis için limon dilimleri (kalamansi) ve yeşil soğan"
+    ],
+    "yapilis": [
+      "Yağda soğan ve sarımsağı kavurun; tavuğu ekleyip pişene kadar soteleyin, varsa karidesi de ekleyin.",
+      "Havuç, fasulye ve lahanayı ekleyip 2-3 dakika çevirin ve sebzeleri yarısını ayırın.",
+      "Tavuk suyu, soya ve istiridye sosunu ekleyip kaynatın.",
+      "Erişteleri ekleyip suyu çekene kadar karıştırarak 3-4 dakika pişirin; ayırdığınız sebzeleri geri katın.",
+      "Servis tabağına alıp yeşil soğan serpin ve limon dilimleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Filipinler'de uzun ömrü simgelediği için doğum günlerinin olmazsa olmazıdır; yöresel tariflerdeki domuz eti yerine tavuk kullanılmıştır."
+  },
+  {
+    "id": "makarna-105",
+    "baslik": "Chili Mac (Kıymalı Fasulyeli Makarna)",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "300 gr dirsek makarna",
+      "400 gr dana kıyma",
+      "1 adet soğan (doğranmış)",
+      "1 adet yeşil biber (doğranmış)",
+      "2 diş sarımsak",
+      "1,5 su bardağı haşlanmış barbunya",
+      "400 gr konserve domates",
+      "2 yemek kaşığı domates salçası",
+      "1 yemek kaşığı kimyon ve 1 yemek kaşığı toz biber",
+      "1 çay kaşığı kekik",
+      "2 su bardağı et suyu",
+      "Tuz, karabiber",
+      "Üzeri için rendelenmiş cheddar ve yeşil soğan"
+    ],
+    "yapilis": [
+      "Geniş tencerede kıymayı soğan, biber ve sarımsakla suyunu çekene kadar kavurun.",
+      "Salça ve baharatları ekleyip 1 dakika çevirin.",
+      "Domates, barbunya ve et suyunu ekleyip kaynatın.",
+      "Çiğ makarnayı ekleyip kapağı kapalı, ara ara karıştırarak makarna pişip sos koyulaşana kadar 12-15 dakika pişirin.",
+      "Üzerine cheddar ve yeşil soğan serpip peynir eriyince servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerikan ev mutfağının chili ile makarnayı tek tencerede buluşturan pratik yemeğidir."
+  },
+  {
+    "id": "makarna-106",
+    "baslik": "Karayip Usulü Makarna Böreği (Macaroni Pie)",
+    "porsiyon": 8,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "karayip",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "400 gr dirsek ya da kalem makarna",
+      "3 su bardağı rendelenmiş cheddar",
+      "2 adet yumurta",
+      "1 kutu (400 ml) krema kıvamında süt ya da 1,5 su bardağı süt",
+      "1 adet soğan (rendelenmiş)",
+      "1 çay kaşığı hardal",
+      "Yarım çay kaşığı acı biber sosu",
+      "Tuz, karabiber",
+      "2 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Makarnayı al dente haşlayıp süzün ve sıcakken tereyağıyla karıştırın.",
+      "Peynirin üçte ikisini, soğan, hardal ve acı sosu makarnaya ekleyin.",
+      "Yumurta ve sütü tuz ve karabiberle çırpıp makarnaya dökün ve karıştırın.",
+      "Karışımı yağlanmış fırın kabına bastırarak yayıp kalan peyniri serpin.",
+      "180 °C fırında 35-40 dakika, üstü altın rengi olup dilimlenecek kıvama gelene kadar pişirin; 10 dakika dinlendirip kare dilimleyin. Afiyet olsun!"
+    ],
+    "not": "Barbados ve Trinidad'da pazar sofralarının vazgeçilmezidir; Amerikan mac and cheese'den farklı olarak yumurtayla bağlanıp dilimlenerek sunulur."
+  },
+  {
+    "id": "makarna-107",
+    "baslik": "Chicken Riggies (Acılı Kremalı Tavuklu Rigatoni)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "400 gr rigatoni",
+      "400 gr tavuk göğsü (küp doğranmış)",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet soğan (doğranmış)",
+      "3 diş sarımsak",
+      "1 adet kırmızı biber (doğranmış)",
+      "3-4 adet turşu ya da közlenmiş acı biber (doğranmış)",
+      "400 gr konserve domates",
+      "200 ml krema",
+      "Yarım su bardağı rendelenmiş parmesan",
+      "1 çay kaşığı kekik",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Zeytinyağında tavukları tuz ve karabiberle renk alana kadar kızartıp alın.",
+      "Aynı tavada soğan, sarımsak, kırmızı biber ve acı biberleri yumuşayana kadar soteleyin.",
+      "Domates ve kekiği ekleyip 10 dakika pişirin; kremayı ekleyip pembe bir sos yapın.",
+      "Tavukları sosa geri koyun; haşlanmış rigatoniyi ekleyip karıştırın.",
+      "Parmesanı katıp sos makarnaya sarılınca servis edin. Afiyet olsun!"
+    ],
+    "not": "New York eyaletinin Utica kentine özgü İtalyan-Amerikan makarnasıdır; acı biber turşusu ona kendine has keskinliğini verir."
+  },
+  {
+    "id": "makarna-108",
+    "baslik": "Tteokbokki (Acı Soslu Pirinç Keki)",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "500 gr silindir pirinç keki (tteok)",
+      "2,5 su bardağı su ya da hamsi-yosun suyu",
+      "3 yemek kaşığı gochujang (Kore acı biber ezmesi)",
+      "1 yemek kaşığı pul biber",
+      "1 yemek kaşığı soya sosu",
+      "2 yemek kaşığı şeker",
+      "2 diş sarımsak (ezilmiş)",
+      "3 dal yeşil soğan (5 cm boyunda)",
+      "2 adet balık keki (eomuk, isteğe bağlı)",
+      "2 adet haşlanmış yumurta",
+      "Kavrulmuş susam"
+    ],
+    "yapilis": [
+      "Pirinç keklerini sertse 15 dakika ılık suda bekletin.",
+      "Geniş bir tavada su, gochujang, pul biber, soya sosu, şeker ve sarımsağı karıştırıp kaynatın.",
+      "Pirinç keklerini ve varsa balık keklerini ekleyip ara ara karıştırarak 10 dakika, sos koyulaşıp kekler yumuşayana kadar pişirin.",
+      "Yeşil soğan ve haşlanmış yumurtaları ekleyip 2 dakika daha sosla çevirin.",
+      "Susam serpip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Seul'ün sokak tezgâhlarının en sevilen atıştırmalığıdır; kırmızı acı sosu 1950'lerde ortaya çıkmıştır, öncesinde saray mutfağında soya soslu yapılırdı."
   }
 ]

@@ -1,7 +1,7 @@
 {
   "bakliyat-001": {
     "baslik": "Etli Kuru Fasulye",
-    "foto": "kuru_fasulye.jpg"
+    "foto": "etli_kuru_fasulye.jpg"
   },
   "bakliyat-002": {
     "baslik": "Etli Nohut",
@@ -19,45 +19,396 @@
     "baslik": "Maklube",
     "foto": "maklube.jpg"
   },
+  "bakliyat-006": {
+    "baslik": "Ankara Tava",
+    "foto": "ankara_tava.jpg"
+  },
   "bakliyat-007": {
     "baslik": "Özbek Pilavı",
     "foto": "ozbek_pilavi.jpg"
+  },
+  "bakliyat-008": {
+    "baslik": "Patlıcanlı Pilav Kapama",
+    "foto": "patlicanli_pilav_kapama.jpg",
+    "temsili": true
+  },
+  "bakliyat-009": {
+    "baslik": "Sebzeli Bulgur Pilavı",
+    "foto": "sebzeli_bulgur_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-010": {
+    "baslik": "Nohut Tava",
+    "foto": "nohut_tava.jpg",
+    "temsili": true
+  },
+  "bakliyat-011": {
+    "baslik": "Sosyete Köftesi",
+    "foto": "sosyete_koftesi.jpg",
+    "temsili": true
+  },
+  "bakliyat-012": {
+    "baslik": "Yeşil Mercimekli Bulgur Pilavı",
+    "foto": "mercimekli_bulgur_pilavi.jpg"
+  },
+  "bakliyat-013": {
+    "baslik": "Yeşil Mercimek Köftesi",
+    "foto": "yesil_mercimek_koftesi.jpg",
+    "temsili": true
+  },
+  "bakliyat-014": {
+    "baslik": "Yoğurtlu Bulgur Köftesi",
+    "foto": "yogurtlu_bulgur_koftesi.jpg",
+    "temsili": true
   },
   "bakliyat-015": {
     "baslik": "Falafel",
     "foto": "falafel.jpg"
   },
+  "bakliyat-016": {
+    "baslik": "Misket Köfteli Nohut Yemeği",
+    "foto": "misket_kofteli_nohut_yemegi.jpg",
+    "temsili": true
+  },
+  "bakliyat-017": {
+    "baslik": "Herkes Beğendi",
+    "foto": "herkes_begendi.jpg",
+    "temsili": true
+  },
+  "bakliyat-018": {
+    "baslik": "Sucuklu Kuru Fasulye",
+    "foto": "sucuklu_kuru_fasulye.jpg"
+  },
   "bakliyat-019": {
     "baslik": "Etsiz Nohut Yemeği",
-    "foto": "nohut.jpg"
+    "foto": "etsiz_nohut_yemegi.jpg"
+  },
+  "bakliyat-020": {
+    "baslik": "Patlıcanlı Bulgur Pilavı",
+    "foto": "patlicanli_bulgur_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-021": {
+    "baslik": "Soslu Bulgur Köftesi",
+    "foto": "soslu_bulgur_koftesi.jpg",
+    "temsili": true
+  },
+  "bakliyat-022": {
+    "baslik": "Dereotlu Yoğurtlu Bulgur Köftesi",
+    "foto": "dereotlu_yogurtlu_bulgur_koftesi.jpg",
+    "temsili": true
+  },
+  "bakliyat-023": {
+    "baslik": "Patlıcan Salatalı Bulgur Köftesi",
+    "foto": "patlican_salatali_bulgur_koftesi.jpg",
+    "temsili": true
+  },
+  "bakliyat-024": {
+    "baslik": "Sömelek Köfte",
+    "foto": "somelek_kofte.jpg",
+    "temsili": true
+  },
+  "bakliyat-025": {
+    "baslik": "Mercimek Mantısı",
+    "foto": "manti.jpg",
+    "temsili": true
+  },
+  "bakliyat-026": {
+    "baslik": "Topalak Yemeği",
+    "foto": "topalak_yemegi.jpg",
+    "temsili": true
+  },
+  "bakliyat-027": {
+    "baslik": "Antep Usulü Yağlı Köfte",
+    "foto": "antep_usulu_yagli_kofte.jpg",
+    "temsili": true
+  },
+  "bakliyat-028": {
+    "baslik": "Nohutlu Mantı Yemeği",
+    "foto": "nohutlu_manti_yemegi.jpg",
+    "temsili": true
+  },
+  "bakliyat-029": {
+    "baslik": "Kuru Börülce Yemeği",
+    "foto": "kuru_fasulye.jpg",
+    "temsili": true
+  },
+  "bakliyat-030": {
+    "baslik": "Kuru Barbunya Yemeği",
+    "foto": "zeytinyagli_barbunya_yemegi.jpg"
+  },
+  "bakliyat-031": {
+    "baslik": "Nohut Köftesi",
+    "foto": "nohut_koftesi.jpg",
+    "temsili": true
   },
   "bakliyat-032": {
     "baslik": "Firik Pilavı",
     "foto": "firik_pilavi.jpg"
   },
+  "bakliyat-033": {
+    "baslik": "Arpacık Soğanlı Misket Köfteli Nohut",
+    "foto": "arpacik_soganli_misket_kofteli_nohut.jpg",
+    "temsili": true
+  },
+  "bakliyat-034": {
+    "baslik": "Domates Soslu Bulgurlu Köfte",
+    "foto": "domates_soslu_bulgurlu_kofte.jpg",
+    "temsili": true
+  },
+  "bakliyat-035": {
+    "baslik": "Lübnan Köftesi",
+    "foto": "lubnan_koftesi.jpg",
+    "temsili": true
+  },
+  "bakliyat-036": {
+    "baslik": "Mirik Köfte",
+    "foto": "mirik_kofte.jpg",
+    "temsili": true
+  },
+  "bakliyat-037": {
+    "baslik": "Pancarlı Humus Yatağında Falafel",
+    "foto": "pancarli_humus_yataginda_falafel.jpg"
+  },
+  "bakliyat-038": {
+    "baslik": "Kızarmış Yeşil Mercimek Köftesi",
+    "foto": "kizarmis_yesil_mercimek_koftesi.jpg",
+    "temsili": true
+  },
   "bakliyat-039": {
     "baslik": "Etsiz Kuru Fasulye",
-    "foto": "kuru_fasulye.jpg"
+    "foto": "etsiz_kuru_fasulye.jpg"
   },
   "bakliyat-040": {
     "baslik": "Tel Şehriyeli Bulgur Pilavı",
     "foto": "bulgur_pilav.jpg"
   },
+  "bakliyat-041": {
+    "baslik": "Çakır Pilavı",
+    "foto": "cakir_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-042": {
+    "baslik": "Bulgurlu Ekşili Köfte",
+    "foto": "bulgurlu_eksili_kofte.jpg",
+    "temsili": true
+  },
   "bakliyat-043": {
     "baslik": "Keledoş",
     "foto": "keledos.jpg"
   },
+  "bakliyat-044": {
+    "baslik": "Gaziantep Usulü Nohut Dürümü",
+    "foto": "gaziantep_usulu_nohut_durumu.jpg",
+    "temsili": true
+  },
+  "bakliyat-045": {
+    "baslik": "Tarhanalı Bulgur Köftesi",
+    "foto": "tarhanali_bulgur_koftesi.jpg",
+    "temsili": true
+  },
   "bakliyat-046": {
     "baslik": "İspir Kuru Fasulye",
-    "foto": "kuru_fasulye.jpg"
+    "foto": "ispir_kuru_fasulye.jpg"
+  },
+  "bakliyat-047": {
+    "baslik": "Malatya Usulü Ekşili Köfte",
+    "foto": "malatya_usulu_eksili_kofte.jpg",
+    "temsili": true
+  },
+  "bakliyat-048": {
+    "baslik": "Vardabit Paçası",
+    "foto": "vardabit_pacasi.jpg",
+    "temsili": true
   },
   "bakliyat-049": {
     "baslik": "İç Pilav",
     "foto": "ic_pilav.jpg"
   },
+  "bakliyat-050": {
+    "baslik": "Malatya Usulü Yumurtalı Kebap",
+    "foto": "malatya_usulu_yumurtali_kebap.jpg",
+    "temsili": true
+  },
   "bakliyat-051": {
     "baslik": "Şehriyeli Pirinç Pilavı",
     "foto": "pilav.jpg"
+  },
+  "bakliyat-052": {
+    "baslik": "Tereyağlı Sebzeli Pirinç Pilavı",
+    "foto": "tereyagli_sebzeli_pirinc_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-053": {
+    "baslik": "Garnitürlü Pirinç Pilavı",
+    "foto": "garniturlu_pirinc_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-054": {
+    "baslik": "Artan Pilavla Pirinç Köftesi",
+    "foto": "artan_pilavla_pirinc_koftesi.jpg"
+  },
+  "bakliyat-055": {
+    "baslik": "Zerdeçallı Sebzeli Basmati Pilavı",
+    "foto": "zerdecalli_pilav.jpg",
+    "temsili": true
+  },
+  "bakliyat-056": {
+    "baslik": "Havuçlu Kuş Üzümlü Basmati Pilavı",
+    "foto": "havuclu_kus_uzumlu_basmati_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-057": {
+    "baslik": "Zerdeçallı Şehriyeli Nohutlu Basmati Pilavı",
+    "foto": "zerdecalli_sehriyeli_nohutlu_basmati_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-058": {
+    "baslik": "Kaju Fıstıklı Zerdeçallı Basmati Pilavı",
+    "foto": "kaju_fistikli_zerdecalli_basmati_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-059": {
+    "baslik": "Sebzeli Arpa Şehriye Pilavı",
+    "foto": "sebzeli_arpa_sehriye_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-060": {
+    "baslik": "Pırasalı Arpa Şehriye Risotto",
+    "foto": "pirasali_arpa_sehriye_risotto.jpg",
+    "temsili": true
+  },
+  "bakliyat-061": {
+    "baslik": "Midyesiz Midye Dolma (Ton Balıklı Pilav)",
+    "foto": "midyesiz_midye_dolma.jpg",
+    "temsili": true
+  },
+  "bakliyat-062": {
+    "baslik": "Isparta Kabune Pilavı",
+    "foto": "isparta_kabune_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-063": {
+    "baslik": "İskilip Dolması",
+    "foto": "iskilip_dolmasi.jpg"
+  },
+  "bakliyat-064": {
+    "baslik": "Yufkalı Konuralp Pilavı",
+    "foto": "yufkali_konuralp_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-065": {
+    "baslik": "Çatal Aşı",
+    "foto": "catal_asi.jpg",
+    "temsili": true
+  },
+  "bakliyat-066": {
+    "baslik": "Dutlu Bulgur Pilavı",
+    "foto": "dutlu_bulgur_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-067": {
+    "baslik": "Antep Meyhane Pilavı",
+    "foto": "antep_meyhane_pilavi.jpg"
+  },
+  "bakliyat-068": {
+    "baslik": "Muzaffer Pilav (Safranlı Tavuklu Pilav)",
+    "foto": "muzaffer_pilav.jpg",
+    "temsili": true
+  },
+  "bakliyat-069": {
+    "baslik": "Hoşik Pilavı (Yarma Pilavı)",
+    "foto": "hosik_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-070": {
+    "baslik": "Kükü Pilav (Yumurtalı Bulgur Pilavı)",
+    "foto": "kuku_pilav.jpg",
+    "temsili": true
+  },
+  "bakliyat-071": {
+    "baslik": "Acem Pilavı",
+    "foto": "acem_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-072": {
+    "baslik": "Dereotlu Bakla Pilavı",
+    "foto": "dereotlu_bakla_pilavi.jpg"
+  },
+  "bakliyat-073": {
+    "baslik": "Divriği Pilavı",
+    "foto": "divrigi_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-074": {
+    "baslik": "Van Ayva Yemeği",
+    "foto": "van_ayva_yemegi.jpg",
+    "temsili": true
+  },
+  "bakliyat-075": {
+    "baslik": "Hünkâr Pilavı",
+    "foto": "hunkar_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-076": {
+    "baslik": "Karadeniz Kabak Pilavı",
+    "foto": "karadeniz_kabak_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-077": {
+    "baslik": "Kavurmalı Pilav",
+    "foto": "kavurmali_pilav.jpg"
+  },
+  "bakliyat-078": {
+    "baslik": "Iğdır Sütlü Pilavı",
+    "foto": "igdir_sutlu_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-079": {
+    "baslik": "Gelibolu Tarak Pilavı",
+    "foto": "gelibolu_tarak_pilavi.jpg",
+    "temsili": true
+  },
+  "bakliyat-080": {
+    "baslik": "Fasulye Pilaki",
+    "foto": "fasulye_pilaki.jpg"
+  },
+  "bakliyat-081": {
+    "baslik": "Antep Maş Piyazı",
+    "foto": "antep_mas_piyazi.jpg",
+    "temsili": true
+  },
+  "bakliyat-082": {
+    "baslik": "Kuru Börülce Piyazı",
+    "foto": "kuru_borulce_piyazi.jpg"
+  },
+  "bakliyat-083": {
+    "baslik": "Fasulye Piyazı",
+    "foto": "fasulye_piyazi.jpg"
+  },
+  "bakliyat-084": {
+    "baslik": "Taşeli Nohutlu Yahni",
+    "foto": "taseli_nohutlu_yahni.jpg"
+  },
+  "balik-001": {
+    "baslik": "Fırında Soslu Levrek",
+    "foto": "firinda_soslu_levrek.jpg",
+    "temsili": true
+  },
+  "balik-002": {
+    "baslik": "Fırında Patatesli ve Soslu Somon",
+    "foto": "firinda_somon.jpg",
+    "temsili": true
+  },
+  "balik-003": {
+    "baslik": "Fırında Patatesli Çipura",
+    "foto": "firinda_patatesli_cipura.jpg",
+    "temsili": true
+  },
+  "balik-004": {
+    "baslik": "Fırında Palamut",
+    "foto": "firinda_palamut.jpg",
+    "temsili": true
   },
   "balik-005": {
     "baslik": "Fırında Hamsi",
@@ -66,6 +417,11 @@
   "balik-006": {
     "baslik": "Fırında Limonlu Levrek",
     "foto": "firinda_limonlu_levrek.jpg"
+  },
+  "balik-007": {
+    "baslik": "Fırında Galeta Unlu Çıtır Uskumru ve Alabalık",
+    "foto": "firinda_galeta_unlu_citir_uskumru_ve_alabalik.jpg",
+    "temsili": true
   },
   "balik-008": {
     "baslik": "Güveçte Hamsili Pilav",
@@ -79,9 +435,19 @@
     "baslik": "Fırında Sebzeli Karides Güveç",
     "foto": "firinda_sebzeli_karides_guvec.jpg"
   },
+  "balik-011": {
+    "baslik": "Ton Balıklı Köfte",
+    "foto": "ton_balikli_kofte.jpg",
+    "temsili": true
+  },
   "balik-012": {
     "baslik": "Evde Sushi",
     "foto": "evde_sushi.jpg"
+  },
+  "balik-013": {
+    "baslik": "Fırında İstavrit",
+    "foto": "istavrit.jpg",
+    "temsili": true
   },
   "balik-014": {
     "baslik": "Fish and Chips Usulü Çıtır Mezgit",
@@ -103,21 +469,153 @@
     "baslik": "Sardalya Tava",
     "foto": "sardalya_tava.jpg"
   },
+  "balik-019": {
+    "baslik": "Antakya Usulü Fırında Balık",
+    "foto": "antakya_usulu_firinda_balik.jpg",
+    "temsili": true
+  },
+  "balik-020": {
+    "baslik": "Ton Balıklı Golden Bowl",
+    "foto": "ton_balikli_golden_bowl.jpg",
+    "temsili": true
+  },
+  "balik-021": {
+    "baslik": "Mantarlı Ispanak Yatağında Somon",
+    "foto": "somon.jpg"
+  },
   "balik-022": {
     "baslik": "Levrek Külbastı",
     "foto": "balik.jpg"
+  },
+  "balik-023": {
+    "baslik": "Fırında Sebzeli Alaska Balığı",
+    "foto": "firinda_sebzeli_alaska_baligi.jpg",
+    "temsili": true
+  },
+  "balik-024": {
+    "baslik": "Fırında Sazan Balığı",
+    "foto": "firinda_sazan_baligi.jpg",
+    "temsili": true
+  },
+  "balik-025": {
+    "baslik": "Uskumru Pilaki",
+    "foto": "uskumru_pilaki.jpg",
+    "temsili": true
   },
   "balik-026": {
     "baslik": "Tempura Karides",
     "foto": "tempura_karides.jpg"
   },
+  "balik-027": {
+    "baslik": "Çupralı Alaca Fasulye",
+    "foto": "cuprali_alaca_fasulye.jpg",
+    "temsili": true
+  },
   "balik-028": {
     "baslik": "Balık Ekmek",
     "foto": "balik_ekmek.jpg"
   },
+  "balik-029": {
+    "baslik": "Somon Şiş",
+    "foto": "somon_sis.jpg",
+    "temsili": true
+  },
   "balik-030": {
     "baslik": "Çıtır Kalamar ve Tarator",
     "foto": "citir_kalamar_ve_tarator.jpg"
+  },
+  "balik-031": {
+    "baslik": "Patatesli Ton Balığı Topları",
+    "foto": "patatesli_ton_baligi_toplari.jpg",
+    "temsili": true
+  },
+  "balik-032": {
+    "baslik": "İnci Kefalli Pilav Çevirme",
+    "foto": "inci_kefalli_pilav_cevirme.jpg",
+    "temsili": true
+  },
+  "balik-033": {
+    "baslik": "Köri Soslu Palamut",
+    "foto": "kori_soslu_palamut.jpg",
+    "temsili": true
+  },
+  "balik-034": {
+    "baslik": "Karnabahar Püreli Orkinos",
+    "foto": "karnabahar_pureli_orkinos.jpg",
+    "temsili": true
+  },
+  "balik-035": {
+    "baslik": "Karadeniz Hamsi Tava",
+    "foto": "hamsi.jpg"
+  },
+  "balik-036": {
+    "baslik": "Sebzeli Hamsi",
+    "foto": "sebzeli_hamsi.jpg"
+  },
+  "balik-037": {
+    "baslik": "Sirkede Hamsi",
+    "foto": "sirkede_hamsi.jpg"
+  },
+  "balik-038": {
+    "baslik": "Hamsi Pilakisi",
+    "foto": "hamsi_pilakisi.jpg",
+    "temsili": true
+  },
+  "balik-039": {
+    "baslik": "Hamsili Yumurta",
+    "foto": "hamsili_yumurta.jpg",
+    "temsili": true
+  },
+  "balik-040": {
+    "baslik": "Hamsi Çığırtası",
+    "foto": "hamsi_cigirtasi.jpg",
+    "temsili": true
+  },
+  "balik-041": {
+    "baslik": "Hamsikoli",
+    "foto": "hamsikoli.jpg",
+    "temsili": true
+  },
+  "balik-042": {
+    "baslik": "Lüfer Külbastı",
+    "foto": "lufer_kulbasti.jpg",
+    "temsili": true
+  },
+  "balik-043": {
+    "baslik": "Palamut Külbastı",
+    "foto": "palamut_kulbasti.jpg",
+    "temsili": true
+  },
+  "balik-044": {
+    "baslik": "Balık Papaz Yahnisi (Balık Buğulama)",
+    "foto": "balik_papaz_yahnisi.jpg",
+    "temsili": true
+  },
+  "balik-045": {
+    "baslik": "Tandır Usulü Van Balığı",
+    "foto": "tandir_usulu_van_baligi.jpg"
+  },
+  "balik-046": {
+    "baslik": "Ev Yapımı Lakerda",
+    "foto": "ev_yapimi_lakerda.jpg",
+    "temsili": true
+  },
+  "balik-047": {
+    "baslik": "Çiroz Salatası",
+    "foto": "ciroz_salatasi.jpg"
+  },
+  "balik-048": {
+    "baslik": "Midye Tava",
+    "foto": "midye_tava.jpg"
+  },
+  "balik-049": {
+    "baslik": "Kalamar Dolması",
+    "foto": "kalamar_dolmasi.jpg"
+  },
+  "corba-001": {
+    "baslik": "Krem Gibi Sebzeli Tavuk Çorbası",
+    "foto": "tavuk_corba.jpg",
+    "temsili": true
   },
   "corba-002": {
     "baslik": "Yayla Çorbası",
@@ -143,29 +641,68 @@
     "baslik": "Şehriyeli Tavuk Suyu Çorbası",
     "foto": "sehriyeli_tavuk_suyu_corbasi.jpg"
   },
+  "corba-008": {
+    "baslik": "Erişteli Yoğurt Çorbası",
+    "foto": "eristeli_yogurt_corbasi.jpg",
+    "temsili": true
+  },
   "corba-009": {
     "baslik": "Brokoli Çorbası",
     "foto": "brokoli_corbasi.jpg"
   },
+  "corba-010": {
+    "baslik": "Erişteli Yeşil Mercimek Çorbası",
+    "foto": "yesil_mercimek_corbasi.jpg"
+  },
+  "corba-011": {
+    "baslik": "Cennet Çorbası",
+    "foto": "cennet_corbasi.jpg",
+    "temsili": true
+  },
   "corba-012": {
     "baslik": "Lokanta Usulü Mercimek Çorbası",
-    "foto": "mercimek_corba.jpg"
+    "foto": "lokanta_usulu_mercimek_corbasi.jpg"
+  },
+  "corba-013": {
+    "baslik": "Paça Tadında Tavuk Çorbası",
+    "foto": "paca_tadinda_tavuk_corbasi.jpg",
+    "temsili": true
   },
   "corba-014": {
     "baslik": "Domatesli Şehriye Çorbası",
     "foto": "domatesli_sehriye_corbasi.jpg"
   },
+  "corba-015": {
+    "baslik": "Terbiyeli Patates Çorbası",
+    "foto": "patates_corbasi.jpg",
+    "temsili": true
+  },
   "corba-016": {
     "baslik": "Tarhana Çorbası",
     "foto": "tarhana.jpg"
   },
+  "corba-017": {
+    "baslik": "Erişteli Köfteli Çorba",
+    "foto": "kofteli_corba.jpg",
+    "temsili": true
+  },
+  "corba-018": {
+    "baslik": "Çeşmi Nigar Çorbası",
+    "foto": "cesmi_nigar_corbasi.jpg",
+    "temsili": true
+  },
   "corba-019": {
     "baslik": "Kremalı Mantar Çorbası",
-    "foto": "mantar_corbasi.jpg"
+    "foto": "kremali_mantar_corbasi.jpg"
   },
   "corba-020": {
     "baslik": "Tel Şehriyeli Tarhana Çorbası",
-    "foto": "tarhana.jpg"
+    "foto": "tel_sehriyeli_tarhana_corbasi.jpg"
+  },
+  "corba-021": {
+    "baslik": "Hanım Ağa Çorbası",
+    "foto": "hanim_aga_corbasi.jpg",
+    "temsili": true
   },
   "corba-022": {
     "baslik": "Havuç Çorbası",
@@ -175,6 +712,10 @@
     "baslik": "Tutmaç Çorbası",
     "foto": "tutmac_corbasi.jpg"
   },
+  "corba-024": {
+    "baslik": "Kremalı Sebze Çorbası",
+    "foto": "kremali_sebze_corbasi.jpg"
+  },
   "corba-025": {
     "baslik": "Arabaşı Çorbası",
     "foto": "arabasi_corbasi.jpg"
@@ -182,6 +723,15 @@
   "corba-026": {
     "baslik": "Terbiyeli Havuç Çorbası",
     "foto": "terbiyeli_havuc_corbasi.jpg"
+  },
+  "corba-027": {
+    "baslik": "Kıymalı Şehriye Çorbası",
+    "foto": "kiymali_sehriye_corbasi.jpg"
+  },
+  "corba-028": {
+    "baslik": "Yoğurtlu Dövme Çorbası",
+    "foto": "yogurtlu_dovme_corbasi.jpg",
+    "temsili": true
   },
   "corba-029": {
     "baslik": "Lebeniye Çorbası",
@@ -191,21 +741,107 @@
     "baslik": "Terbiyeli İşkembe Çorbası",
     "foto": "terbiyeli_iskembe_corbasi.jpg"
   },
+  "corba-031": {
+    "baslik": "Fırında Közlenmiş Domates Çorbası",
+    "foto": "firinda_kozlenmis_domates_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-032": {
+    "baslik": "Anadolu Çorbası",
+    "foto": "anadolu_corbasi.jpg",
+    "temsili": true
+  },
   "corba-033": {
     "baslik": "Kabak Çorbası",
     "foto": "kabak_corbasi.jpg"
+  },
+  "corba-034": {
+    "baslik": "Bulgur Köfteli Yoğurt Çorbası",
+    "foto": "bulgur_kofteli_yogurt_corbasi.jpg",
+    "temsili": true
   },
   "corba-035": {
     "baslik": "Toyga Çorbası",
     "foto": "toyga_corbasi.jpg"
   },
+  "corba-036": {
+    "baslik": "Hasta Çorbası",
+    "foto": "hasta_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-037": {
+    "baslik": "Un Çorbası",
+    "foto": "un_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-038": {
+    "baslik": "Ispanaklı Çorba",
+    "foto": "ispanak_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-039": {
+    "baslik": "Soğan Çorbası",
+    "foto": "sogan_corbasi.jpg"
+  },
   "corba-040": {
     "baslik": "Sütlü Brokoli Çorbası",
-    "foto": "brokoli_corbasi.jpg"
+    "foto": "sutlu_brokoli_corbasi.jpg"
+  },
+  "corba-041": {
+    "baslik": "Mahluta Çorbası",
+    "foto": "mahluta_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-042": {
+    "baslik": "4 Kaşık Çorbası",
+    "foto": "4_kasik_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-043": {
+    "baslik": "Kabaklı Havuçlu Patatesli Çorba",
+    "foto": "kabakli_havuclu_patatesli_corba.jpg"
+  },
+  "corba-044": {
+    "baslik": "Muradiye Çorbası",
+    "foto": "muradiye_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-045": {
+    "baslik": "Andaloz Çorbası",
+    "foto": "andaloz_corbasi.jpg",
+    "temsili": true
   },
   "corba-046": {
     "baslik": "Düğün Çorbası",
     "foto": "dugun_corbasi.jpg"
+  },
+  "corba-047": {
+    "baslik": "Aşçıbaşı Çorbası",
+    "foto": "ascibasi_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-048": {
+    "baslik": "Yoğurtlu Yüksük Çorbası",
+    "foto": "yuksuk_corbasi.jpg"
+  },
+  "corba-049": {
+    "baslik": "Valide Sultan Çorbası",
+    "foto": "valide_sultan_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-050": {
+    "baslik": "Kış Çorbası",
+    "foto": "kis_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-051": {
+    "baslik": "Bebekler İçin Pirinç Çorbası",
+    "foto": "pirinc_corbasi.jpg"
+  },
+  "corba-052": {
+    "baslik": "Sıkıcık Çorbası",
+    "foto": "sikicik_corbasi.jpg",
+    "temsili": true
   },
   "corba-053": {
     "baslik": "Balkabağı Çorbası",
@@ -215,29 +851,295 @@
     "baslik": "Beyran Çorbası",
     "foto": "beyran_corbasi.jpg"
   },
+  "corba-055": {
+    "baslik": "Tavuklu Mısır Unu Çorbası",
+    "foto": "tavuklu_misir_unu_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-056": {
+    "baslik": "Mengen Çorbası",
+    "foto": "mengen_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-057": {
+    "baslik": "Nohutlu Tavuklu Paşa Çorbası",
+    "foto": "nohutlu_tavuklu_pasa_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-058": {
+    "baslik": "Toros Çorbası",
+    "foto": "toros_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-059": {
+    "baslik": "Nohutlu Düğün Çorbası",
+    "foto": "nohutlu_dugun_corbasi.jpg"
+  },
+  "corba-060": {
+    "baslik": "Mülayim Çorbası",
+    "foto": "mulayim_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-061": {
+    "baslik": "Tavuklu Yalancı İşkembe Çorbası",
+    "foto": "tavuklu_yalanci_iskembe_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-062": {
+    "baslik": "Salçalı Buğday Çorbası",
+    "foto": "salcali_bugday_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-063": {
+    "baslik": "Terbiyeli Pırasa Çorbası",
+    "foto": "pirasa_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-064": {
+    "baslik": "Saray Çorbası",
+    "foto": "saray_corbasi.jpg",
+    "temsili": true
+  },
   "corba-065": {
     "baslik": "Karalahana Çorbası",
     "foto": "karalahana_corbasi.jpg"
+  },
+  "corba-066": {
+    "baslik": "Vitamin Deposu Çorba (Kereviz, Patates, Havuç ve Mercimek)",
+    "foto": "vitamin_deposu_corba_kereviz_patates_havuc_ve_mercimek.jpg",
+    "temsili": true
+  },
+  "corba-067": {
+    "baslik": "Acem Çorbası",
+    "foto": "acem_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-068": {
+    "baslik": "Közlenmiş Patlıcan Çorbası",
+    "foto": "patlican_corbasi.jpg",
+    "temsili": true
   },
   "corba-069": {
     "baslik": "Bamya Çorbası",
     "foto": "bamya_corbasi.jpg"
   },
+  "corba-070": {
+    "baslik": "Köy Çorbası",
+    "foto": "koy_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-071": {
+    "baslik": "Hedik Çorbası",
+    "foto": "hedik_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-072": {
+    "baslik": "Etli Çorba",
+    "foto": "etli_corba.jpg",
+    "temsili": true
+  },
+  "corba-073": {
+    "baslik": "Naneli Soslu Valide Sultan Çorbası",
+    "foto": "naneli_soslu_valide_sultan_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-074": {
+    "baslik": "Yoğurtlu Ispanak Çorbası",
+    "foto": "yogurtlu_ispanak_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-075": {
+    "baslik": "Yeşil Mercimek Çorbası",
+    "foto": "yesil_mercimek_corbasi_2.jpg",
+    "temsili": true
+  },
+  "corba-076": {
+    "baslik": "Mısır Unlu Cennet Çorbası",
+    "foto": "misir_unlu_cennet_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-077": {
+    "baslik": "Nohutlu Yarma Çorbası",
+    "foto": "nohutlu_yarma_corbasi.jpg",
+    "temsili": true
+  },
   "corba-078": {
     "baslik": "Karnabahar Çorbası",
     "foto": "karnabahar_corbasi.jpg"
+  },
+  "corba-079": {
+    "baslik": "Kereviz Yaprağı Çorbası",
+    "foto": "kereviz_yapragi_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-080": {
+    "baslik": "İçli Köfte Çorbası",
+    "foto": "icli_kofte_corbasi.jpg",
+    "temsili": true
   },
   "corba-081": {
     "baslik": "Yuvalama",
     "foto": "yuvalama.jpg"
   },
+  "corba-082": {
+    "baslik": "Cimcik Çorbası",
+    "foto": "cimcik_corbasi.jpg",
+    "temsili": true
+  },
   "corba-083": {
     "baslik": "Mısır Çorbası",
     "foto": "misir_corbasi.jpg"
   },
+  "corba-084": {
+    "baslik": "Kütahya Sıkıcık Çorbası",
+    "foto": "kutahya_sikicik_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-085": {
+    "baslik": "Köfteli Erzurum Çorbası",
+    "foto": "kofteli_erzurum_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-086": {
+    "baslik": "Pul Biberli Köz Patlıcan Çorbası",
+    "foto": "patlican_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-087": {
+    "baslik": "Balıkesir Etli Çorbası",
+    "foto": "balikesir_etli_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-088": {
+    "baslik": "Enginar Çorbası",
+    "foto": "enginar_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-089": {
+    "baslik": "Hidiv Çorbası",
+    "foto": "hidiv_corbasi.jpg",
+    "temsili": true
+  },
   "corba-090": {
     "baslik": "Soğuk Ayran Aşı Çorbası",
     "foto": "soguk_ayran_asi_corbasi.jpg"
+  },
+  "corba-091": {
+    "baslik": "Pirinçli Domates Çorbası",
+    "foto": "pirincli_domates_corbasi.jpg"
+  },
+  "corba-092": {
+    "baslik": "Doğaba Çorbası",
+    "foto": "dogaba_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-093": {
+    "baslik": "Tunceli Şorbik Çorbası",
+    "foto": "tunceli_sorbik_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-094": {
+    "baslik": "Terbiyeli Balık Çorbası",
+    "foto": "terbiyeli_balik_corbasi.jpg"
+  },
+  "corba-095": {
+    "baslik": "Çanakkale İskorpit Çorbası",
+    "foto": "canakkale_iskorpit_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-096": {
+    "baslik": "Kelle Paça Çorbası",
+    "foto": "kelle_paca_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-097": {
+    "baslik": "Terbiyeli Ciğer Çorbası",
+    "foto": "terbiyeli_ciger_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-098": {
+    "baslik": "Osmanlı Badem Çorbası",
+    "foto": "osmanli_badem_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-099": {
+    "baslik": "Isparta Bulamaç Çorbası",
+    "foto": "isparta_bulamac_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-100": {
+    "baslik": "Düğürcük Çorbası",
+    "foto": "dugurcuk_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-101": {
+    "baslik": "Kastamonu Ecevit Çorbası",
+    "foto": "kastamonu_ecevit_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-102": {
+    "baslik": "Osmanlı Ekşili Çorbası",
+    "foto": "osmanli_eksili_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-103": {
+    "baslik": "Akyurt Fıtı Çorbası",
+    "foto": "akyurt_fiti_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-104": {
+    "baslik": "Kıymalı Kulak Çorbası",
+    "foto": "kiymali_kulak_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-105": {
+    "baslik": "Hatay Kumbursiye Çorbası",
+    "foto": "hatay_kumbursiye_corbasi.jpg"
+  },
+  "corba-106": {
+    "baslik": "Maraş Ekşili Çorbası",
+    "foto": "maras_eksili_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-107": {
+    "baslik": "Maş Çorbası",
+    "foto": "mas_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-108": {
+    "baslik": "Tarhunlu Yoğurt Çorbası",
+    "foto": "tarhunlu_yogurt_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-109": {
+    "baslik": "Osmanlı Nohut Çorbası",
+    "foto": "osmanli_nohut_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-110": {
+    "baslik": "Gemici Çorbası",
+    "foto": "gemici_corbasi.jpg",
+    "temsili": true
+  },
+  "corba-111": {
+    "baslik": "Van Kurut Aşı",
+    "foto": "van_kurut_asi.jpg",
+    "temsili": true
+  },
+  "corba-112": {
+    "baslik": "Van Püşürük Aşı",
+    "foto": "van_pusuruk_asi.jpg",
+    "temsili": true
+  },
+  "corba-113": {
+    "baslik": "Muş Çorti Aşı",
+    "foto": "mus_corti_asi.jpg",
+    "temsili": true
+  },
+  "corba-114": {
+    "baslik": "Kayseri Kurşun Aşı Çorbası",
+    "foto": "kayseri_kursun_asi_corbasi.jpg",
+    "temsili": true
   },
   "et-001": {
     "baslik": "İçli Köfte",
@@ -255,6 +1157,16 @@
     "baslik": "Kadınbudu Köfte",
     "foto": "kadinbudu_kofte.jpg"
   },
+  "et-005": {
+    "baslik": "Beşamel Soslu Mantarlı Patatesli Oturtma",
+    "foto": "patlican_oturtma.jpg",
+    "temsili": true
+  },
+  "et-006": {
+    "baslik": "Patates Köftesi (Kıbrıs Köftesi)",
+    "foto": "patates_koftesi_kibris_koftesi.jpg",
+    "temsili": true
+  },
   "et-007": {
     "baslik": "Karnıyarık",
     "foto": "karniyarik.jpg"
@@ -263,29 +1175,87 @@
     "baslik": "Köfteli İslim Kebabı",
     "foto": "kofteli_islim_kebabi.jpg"
   },
+  "et-009": {
+    "baslik": "Püreli Tepsi Kebabı",
+    "foto": "pureli_tepsi_kebabi.jpg",
+    "temsili": true
+  },
   "et-010": {
     "baslik": "Ali Nazik Kebabı",
     "foto": "ali_nazik_kebabi.jpg"
+  },
+  "et-011": {
+    "baslik": "Kıymalı Rulo Patates",
+    "foto": "kiymali_rulo_patates.jpg",
+    "temsili": true
   },
   "et-012": {
     "baslik": "Çökertme Kebabı",
     "foto": "cokertme_kebabi.jpg"
   },
+  "et-013": {
+    "baslik": "Şehzade Kebabı",
+    "foto": "sehzade_kebabi.jpg",
+    "temsili": true
+  },
+  "et-014": {
+    "baslik": "Fırında Patlıcan Kebabı",
+    "foto": "patlican_kebap.jpg"
+  },
+  "et-015": {
+    "baslik": "Fırında Köfte Patates",
+    "foto": "firinda_kofte_patates.jpg",
+    "temsili": true
+  },
   "et-016": {
     "baslik": "Patatesli Sulu Köfte",
     "foto": "patatesli_sulu_kofte.jpg"
+  },
+  "et-017": {
+    "baslik": "Beşamel Soslu Garnitürlü Köfte",
+    "foto": "besamel_soslu_garniturlu_kofte.jpg",
+    "temsili": true
+  },
+  "et-018": {
+    "baslik": "Fırında Patates Püreli Patlıcan Kebabı",
+    "foto": "firinda_patates_pureli_patlican_kebabi.jpg",
+    "temsili": true
   },
   "et-019": {
     "baslik": "Hünkar Beğendi",
     "foto": "hunkar_begendi.jpg"
   },
+  "et-020": {
+    "baslik": "Fırında Soslu Köfte",
+    "foto": "firinda_soslu_kofte.jpg",
+    "temsili": true
+  },
+  "et-021": {
+    "baslik": "Soslu Biftek",
+    "foto": "soslu_biftek.jpg",
+    "temsili": true
+  },
+  "et-022": {
+    "baslik": "Patlıcan Kapama",
+    "foto": "patlican_kapama.jpg",
+    "temsili": true
+  },
   "et-023": {
     "baslik": "Kağıt Kebabı",
     "foto": "kagit_kebabi.jpg"
   },
+  "et-024": {
+    "baslik": "Arap Tava",
+    "foto": "arap_tava.jpg",
+    "temsili": true
+  },
   "et-025": {
     "baslik": "Sebzeli Kuşbaşı Etli Güveç",
     "foto": "sebzeli_kusbasi_etli_guvec.jpg"
+  },
+  "et-026": {
+    "baslik": "Köfteli Patlıcan Sarması",
+    "foto": "kofteli_patlican_sarmasi.jpg"
   },
   "et-027": {
     "baslik": "Arnavut Ciğeri",
@@ -295,6 +1265,10 @@
     "baslik": "Tepsi Kebabı",
     "foto": "tepsi_kebabi.jpg"
   },
+  "et-029": {
+    "baslik": "Et Sote",
+    "foto": "sacda_et_sote.jpg"
+  },
   "et-030": {
     "baslik": "Belen Tava",
     "foto": "belen_tava.jpg"
@@ -303,17 +1277,46 @@
     "baslik": "Kuru Köfte",
     "foto": "kuru_kofte.jpg"
   },
+  "et-032": {
+    "baslik": "Rosto Köfte",
+    "foto": "rosto_kofte.jpg",
+    "temsili": true
+  },
   "et-033": {
     "baslik": "Patlıcan Musakka",
     "foto": "patlican_musakka.jpg"
   },
+  "et-034": {
+    "baslik": "Patlıcanlı Ekmek Kebabı",
+    "foto": "patlicanli_ekmek_kebabi.jpg",
+    "temsili": true
+  },
+  "et-035": {
+    "baslik": "Fırında Kıymalı Patates Dizmesi",
+    "foto": "firinda_kiymali_patates_dizmesi.jpg",
+    "temsili": true
+  },
+  "et-036": {
+    "baslik": "Patates Püreli Köfte",
+    "foto": "kofte_patates_puresi.jpg"
+  },
+  "et-037": {
+    "baslik": "Kiremitte Soslu Köfte",
+    "foto": "kiremitte_soslu_kofte.jpg",
+    "temsili": true
+  },
   "et-038": {
     "baslik": "Sacda Et Sote",
-    "foto": "sacda_et_sote.jpg"
+    "foto": "sacda_et_sote_2.jpg"
   },
   "et-039": {
     "baslik": "Ekşili Köfte",
     "foto": "eksili_kofte.jpg"
+  },
+  "et-040": {
+    "baslik": "Fırında Rulo Köfte",
+    "foto": "rulo_kofte.jpg",
+    "temsili": true
   },
   "et-041": {
     "baslik": "Terbiyeli Et Haşlama",
@@ -323,9 +1326,14 @@
     "baslik": "İnegöl Köfte",
     "foto": "kofte.jpg"
   },
+  "et-043": {
+    "baslik": "Fırında Misket Köfteli Türlü",
+    "foto": "firinda_misket_kofteli_turlu.jpg",
+    "temsili": true
+  },
   "et-044": {
     "baslik": "Naneli Soslu Beyti Kebabı",
-    "foto": "beyti.jpg"
+    "foto": "naneli_soslu_beyti_kebabi.jpg"
   },
   "et-045": {
     "baslik": "Et Kavurma",
@@ -335,13 +1343,51 @@
     "baslik": "Orman Kebabı",
     "foto": "orman_kebabi.jpg"
   },
+  "et-047": {
+    "baslik": "Köfteli Bezelye Yemeği",
+    "foto": "kofteli_bezelye_yemegi.jpg",
+    "temsili": true
+  },
   "et-048": {
     "baslik": "Çoban Kavurma",
     "foto": "coban_kavurma.jpg"
   },
+  "et-049": {
+    "baslik": "Derin Dondurucuda Köfte",
+    "foto": "derin_dondurucuda_kofte.jpg",
+    "temsili": true
+  },
   "et-050": {
     "baslik": "Kızartmasız Kıymalı Patlıcan Musakka",
-    "foto": "patlican_musakka.jpg"
+    "foto": "kizartmasiz_kiymali_patlican_musakka.jpg"
+  },
+  "et-051": {
+    "baslik": "Patlıcanlı Beyti Kebabı",
+    "foto": "patlicanli_beyti_kebabi.jpg",
+    "temsili": true
+  },
+  "et-052": {
+    "baslik": "Güveçte Soslu Köfte",
+    "foto": "guvecte_soslu_kofte.jpg",
+    "temsili": true
+  },
+  "et-053": {
+    "baslik": "Patates Püresi Yatağında Et Sote",
+    "foto": "patates_puresi_yataginda_et_sote.jpg",
+    "temsili": true
+  },
+  "et-054": {
+    "baslik": "Evde Döner",
+    "foto": "doner.jpg"
+  },
+  "et-055": {
+    "baslik": "Kıymalı Tirit",
+    "foto": "kiymali_tirit.jpg",
+    "temsili": true
+  },
+  "et-056": {
+    "baslik": "Köfteli Hünkar Beğendi",
+    "foto": "kofteli_hunkar_begendi.jpg"
   },
   "et-057": {
     "baslik": "Marine Dana Antrikot",
@@ -350,6 +1396,21 @@
   "et-058": {
     "baslik": "Tantuni ve Lavaş",
     "foto": "tantuni.jpg"
+  },
+  "et-059": {
+    "baslik": "Geleli Kebabı",
+    "foto": "geleli_kebabi.jpg",
+    "temsili": true
+  },
+  "et-060": {
+    "baslik": "Köfteli Patlıcan Dizme",
+    "foto": "kofteli_patlican_dizme.jpg",
+    "temsili": true
+  },
+  "et-061": {
+    "baslik": "Kızartmasız Fırında Köfte Patates",
+    "foto": "kizartmasiz_firinda_kofte_patates.jpg",
+    "temsili": true
   },
   "et-062": {
     "baslik": "Kuzu Tandır",
@@ -367,21 +1428,87 @@
     "baslik": "Beef Stroganoff",
     "foto": "beef_stroganoff.jpg"
   },
+  "et-066": {
+    "baslik": "Bostan Kebabı",
+    "foto": "bostan_kebabi.jpg",
+    "temsili": true
+  },
+  "et-067": {
+    "baslik": "Antep Tava",
+    "foto": "antep_tava.jpg",
+    "temsili": true
+  },
   "et-068": {
     "baslik": "Güveçte Et Sote",
-    "foto": "sebzeli_kusbasi_etli_guvec.jpg"
+    "foto": "guvecte_et_sote.jpg"
   },
   "et-069": {
     "baslik": "Kıymalı Ali Nazik",
-    "foto": "ali_nazik_kebabi.jpg"
+    "foto": "kiymali_ali_nazik.jpg"
+  },
+  "et-070": {
+    "baslik": "Fırında Patatesli Top Köfte",
+    "foto": "firinda_patatesli_top_kofte.jpg",
+    "temsili": true
+  },
+  "et-071": {
+    "baslik": "Patlıcan Kebabı",
+    "foto": "patlican_kebabi.jpg"
+  },
+  "et-072": {
+    "baslik": "Şişte Milföylü Köfte",
+    "foto": "siste_milfoylu_kofte.jpg",
+    "temsili": true
   },
   "et-073": {
     "baslik": "Soğanlı Sarımsaklı Et Kavurma",
-    "foto": "kavurma.jpg"
+    "foto": "soganli_sarimsakli_et_kavurma.jpg"
+  },
+  "et-074": {
+    "baslik": "Fırında Çanak Köfte",
+    "foto": "firinda_canak_kofte.jpg",
+    "temsili": true
+  },
+  "et-075": {
+    "baslik": "Köfteli Sebze Sarması",
+    "foto": "kofteli_sebze_sarmasi.jpg",
+    "temsili": true
+  },
+  "et-076": {
+    "baslik": "Köfteli Kağıt Kebabı",
+    "foto": "kofteli_kagit_kebabi.jpg"
+  },
+  "et-077": {
+    "baslik": "Kaşarlı Tas Kebabı",
+    "foto": "kasarli_tas_kebabi.jpg",
+    "temsili": true
+  },
+  "et-078": {
+    "baslik": "Yelpaze Patlıcan Kebabı",
+    "foto": "yelpaze_patlican_kebabi.jpg",
+    "temsili": true
+  },
+  "et-079": {
+    "baslik": "Köfteli Patlıcan Yemeği",
+    "foto": "kofteli_patlican_yemegi.jpg",
+    "temsili": true
+  },
+  "et-080": {
+    "baslik": "Dana Ciğer Sote",
+    "foto": "dana_ciger_sote.jpg"
+  },
+  "et-081": {
+    "baslik": "Tepside İçli Köfte",
+    "foto": "tepsi_icli_kofte.jpg"
   },
   "et-082": {
     "baslik": "Kuzu Etli Keşkek",
     "foto": "keskek.jpg"
+  },
+  "et-083": {
+    "baslik": "Kitel",
+    "foto": "kitel.jpg",
+    "temsili": true
   },
   "et-084": {
     "baslik": "Analı Kızlı",
@@ -389,7 +1516,21 @@
   },
   "et-085": {
     "baslik": "Antep Yuvalaması",
-    "foto": "yuvalama.jpg"
+    "foto": "antep_yuvalamasi.jpg"
+  },
+  "et-086": {
+    "baslik": "Oruk Kebabı",
+    "foto": "oruk_kebabi.jpg"
+  },
+  "et-087": {
+    "baslik": "Ali Paşa Pilavı",
+    "foto": "ali_pasa_pilavi.jpg",
+    "temsili": true
+  },
+  "et-088": {
+    "baslik": "Fırında Kıymalı Patlıcan",
+    "foto": "firinda_kiymali_patlican.jpg",
+    "temsili": true
   },
   "et-089": {
     "baslik": "Beşamel Soslu Patlıcan Musakka",
@@ -398,6 +1539,400 @@
   "et-090": {
     "baslik": "Etli Bamya Yemeği",
     "foto": "etli_bamya_yemegi.jpg"
+  },
+  "et-091": {
+    "baslik": "Marata (Arapsaçı)",
+    "foto": "marata.jpg",
+    "temsili": true
+  },
+  "et-092": {
+    "baslik": "Abdigör Köftesi",
+    "foto": "abdigor_koftesi.jpg"
+  },
+  "et-093": {
+    "baslik": "Ortaklar Çöp Şiş",
+    "foto": "cop_sis.jpg"
+  },
+  "et-094": {
+    "baslik": "Bilecik Papaz Yahnisi",
+    "foto": "papaz_yahnisi.jpg"
+  },
+  "et-095": {
+    "baslik": "Çobantaşı Kavurması",
+    "foto": "cobantasi_kavurmasi.jpg",
+    "temsili": true
+  },
+  "et-096": {
+    "baslik": "Bitlis Büryanı",
+    "foto": "buryan.jpg"
+  },
+  "et-097": {
+    "baslik": "Burdur Şiş Köftesi",
+    "foto": "burdur_sis.jpg"
+  },
+  "et-098": {
+    "baslik": "Denizli Tandır Kebabı",
+    "foto": "denizli_kebabi.jpg"
+  },
+  "et-099": {
+    "baslik": "Diyarbakır Kaburga Dolması",
+    "foto": "kaburga_dolmasi.jpg"
+  },
+  "et-100": {
+    "baslik": "Harput Köftesi",
+    "foto": "harput_koftesi.jpg",
+    "temsili": true
+  },
+  "et-101": {
+    "baslik": "Iğdır Bozbaşı",
+    "foto": "bozbas.jpg"
+  },
+  "et-102": {
+    "baslik": "Keskin Tava",
+    "foto": "keskin_tava.jpg",
+    "temsili": true
+  },
+  "et-103": {
+    "baslik": "Kilis Tava",
+    "foto": "kilis_tava.jpg"
+  },
+  "et-104": {
+    "baslik": "Niğde Tavası",
+    "foto": "kuzu_guvec.jpg",
+    "temsili": true
+  },
+  "et-105": {
+    "baslik": "Zorkun Tava",
+    "foto": "zorkun_tava.jpg",
+    "temsili": true
+  },
+  "et-106": {
+    "baslik": "Nevşehir Testi Kebabı",
+    "foto": "testi_kebabi.jpg"
+  },
+  "et-107": {
+    "baslik": "Ahmetbey Köftesi",
+    "foto": "ahmetbey_koftesi.jpg",
+    "temsili": true
+  },
+  "et-108": {
+    "baslik": "Akçaabat Köftesi",
+    "foto": "akcaabat_koftesi.jpg"
+  },
+  "et-109": {
+    "baslik": "Adapazarı Islama Köftesi",
+    "foto": "islama_kofte.jpg"
+  },
+  "et-110": {
+    "baslik": "Muş Köftesi",
+    "foto": "mus_koftesi.jpg",
+    "temsili": true
+  },
+  "et-111": {
+    "baslik": "Kırşehir Çirlemesi",
+    "foto": "kayisili_kuzu.jpg",
+    "temsili": true
+  },
+  "et-112": {
+    "baslik": "Urfa Frenk Çömleği",
+    "foto": "urfa_frenk_comlegi.jpg",
+    "temsili": true
+  },
+  "et-113": {
+    "baslik": "Termal Sarma",
+    "foto": "termal_sarma.jpg",
+    "temsili": true
+  },
+  "et-114": {
+    "baslik": "Adana Kebabı",
+    "foto": "adana.jpg"
+  },
+  "et-115": {
+    "baslik": "Bursa İskender Kebabı",
+    "foto": "iskender.jpg"
+  },
+  "et-116": {
+    "baslik": "Erzurum Cağ Kebabı",
+    "foto": "cag_kebabi.jpg"
+  },
+  "et-117": {
+    "baslik": "Tokat Kebabı",
+    "foto": "tokat_kebabi.jpg"
+  },
+  "et-118": {
+    "baslik": "Edirne Tava Ciğeri",
+    "foto": "edirne_tava_cigeri.jpg"
+  },
+  "et-119": {
+    "baslik": "Bursa Pideli Köfte",
+    "foto": "pideli_kofte.jpg"
+  },
+  "et-120": {
+    "baslik": "Adana Şırdan Dolması",
+    "foto": "adana_sirdan.jpg"
+  },
+  "et-121": {
+    "baslik": "Antep Mumbar Dolması",
+    "foto": "mumbar_dolmasi.jpg"
+  },
+  "et-122": {
+    "baslik": "Tekirdağ Köftesi",
+    "foto": "tekirdag_koftesi.jpg"
+  },
+  "et-123": {
+    "baslik": "Eskişehir Balaban Kebabı",
+    "foto": "balaban_kebabi.jpg"
+  },
+  "et-124": {
+    "baslik": "Manisa Kebabı",
+    "foto": "manisa_kebabi.jpg"
+  },
+  "et-125": {
+    "baslik": "Maraş Eli Böğründe",
+    "foto": "eli_bogrunde.jpg"
+  },
+  "et-126": {
+    "baslik": "Akhisar Köftesi",
+    "foto": "akhisar_koftesi.jpg"
+  },
+  "et-127": {
+    "baslik": "Urfa Aya Köftesi",
+    "foto": "urfa_aya_koftesi.jpg",
+    "temsili": true
+  },
+  "et-128": {
+    "baslik": "Bergama Köftesi",
+    "foto": "bergama_koftesi.jpg",
+    "temsili": true
+  },
+  "et-129": {
+    "baslik": "Darüzziyafe Köftesi",
+    "foto": "daruzziyafe_koftesi.jpg",
+    "temsili": true
+  },
+  "et-130": {
+    "baslik": "Davutpaşa Köftesi",
+    "foto": "davutpasa_koftesi.jpg",
+    "temsili": true
+  },
+  "et-131": {
+    "baslik": "Maydanozlu Köfte",
+    "foto": "maydanozlu_kofte.jpg",
+    "temsili": true
+  },
+  "et-132": {
+    "baslik": "Ödemiş Köftesi",
+    "foto": "odemis_koftesi.jpg"
+  },
+  "et-133": {
+    "baslik": "Salihli Odun Köfte",
+    "foto": "salihli_odun_kofte.jpg",
+    "temsili": true
+  },
+  "et-134": {
+    "baslik": "Keşan Satır Köfte",
+    "foto": "kesan_satir_kofte.jpg",
+    "temsili": true
+  },
+  "et-135": {
+    "baslik": "Sucuk Köfte",
+    "foto": "sucuk_kofte.jpg"
+  },
+  "et-136": {
+    "baslik": "Tire Şiş Köftesi",
+    "foto": "tire_sis_koftesi.jpg"
+  },
+  "et-137": {
+    "baslik": "Hurma Kebabı",
+    "foto": "hurma_kebabi.jpg",
+    "temsili": true
+  },
+  "et-138": {
+    "baslik": "Cağırtlak Kebabı",
+    "foto": "cagirtlak_kebabi.jpg",
+    "temsili": true
+  },
+  "et-139": {
+    "baslik": "Ciğer Kebabı",
+    "foto": "ciger_kebabi.jpg"
+  },
+  "et-140": {
+    "baslik": "Kazan Kebabı",
+    "foto": "kazan_kebabi.jpg",
+    "temsili": true
+  },
+  "et-141": {
+    "baslik": "Küşleme Kebabı",
+    "foto": "kusleme_kebabi.jpg",
+    "temsili": true
+  },
+  "et-142": {
+    "baslik": "Antep Simit Kebabı",
+    "foto": "antep_simit_kebabi.jpg",
+    "temsili": true
+  },
+  "et-143": {
+    "baslik": "Kıbrıs Şeftali Kebabı",
+    "foto": "kibris_seftali_kebabi.jpg"
+  },
+  "et-144": {
+    "baslik": "Şiş Kebabı",
+    "foto": "sis_kebabi.jpg"
+  },
+  "et-145": {
+    "baslik": "Urfa Haşhaş Kebabı",
+    "foto": "urfa_hashas_kebabi.jpg"
+  },
+  "et-146": {
+    "baslik": "Hatay Yenidünya Kebabı",
+    "foto": "hatay_yenidunya_kebabi.jpg",
+    "temsili": true
+  },
+  "et-147": {
+    "baslik": "Beyaz Yahni",
+    "foto": "beyaz_yahni.jpg",
+    "temsili": true
+  },
+  "et-148": {
+    "baslik": "Ciğer Yahnisi",
+    "foto": "ciger_yahnisi.jpg",
+    "temsili": true
+  },
+  "et-149": {
+    "baslik": "Tavşan Yahnisi",
+    "foto": "tavsan_yahnisi.jpg"
+  },
+  "et-150": {
+    "baslik": "Dana Dili Haşlama",
+    "foto": "dana_dili_haslama.jpg",
+    "temsili": true
+  },
+  "et-151": {
+    "baslik": "Kuzu Kapama",
+    "foto": "kuzu_kapama.jpg"
+  },
+  "et-152": {
+    "baslik": "Kuzu Haşlama",
+    "foto": "kuzu_haslama.jpg"
+  },
+  "et-153": {
+    "baslik": "Kuzu Külbastı",
+    "foto": "pirzola.jpg",
+    "temsili": true
+  },
+  "et-154": {
+    "baslik": "Kuzu Pirzola",
+    "foto": "kuzu_pirzola.jpg"
+  },
+  "et-155": {
+    "baslik": "Fırında Kuzu Kızartması",
+    "foto": "firinda_kuzu_kizartmasi.jpg"
+  },
+  "et-156": {
+    "baslik": "Düğün Kızartması",
+    "foto": "dugun_kizartmasi.jpg",
+    "temsili": true
+  },
+  "et-157": {
+    "baslik": "Kokoreç",
+    "foto": "kokorec.jpg"
+  },
+  "et-158": {
+    "baslik": "Edirne Ciğer Sarma",
+    "foto": "edirne_ciger_sarma.jpg"
+  },
+  "et-159": {
+    "baslik": "Elbasan Tava",
+    "foto": "elbasan_tava.jpg"
+  },
+  "et-160": {
+    "baslik": "Siverek Tavası",
+    "foto": "siverek_tavasi.jpg",
+    "temsili": true
+  },
+  "et-161": {
+    "baslik": "Tabahçe",
+    "foto": "tabahce.jpg",
+    "temsili": true
+  },
+  "et-162": {
+    "baslik": "Edirne Mutancanası",
+    "foto": "edirne_mutancanasi.jpg"
+  },
+  "et-163": {
+    "baslik": "Seferceliye",
+    "foto": "seferceliye.jpg",
+    "temsili": true
+  },
+  "et-164": {
+    "baslik": "Hısrimiye",
+    "foto": "hisrimiye.jpg",
+    "temsili": true
+  },
+  "et-165": {
+    "baslik": "Terkib-i Çeşidiyye",
+    "foto": "terkib_i_cesidiyye.jpg",
+    "temsili": true
+  },
+  "et-166": {
+    "baslik": "İşkembe Dolması",
+    "foto": "iskembe_dolmasi.jpg",
+    "temsili": true
+  },
+  "et-167": {
+    "baslik": "Etli Pırasa Kalyesi",
+    "foto": "etli_pirasa_kalyesi.jpg",
+    "temsili": true
+  },
+  "et-168": {
+    "baslik": "Ege Sura Yemeği",
+    "foto": "kuzu.jpg",
+    "temsili": true
+  },
+  "et-169": {
+    "baslik": "Mardin Fikriye Yemeği",
+    "foto": "mardin_fikriye_yemegi.jpg",
+    "temsili": true
+  },
+  "et-170": {
+    "baslik": "Antep Şiveydizi",
+    "foto": "antep_siveydizi.jpg",
+    "temsili": true
+  },
+  "et-171": {
+    "baslik": "Antep Yarım Tava",
+    "foto": "antep_yarim_tava.jpg",
+    "temsili": true
+  },
+  "et-172": {
+    "baslik": "Mardin Selcemiyesi",
+    "foto": "mardin_selcemiyesi.jpg",
+    "temsili": true
+  },
+  "et-173": {
+    "baslik": "Aydın Yuvarlaması",
+    "foto": "aydin_yuvarlamasi.jpg",
+    "temsili": true
+  },
+  "et-174": {
+    "baslik": "Erzurum Aşmalı Yahni",
+    "foto": "erzurum_asmali_yahni.jpg",
+    "temsili": true
+  },
+  "et-175": {
+    "baslik": "Afyon Patlıcan Böreği",
+    "foto": "afyon_patlican_boregi.jpg",
+    "temsili": true
+  },
+  "hamur-001": {
+    "baslik": "Pirinç Yufkasıyla Peynirli Tava Böreği",
+    "foto": "pirinc_yufkasiyla_peynirli_tava_boregi.jpg",
+    "temsili": true
+  },
+  "hamur-002": {
+    "baslik": "Hamsili Pilavlı Börek",
+    "foto": "hamsili_pilavli_borek.jpg",
+    "temsili": true
   },
   "hamur-003": {
     "baslik": "Evde Pizza",
@@ -409,11 +1944,11 @@
   },
   "hamur-005": {
     "baslik": "Dereotlu Poğaça",
-    "foto": "pogaca.jpg"
+    "foto": "dereotlu_pogaca.jpg"
   },
   "hamur-006": {
     "baslik": "Pastane Poğaçası",
-    "foto": "pogaca.jpg"
+    "foto": "pastane_pogacasi.jpg"
   },
   "hamur-007": {
     "baslik": "Açma",
@@ -425,27 +1960,80 @@
   },
   "hamur-009": {
     "baslik": "Lor Peynirli Poğaça",
-    "foto": "pogaca.jpg"
+    "foto": "lor_peynirli_pogaca.jpg"
   },
   "hamur-010": {
     "baslik": "Çıtır Simit",
     "foto": "simit.jpg"
   },
+  "hamur-011": {
+    "baslik": "Sodalı Patatesli Börek",
+    "foto": "sodali_patatesli_borek.jpg",
+    "temsili": true
+  },
   "hamur-012": {
     "baslik": "Çiğ Börek",
     "foto": "cig_borek.jpg"
+  },
+  "hamur-013": {
+    "baslik": "Şerit Poğaça",
+    "foto": "serit_pogaca.jpg",
+    "temsili": true
+  },
+  "hamur-014": {
+    "baslik": "Haşhaşlı Mercimekli Afyon Bükmesi",
+    "foto": "mercimekli_bukme.jpg"
   },
   "hamur-015": {
     "baslik": "Tavada Su Böreği",
     "foto": "su_boregi.jpg"
   },
+  "hamur-016": {
+    "baslik": "Biberli Ekmek",
+    "foto": "biberli_ekmek.jpg"
+  },
   "hamur-017": {
     "baslik": "Gonca Gül Böreği",
-    "foto": "ispanakli_gul_boregi.jpg"
+    "foto": "gonca_gul_boregi.jpg"
+  },
+  "hamur-018": {
+    "baslik": "Sakallı Poğaça",
+    "foto": "sakalli_pogaca.jpg",
+    "temsili": true
+  },
+  "hamur-019": {
+    "baslik": "Cepli Sandviç Poğaça",
+    "foto": "cepli_sandvic_pogaca.jpg",
+    "temsili": true
+  },
+  "hamur-020": {
+    "baslik": "Kırpık Tava Böreği",
+    "foto": "kirpik_tava_boregi.jpg",
+    "temsili": true
+  },
+  "hamur-021": {
+    "baslik": "Milföy Mantısı",
+    "foto": "milfoy_mantisi.jpg",
+    "temsili": true
   },
   "hamur-022": {
     "baslik": "Minik Kıymalı Pide",
     "foto": "minik_kiymali_pide.jpg"
+  },
+  "hamur-023": {
+    "baslik": "Kaşarlı Peynirli Simit Poğaça",
+    "foto": "kasarli_peynirli_simit_pogaca.jpg",
+    "temsili": true
+  },
+  "hamur-024": {
+    "baslik": "Karnıyarık Börek",
+    "foto": "karniyarik_borek.jpg",
+    "temsili": true
+  },
+  "hamur-025": {
+    "baslik": "Şiş Mantısı",
+    "foto": "sis_mantisi.jpg",
+    "temsili": true
   },
   "hamur-026": {
     "baslik": "Arnavut Böreği",
@@ -459,6 +2047,16 @@
     "baslik": "Sigara Böreği",
     "foto": "sigara_boregi.jpg"
   },
+  "hamur-029": {
+    "baslik": "Venedik Poğaçası",
+    "foto": "venedik_pogacasi.jpg",
+    "temsili": true
+  },
+  "hamur-030": {
+    "baslik": "Kıymalı Kaşarlı Krep",
+    "foto": "kiymali_kasarli_krep.jpg",
+    "temsili": true
+  },
   "hamur-031": {
     "baslik": "Patatesli Gözleme",
     "foto": "gozleme.jpg"
@@ -466,6 +2064,10 @@
   "hamur-032": {
     "baslik": "Bazlama",
     "foto": "bazlama.jpg"
+  },
+  "hamur-033": {
+    "baslik": "Sade Katmer",
+    "foto": "katmer.jpg"
   },
   "hamur-034": {
     "baslik": "Karadeniz Pidesi",
@@ -481,23 +2083,48 @@
   },
   "hamur-037": {
     "baslik": "Sokak Simidi",
-    "foto": "simit.jpg"
+    "foto": "sokak_simidi.jpg"
   },
   "hamur-038": {
     "baslik": "Katıklı Ekmek",
     "foto": "katikli_ekmek.jpg"
   },
+  "hamur-039": {
+    "baslik": "Peynirli Pide Poğaça",
+    "foto": "peynirli_pide_pogaca.jpg",
+    "temsili": true
+  },
+  "hamur-040": {
+    "baslik": "Avcı Böreği",
+    "foto": "avci_boregi.jpg",
+    "temsili": true
+  },
   "hamur-041": {
     "baslik": "Mısır Ekmeği",
     "foto": "misir_ekmegi.jpg"
+  },
+  "hamur-042": {
+    "baslik": "Amasya Çöreği",
+    "foto": "corek.jpg",
+    "temsili": true
   },
   "hamur-043": {
     "baslik": "Pita Ekmeği",
     "foto": "pita_ekmegi.jpg"
   },
+  "hamur-044": {
+    "baslik": "Kayseri Açma Kete",
+    "foto": "kayseri_acma_kete.jpg",
+    "temsili": true
+  },
   "hamur-045": {
     "baslik": "İnce Lavaş",
     "foto": "ince_lavas.jpg"
+  },
+  "hamur-046": {
+    "baslik": "Tavuklu Milföy Böreği",
+    "foto": "tavuklu_milfoy_boregi.jpg",
+    "temsili": true
   },
   "hamur-047": {
     "baslik": "Bagel Sandviç",
@@ -507,17 +2134,31 @@
     "baslik": "Brötchen (Küçük Ekmek)",
     "foto": "brotchen_kucuk_ekmek.jpg"
   },
+  "hamur-049": {
+    "baslik": "Rulo Kat Poğaça",
+    "foto": "rulo_kat_pogaca.jpg",
+    "temsili": true
+  },
   "hamur-050": {
     "baslik": "Bafra Nokulu",
     "foto": "bafra_nokulu.jpg"
   },
+  "hamur-051": {
+    "baslik": "Pizza Börek",
+    "foto": "pizza_borek.jpg",
+    "temsili": true
+  },
   "hamur-052": {
     "baslik": "Zeytin Ezmeli Açma",
-    "foto": "acma.jpg"
+    "foto": "zeytin_ezmeli_acma.jpg"
   },
   "hamur-053": {
     "baslik": "Sarıyer Su Böreği",
-    "foto": "su_boregi.jpg"
+    "foto": "sariyer_su_boregi.jpg"
+  },
+  "hamur-054": {
+    "baslik": "Samsa Böreği",
+    "foto": "samsa.jpg"
   },
   "hamur-055": {
     "baslik": "Tahinli Pide",
@@ -527,9 +2168,263 @@
     "baslik": "Beşamel Soslu Kıymalı Krep",
     "foto": "besamel_soslu_kiymali_krep.jpg"
   },
+  "hamur-057": {
+    "baslik": "Şam Böreği",
+    "foto": "sam_boregi.jpg",
+    "temsili": true
+  },
+  "hamur-058": {
+    "baslik": "Sembusek",
+    "foto": "sembusek.jpg"
+  },
+  "hamur-059": {
+    "baslik": "Karaman Kırma Böreği",
+    "foto": "tepsi_boregi.jpg",
+    "temsili": true
+  },
+  "hamur-060": {
+    "baslik": "Sinop Mantısı",
+    "foto": "sinop_mantisi.jpg"
+  },
+  "hamur-061": {
+    "baslik": "Hangel",
+    "foto": "hangel.jpg",
+    "temsili": true
+  },
+  "hamur-062": {
+    "baslik": "Siron",
+    "foto": "siron.jpg"
+  },
+  "hamur-063": {
+    "baslik": "Babukko",
+    "foto": "ekmek.jpg",
+    "temsili": true
+  },
+  "hamur-064": {
+    "baslik": "Gebze Bayram Çöreği",
+    "foto": "susamli_corek.jpg",
+    "temsili": true
+  },
+  "hamur-065": {
+    "baslik": "Yozgat Parmak Çöreği",
+    "foto": "yozgat_parmak_coregi.jpg",
+    "temsili": true
+  },
+  "hamur-066": {
+    "baslik": "Antep Lahmacunu",
+    "foto": "lahmacun.jpg"
+  },
+  "hamur-067": {
+    "baslik": "Konya Etli Ekmek",
+    "foto": "etli_ekmek.jpg"
+  },
+  "hamur-068": {
+    "baslik": "Beypazarı Kurusu",
+    "foto": "beypazari_kurusu.jpg"
+  },
+  "hamur-069": {
+    "baslik": "Kayseri Mantısı",
+    "foto": "kayseri_mantisi.jpg"
+  },
+  "hamur-070": {
+    "baslik": "İzmir Kumrusu",
+    "foto": "izmir_kumrusu.jpg"
+  },
+  "hamur-071": {
+    "baslik": "Bafra Pidesi",
+    "foto": "bafra_pidesi.jpg"
+  },
+  "hamur-072": {
+    "baslik": "Bursa Cantık Pidesi",
+    "foto": "bursa_cantik_pidesi.jpg"
+  },
+  "hamur-073": {
+    "baslik": "Kıymalı Gözleme",
+    "foto": "kiymali_gozleme.jpg",
+    "temsili": true
+  },
+  "hamur-074": {
+    "baslik": "Kürt Böreği",
+    "foto": "kurt_boregi.jpg"
+  },
+  "hamur-075": {
+    "baslik": "Kır Pidesi",
+    "foto": "kir_pidesi.jpg"
+  },
+  "hamur-076": {
+    "baslik": "Kırklareli Lahana Pitesi",
+    "foto": "kirklareli_lahana_pitesi.jpg",
+    "temsili": true
+  },
+  "hamur-077": {
+    "baslik": "Puf Böreği",
+    "foto": "puf_boregi.jpg",
+    "temsili": true
+  },
+  "hamur-078": {
+    "baslik": "Ödemiş Töngül Pide",
+    "foto": "pide.jpg",
+    "temsili": true
+  },
+  "hamur-079": {
+    "baslik": "Güveç Pide",
+    "foto": "guvec_pide.jpg",
+    "temsili": true
+  },
+  "hamur-080": {
+    "baslik": "Kıbrıs Hellimlisi",
+    "foto": "kibris_hellimlisi.jpg",
+    "temsili": true
+  },
+  "hamur-081": {
+    "baslik": "Kayseri Piruhisi",
+    "foto": "kayseri_piruhisi.jpg",
+    "temsili": true
+  },
+  "hamur-082": {
+    "baslik": "Kalecik Çöreği",
+    "foto": "kalecik_coregi.jpg"
+  },
+  "hamur-083": {
+    "baslik": "Kiliçe Çöreği",
+    "foto": "kilice_coregi.jpg"
+  },
+  "hamur-084": {
+    "baslik": "Ramazan Pidesi",
+    "foto": "ramazan_pidesi.jpg"
+  },
+  "hamur-085": {
+    "baslik": "Hıdırellez Pidesi",
+    "foto": "hidirellez_pidesi.jpg",
+    "temsili": true
+  },
+  "hamur-086": {
+    "baslik": "Çatal",
+    "foto": "catal.jpg"
+  },
+  "hamur-087": {
+    "baslik": "Kandil Simidi",
+    "foto": "kandil_simidi.jpg"
+  },
+  "hamur-088": {
+    "baslik": "Tahinli Çörek",
+    "foto": "tahinli_corek.jpg"
+  },
+  "hamur-089": {
+    "baslik": "Paçanga Böreği",
+    "foto": "pacanga_boregi.jpg"
+  },
+  "hamur-090": {
+    "baslik": "Boşnak Böreği",
+    "foto": "bosnak_boregi.jpg"
+  },
+  "hamur-091": {
+    "baslik": "Patatesli Kol Böreği",
+    "foto": "patatesli_kol_boregi.jpg"
+  },
+  "hamur-092": {
+    "baslik": "Hatay Kaytaz Böreği",
+    "foto": "hatay_kaytaz_boregi.jpg"
+  },
+  "hamur-093": {
+    "baslik": "Muska Böreği",
+    "foto": "muska_boregi.jpg"
+  },
+  "hamur-094": {
+    "baslik": "Tatar Böreği",
+    "foto": "tatar_boregi.jpg",
+    "temsili": true
+  },
+  "hamur-095": {
+    "baslik": "Aydın Paşa Böreği",
+    "foto": "aydin_pasa_boregi.jpg",
+    "temsili": true
+  },
+  "hamur-096": {
+    "baslik": "Ayçöreği",
+    "foto": "aycoregi.jpg"
+  },
+  "hamur-097": {
+    "baslik": "Sivas Çöreği",
+    "foto": "sivas_coregi.jpg"
+  },
+  "hamur-098": {
+    "baslik": "Haşhaşlı Çörek",
+    "foto": "hashasli_corek.jpg"
+  },
+  "hamur-099": {
+    "baslik": "Nohut Mayalı Ekmek",
+    "foto": "nohut_mayali_ekmek.jpg"
+  },
+  "hamur-100": {
+    "baslik": "Tandır Ekmeği",
+    "foto": "tandir_ekmegi.jpg"
+  },
+  "hamur-101": {
+    "baslik": "Siyez Ekmeği",
+    "foto": "siyez_ekmegi.jpg"
+  },
+  "hamur-102": {
+    "baslik": "Sarımsaklı Ekmek",
+    "foto": "sarimsakli_ekmek.jpg"
+  },
+  "hamur-103": {
+    "baslik": "Yufka Ekmeği",
+    "foto": "yufka_ekmegi.jpg"
+  },
+  "hamur-104": {
+    "baslik": "Ekşi Mayalı Ekmek",
+    "foto": "eksi_mayali_ekmek.jpg"
+  },
+  "hamur-105": {
+    "baslik": "Vakfıkebir Ekmeği",
+    "foto": "vakfikebir_ekmegi.jpg"
+  },
+  "hamur-106": {
+    "baslik": "Peksimet",
+    "foto": "peksimet.jpg"
+  },
+  "hamur-107": {
+    "baslik": "Islak Hamburger",
+    "foto": "islak_hamburger.jpg"
+  },
+  "hamur-108": {
+    "baslik": "Peynirli Tepsi Böreği",
+    "foto": "peynirli_tepsi_boregi.jpg"
+  },
+  "hamur-109": {
+    "baslik": "Darı Ekmeği",
+    "foto": "dari_ekmegi.jpg"
+  },
+  "hamur-110": {
+    "baslik": "Mersin Sıkması",
+    "foto": "mersin_sikmasi.jpg"
+  },
+  "hamur-111": {
+    "baslik": "Kars Fıçını",
+    "foto": "kars_ficini.jpg"
+  },
+  "hamur-112": {
+    "baslik": "Dızmana",
+    "foto": "dizmana.jpg"
+  },
+  "hamur-113": {
+    "baslik": "Develi Cıvıklısı",
+    "foto": "develi_civiklisi.jpg"
+  },
   "kahvalti-001": {
     "baslik": "Kızartılmış Domatesli ve Avokadolu Ekmek",
     "foto": "kizartilmis_domatesli_ve_avokadolu_ekmek.jpg"
+  },
+  "kahvalti-002": {
+    "baslik": "Kuru Domates Salatası",
+    "foto": "kuru_domates_salatasi.jpg",
+    "temsili": true
+  },
+  "kahvalti-003": {
+    "baslik": "Peynirli Salatalık Yelkenleri",
+    "foto": "meze.jpg",
+    "temsili": true
   },
   "kahvalti-004": {
     "baslik": "Kahvaltılık Krep",
@@ -539,29 +2434,102 @@
     "baslik": "Pankek",
     "foto": "pankek.jpg"
   },
+  "kahvalti-006": {
+    "baslik": "Çubuk Pişi",
+    "foto": "pisi.jpg"
+  },
   "kahvalti-007": {
     "baslik": "Kaygana",
     "foto": "kaygana.jpg"
   },
   "kahvalti-008": {
     "baslik": "Kahvaltılık Mini Gözleme",
-    "foto": "gozleme.jpg"
+    "foto": "kahvaltilik_mini_gozleme.jpg"
   },
   "kahvalti-009": {
     "baslik": "Waffle",
     "foto": "waffle.jpg"
   },
+  "kahvalti-010": {
+    "baslik": "Kahvaltı Pidesi",
+    "foto": "kahvalti_pidesi.jpg",
+    "temsili": true
+  },
   "kahvalti-011": {
     "baslik": "Mayalı Patatesli Pişi",
-    "foto": "pisi.jpg"
+    "foto": "mayali_patatesli_pisi.jpg"
+  },
+  "kahvalti-012": {
+    "baslik": "Kahvaltılık Minik Pizza",
+    "foto": "mini_pizza.jpg"
+  },
+  "kahvalti-013": {
+    "baslik": "Pişi Tadında Patatesli Lokma",
+    "foto": "pisi_tadinda_patatesli_lokma.jpg",
+    "temsili": true
+  },
+  "kahvalti-014": {
+    "baslik": "Yumurtalı Yufka Kızartması",
+    "foto": "yumurtali_yufka_kizartmasi.jpg",
+    "temsili": true
   },
   "kahvalti-015": {
     "baslik": "Kuymak (Mıhlama)",
     "foto": "kuymak.jpg"
   },
+  "kahvalti-016": {
+    "baslik": "Kekikli Domatesli Kahvaltılık",
+    "foto": "kahvalti.jpg",
+    "temsili": true
+  },
+  "kahvalti-017": {
+    "baslik": "Kahvaltılık Patates Kavurması",
+    "foto": "kahvaltilik_patates_kavurmasi.jpg",
+    "temsili": true
+  },
+  "kahvalti-018": {
+    "baslik": "Açık Tost",
+    "foto": "acik_tost.jpg",
+    "temsili": true
+  },
   "kahvalti-019": {
     "baslik": "İki Peynirli Omlet",
     "foto": "omlet.jpg"
+  },
+  "kahvalti-020": {
+    "baslik": "Kekikli Kaşarlı Domates",
+    "foto": "kekikli_kasarli_domates.jpg",
+    "temsili": true
+  },
+  "kahvalti-021": {
+    "baslik": "Kaşarlı Patates Tava",
+    "foto": "kasarli_patates_tava.jpg",
+    "temsili": true
+  },
+  "kahvalti-022": {
+    "baslik": "Yumurtalı Patates Tava",
+    "foto": "yumurtali_patates_tava.jpg",
+    "temsili": true
+  },
+  "kahvalti-023": {
+    "baslik": "Sütlü Biber Kavurması",
+    "foto": "sutlu_biber_kavurmasi.jpg",
+    "temsili": true
+  },
+  "kahvalti-024": {
+    "baslik": "Börek Lezzetinde Patatesli Tuzlu Kek",
+    "foto": "borek_lezzetinde_patatesli_tuzlu_kek.jpg",
+    "temsili": true
+  },
+  "kahvalti-025": {
+    "baslik": "Kahvaltılık Peynir Salatası",
+    "foto": "salata.jpg",
+    "temsili": true
+  },
+  "kahvalti-026": {
+    "baslik": "Salçalı Patatesli Sosis",
+    "foto": "salcali_patatesli_sosis.jpg",
+    "temsili": true
   },
   "kahvalti-027": {
     "baslik": "Kahvaltılık Yumurtalı Ekmek",
@@ -575,25 +2543,134 @@
     "baslik": "Patates Röşti",
     "foto": "patates_rosti.jpg"
   },
+  "kahvalti-030": {
+    "baslik": "Kahvaltılık Peynir Topları",
+    "foto": "kahvaltilik_peynir_toplari.jpg"
+  },
   "kahvalti-031": {
     "baslik": "Kahvaltılık Çemen (Acuka)",
     "foto": "kahvaltilik_cemen_acuka.jpg"
   },
   "kahvalti-032": {
     "baslik": "Biberli Mantarlı Omlet",
-    "foto": "omlet.jpg"
+    "foto": "biberli_mantarli_omlet.jpg"
   },
   "kahvalti-033": {
     "baslik": "Ayvalık Tostu",
     "foto": "tost.jpg"
   },
+  "kahvalti-034": {
+    "baslik": "Kuru Domatesli Zeytin Salatası",
+    "foto": "kuru_domatesli_zeytin_salatasi.jpg",
+    "temsili": true
+  },
+  "kahvalti-035": {
+    "baslik": "Salçalı Kekikli Kahvaltılık Patates",
+    "foto": "salcali_kekikli_kahvaltilik_patates.jpg",
+    "temsili": true
+  },
+  "kahvalti-036": {
+    "baslik": "Patatesli Sucuklu Yumurta",
+    "foto": "sucuklu_yumurta.jpg",
+    "temsili": true
+  },
+  "kahvalti-037": {
+    "baslik": "Kaşar Peynirli Patatesli Omlet",
+    "foto": "kasar_peynirli_patatesli_omlet.jpg"
+  },
   "kahvalti-038": {
     "baslik": "Menemen",
     "foto": "menemen.jpg"
   },
+  "kahvalti-039": {
+    "baslik": "Chialı Yulaflı Yumurta",
+    "foto": "chiali_yulafli_yumurta.jpg",
+    "temsili": true
+  },
+  "kahvalti-040": {
+    "baslik": "Malay",
+    "foto": "malay.jpg",
+    "temsili": true
+  },
+  "kahvalti-041": {
+    "baslik": "Ayva Reçeli",
+    "foto": "ayva_receli.jpg"
+  },
+  "kahvalti-042": {
+    "baslik": "Kayısı Reçeli",
+    "foto": "kayisi_receli.jpg"
+  },
+  "kahvalti-043": {
+    "baslik": "Çilek Reçeli",
+    "foto": "cilek_receli.jpg"
+  },
+  "kahvalti-044": {
+    "baslik": "Gül Reçeli",
+    "foto": "gul_receli.jpg"
+  },
+  "kahvalti-045": {
+    "baslik": "Turunç Reçeli",
+    "foto": "turunc_receli.jpg"
+  },
+  "kahvalti-046": {
+    "baslik": "Taze Ceviz Reçeli",
+    "foto": "taze_ceviz_receli.jpg"
+  },
+  "kahvalti-047": {
+    "baslik": "Yeşil İncir Reçeli",
+    "foto": "yesil_incir_receli.jpg"
+  },
+  "kahvalti-048": {
+    "baslik": "Domates Reçeli",
+    "foto": "domates_receli.jpg"
+  },
+  "kahvalti-049": {
+    "baslik": "Patlıcan Reçeli",
+    "foto": "patlican_receli.jpg"
+  },
+  "kahvalti-050": {
+    "baslik": "Antalya Bergamot Kabuğu Reçeli",
+    "foto": "antalya_bergamot_kabugu_receli.jpg",
+    "temsili": true
+  },
+  "kahvalti-051": {
+    "baslik": "Sahanda Yumurta",
+    "foto": "sahanda_yumurta.jpg",
+    "temsili": true
+  },
+  "kahvalti-052": {
+    "baslik": "Kıymalı Yumurta",
+    "foto": "kiymali_yumurta.jpg",
+    "temsili": true
+  },
+  "kahvalti-053": {
+    "baslik": "Pastırmalı Yumurta",
+    "foto": "pastirmali_yumurta.jpg"
+  },
+  "kahvalti-054": {
+    "baslik": "Kavurmalı Yumurta",
+    "foto": "kavurmali_yumurta.jpg"
+  },
+  "kahvalti-055": {
+    "baslik": "Yumurta Öccesi",
+    "foto": "yumurta_occesi.jpg"
+  },
+  "kahvalti-056": {
+    "baslik": "Van Murtuğası",
+    "foto": "van_murtugasi.jpg",
+    "temsili": true
+  },
+  "kahvalti-057": {
+    "baslik": "Ispanaklı Yumurta",
+    "foto": "ispanakli_yumurta_2.jpg"
+  },
   "makarna-001": {
     "baslik": "Ekşi Kremalı Karidesli Linguine",
     "foto": "eksi_kremali_karidesli_linguine.jpg"
+  },
+  "makarna-002": {
+    "baslik": "Beşamel Soslu Fırında Tavuklu Makarna",
+    "foto": "firinda_tavuklu_makarna.jpg"
   },
   "makarna-003": {
     "baslik": "Ahtapotlu Spagetti",
@@ -607,9 +2684,47 @@
     "baslik": "Lazanya",
     "foto": "lazanya.jpg"
   },
+  "makarna-006": {
+    "baslik": "Fırında Beşamel Soslu Makarna",
+    "foto": "firinda_besamel_soslu_makarna.jpg",
+    "temsili": true
+  },
+  "makarna-007": {
+    "baslik": "Kekikli Tavuk ve Kremalı Erişte",
+    "foto": "kekikli_tavuk_ve_kremali_eriste.jpg",
+    "temsili": true
+  },
+  "makarna-008": {
+    "baslik": "Kendi Sosunda Pişen Kremalı Domatesli Makarna",
+    "foto": "kendi_sosunda_pisen_kremali_domatesli_makarna.jpg",
+    "temsili": true
+  },
+  "makarna-009": {
+    "baslik": "Kendini Kremalı Sanan Mantarlı Biberli Makarna",
+    "foto": "kendini_kremali_sanan_mantarli_biberli_makarna.jpg",
+    "temsili": true
+  },
+  "makarna-010": {
+    "baslik": "Fırında Peynirli Makarna",
+    "foto": "mac_and_cheese.jpg"
+  },
+  "makarna-011": {
+    "baslik": "Kremalı Mantarlı Tavuklu Makarna",
+    "foto": "kremali_mantarli_tavuklu_makarna.jpg"
+  },
+  "makarna-012": {
+    "baslik": "Kıymalı Makarna",
+    "foto": "kiymali_makarna.jpg",
+    "temsili": true
+  },
   "makarna-013": {
     "baslik": "Mac and Cheese",
-    "foto": "mac_and_cheese.jpg"
+    "foto": "mac_and_cheese_2.jpg"
+  },
+  "makarna-014": {
+    "baslik": "Su Böreği Lezzetinde Fırında Makarna",
+    "foto": "su_boregi_lezzetinde_firinda_makarna.jpg",
+    "temsili": true
   },
   "makarna-015": {
     "baslik": "Bolonez Soslu Spagetti",
@@ -621,7 +2736,11 @@
   },
   "makarna-017": {
     "baslik": "Tavuklu Lazanya",
-    "foto": "lazanya.jpg"
+    "foto": "tavuklu_lazanya.jpg"
+  },
+  "makarna-018": {
+    "baslik": "Mantı Makarna",
+    "foto": "manti_makarna.jpg"
   },
   "makarna-019": {
     "baslik": "Alfredo Soslu Fettuccine",
@@ -631,9 +2750,34 @@
     "baslik": "Ton Balıklı Makarna",
     "foto": "ton_balikli_makarna.jpg"
   },
+  "makarna-021": {
+    "baslik": "Köri Soslu Erişte",
+    "foto": "kori_soslu_eriste.jpg",
+    "temsili": true
+  },
+  "makarna-022": {
+    "baslik": "Kırmızı Biberli Makarna",
+    "foto": "kirmizi_biberli_makarna.jpg",
+    "temsili": true
+  },
   "makarna-023": {
     "baslik": "Penne Arrabbiata",
     "foto": "penne_arrabbiata.jpg"
+  },
+  "makarna-024": {
+    "baslik": "Naneli Salçalı Makarna",
+    "foto": "naneli_salcali_makarna.jpg",
+    "temsili": true
+  },
+  "makarna-025": {
+    "baslik": "Tavuklu Labneli Makarna",
+    "foto": "tavuklu_labneli_makarna.jpg",
+    "temsili": true
+  },
+  "makarna-026": {
+    "baslik": "Karamelize Mantarlı Sebzeli Makarna",
+    "foto": "karamelize_mantarli_sebzeli_makarna.jpg",
+    "temsili": true
   },
   "makarna-027": {
     "baslik": "Domates Soslu Gnocchi",
@@ -641,43 +2785,233 @@
   },
   "makarna-028": {
     "baslik": "Gnocchi Patates Mantısı",
-    "foto": "domates_soslu_gnocchi.jpg"
+    "foto": "gnocchi_patates_mantisi.jpg"
   },
   "makarna-029": {
     "baslik": "Köfteli Domatesli Makarna",
     "foto": "kofteli_domatesli_makarna.jpg"
   },
+  "makarna-030": {
+    "baslik": "Makarna Böreği",
+    "foto": "makarna_boregi.jpg",
+    "temsili": true
+  },
+  "makarna-031": {
+    "baslik": "Tavuklu Sebzeli Noodle",
+    "foto": "tavuklu_noodle.jpg"
+  },
   "makarna-032": {
     "baslik": "Tereyağlı Erişte",
     "foto": "tereyagli_eriste.jpg"
+  },
+  "makarna-033": {
+    "baslik": "Makarna Cipsi",
+    "foto": "makarna_cipsi.jpg"
+  },
+  "makarna-034": {
+    "baslik": "Domatesli Makarna",
+    "foto": "domatesli_makarna.jpg"
+  },
+  "makarna-035": {
+    "baslik": "Peynir Soslu Makarna",
+    "foto": "peynir_soslu_makarna.jpg"
+  },
+  "makarna-036": {
+    "baslik": "Domates Soslu Sosisli Spagetti",
+    "foto": "domates_soslu_sosisli_spagetti.jpg",
+    "temsili": true
+  },
+  "makarna-037": {
+    "baslik": "Luhum Pilavı",
+    "foto": "makarna.jpg",
+    "temsili": true
+  },
+  "makarna-038": {
+    "baslik": "Etli Makarna",
+    "foto": "etli_makarna.jpg",
+    "temsili": true
+  },
+  "makarna-039": {
+    "baslik": "Papara (Ekmek Makarnası)",
+    "foto": "papara.jpg"
+  },
+  "meze-001": {
+    "baslik": "Yoğurtlu Tavuk Salatası",
+    "foto": "yogurtlu_tavuk_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-002": {
+    "baslik": "Tavuklu Makarna Salatası",
+    "foto": "tavuklu_makarna_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-003": {
+    "baslik": "Cipsli Tavuklu Arpa Şehriye Salatası",
+    "foto": "cipsli_tavuklu_arpa_sehriye_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-004": {
+    "baslik": "Çerkez Tavuğu",
+    "foto": "cerkez_tavugu.jpg",
+    "temsili": true
   },
   "meze-005": {
     "baslik": "Hatay Usulü Kısır",
     "foto": "kisir.jpg"
   },
+  "meze-006": {
+    "baslik": "Sıraysır Katma",
+    "foto": "siraysir_katma.jpg",
+    "temsili": true
+  },
+  "meze-007": {
+    "baslik": "Nohut Salatası",
+    "foto": "nohut_salatasi.jpg"
+  },
+  "meze-008": {
+    "baslik": "Yeşil Mercimek Salatası",
+    "foto": "yesil_mercimek_salatasi.jpg"
+  },
+  "meze-009": {
+    "baslik": "Bulgur Salatası",
+    "foto": "bulgur_salatasi.jpg"
+  },
+  "meze-010": {
+    "baslik": "Bat",
+    "foto": "bat.jpg",
+    "temsili": true
+  },
+  "meze-011": {
+    "baslik": "Sandalda Patates",
+    "foto": "sandalda_patates.jpg",
+    "temsili": true
+  },
   "meze-012": {
     "baslik": "Etsiz Çiğ Köfte",
     "foto": "cig_kofte.jpg"
+  },
+  "meze-013": {
+    "baslik": "Çin Salatası",
+    "foto": "cin_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-014": {
+    "baslik": "Pirinç Salatası",
+    "foto": "pirinc_salatasi.jpg"
+  },
+  "meze-015": {
+    "baslik": "Şalgamlı Pirinç Salatası",
+    "foto": "salgamli_pirinc_salatasi.jpg",
+    "temsili": true
   },
   "meze-016": {
     "baslik": "Şakşuka",
     "foto": "saksuka.jpg"
   },
+  "meze-017": {
+    "baslik": "Patlıcan Çığırtma",
+    "foto": "patlican_cigirtma.jpg"
+  },
   "meze-018": {
     "baslik": "Haydari",
     "foto": "haydari_2.jpg"
+  },
+  "meze-019": {
+    "baslik": "Köz Biberli Yoğurtlu Patates Salatası",
+    "foto": "koz_biberli_yogurtlu_patates_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-020": {
+    "baslik": "Yoğurtlu Patates Topları",
+    "foto": "yogurtlu_patates_toplari.jpg",
+    "temsili": true
+  },
+  "meze-021": {
+    "baslik": "Turşu Tadında Mor Lahana Salatası",
+    "foto": "mor_lahana_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-022": {
+    "baslik": "Gavurdağı Salatası",
+    "foto": "gavurdagi_salatasi.jpg",
+    "temsili": true
   },
   "meze-023": {
     "baslik": "Babagannuş",
     "foto": "babagannus.jpg"
   },
+  "meze-024": {
+    "baslik": "Kuru Patlıcan Salatası",
+    "foto": "kuru_patlican_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-025": {
+    "baslik": "Labneli Köz Patlıcan Salatası",
+    "foto": "labneli_koz_patlican_salatasi.jpg",
+    "temsili": true
+  },
   "meze-026": {
     "baslik": "Garnitürlü Kuskus Salatası",
     "foto": "garniturlu_kuskus_salatasi.jpg"
   },
+  "meze-027": {
+    "baslik": "Cevizli Tarator",
+    "foto": "cevizli_tarator.jpg"
+  },
   "meze-028": {
     "baslik": "Patates Salatası",
     "foto": "patates_salatasi.jpg"
+  },
+  "meze-029": {
+    "baslik": "Havuç Salatası",
+    "foto": "havuc_salatasi.jpg"
+  },
+  "meze-030": {
+    "baslik": "Kek Kalıbında Renkli Salata",
+    "foto": "kek_kalibinda_renkli_salata.jpg",
+    "temsili": true
+  },
+  "meze-031": {
+    "baslik": "Sosisli Makarna Salatası",
+    "foto": "sosisli_makarna_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-032": {
+    "baslik": "Karnabahar Salatası",
+    "foto": "karnabahar_salatasi.jpg"
+  },
+  "meze-033": {
+    "baslik": "Hardallı Patates Salatası",
+    "foto": "hardalli_patates_salatasi.jpg"
+  },
+  "meze-034": {
+    "baslik": "Beyaz Lahana Salatası",
+    "foto": "coleslaw_salatasi.jpg"
+  },
+  "meze-035": {
+    "baslik": "Meksika Fasulyesi Salatası",
+    "foto": "meksika_fasulyesi_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-036": {
+    "baslik": "Çıtır Yufkalı Tavuklu Nohut Salatası",
+    "foto": "citir_yufkali_tavuklu_nohut_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-037": {
+    "baslik": "Milföy Çanağında Salata",
+    "foto": "milfoy_canaginda_salata.jpg",
+    "temsili": true
+  },
+  "meze-038": {
+    "baslik": "Yoğurtlu Kabak Mezesi",
+    "foto": "haydari.jpg",
+    "temsili": true
+  },
+  "meze-039": {
+    "baslik": "Yoğurtlu 3 Renkli Salata",
+    "foto": "yogurtlu_3_renkli_salata.jpg",
+    "temsili": true
   },
   "meze-040": {
     "baslik": "Semizotu Salatası",
@@ -687,13 +3021,182 @@
     "baslik": "Kışlık Acılı Ezme",
     "foto": "acili_ezme.jpg"
   },
+  "meze-042": {
+    "baslik": "Çıtır Salata Kasesi",
+    "foto": "citir_salata_kasesi.jpg",
+    "temsili": true
+  },
+  "meze-043": {
+    "baslik": "Kızarmış Patates Salatası",
+    "foto": "kizarmis_patates_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-044": {
+    "baslik": "Peynirli Kırmızı Biber Mezesi",
+    "foto": "peynirli_kirmizi_biber_mezesi.jpg",
+    "temsili": true
+  },
+  "meze-045": {
+    "baslik": "Yoğurtlu Mor Lahana Salatası",
+    "foto": "yogurtlu_mor_lahana_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-046": {
+    "baslik": "Pembe Sultan",
+    "foto": "pembe_sultan.jpg",
+    "temsili": true
+  },
+  "meze-047": {
+    "baslik": "Yoğurtlu Arpa Şehriye Salatası",
+    "foto": "yogurtlu_arpa_sehriye_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-048": {
+    "baslik": "Patatesli Havuçlu Toplar",
+    "foto": "patatesli_havuclu_toplar.jpg",
+    "temsili": true
+  },
+  "meze-049": {
+    "baslik": "Mercimekli Şehriye Salatası",
+    "foto": "mercimekli_sehriye_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-050": {
+    "baslik": "Patlıcan Ezme",
+    "foto": "patlican_ezme.jpg",
+    "temsili": true
+  },
+  "meze-051": {
+    "baslik": "Mantarlı Salata",
+    "foto": "mantarli_salata.jpg"
+  },
+  "meze-052": {
+    "baslik": "Köpoğlu Mezesi",
+    "foto": "kopoglu_mezesi.jpg",
+    "temsili": true
+  },
+  "meze-053": {
+    "baslik": "Yoğurtlu Patlıcanlı Erişte Salatası",
+    "foto": "yogurtlu_patlicanli_eriste_salatasi.jpg",
+    "temsili": true
+  },
   "meze-054": {
     "baslik": "Coleslaw Salatası",
-    "foto": "coleslaw_salatasi.jpg"
+    "foto": "coleslaw_salatasi_2.jpg"
+  },
+  "meze-055": {
+    "baslik": "Köz Biberli Bulgur Salatası",
+    "foto": "koz_biberli_bulgur_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-056": {
+    "baslik": "Avokado Salatası",
+    "foto": "avokado_salatasi.jpg"
+  },
+  "meze-057": {
+    "baslik": "Tart Kalıbında Yoğurtlu Patates Salatası",
+    "foto": "tart_kalibinda_yogurtlu_patates_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-058": {
+    "baslik": "Enginar Salatası",
+    "foto": "enginar_salatasi.jpg"
+  },
+  "meze-059": {
+    "baslik": "Havuçlu Makarna Salatası",
+    "foto": "havuclu_makarna_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-060": {
+    "baslik": "Peynirli Kırmızı Biber Dolması",
+    "foto": "peynirli_kirmizi_biber_dolmasi.jpg",
+    "temsili": true
   },
   "meze-061": {
     "baslik": "Avokadolu Kinoa Salatası",
     "foto": "avokadolu_kinoa_salatasi.jpg"
+  },
+  "meze-062": {
+    "baslik": "Antalya Usulü Tahinli Piyaz",
+    "foto": "antalya_piyazi.jpg"
+  },
+  "meze-063": {
+    "baslik": "Humus",
+    "foto": "humus.jpg"
+  },
+  "meze-064": {
+    "baslik": "Fava",
+    "foto": "fava.jpg"
+  },
+  "meze-065": {
+    "baslik": "Şanlıurfa Bostanası",
+    "foto": "sanliurfa_bostanasi.jpg"
+  },
+  "meze-066": {
+    "baslik": "Lor Köftesi",
+    "foto": "lor_koftesi.jpg",
+    "temsili": true
+  },
+  "meze-067": {
+    "baslik": "Cacık",
+    "foto": "cacik.jpg"
+  },
+  "meze-068": {
+    "baslik": "Muhammara",
+    "foto": "muhammara.jpg"
+  },
+  "meze-069": {
+    "baslik": "Çoban Salatası",
+    "foto": "coban_salata.jpg"
+  },
+  "meze-070": {
+    "baslik": "Ahtapot Salatası",
+    "foto": "ahtapot_salatasi.jpg"
+  },
+  "meze-071": {
+    "baslik": "Atom Mezesi",
+    "foto": "atom_mezesi.jpg",
+    "temsili": true
+  },
+  "meze-072": {
+    "baslik": "Tarama",
+    "foto": "tarama.jpg"
+  },
+  "meze-073": {
+    "baslik": "Girit Ezmesi",
+    "foto": "girit_ezmesi.jpg"
+  },
+  "meze-074": {
+    "baslik": "Deniz Börülcesi Salatası",
+    "foto": "deniz_borulcesi_salatasi.jpg"
+  },
+  "meze-075": {
+    "baslik": "Zahter Salatası",
+    "foto": "zahter_salatasi.jpg"
+  },
+  "meze-076": {
+    "baslik": "Topik",
+    "foto": "topik.jpg",
+    "temsili": true
+  },
+  "meze-077": {
+    "baslik": "Kırklareli Manca Salatası",
+    "foto": "kirklareli_manca_salatasi.jpg",
+    "temsili": true
+  },
+  "meze-078": {
+    "baslik": "Aydın Kırlı Kızartması",
+    "foto": "aydin_kirli_kizartmasi.jpg",
+    "temsili": true
+  },
+  "meze-079": {
+    "baslik": "Batırık",
+    "foto": "batirik.jpg"
+  },
+  "meze-080": {
+    "baslik": "Radika Salatası",
+    "foto": "radika_salatasi.jpg",
+    "temsili": true
   },
   "sebze-001": {
     "baslik": "Kıymalı Taze Bezelye Yemeği",
@@ -703,9 +3206,23 @@
     "baslik": "Antep Usulü Etli Taze Fasulye",
     "foto": "antep_usulu_etli_taze_fasulye.jpg"
   },
+  "sebze-003": {
+    "baslik": "Pirpirim Aşı",
+    "foto": "pirpirim_asi.jpg",
+    "temsili": true
+  },
+  "sebze-004": {
+    "baslik": "Pirinçli Kabak Yemeği",
+    "foto": "kabak_yemegi.jpg"
+  },
   "sebze-005": {
     "baslik": "Pirinçli Semizotu Yemeği",
     "foto": "pirincli_semizotu_yemegi.jpg"
+  },
+  "sebze-006": {
+    "baslik": "Patatesli Pirinç",
+    "foto": "patatesli_pirinc.jpg",
+    "temsili": true
   },
   "sebze-007": {
     "baslik": "Kabak Mücveri",
@@ -714,6 +3231,15 @@
   "sebze-008": {
     "baslik": "Karnabahar Kızartması",
     "foto": "karnabahar_kizartmasi.jpg"
+  },
+  "sebze-009": {
+    "baslik": "Fırında Patatesli Kabak Mücveri",
+    "foto": "firinda_patatesli_kabak_mucveri.jpg",
+    "temsili": true
+  },
+  "sebze-010": {
+    "baslik": "Fırında Beşamel Soslu Karnabahar",
+    "foto": "karnabahar_graten.jpg"
   },
   "sebze-011": {
     "baslik": "Pirinçli Ispanak Yemeği",
@@ -725,7 +3251,8 @@
   },
   "sebze-013": {
     "baslik": "Kabak Yemeği",
-    "foto": "kabak_yemegi.jpg"
+    "foto": "kabak_yemegi_2.jpg",
+    "temsili": true
   },
   "sebze-014": {
     "baslik": "Çıtır Patates Kızartması",
@@ -735,21 +3262,63 @@
     "baslik": "Ratatuy",
     "foto": "ratatuy.jpg"
   },
+  "sebze-016": {
+    "baslik": "Fırında Peynirli Kabak Mücveri",
+    "foto": "firinda_peynirli_kabak_mucveri.jpg",
+    "temsili": true
+  },
   "sebze-017": {
     "baslik": "Karnabahar Graten",
-    "foto": "karnabahar_graten.jpg"
+    "foto": "karnabahar_graten_2.jpg"
+  },
+  "sebze-018": {
+    "baslik": "Patatesli Havuçlu Bezelye Yemeği",
+    "foto": "bezelye_yemegi.jpg"
   },
   "sebze-019": {
     "baslik": "Etsiz Bamya Yemeği",
     "foto": "etsiz_bamya_yemegi.jpg"
   },
+  "sebze-020": {
+    "baslik": "Fırında Yoğurt Soslu Patates",
+    "foto": "firinda_yogurt_soslu_patates.jpg",
+    "temsili": true
+  },
+  "sebze-021": {
+    "baslik": "Fırında Soslu Karnabahar",
+    "foto": "firinda_soslu_karnabahar.jpg",
+    "temsili": true
+  },
+  "sebze-022": {
+    "baslik": "Fırında Pırasa Dilimleri",
+    "foto": "firinda_pirasa_dilimleri.jpg",
+    "temsili": true
+  },
   "sebze-023": {
     "baslik": "Mantar Sote",
     "foto": "mantar_sote.jpg"
   },
+  "sebze-024": {
+    "baslik": "Patates Kroket",
+    "foto": "patates_kroket.jpg"
+  },
   "sebze-025": {
     "baslik": "Kabak Spagetti",
     "foto": "kabak_spagetti.jpg"
+  },
+  "sebze-026": {
+    "baslik": "Fırında Kremalı Patates",
+    "foto": "patates_graten.jpg"
+  },
+  "sebze-027": {
+    "baslik": "Beşamel Soslu Fırında Ispanak",
+    "foto": "besamel_soslu_firinda_ispanak.jpg",
+    "temsili": true
+  },
+  "sebze-028": {
+    "baslik": "Yoğurtlu Karnabahar Kavurma",
+    "foto": "yogurtlu_karnabahar_kavurma.jpg",
+    "temsili": true
   },
   "sebze-029": {
     "baslik": "Portakallı Kereviz Yemeği",
@@ -759,17 +3328,106 @@
     "baslik": "Yelpaze Patates",
     "foto": "yelpaze_patates.jpg"
   },
+  "sebze-031": {
+    "baslik": "Ispanaklı Fırın Patates",
+    "foto": "ispanakli_firin_patates.jpg",
+    "temsili": true
+  },
+  "sebze-032": {
+    "baslik": "Patatesli Ispanak Graten",
+    "foto": "patatesli_ispanak_graten.jpg",
+    "temsili": true
+  },
+  "sebze-033": {
+    "baslik": "Yoğurtlu Semizotu Yemeği",
+    "foto": "semizotu_yogurtlu.jpg"
+  },
   "sebze-034": {
     "baslik": "Patates Graten",
-    "foto": "patates_graten.jpg"
+    "foto": "patates_graten_2.jpg"
+  },
+  "sebze-035": {
+    "baslik": "Hamursuz Patates Pizzası",
+    "foto": "hamursuz_patates_pizzasi.jpg",
+    "temsili": true
+  },
+  "sebze-036": {
+    "baslik": "Patates Mantısı",
+    "foto": "patates_mantisi.jpg"
+  },
+  "sebze-037": {
+    "baslik": "Fırında Kaşarlı Mantar",
+    "foto": "firinda_kasarli_mantar.jpg"
+  },
+  "sebze-038": {
+    "baslik": "Fırında Sebze Kebabı",
+    "foto": "firinda_sebze.jpg",
+    "temsili": true
   },
   "sebze-039": {
     "baslik": "Taze Bakla Yemeği",
     "foto": "taze_bakla_yemegi.jpg"
   },
+  "sebze-040": {
+    "baslik": "Terbiyeli Kereviz Yemeği",
+    "foto": "kereviz_yemegi.jpg"
+  },
+  "sebze-041": {
+    "baslik": "Fırında Patlıcan Graten",
+    "foto": "firinda_patlican_graten.jpg",
+    "temsili": true
+  },
+  "sebze-042": {
+    "baslik": "Tavada Patates Böreği",
+    "foto": "tavada_patates_boregi.jpg",
+    "temsili": true
+  },
+  "sebze-043": {
+    "baslik": "Pırasa Kavurması",
+    "foto": "pirasa_kavurmasi.jpg",
+    "temsili": true
+  },
   "sebze-044": {
     "baslik": "Türlü",
     "foto": "turlu.jpg"
+  },
+  "sebze-045": {
+    "baslik": "Kereviz Sapı ve Yaprağı Yemeği",
+    "foto": "kereviz_sapi_ve_yapragi_yemegi.jpg",
+    "temsili": true
+  },
+  "sebze-046": {
+    "baslik": "Fırında Kabak Dizme",
+    "foto": "firinda_kabak_dizme.jpg",
+    "temsili": true
+  },
+  "sebze-047": {
+    "baslik": "Kiremitte Kaşarlı Mantar",
+    "foto": "kiremitte_kasarli_mantar.jpg"
+  },
+  "sebze-048": {
+    "baslik": "Ayvalı Portakallı Mandalinalı Kereviz Yemeği",
+    "foto": "ayvali_portakalli_mandalinali_kereviz_yemegi.jpg"
+  },
+  "sebze-049": {
+    "baslik": "Tavada Karnabahar Sote",
+    "foto": "tavada_karnabahar_sote.jpg",
+    "temsili": true
+  },
+  "sebze-050": {
+    "baslik": "Biber Kavurması",
+    "foto": "biber_kavurmasi.jpg",
+    "temsili": true
+  },
+  "sebze-051": {
+    "baslik": "Yoğurtlu Pırasa ve Havuç Kavurması",
+    "foto": "yogurtlu_pirasa_havuc_kavurmasi.jpg",
+    "temsili": true
+  },
+  "sebze-052": {
+    "baslik": "Kabak Sinkonta",
+    "foto": "kabak_sinkonta.jpg",
+    "temsili": true
   },
   "sebze-053": {
     "baslik": "Patates Püresi",
@@ -783,6 +3441,151 @@
     "baslik": "Kırmızı Biber Yatağında Karışık Kızartma",
     "foto": "kirmizi_biber_yataginda_karisik_kizartma.jpg"
   },
+  "sebze-056": {
+    "baslik": "Kaşarlı Patates Mücveri",
+    "foto": "kasarli_patates_mucveri.jpg",
+    "temsili": true
+  },
+  "sebze-057": {
+    "baslik": "Et Tadında İstiridye Mantarı",
+    "foto": "istiridye_mantari.jpg"
+  },
+  "sebze-058": {
+    "baslik": "Rize Etli Karalahana Sarması",
+    "foto": "karalahana_sarmasi.jpg"
+  },
+  "sebze-059": {
+    "baslik": "Şımşıpe",
+    "foto": "kabak_patlican_dolmasi.jpg",
+    "temsili": true
+  },
+  "sebze-060": {
+    "baslik": "Bayburt Lor Dolması",
+    "foto": "bayburt_lor_dolmasi.jpg",
+    "temsili": true
+  },
+  "sebze-061": {
+    "baslik": "Ordu Fındık Tirmidi Kavurması",
+    "foto": "ordu_findik_tirmidi_kavurmasi.jpg",
+    "temsili": true
+  },
+  "sebze-062": {
+    "baslik": "Yumurtalı İsput",
+    "foto": "ispanakli_yumurta.jpg",
+    "temsili": true
+  },
+  "sebze-063": {
+    "baslik": "Melki Köftesi",
+    "foto": "melki_koftesi.jpg",
+    "temsili": true
+  },
+  "sebze-064": {
+    "baslik": "Zeytinyağlı Acur Dolması",
+    "foto": "zeytinyagli_acur_dolmasi.jpg",
+    "temsili": true
+  },
+  "sebze-065": {
+    "baslik": "Kıymalı Ayva Dolması",
+    "foto": "kiymali_ayva_dolmasi.jpg"
+  },
+  "sebze-066": {
+    "baslik": "Elma Dolması",
+    "foto": "elma_dolmasi.jpg"
+  },
+  "sebze-067": {
+    "baslik": "Kuru Erik Dolması",
+    "foto": "kuru_erik_dolmasi.jpg",
+    "temsili": true
+  },
+  "sebze-068": {
+    "baslik": "Tokat Efelik Dolması",
+    "foto": "tokat_efelik_dolmasi.jpg",
+    "temsili": true
+  },
+  "sebze-069": {
+    "baslik": "Etli Kabak Dolması",
+    "foto": "etli_kabak_dolmasi.jpg"
+  },
+  "sebze-070": {
+    "baslik": "Etli Patlıcan Dolması",
+    "foto": "etli_patlican_dolmasi.jpg"
+  },
+  "sebze-071": {
+    "baslik": "Etli Biber Dolması",
+    "foto": "etli_biber_dolmasi.jpg"
+  },
+  "sebze-072": {
+    "baslik": "Etli Lahana Sarması",
+    "foto": "etli_lahana_sarmasi.jpg"
+  },
+  "sebze-073": {
+    "baslik": "Etli Yaprak Sarması",
+    "foto": "etli_yaprak_sarmasi.jpg"
+  },
+  "sebze-074": {
+    "baslik": "Şalgam Dolması",
+    "foto": "salgam_dolmasi.jpg",
+    "temsili": true
+  },
+  "sebze-075": {
+    "baslik": "Ispanaklı Boranı",
+    "foto": "ispanakli_borani.jpg"
+  },
+  "sebze-076": {
+    "baslik": "Ege Usulü Ekmek Dolması",
+    "foto": "ege_usulu_ekmek_dolmasi.jpg",
+    "temsili": true
+  },
+  "sebze-077": {
+    "baslik": "Kapuska",
+    "foto": "kapuska.jpg"
+  },
+  "sebze-078": {
+    "baslik": "Bayburt Kara Pancar Yemeği",
+    "foto": "bayburt_kara_pancar_yemegi.jpg",
+    "temsili": true
+  },
+  "sebze-079": {
+    "baslik": "Yeşil Domates Yemeği",
+    "foto": "yesil_domates_yemegi.jpg",
+    "temsili": true
+  },
+  "sebze-080": {
+    "baslik": "Konya Ildız Kökü Yemeği",
+    "foto": "konya_ildiz_koku_yemegi.jpg"
+  },
+  "sebze-081": {
+    "baslik": "Aydın Şevketibostan Yemeği",
+    "foto": "aydin_sevketibostan_yemegi.jpg"
+  },
+  "sebze-082": {
+    "baslik": "Kabak Çintmesi",
+    "foto": "kabak_cintmesi.jpg"
+  },
+  "sebze-083": {
+    "baslik": "Ispanak Mücveri",
+    "foto": "ispanak_mucveri.jpg",
+    "temsili": true
+  },
+  "sebze-084": {
+    "baslik": "Taze Fasulye Mücveri",
+    "foto": "taze_fasulye_mucveri.jpg",
+    "temsili": true
+  },
+  "sebze-085": {
+    "baslik": "Yumurtalı Taze Fasulye",
+    "foto": "yumurtali_taze_fasulye.jpg",
+    "temsili": true
+  },
+  "sebze-086": {
+    "baslik": "Karalahana Ezmesi",
+    "foto": "karalahana_ezmesi.jpg",
+    "temsili": true
+  },
+  "sebze-087": {
+    "baslik": "İzmir Patlıcan Pabucağı",
+    "foto": "izmir_patlican_pabucagi.jpg"
+  },
   "tatli-001": {
     "baslik": "Aşure",
     "foto": "asure.jpg"
@@ -791,25 +3594,86 @@
     "baslik": "Sütlaç",
     "foto": "sutlac.jpg"
   },
+  "tatli-003": {
+    "baslik": "Pirinç Patlaklı Çikolatalı Atıştırmalık",
+    "foto": "brownie.jpg",
+    "temsili": true
+  },
+  "tatli-004": {
+    "baslik": "Pekmezli Kadayıflı Sütlaç",
+    "foto": "pekmezli_kadayifli_sutlac.jpg",
+    "temsili": true
+  },
+  "tatli-005": {
+    "baslik": "Kırmızı Mercimekli Çubuk Kraker",
+    "foto": "kurabiye.jpg",
+    "temsili": true
+  },
+  "tatli-006": {
+    "baslik": "Pirinç Unlu Glutensiz Islak Kek",
+    "foto": "pirinc_unlu_glutensiz_islak_kek.jpg",
+    "temsili": true
+  },
+  "tatli-007": {
+    "baslik": "Kıbrıs Tatlısı",
+    "foto": "kibris_tatlisi.jpg"
+  },
+  "tatli-008": {
+    "baslik": "Gelin Pastası",
+    "foto": "pasta.jpg",
+    "temsili": true
+  },
+  "tatli-009": {
+    "baslik": "Magnolia",
+    "foto": "magnolia.jpg"
+  },
   "tatli-010": {
     "baslik": "Fırında Sütlaç",
-    "foto": "sutlac.jpg"
+    "foto": "firinda_sutlac.jpg"
   },
   "tatli-011": {
     "baslik": "Revani",
     "foto": "revani.jpg"
   },
+  "tatli-012": {
+    "baslik": "Şekerpare",
+    "foto": "sekerpare.jpg"
+  },
+  "tatli-013": {
+    "baslik": "Muhallebili Kadayıf",
+    "foto": "muhallebili_kadayif.jpg",
+    "temsili": true
+  },
   "tatli-014": {
     "baslik": "Profiterol",
     "foto": "profiterol.jpg"
+  },
+  "tatli-015": {
+    "baslik": "Etimek Tatlısı",
+    "foto": "etimek_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-016": {
+    "baslik": "İzmir Bombası",
+    "foto": "izmir_bombasi.jpg"
   },
   "tatli-017": {
     "baslik": "Cevizli Un Helvası",
     "foto": "cevizli_un_helvasi.jpg"
   },
+  "tatli-018": {
+    "baslik": "Bisküvili Sütlü İrmik Tatlısı",
+    "foto": "muhallebi.jpg",
+    "temsili": true
+  },
   "tatli-019": {
     "baslik": "Yalancı Tavuk Göğsü",
     "foto": "tavukgogsu_tatli.jpg"
+  },
+  "tatli-020": {
+    "baslik": "Muhallebili Milföy Tatlısı",
+    "foto": "muhallebili_milfoy_tatlisi.jpg",
+    "temsili": true
   },
   "tatli-021": {
     "baslik": "Tencerede Sufle",
@@ -827,6 +3691,11 @@
     "baslik": "Güllaç",
     "foto": "gullac.jpg"
   },
+  "tatli-025": {
+    "baslik": "Yoğurt Tatlısı",
+    "foto": "yogurt_tatlisi.jpg",
+    "temsili": true
+  },
   "tatli-026": {
     "baslik": "Cevizli Ev Baklavası",
     "foto": "baklava.jpg"
@@ -835,9 +3704,28 @@
     "baslik": "San Sebastian Cheesecake",
     "foto": "san_sebastian_cheesecake.jpg"
   },
+  "tatli-028": {
+    "baslik": "Cevizli Fincan Kadayıf",
+    "foto": "kadayif.jpg"
+  },
   "tatli-029": {
     "baslik": "Vişneli Cheesecake",
     "foto": "cheesecake.jpg"
+  },
+  "tatli-030": {
+    "baslik": "Hindistan Cevizli Yaş Pasta",
+    "foto": "hindistan_cevizli_yas_pasta.jpg",
+    "temsili": true
+  },
+  "tatli-031": {
+    "baslik": "Malaga Pasta",
+    "foto": "malaga_pasta.jpg",
+    "temsili": true
+  },
+  "tatli-032": {
+    "baslik": "Süt Dilimi",
+    "foto": "sut_dilimi.jpg",
+    "temsili": true
   },
   "tatli-033": {
     "baslik": "Kedidili Tiramisu",
@@ -846,6 +3734,40 @@
   "tatli-034": {
     "baslik": "Dilber Dudağı",
     "foto": "dilber_dudagi.jpg"
+  },
+  "tatli-035": {
+    "baslik": "İçi Dolu Parmak Tatlısı",
+    "foto": "ici_dolu_parmak_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-036": {
+    "baslik": "Kumlu Pasta",
+    "foto": "kumlu_pasta.jpg",
+    "temsili": true
+  },
+  "tatli-037": {
+    "baslik": "İrmik Kesmesi Tatlısı",
+    "foto": "irmik_kesmesi_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-038": {
+    "baslik": "Ev Yapımı Çikolata Sosu",
+    "foto": "cikolata_sosu.jpg"
+  },
+  "tatli-039": {
+    "baslik": "Kedidili Bisküvili Rulo Pasta",
+    "foto": "kedidili_biskuvili_rulo_pasta.jpg",
+    "temsili": true
+  },
+  "tatli-040": {
+    "baslik": "3 Kaşık Tatlısı",
+    "foto": "3_kasik_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-041": {
+    "baslik": "Haşhaşlı Revani",
+    "foto": "hashasli_revani.jpg",
+    "temsili": true
   },
   "tatli-042": {
     "baslik": "Elmalı Portakallı Turta",
@@ -859,6 +3781,368 @@
     "baslik": "Kakaolu Chia Puding",
     "foto": "kakaolu_chia_puding.jpg"
   },
+  "tatli-045": {
+    "baslik": "Kıyır Kıyır İrmikli Tatlı",
+    "foto": "kiyir_kiyir_irmikli_tatli.jpg",
+    "temsili": true
+  },
+  "tatli-046": {
+    "baslik": "Laz Böreği",
+    "foto": "laz_boregi.jpg"
+  },
+  "tatli-047": {
+    "baslik": "Gelibolu Peynir Helvası",
+    "foto": "peynir_helvasi.jpg"
+  },
+  "tatli-048": {
+    "baslik": "Çankırı Yumurta Tatlısı",
+    "foto": "cankiri_yumurta_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-049": {
+    "baslik": "Aksaray Şeker Böreği",
+    "foto": "aksaray_seker_boregi.jpg",
+    "temsili": true
+  },
+  "tatli-050": {
+    "baslik": "Safranbolu Zerdesi",
+    "foto": "zerde.jpg"
+  },
+  "tatli-051": {
+    "baslik": "Giresun Fındıklı Kadayıf",
+    "foto": "giresun_findikli_kadayif.jpg",
+    "temsili": true
+  },
+  "tatli-052": {
+    "baslik": "Antakya Künefesi",
+    "foto": "kunefe.jpg"
+  },
+  "tatli-053": {
+    "baslik": "İzmit Pişmaniyesi",
+    "foto": "pismaniye.jpg"
+  },
+  "tatli-054": {
+    "baslik": "Erzurum Kadayıf Dolması",
+    "foto": "kadayif_dolmasi.jpg"
+  },
+  "tatli-055": {
+    "baslik": "Mersin Cezeryesi",
+    "foto": "cezerye.jpg"
+  },
+  "tatli-056": {
+    "baslik": "Bursa Kestane Şekeri",
+    "foto": "kestane_sekeri.jpg"
+  },
+  "tatli-057": {
+    "baslik": "Sivrihisar Höşmerim Tatlısı",
+    "foto": "sivrihisar_hosmerim.jpg"
+  },
+  "tatli-058": {
+    "baslik": "Urfa Şıllık Tatlısı",
+    "foto": "urfa_sillik.jpg"
+  },
+  "tatli-059": {
+    "baslik": "Maraş Dondurması",
+    "foto": "maras_dondurmasi.jpg"
+  },
+  "tatli-060": {
+    "baslik": "İzmir Lokması",
+    "foto": "izmir_lokmasi.jpg"
+  },
+  "tatli-061": {
+    "baslik": "Adana Bici Bici",
+    "foto": "adana_bici_bici.jpg"
+  },
+  "tatli-062": {
+    "baslik": "Mersin Kerebici",
+    "foto": "mersin_kerebici.jpg"
+  },
+  "tatli-063": {
+    "baslik": "Hayrabolu Tatlısı",
+    "foto": "hayrabolu_tatlisi.jpg"
+  },
+  "tatli-064": {
+    "baslik": "Afyon Kaymaklı Ekmek Kadayıfı",
+    "foto": "ekmek_kadayifi.jpg"
+  },
+  "tatli-065": {
+    "baslik": "Osmaniye Bayram Kömbesi",
+    "foto": "osmaniye_kombesi.jpg"
+  },
+  "tatli-066": {
+    "baslik": "Acıbadem Kurabiyesi",
+    "foto": "acibadem_kurabiyesi.jpg"
+  },
+  "tatli-067": {
+    "baslik": "Alaçatı Kurabiyesi",
+    "foto": "alacati_kurabiyesi.jpg"
+  },
+  "tatli-068": {
+    "baslik": "Ev Yapımı Akide Şekeri",
+    "foto": "ev_yapimi_akide_sekeri.jpg",
+    "temsili": true
+  },
+  "tatli-069": {
+    "baslik": "Badem Ezmesi",
+    "foto": "badem_ezmesi.jpg"
+  },
+  "tatli-070": {
+    "baslik": "Beze",
+    "foto": "beze.jpg"
+  },
+  "tatli-071": {
+    "baslik": "Kavala Kurabiyesi",
+    "foto": "kavala_kurabiyesi.jpg"
+  },
+  "tatli-072": {
+    "baslik": "Erzurum Demir Tatlısı",
+    "foto": "erzurum_demir_tatlisi.jpg"
+  },
+  "tatli-073": {
+    "baslik": "Eyüp Halkası",
+    "foto": "eyup_halkasi.jpg",
+    "temsili": true
+  },
+  "tatli-074": {
+    "baslik": "Gülbeşeker",
+    "foto": "gulbeseker.jpg"
+  },
+  "tatli-075": {
+    "baslik": "Halka Tatlı",
+    "foto": "halka_tatli.jpg"
+  },
+  "tatli-076": {
+    "baslik": "Lalanga",
+    "foto": "lalanga.jpg",
+    "temsili": true
+  },
+  "tatli-077": {
+    "baslik": "Kar Helvası",
+    "foto": "kar_helvasi.jpg"
+  },
+  "tatli-078": {
+    "baslik": "Kars Pastası",
+    "foto": "kars_pastasi.jpg"
+  },
+  "tatli-079": {
+    "baslik": "Kazandibi",
+    "foto": "kazandibi.jpg"
+  },
+  "tatli-080": {
+    "baslik": "Kedi Batmaz Tatlısı",
+    "foto": "kedi_batmaz_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-081": {
+    "baslik": "Keşkül",
+    "foto": "keskul.jpg"
+  },
+  "tatli-082": {
+    "baslik": "Çorum Leblebi Kurabiyesi",
+    "foto": "corum_leblebi_kurabiyesi.jpg"
+  },
+  "tatli-083": {
+    "baslik": "Ev Yapımı Lokum",
+    "foto": "lokum.jpg"
+  },
+  "tatli-084": {
+    "baslik": "Macun Şekeri",
+    "foto": "macun_sekeri.jpg"
+  },
+  "tatli-085": {
+    "baslik": "Mozaik Pasta",
+    "foto": "mozaik_pasta.jpg"
+  },
+  "tatli-086": {
+    "baslik": "Nişasta Helvası",
+    "foto": "nisasta_helvasi.jpg",
+    "temsili": true
+  },
+  "tatli-087": {
+    "baslik": "Nuriye Tatlısı",
+    "foto": "nuriye_tatlisi.jpg"
+  },
+  "tatli-088": {
+    "baslik": "Sütlü Nuriye",
+    "foto": "sutlu_nuriye.jpg"
+  },
+  "tatli-089": {
+    "baslik": "Oklava Tatlısı",
+    "foto": "oklava_tatlisi.jpg"
+  },
+  "tatli-090": {
+    "baslik": "Pandispanya",
+    "foto": "pandispanya.jpg"
+  },
+  "tatli-091": {
+    "baslik": "Sivas Sarığı Burma",
+    "foto": "sivas_sarigi_burma.jpg"
+  },
+  "tatli-092": {
+    "baslik": "Supangle",
+    "foto": "supangle.jpg"
+  },
+  "tatli-093": {
+    "baslik": "Susam Helvası",
+    "foto": "susam_helvasi.jpg"
+  },
+  "tatli-094": {
+    "baslik": "Süt Helvası",
+    "foto": "sut_helvasi.jpg"
+  },
+  "tatli-095": {
+    "baslik": "İnegöl Sütlü Kadayıf",
+    "foto": "inegol_sutlu_kadayif.jpg"
+  },
+  "tatli-096": {
+    "baslik": "Tahinli Kurabiye",
+    "foto": "tahinli_kurabiye.jpg"
+  },
+  "tatli-097": {
+    "baslik": "Trabzon Sarı Kurabiyesi",
+    "foto": "trabzon_sari_kurabiyesi.jpg"
+  },
+  "tatli-098": {
+    "baslik": "Tulumba Tatlısı",
+    "foto": "tulumba_tatlisi.jpg"
+  },
+  "tatli-099": {
+    "baslik": "Un Kurabiyesi",
+    "foto": "un_kurabiyesi.jpg"
+  },
+  "tatli-100": {
+    "baslik": "Elazığ Yassı Kadayıf",
+    "foto": "elazig_yassi_kadayif.jpg"
+  },
+  "tatli-101": {
+    "baslik": "Zırva Tatlısı",
+    "foto": "zirva_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-102": {
+    "baslik": "İrmik Helvası",
+    "foto": "irmik_helvasi.jpg"
+  },
+  "tatli-103": {
+    "baslik": "İncir Dolması",
+    "foto": "incir_dolmasi.jpg"
+  },
+  "tatli-104": {
+    "baslik": "İncir Uyutması",
+    "foto": "incir_uyutmasi.jpg"
+  },
+  "tatli-105": {
+    "baslik": "Mafiş Tatlısı",
+    "foto": "mafis_tatlisi.jpg"
+  },
+  "tatli-106": {
+    "baslik": "Muhallebi",
+    "foto": "muhallebi_2.jpg"
+  },
+  "tatli-107": {
+    "baslik": "Kabak Tatlısı",
+    "foto": "kabak_tatlisi.jpg"
+  },
+  "tatli-108": {
+    "baslik": "Ayva Tatlısı",
+    "foto": "ayva_tatlisi.jpg"
+  },
+  "tatli-109": {
+    "baslik": "Tavukgöğsü",
+    "foto": "tavukgogsu.jpg"
+  },
+  "tatli-110": {
+    "baslik": "Cevizli Sucuk",
+    "foto": "cevizli_sucuk.jpg"
+  },
+  "tatli-111": {
+    "baslik": "Muğla Saraylı Tatlısı",
+    "foto": "mugla_sarayli_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-112": {
+    "baslik": "Ayvalık Lor Tatlısı",
+    "foto": "ayvalik_lor_tatlisi.jpg"
+  },
+  "tatli-113": {
+    "baslik": "Samsa Tatlısı",
+    "foto": "samsa_tatlisi.jpg"
+  },
+  "tatli-114": {
+    "baslik": "İzmir Lor Peynirli Baklava",
+    "foto": "izmir_lor_peynirli_baklava.jpg",
+    "temsili": true
+  },
+  "tatli-115": {
+    "baslik": "Mardin Kahiye Tatlısı",
+    "foto": "mardin_kahiye_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-116": {
+    "baslik": "Malatya Kurabiyesi",
+    "foto": "malatya_kurabiyesi.jpg",
+    "temsili": true
+  },
+  "tatli-117": {
+    "baslik": "Lor Kurabiyesi",
+    "foto": "lor_kurabiyesi.jpg",
+    "temsili": true
+  },
+  "tatli-118": {
+    "baslik": "Antep Kurabiyesi",
+    "foto": "antep_kurabiyesi.jpg",
+    "temsili": true
+  },
+  "tatli-119": {
+    "baslik": "Erzurum Hurma Tatlısı",
+    "foto": "erzurum_hurma_tatlisi.jpg",
+    "temsili": true
+  },
+  "tatli-120": {
+    "baslik": "Levzine",
+    "foto": "levzine.jpg"
+  },
+  "tatli-121": {
+    "baslik": "Helatiye",
+    "foto": "helatiye.jpg"
+  },
+  "tatli-122": {
+    "baslik": "Kabak Sütlüsü",
+    "foto": "kabak_sutlusu.jpg",
+    "temsili": true
+  },
+  "tatli-123": {
+    "baslik": "Erzurum Dut Çullaması",
+    "foto": "erzurum_dut_cullamasi.jpg",
+    "temsili": true
+  },
+  "tatli-124": {
+    "baslik": "Kuru Kayısı ve Üzüm Hoşafı",
+    "foto": "hosaf.jpg"
+  },
+  "tatli-125": {
+    "baslik": "Fıstıklı Tahin Helvası",
+    "foto": "helva.jpg"
+  },
+  "tatli-126": {
+    "baslik": "Rize Pepeçurası",
+    "foto": "rize_pepecurasi.jpg"
+  },
+  "tavuk-001": {
+    "baslik": "Tavuklu Sultan Kebabı",
+    "foto": "tavuklu_sultan_kebabi.jpg",
+    "temsili": true
+  },
+  "tavuk-002": {
+    "baslik": "Tavuk Sote",
+    "foto": "tavuk_sote.jpg",
+    "temsili": true
+  },
+  "tavuk-003": {
+    "baslik": "Tavuklu Buğu Kebabı",
+    "foto": "tavuklu_bugu_kebabi.jpg",
+    "temsili": true
+  },
   "tavuk-004": {
     "baslik": "Fırında Tavuk Şiş",
     "foto": "tavuk_sis.jpg"
@@ -871,9 +4155,48 @@
     "baslik": "Çıtır Tavuk Kızartması",
     "foto": "citir_tavuk_kizartmasi.jpg"
   },
+  "tavuk-007": {
+    "baslik": "Mantarlı Tavuk Sote",
+    "foto": "mantarli_tavuk_sote.jpg",
+    "temsili": true
+  },
+  "tavuk-008": {
+    "baslik": "Fırında Tavuklu Kabak",
+    "foto": "firinda_tavuklu_kabak.jpg",
+    "temsili": true
+  },
+  "tavuk-009": {
+    "baslik": "Beşamel Soslu Tavuk",
+    "foto": "besamel_soslu_tavuk.jpg",
+    "temsili": true
+  },
   "tavuk-010": {
     "baslik": "Tavuk Fajita",
     "foto": "tavuk_fajita.jpg"
+  },
+  "tavuk-011": {
+    "baslik": "Tavuklu Krep Bohçası",
+    "foto": "tavuklu_krep.jpg",
+    "temsili": true
+  },
+  "tavuk-012": {
+    "baslik": "Yoğurtlu Marine Fırında Tavuk But",
+    "foto": "yogurtlu_marine_firinda_tavuk_but.jpg"
+  },
+  "tavuk-013": {
+    "baslik": "Patates Püresinde Tavuk Sote",
+    "foto": "patates_puresinde_tavuk_sote.jpg",
+    "temsili": true
+  },
+  "tavuk-014": {
+    "baslik": "Patates Lazanya",
+    "foto": "patates_lazanya.jpg",
+    "temsili": true
+  },
+  "tavuk-015": {
+    "baslik": "Patlıcan Lazanya (Hamursuz)",
+    "foto": "patlican_lazanya.jpg",
+    "temsili": true
   },
   "tavuk-016": {
     "baslik": "Fırında Bütün Tavuk",
@@ -883,6 +4206,29 @@
     "baslik": "Fırında Çıtır Tavuk Çubukları",
     "foto": "firinda_citir_tavuk_cubuklari.jpg"
   },
+  "tavuk-018": {
+    "baslik": "Fırında Sebzeli Tavuk",
+    "foto": "firinda_sebzeli_tavuk.jpg",
+    "temsili": true
+  },
+  "tavuk-019": {
+    "baslik": "İç Pilavlı Tavuk Dolması",
+    "foto": "ic_pilavli_tavuk_dolmasi.jpg"
+  },
+  "tavuk-020": {
+    "baslik": "Tavuk Sarma",
+    "foto": "tavuk_sarma.jpg"
+  },
+  "tavuk-021": {
+    "baslik": "Fırında Kremalı Salçalı Tavuk",
+    "foto": "firinda_kremali_salcali_tavuk.jpg",
+    "temsili": true
+  },
+  "tavuk-022": {
+    "baslik": "Patatesli Tavuk Baget",
+    "foto": "patatesli_tavuk_baget.jpg",
+    "temsili": true
+  },
   "tavuk-023": {
     "baslik": "Terbiyeli Tavuk Haşlama",
     "foto": "tavuk_yemek.jpg"
@@ -891,17 +4237,51 @@
     "baslik": "Fırında Tavuk Kanadı",
     "foto": "kanat.jpg"
   },
+  "tavuk-025": {
+    "baslik": "Tavuklu Türlü",
+    "foto": "tavuklu_turlu.jpg",
+    "temsili": true
+  },
   "tavuk-026": {
     "baslik": "Çıtır Tavuk Baget",
-    "foto": "citir_tavuk_kizartmasi.jpg"
+    "foto": "citir_tavuk_baget.jpg"
+  },
+  "tavuk-027": {
+    "baslik": "Patatesli Bezelyeli Beşamel Soslu Tavuk",
+    "foto": "patatesli_bezelyeli_besamel_soslu_tavuk.jpg",
+    "temsili": true
   },
   "tavuk-028": {
     "baslik": "Tavuklu Wrap",
     "foto": "tavuklu_wrap.jpg"
   },
+  "tavuk-029": {
+    "baslik": "Tavuklu Patates Kroket",
+    "foto": "tavuklu_patates_kroket.jpg",
+    "temsili": true
+  },
+  "tavuk-030": {
+    "baslik": "Baklavalık Yufkadan Tavuk Sarması",
+    "foto": "baklavalik_yufkadan_tavuk_sarmasi.jpg",
+    "temsili": true
+  },
   "tavuk-031": {
     "baslik": "Tavuk Tantuni",
-    "foto": "tantuni.jpg"
+    "foto": "tavuk_tantuni.jpg"
+  },
+  "tavuk-032": {
+    "baslik": "Tavuk Saç Tava",
+    "foto": "tavuk_sac_tava.jpg",
+    "temsili": true
+  },
+  "tavuk-033": {
+    "baslik": "Tavuk Butlu Topalak",
+    "foto": "tavuk_butlu_topalak.jpg",
+    "temsili": true
+  },
+  "tavuk-034": {
+    "baslik": "Ev Yapımı Tavuk Burger",
+    "foto": "tavuk_burger.jpg"
   },
   "tavuk-035": {
     "baslik": "Tavuklu Taco",
@@ -911,17 +4291,102 @@
     "baslik": "Ev Yapımı Tavuk Nugget",
     "foto": "ev_yapimi_tavuk_nugget.jpg"
   },
+  "tavuk-037": {
+    "baslik": "Kaşarlı Tavuk Nugget",
+    "foto": "kasarli_tavuk_nugget.jpg"
+  },
   "tavuk-038": {
     "baslik": "Tavuklu Nachos",
     "foto": "tavuklu_nachos.jpg"
   },
+  "tavuk-039": {
+    "baslik": "Fırında Kaşarlı Patatesli Tavuk",
+    "foto": "firinda_kasarli_patatesli_tavuk.jpg",
+    "temsili": true
+  },
+  "tavuk-040": {
+    "baslik": "Hardallı Panko Tavuk",
+    "foto": "panko_tavuk.jpg"
+  },
+  "tavuk-041": {
+    "baslik": "Cips Kaplamalı Tavuk",
+    "foto": "panko_tavuk_cubuk.jpg",
+    "temsili": true
+  },
   "tavuk-043": {
     "baslik": "Tavuklu Keşkek",
-    "foto": "keskek.jpg"
+    "foto": "tavuklu_keskek.jpg"
+  },
+  "tavuk-044": {
+    "baslik": "Hatay Usulü Tavuklu Dövme",
+    "foto": "hatay_usulu_tavuklu_dovme.jpg",
+    "temsili": true
+  },
+  "tavuk-045": {
+    "baslik": "Fırında Tavuklu Açık Biber Dolması",
+    "foto": "dolma.jpg"
+  },
+  "tavuk-046": {
+    "baslik": "Pirinç Banması",
+    "foto": "pirinc_banmasi.jpg",
+    "temsili": true
   },
   "tavuk-047": {
     "baslik": "Çin Usulü Ekşi Tatlı Tavuk",
     "foto": "cin_usulu_eksi_tatli_tavuk.jpg"
+  },
+  "tavuk-048": {
+    "baslik": "Tavuklu Arpa Şehriye Pilavı",
+    "foto": "tavuklu_arpa_sehriye_pilavi.jpg",
+    "temsili": true
+  },
+  "tavuk-049": {
+    "baslik": "Tavuklu Ankara Tava",
+    "foto": "tavuklu_ankara_tava.jpg",
+    "temsili": true
+  },
+  "tavuk-050": {
+    "baslik": "Tavuklu Mantarlı Arpa Şehriye Pilavı",
+    "foto": "tavuklu_mantarli_arpa_sehriye_pilavi.jpg",
+    "temsili": true
+  },
+  "tavuk-051": {
+    "baslik": "Tavuklu Bezelye Yemeği",
+    "foto": "etli_bezelye.jpg",
+    "temsili": true
+  },
+  "tavuk-052": {
+    "baslik": "Tavuklu Kabak Sandal",
+    "foto": "tavuklu_kabak_sandal.jpg",
+    "temsili": true
+  },
+  "tavuk-053": {
+    "baslik": "Ardahan Kaz Eti ve Bulgur Pilavı",
+    "foto": "kaz_eti_bulgur.jpg",
+    "temsili": true
+  },
+  "tavuk-054": {
+    "baslik": "Devrekani Hindi Banduması",
+    "foto": "kaz_tiridi.jpg",
+    "temsili": true
+  },
+  "tavuk-055": {
+    "baslik": "Siirt Perde Pilavı",
+    "foto": "perde_pilavi.jpg"
+  },
+  "tavuk-056": {
+    "baslik": "Ev Usulü Tavuk Döner",
+    "foto": "ev_usulu_tavuk_doner.jpg"
+  },
+  "tavuk-057": {
+    "baslik": "Tavuk Külbastı",
+    "foto": "tavuk_kulbasti.jpg",
+    "temsili": true
+  },
+  "tavuk-058": {
+    "baslik": "Mahmudiye (Ballı Tavuk)",
+    "foto": "mahmudiye.jpg",
+    "temsili": true
   },
   "zeytinyagli-001": {
     "baslik": "Zeytinyağlı Barbunya Pilaki",
@@ -929,7 +4394,16 @@
   },
   "zeytinyagli-002": {
     "baslik": "Zeytinyağlı Barbunya Yemeği",
-    "foto": "zeytinyagli_barbunya_yemegi.jpg"
+    "foto": "zeytinyagli_barbunya_yemegi_2.jpg"
+  },
+  "zeytinyagli-003": {
+    "baslik": "İç Bakla Yemeği",
+    "foto": "ic_bakla_yemegi.jpg",
+    "temsili": true
+  },
+  "zeytinyagli-004": {
+    "baslik": "Zeytinyağlı Enginar Dolması",
+    "foto": "enginar_dolmasi.jpg"
   },
   "zeytinyagli-005": {
     "baslik": "Garnitürlü Zeytinyağlı Enginar",
@@ -939,9 +4413,33 @@
     "baslik": "Zeytinyağlı Taze Fasulye",
     "foto": "taze_fasulye.jpg"
   },
+  "zeytinyagli-007": {
+    "baslik": "Zeytinyağlı Patlıcan",
+    "foto": "zeytinyagli_patlican.jpg",
+    "temsili": true
+  },
+  "zeytinyagli-008": {
+    "baslik": "Zeytinyağlı Biber Dolması",
+    "foto": "zeytinyagli_biber_dolmasi.jpg"
+  },
   "zeytinyagli-009": {
     "baslik": "Zeytinyağlı Yaprak Sarması",
     "foto": "sarma.jpg"
+  },
+  "zeytinyagli-010": {
+    "baslik": "Zeytinyağlı Brokoli Yemeği",
+    "foto": "zeytinyagli_brokoli_yemegi.jpg",
+    "temsili": true
+  },
+  "zeytinyagli-011": {
+    "baslik": "Portakallı Zeytinyağlı Brüksel Lahanası",
+    "foto": "portakalli_zeytinyagli_bruksel_lahanasi.jpg",
+    "temsili": true
+  },
+  "zeytinyagli-012": {
+    "baslik": "Girit Usulü Bezelye",
+    "foto": "girit_usulu_bezelye.jpg",
+    "temsili": true
   },
   "zeytinyagli-013": {
     "baslik": "Zeytinyağlı Lahana Dolması",
@@ -955,8 +4453,3185 @@
     "baslik": "Zeytinyağlı Kabak Çiçeği Dolması",
     "foto": "zeytinyagli_kabak_cicegi_dolmasi.jpg"
   },
+  "zeytinyagli-016": {
+    "baslik": "Ege Usulü Enginar",
+    "foto": "ege_usulu_enginar.jpg"
+  },
+  "zeytinyagli-017": {
+    "baslik": "Zeytinyağlı Girit Kabağı",
+    "foto": "zeytinyagli_girit_kabagi.jpg",
+    "temsili": true
+  },
   "zeytinyagli-018": {
     "baslik": "Antep Usulü Zeytinyağlı Kuru Dolma",
     "foto": "antep_usulu_zeytinyagli_kuru_dolma.jpg"
+  },
+  "zeytinyagli-019": {
+    "baslik": "İç Baklalı Enginar",
+    "foto": "ic_baklali_enginar.jpg"
+  },
+  "makarna-040": {
+    "baslik": "Sarımsaklı Zeytinyağlı Spagetti (Aglio e Olio)",
+    "foto": "sarimsakli_zeytinyagli_spagetti.jpg"
+  },
+  "makarna-041": {
+    "baslik": "Puttanesca Soslu Spagetti",
+    "foto": "puttanesca_soslu_spagetti.jpg"
+  },
+  "makarna-042": {
+    "baslik": "Peynirli Karabiberli Spagetti (Cacio e Pepe)",
+    "foto": "peynirli_karabiberli_spagetti.jpg"
+  },
+  "makarna-043": {
+    "baslik": "Pastırmalı Karbonara",
+    "foto": "pastirmali_karbonara.jpg"
+  },
+  "makarna-044": {
+    "baslik": "Patlıcanlı Makarna (Pasta alla Norma)",
+    "foto": "patlicanli_makarna.jpg"
+  },
+  "makarna-045": {
+    "baslik": "Sebzeli Makarna (Primavera)",
+    "foto": "sebzeli_makarna.jpg"
+  },
+  "makarna-046": {
+    "baslik": "Peynirli Ispanaklı Ravioli",
+    "foto": "peynirli_ispanakli_ravioli.jpg"
+  },
+  "makarna-047": {
+    "baslik": "Kıymalı Tortellini",
+    "foto": "kiymali_tortellini.jpg"
+  },
+  "makarna-048": {
+    "baslik": "Bezelyeli Mantarlı Orecchiette",
+    "foto": "bezelyeli_mantarli_orecchiette.jpg"
+  },
+  "makarna-049": {
+    "baslik": "Deniz Tarağı Soslu Spagetti (Vongole)",
+    "foto": "deniz_taragi_soslu_spagetti.jpg"
+  },
+  "makarna-050": {
+    "baslik": "Pastırmalı Amatriciana",
+    "foto": "pastirmali_amatriciana.jpg"
+  },
+  "makarna-051": {
+    "baslik": "Pastırmalı Gricia",
+    "foto": "pastirmali_gricia.jpg"
+  },
+  "makarna-052": {
+    "baslik": "Fasulyeli Makarna (Pasta e Fagioli)",
+    "foto": "fasulyeli_makarna.jpg"
+  },
+  "makarna-053": {
+    "baslik": "Kabaklı Spagetti (Nerano)",
+    "foto": "kabakli_spagetti.jpg"
+  },
+  "makarna-054": {
+    "baslik": "Sardalyalı Makarna",
+    "foto": "sardalyali_makarna.jpg"
+  },
+  "makarna-055": {
+    "baslik": "Pad Thai",
+    "foto": "pad_thai.jpg"
+  },
+  "makarna-056": {
+    "baslik": "Karidesli Chow Mein",
+    "foto": "karidesli_chow_mein.jpg"
+  },
+  "makarna-057": {
+    "baslik": "Yakisoba",
+    "foto": "yakisoba.jpg"
+  },
+  "makarna-058": {
+    "baslik": "Japchae (Kore Cam Eriştesi)",
+    "foto": "japchae.jpg"
+  },
+  "makarna-059": {
+    "baslik": "Dan Dan Erişte",
+    "foto": "dan_dan_eriste.jpg"
+  },
+  "makarna-060": {
+    "baslik": "Singapur Usulü Erişte",
+    "foto": "singapur_usulu_eriste.jpg"
+  },
+  "makarna-061": {
+    "baslik": "Mie Goreng",
+    "foto": "mie_goreng.jpg"
+  },
+  "makarna-062": {
+    "baslik": "Pad See Ew",
+    "foto": "pad_see_ew.jpg"
+  },
+  "makarna-063": {
+    "baslik": "Soğuk Soba Eriştesi (Zaru Soba)",
+    "foto": "soguk_soba_eristesi.jpg"
+  },
+  "makarna-064": {
+    "baslik": "Tereyağlı Spätzle",
+    "foto": "tereyagli_spatzle.jpg"
+  },
+  "makarna-065": {
+    "baslik": "Pastitsio (Fırında Kıymalı Makarna)",
+    "foto": "pastitsio.jpg"
+  },
+  "makarna-066": {
+    "baslik": "Erişteli Fırın Kugel",
+    "foto": "eristeli_firin_kugel.jpg"
+  },
+  "makarna-067": {
+    "baslik": "Deniz Ürünlü Fideuà",
+    "foto": "deniz_urunlu_fideua.jpg"
+  },
+  "makarna-068": {
+    "baslik": "Haluşki",
+    "foto": "haluski.jpg"
+  },
+  "makarna-069": {
+    "baslik": "Bún Chả",
+    "foto": "bun_cha.jpg"
+  },
+  "et-176": {
+    "baslik": "Bourguignon Usulü Dana Yahni",
+    "foto": "bourguignon_usulu_dana_yahni.jpg"
+  },
+  "et-177": {
+    "baslik": "Karabiber Soslu Biftek (Steak au Poivre)",
+    "foto": "karabiber_soslu_biftek.jpg"
+  },
+  "et-178": {
+    "baslik": "Patates Kızartmalı Biftek (Steak Frites)",
+    "foto": "patates_kizartmali_biftek.jpg"
+  },
+  "et-179": {
+    "baslik": "Beef Wellington",
+    "foto": "beef_wellington.jpg"
+  },
+  "et-180": {
+    "baslik": "Tencerede Dana Rosto (Pot Roast)",
+    "foto": "tencerede_dana_rosto.jpg"
+  },
+  "et-181": {
+    "baslik": "Macar Gulaşı",
+    "foto": "macar_gulasi.jpg"
+  },
+  "et-182": {
+    "baslik": "Viyana Şnitzeli",
+    "foto": "viyana_snitzeli.jpg"
+  },
+  "et-183": {
+    "baslik": "Sauerbraten (Ekşi Marine Dana)",
+    "foto": "sauerbraten.jpg"
+  },
+  "et-184": {
+    "baslik": "Königsberg Köftesi",
+    "foto": "konigsberg_koftesi.jpg"
+  },
+  "et-185": {
+    "baslik": "Frikadelle",
+    "foto": "frikadelle.jpg"
+  },
+  "et-186": {
+    "baslik": "Cheeseburger",
+    "foto": "cheeseburger.jpg"
+  },
+  "et-187": {
+    "baslik": "Sloppy Joe",
+    "foto": "sloppy_joe.jpg"
+  },
+  "et-188": {
+    "baslik": "Chili con Carne",
+    "foto": "chili_con_carne.jpg"
+  },
+  "et-189": {
+    "baslik": "Fırında Dana Döş (Brisket)",
+    "foto": "firinda_dana_dos.jpg"
+  },
+  "et-190": {
+    "baslik": "Philly Cheesesteak",
+    "foto": "philly_cheesesteak.jpg"
+  },
+  "et-191": {
+    "baslik": "Salisbury Steak",
+    "foto": "salisbury_steak.jpg"
+  },
+  "et-192": {
+    "baslik": "Çoban Turtası (Shepherd's Pie)",
+    "foto": "coban_turtasi.jpg"
+  },
+  "et-193": {
+    "baslik": "İrlanda Usulü Kuzu Yahni",
+    "foto": "irlanda_usulu_kuzu_yahni.jpg"
+  },
+  "et-194": {
+    "baslik": "Ossobuco",
+    "foto": "ossobuco.jpg"
+  },
+  "et-195": {
+    "baslik": "Pastırmalı Saltimbocca",
+    "foto": "pastirmali_saltimbocca.jpg"
+  },
+  "et-196": {
+    "baslik": "Floransa Usulü Biftek",
+    "foto": "floransa_usulu_biftek.jpg"
+  },
+  "et-197": {
+    "baslik": "Ton Soslu Dana (Vitello Tonnato)",
+    "foto": "ton_soslu_dana.jpg"
+  },
+  "et-198": {
+    "baslik": "Bulgogi",
+    "foto": "bulgogi.jpg"
+  },
+  "et-199": {
+    "baslik": "Galbi (Kore Usulü Dana Kaburga)",
+    "foto": "galbi.jpg"
+  },
+  "et-200": {
+    "baslik": "Brokolili Dana",
+    "foto": "brokolili_dana.jpg"
+  },
+  "et-201": {
+    "baslik": "Moğol Usulü Dana",
+    "foto": "mogol_usulu_dana.jpg"
+  },
+  "et-202": {
+    "baslik": "Rendang",
+    "foto": "rendang.jpg"
+  },
+  "et-203": {
+    "baslik": "Sallama Dana (Bò Lúc Lắc)",
+    "foto": "sallama_dana.jpg"
+  },
+  "et-204": {
+    "baslik": "Gyudon (Etli Pilav Kâsesi)",
+    "foto": "gyudon.jpg"
+  },
+  "et-205": {
+    "baslik": "Sukiyaki",
+    "foto": "sukiyaki.jpg"
+  },
+  "et-206": {
+    "baslik": "Rogan Josh",
+    "foto": "rogan_josh.jpg"
+  },
+  "tavuk-059": {
+    "baslik": "Tavuk Korma",
+    "foto": "tavuk_korma.jpg"
+  },
+  "et-207": {
+    "baslik": "Pot-au-feu",
+    "foto": "pot_au_feu.jpg"
+  },
+  "et-208": {
+    "baslik": "Tafelspitz",
+    "foto": "tafelspitz.jpg"
+  },
+  "et-209": {
+    "baslik": "Beşbarmak",
+    "foto": "besbarmak.jpg"
+  },
+  "et-210": {
+    "baslik": "Pelmeni",
+    "foto": "pelmeni.jpg"
+  },
+  "et-211": {
+    "baslik": "Hinkali",
+    "foto": "hinkali.jpg"
+  },
+  "et-212": {
+    "baslik": "Çevapçiçi",
+    "foto": "cevapcici.jpg"
+  },
+  "et-213": {
+    "baslik": "Pleskavitsa",
+    "foto": "pleskavitsa.jpg"
+  },
+  "et-214": {
+    "baslik": "Kuzu Suvlaki",
+    "foto": "kuzu_suvlaki.jpg"
+  },
+  "et-215": {
+    "baslik": "Kleftiko",
+    "foto": "kleftiko.jpg"
+  },
+  "tavuk-060": {
+    "baslik": "Tavuklu Burrito",
+    "foto": "tavuklu_burrito.jpg"
+  },
+  "et-216": {
+    "baslik": "Etli Enchilada",
+    "foto": "etli_enchilada.jpg"
+  },
+  "et-217": {
+    "baslik": "Carne Asada",
+    "foto": "carne_asada.jpg"
+  },
+  "et-218": {
+    "baslik": "Picadillo",
+    "foto": "picadillo.jpg"
+  },
+  "et-219": {
+    "baslik": "Ropa Vieja",
+    "foto": "ropa_vieja.jpg"
+  },
+  "et-220": {
+    "baslik": "Lomo Saltado",
+    "foto": "lomo_saltado.jpg"
+  },
+  "et-221": {
+    "baslik": "Mansaf",
+    "foto": "mansaf.jpg"
+  },
+  "tavuk-061": {
+    "baslik": "Limonlu Zeytinli Tavuk Tajin",
+    "foto": "limonlu_zeytinli_tavuk_tajin.jpg"
+  },
+  "et-222": {
+    "baslik": "Meşui",
+    "foto": "mesui.jpg"
+  },
+  "et-223": {
+    "baslik": "Etli Sebzeli Kuskus",
+    "foto": "etli_sebzeli_kuskus.jpg"
+  },
+  "et-224": {
+    "baslik": "Salamura Dana (Corned Beef)",
+    "foto": "salamura_dana.jpg"
+  },
+  "et-225": {
+    "baslik": "Rosto Dana (Roast Beef)",
+    "foto": "rosto_dana.jpg"
+  },
+  "et-226": {
+    "baslik": "Lancashire Hotpot",
+    "foto": "lancashire_hotpot.jpg"
+  },
+  "et-227": {
+    "baslik": "Karelya Güveci",
+    "foto": "karelya_guveci.jpg"
+  },
+  "et-228": {
+    "baslik": "Asma Yaprağında Romen Sarması (Sarmale)",
+    "foto": "asma_yapraginda_romen_sarmasi.jpg"
+  },
+  "et-229": {
+    "baslik": "Şaşlık",
+    "foto": "saslik.jpg"
+  },
+  "et-230": {
+    "baslik": "Lüle Kebap",
+    "foto": "lule_kebap.jpg"
+  },
+  "et-231": {
+    "baslik": "Çanahi",
+    "foto": "canahi.jpg"
+  },
+  "et-232": {
+    "baslik": "Piti",
+    "foto": "piti.jpg"
+  },
+  "et-233": {
+    "baslik": "Nihari",
+    "foto": "nihari.jpg"
+  },
+  "et-234": {
+    "baslik": "Haleem",
+    "foto": "haleem.jpg"
+  },
+  "et-235": {
+    "baslik": "Seekh Kebap",
+    "foto": "seekh_kebap.jpg"
+  },
+  "et-236": {
+    "baslik": "Bobotie",
+    "foto": "bobotie.jpg"
+  },
+  "corba-115": {
+    "baslik": "Shoyu Ramen",
+    "foto": "shoyu_ramen.jpg"
+  },
+  "corba-116": {
+    "baslik": "Tavuk Tempuralı Udon (Toriten Udon)",
+    "foto": "tavuk_tempurali_udon.jpg"
+  },
+  "hamur-114": {
+    "baslik": "Etli Empanada",
+    "foto": "etli_empanada.jpg"
+  },
+  "et-237": {
+    "baslik": "Flaman Usulü Dana Yahni",
+    "foto": "flaman_usulu_dana_yahni.jpg"
+  },
+  "et-238": {
+    "baslik": "Zürih Usulü Dana Sote",
+    "foto": "zurih_usulu_dana_sote.jpg"
+  },
+  "et-239": {
+    "baslik": "Hamburg Steak",
+    "foto": "hamburg_steak.jpg"
+  },
+  "et-240": {
+    "baslik": "Dana Katsu",
+    "foto": "dana_katsu.jpg"
+  },
+  "tavuk-062": {
+    "baslik": "Tavuklu Massaman Köri",
+    "foto": "tavuklu_massaman_kori.jpg"
+  },
+  "et-241": {
+    "baslik": "Panang Köri",
+    "foto": "panang_kori.jpg"
+  },
+  "et-242": {
+    "baslik": "Kare-kare",
+    "foto": "kare_kare.jpg"
+  },
+  "et-243": {
+    "baslik": "Bistek Tagalog",
+    "foto": "bistek_tagalog.jpg"
+  },
+  "et-244": {
+    "baslik": "Birria",
+    "foto": "birria.jpg"
+  },
+  "et-245": {
+    "baslik": "Barbacoa",
+    "foto": "barbacoa.jpg"
+  },
+  "et-246": {
+    "baslik": "Yumurtalı Biftek (Bife a Cavalo)",
+    "foto": "yumurtali_biftek.jpg"
+  },
+  "et-247": {
+    "baslik": "Çıtır Kaplamalı Biftek",
+    "foto": "citir_kaplamali_biftek.jpg"
+  },
+  "et-248": {
+    "baslik": "Gormeh Sebzi",
+    "foto": "gormeh_sebzi.jpg"
+  },
+  "et-249": {
+    "baslik": "Patlıcanlı Horeş",
+    "foto": "patlicanli_hores.jpg"
+  },
+  "et-250": {
+    "baslik": "Gyros Dürüm",
+    "foto": "gyros_durum.jpg"
+  },
+  "tavuk-063": {
+    "baslik": "Tavuk Tikka Masala",
+    "foto": "tavuk_tikka_masala.jpg"
+  },
+  "tavuk-064": {
+    "baslik": "Tereyağlı Tavuk (Butter Chicken)",
+    "foto": "tereyagli_tavuk.jpg"
+  },
+  "tavuk-065": {
+    "baslik": "Tandır Usulü Tavuk (Tandoori)",
+    "foto": "tandir_usulu_tavuk.jpg"
+  },
+  "tavuk-066": {
+    "baslik": "Tavuk Tikka",
+    "foto": "tavuk_tikka.jpg"
+  },
+  "tavuk-067": {
+    "baslik": "Kung Pao Tavuk",
+    "foto": "kung_pao_tavuk.jpg"
+  },
+  "tavuk-068": {
+    "baslik": "General Tso Tavuk",
+    "foto": "general_tso_tavuk.jpg"
+  },
+  "tavuk-069": {
+    "baslik": "Portakal Soslu Tavuk",
+    "foto": "portakal_soslu_tavuk.jpg"
+  },
+  "tavuk-070": {
+    "baslik": "Limon Soslu Çıtır Tavuk",
+    "foto": "limon_soslu_citir_tavuk.jpg"
+  },
+  "tavuk-071": {
+    "baslik": "Kajulu Tavuk",
+    "foto": "kajulu_tavuk.jpg"
+  },
+  "tavuk-072": {
+    "baslik": "Tavuk Teriyaki",
+    "foto": "tavuk_teriyaki.jpg"
+  },
+  "tavuk-073": {
+    "baslik": "Tavuk Katsu",
+    "foto": "tavuk_katsu.jpg"
+  },
+  "tavuk-074": {
+    "baslik": "Karaage (Japon Usulü Çıtır Tavuk)",
+    "foto": "karaage.jpg"
+  },
+  "tavuk-075": {
+    "baslik": "Oyakodon",
+    "foto": "oyakodon.jpg"
+  },
+  "tavuk-076": {
+    "baslik": "Yakitori",
+    "foto": "yakitori.jpg"
+  },
+  "tavuk-077": {
+    "baslik": "Yeşil Köri (Tavuklu)",
+    "foto": "yesil_kori.jpg"
+  },
+  "tavuk-078": {
+    "baslik": "Kırmızı Köri (Tavuklu)",
+    "foto": "kirmizi_kori.jpg"
+  },
+  "tavuk-079": {
+    "baslik": "Fesleğenli Tavuk (Pad Kra Pao)",
+    "foto": "feslegenli_tavuk.jpg"
+  },
+  "tavuk-080": {
+    "baslik": "Hainan Usulü Tavuklu Pilav",
+    "foto": "hainan_usulu_tavuklu_pilav.jpg"
+  },
+  "tavuk-081": {
+    "baslik": "Üzüm Sulu Coq au Vin",
+    "foto": "uzum_sulu_coq_au_vin.jpg"
+  },
+  "tavuk-082": {
+    "baslik": "Tavuk Marengo",
+    "foto": "tavuk_marengo.jpg"
+  },
+  "tavuk-083": {
+    "baslik": "Kiev Usulü Tavuk",
+    "foto": "kiev_usulu_tavuk.jpg"
+  },
+  "tavuk-084": {
+    "baslik": "Tavuk Parmigiana",
+    "foto": "tavuk_parmigiana.jpg"
+  },
+  "tavuk-085": {
+    "baslik": "Avcı Usulü Tavuk (Cacciatore)",
+    "foto": "avci_usulu_tavuk.jpg"
+  },
+  "tavuk-086": {
+    "baslik": "Limonlu Tavuk Piccata",
+    "foto": "limonlu_tavuk_piccata.jpg"
+  },
+  "tavuk-087": {
+    "baslik": "Çıtır Kızarmış Tavuk",
+    "foto": "citir_kizarmis_tavuk.jpg"
+  },
+  "tavuk-088": {
+    "baslik": "Buffalo Kanat",
+    "foto": "buffalo_kanat.jpg"
+  },
+  "tavuk-089": {
+    "baslik": "Tavuklu Turta (Pot Pie)",
+    "foto": "tavuklu_turta.jpg"
+  },
+  "tavuk-090": {
+    "baslik": "Hamur Köfteli Tavuk",
+    "foto": "hamur_kofteli_tavuk.jpg"
+  },
+  "bakliyat-085": {
+    "baslik": "Tavuklu Sucuklu Jambalaya",
+    "foto": "tavuklu_sucuklu_jambalaya.jpg"
+  },
+  "hamur-115": {
+    "baslik": "Kabak Çiçekli Quesadilla",
+    "foto": "kabak_cicekli_quesadilla.jpg"
+  },
+  "tavuk-091": {
+    "baslik": "Peru Usulü Kömürde Tavuk",
+    "foto": "peru_usulu_komurde_tavuk.jpg"
+  },
+  "tavuk-092": {
+    "baslik": "Doro Wat",
+    "foto": "doro_wat.jpg"
+  },
+  "tavuk-093": {
+    "baslik": "Musahan",
+    "foto": "musahan.jpg"
+  },
+  "tavuk-094": {
+    "baslik": "Paprikalı Tavuk (Paprikash)",
+    "foto": "paprikali_tavuk.jpg"
+  },
+  "tavuk-095": {
+    "baslik": "Tavuk 65",
+    "foto": "tavuk_65.jpg"
+  },
+  "tavuk-096": {
+    "baslik": "Çettinad Tavuk",
+    "foto": "cettinad_tavuk.jpg"
+  },
+  "tavuk-097": {
+    "baslik": "Kadai Tavuk",
+    "foto": "kadai_tavuk.jpg"
+  },
+  "tavuk-098": {
+    "baslik": "Mançuryan Tavuk",
+    "foto": "mancuryan_tavuk.jpg"
+  },
+  "tavuk-099": {
+    "baslik": "Zencefilli Haşlanmış Tavuk",
+    "foto": "zencefilli_haslanmis_tavuk.jpg"
+  },
+  "tavuk-100": {
+    "baslik": "Üç Bardak Tavuk",
+    "foto": "uc_bardak_tavuk.jpg"
+  },
+  "tavuk-101": {
+    "baslik": "Dak-galbi",
+    "foto": "dak_galbi.jpg"
+  },
+  "tavuk-102": {
+    "baslik": "Jerk Tavuk",
+    "foto": "jerk_tavuk.jpg"
+  },
+  "tavuk-103": {
+    "baslik": "Kremalı Tavuk (à la King)",
+    "foto": "kremali_tavuk.jpg"
+  },
+  "tavuk-104": {
+    "baslik": "Brokolili Fırın Tavuk (Divan)",
+    "foto": "brokolili_firin_tavuk.jpg"
+  },
+  "tavuk-105": {
+    "baslik": "Ayam Goreng",
+    "foto": "ayam_goreng.jpg"
+  },
+  "tavuk-106": {
+    "baslik": "Opor Ayam",
+    "foto": "opor_ayam.jpg"
+  },
+  "tavuk-107": {
+    "baslik": "Tavuk Tinga",
+    "foto": "tavuk_tinga.jpg"
+  },
+  "tavuk-108": {
+    "baslik": "Mole Soslu Tavuk",
+    "foto": "mole_soslu_tavuk.jpg"
+  },
+  "tavuk-109": {
+    "baslik": "Kremalı Tavuk Güveci",
+    "foto": "kremali_tavuk_guveci.jpg"
+  },
+  "tavuk-110": {
+    "baslik": "Çahohbili",
+    "foto": "cahohbili.jpg"
+  },
+  "corba-117": {
+    "baslik": "Samgyetang (Ginsengli Tavuk Çorbası)",
+    "foto": "samgyetang.jpg"
+  },
+  "balik-050": {
+    "baslik": "Fish and Chips",
+    "foto": "fish_and_chips.jpg"
+  },
+  "balik-051": {
+    "baslik": "Tereyağlı Dil Balığı (Meunière)",
+    "foto": "tereyagli_dil_baligi.jpg"
+  },
+  "corba-118": {
+    "baslik": "Bouillabaisse",
+    "foto": "bouillabaisse.jpg"
+  },
+  "balik-052": {
+    "baslik": "Gambas al Ajillo",
+    "foto": "gambas_al_ajillo.jpg"
+  },
+  "balik-053": {
+    "baslik": "Cioppino",
+    "foto": "cioppino.jpg"
+  },
+  "balik-054": {
+    "baslik": "Amok (Hindistan Cevizli Balık)",
+    "foto": "amok.jpg"
+  },
+  "balik-055": {
+    "baslik": "Ceviche",
+    "foto": "ceviche.jpg"
+  },
+  "balik-056": {
+    "baslik": "Balık Turtası",
+    "foto": "balik_turtasi.jpg"
+  },
+  "balik-057": {
+    "baslik": "Yengeç Köftesi",
+    "foto": "yengec_koftesi.jpg"
+  },
+  "balik-058": {
+    "baslik": "Istakoz Sandviç",
+    "foto": "istakoz_sandvic.jpg"
+  },
+  "balik-059": {
+    "baslik": "Hindistan Cevizli Karides",
+    "foto": "hindistan_cevizli_karides.jpg"
+  },
+  "balik-060": {
+    "baslik": "Gravlaks",
+    "foto": "gravlaks.jpg"
+  },
+  "balik-061": {
+    "baslik": "Balık Sandviç (Fischbrötchen)",
+    "foto": "balik_sandvic.jpg"
+  },
+  "balik-062": {
+    "baslik": "Ton Balıklı Poke",
+    "foto": "ton_balikli_poke.jpg"
+  },
+  "balik-063": {
+    "baslik": "Kızarmış Ekmekte Somon Tartar",
+    "foto": "kizarmis_ekmekte_somon_tartar.jpg"
+  },
+  "balik-064": {
+    "baslik": "Karidesli Mısır Lapası",
+    "foto": "karidesli_misir_lapasi.jpg"
+  },
+  "balik-065": {
+    "baslik": "Fırında Deniz Tarağı",
+    "foto": "firinda_deniz_taragi.jpg"
+  },
+  "balik-066": {
+    "baslik": "Midye ve Patates (Moules-frites)",
+    "foto": "midye_ve_patates.jpg"
+  },
+  "balik-067": {
+    "baslik": "Brandade",
+    "foto": "brandade.jpg"
+  },
+  "balik-068": {
+    "baslik": "Karides Satay",
+    "foto": "karides_satay.jpg"
+  },
+  "bakliyat-086": {
+    "baslik": "Kedgeree (Balıklı Köri Pilavı)",
+    "foto": "kedgeree.jpg"
+  },
+  "meze-081": {
+    "baslik": "Rollmops (Ringa Sarması)",
+    "foto": "rollmops.jpg"
+  },
+  "balik-069": {
+    "baslik": "Kızarmış Balık (Pescado Frito)",
+    "foto": "kizarmis_balik.jpg"
+  },
+  "meze-082": {
+    "baslik": "Ton Balığı Salatası",
+    "foto": "ton_baligi_salatasi.jpg"
+  },
+  "balik-070": {
+    "baslik": "Acı Soslu Yengeç",
+    "foto": "aci_soslu_yengec.jpg"
+  },
+  "balik-071": {
+    "baslik": "Karabiberli Yengeç",
+    "foto": "karabiberli_yengec.jpg"
+  },
+  "balik-072": {
+    "baslik": "Izgara Balık (Ikan Bakar)",
+    "foto": "izgara_balik.jpg"
+  },
+  "balik-073": {
+    "baslik": "Unadon (Yılan Balıklı Pilav)",
+    "foto": "unadon.jpg"
+  },
+  "balik-074": {
+    "baslik": "Escabeche (Sirkeli Balık)",
+    "foto": "escabeche.jpg"
+  },
+  "corba-119": {
+    "baslik": "Cullen Skink",
+    "foto": "cullen_skink.jpg"
+  },
+  "corba-120": {
+    "baslik": "Istakoz Bisküsü",
+    "foto": "istakoz_biskusu.jpg"
+  },
+  "corba-121": {
+    "baslik": "Uha (Rus Balık Çorbası)",
+    "foto": "uha.jpg"
+  },
+  "corba-122": {
+    "baslik": "Minestrone",
+    "foto": "minestrone.jpg"
+  },
+  "corba-123": {
+    "baslik": "Gazpacho",
+    "foto": "gazpacho.jpg"
+  },
+  "corba-124": {
+    "baslik": "Vichyssoise (Soğuk Pırasa Çorbası)",
+    "foto": "vichyssoise.jpg"
+  },
+  "corba-125": {
+    "baslik": "Tom Yum",
+    "foto": "tom_yum.jpg"
+  },
+  "corba-126": {
+    "baslik": "Tom Kha Gai",
+    "foto": "tom_kha_gai.jpg"
+  },
+  "corba-127": {
+    "baslik": "Miso Çorbası",
+    "foto": "miso_corbasi.jpg"
+  },
+  "corba-128": {
+    "baslik": "Ekşi Acı Çorba",
+    "foto": "eksi_aci_corba.jpg"
+  },
+  "hamur-116": {
+    "baslik": "Karidesli Haşlama Wonton",
+    "foto": "karidesli_haslama_wonton.jpg"
+  },
+  "corba-129": {
+    "baslik": "Yumurtalı Çin Çorbası",
+    "foto": "yumurtali_cin_corbasi.jpg"
+  },
+  "corba-130": {
+    "baslik": "Pho (Vietnam Erişte Çorbası)",
+    "foto": "pho.jpg"
+  },
+  "corba-131": {
+    "baslik": "Borş Çorbası",
+    "foto": "bors_corbasi.jpg"
+  },
+  "corba-132": {
+    "baslik": "Ribollita (Toskana Ekmek Çorbası)",
+    "foto": "ribollita.jpg"
+  },
+  "corba-133": {
+    "baslik": "Stracciatella Çorbası",
+    "foto": "stracciatella_corbasi.jpg"
+  },
+  "corba-134": {
+    "baslik": "Avgolemono (Yunan Terbiyeli Çorbası)",
+    "foto": "avgolemono.jpg"
+  },
+  "corba-135": {
+    "baslik": "Harira",
+    "foto": "harira.jpg"
+  },
+  "corba-136": {
+    "baslik": "Mulligatawny",
+    "foto": "mulligatawny.jpg"
+  },
+  "corba-137": {
+    "baslik": "Mısırlı Chowder",
+    "foto": "misirli_chowder.jpg"
+  },
+  "corba-138": {
+    "baslik": "İsveç Usulü Bezelye Çorbası ve Pankek",
+    "foto": "isvec_usulu_bezelye_corbasi_ve_pankek.jpg"
+  },
+  "corba-139": {
+    "baslik": "Solyanka",
+    "foto": "solyanka.jpg"
+  },
+  "corba-140": {
+    "baslik": "Şçi (Rus Lahana Çorbası)",
+    "foto": "sci.jpg"
+  },
+  "corba-141": {
+    "baslik": "Okroşka (Soğuk Ayranlı Çorba)",
+    "foto": "okroska.jpg"
+  },
+  "corba-142": {
+    "baslik": "Aş Reşte",
+    "foto": "as_reste.jpg"
+  },
+  "corba-143": {
+    "baslik": "Limonlu Tavuk Çorbası (Sopa de Lima)",
+    "foto": "limonlu_tavuk_corbasi.jpg"
+  },
+  "meze-083": {
+    "baslik": "Karides Kokteyli",
+    "foto": "karides_kokteyli.jpg"
+  },
+  "bakliyat-087": {
+    "baslik": "Deniz Ürünlü Paella",
+    "foto": "deniz_urunlu_paella.jpg"
+  },
+  "corba-144": {
+    "baslik": "Caldo Verde",
+    "foto": "caldo_verde.jpg"
+  },
+  "corba-145": {
+    "baslik": "Ajiaco (Kolombiya Tavuk Çorbası)",
+    "foto": "ajiaco.jpg"
+  },
+  "corba-146": {
+    "baslik": "Karidesli Sinigang",
+    "foto": "karidesli_sinigang.jpg"
+  },
+  "corba-147": {
+    "baslik": "Köri Laksa",
+    "foto": "kori_laksa.jpg"
+  },
+  "corba-148": {
+    "baslik": "Sambar",
+    "foto": "sambar.jpg"
+  },
+  "corba-149": {
+    "baslik": "Tavuklu Gumbo",
+    "foto": "tavuklu_gumbo.jpg"
+  },
+  "corba-150": {
+    "baslik": "Harço (Cevizli Gürcü Çorbası)",
+    "foto": "harco.jpg"
+  },
+  "corba-151": {
+    "baslik": "Seolleongtang (Kemik Suyu Çorbası)",
+    "foto": "seolleongtang.jpg"
+  },
+  "corba-152": {
+    "baslik": "Doenjang Jjigae",
+    "foto": "doenjang_jjigae.jpg"
+  },
+  "corba-153": {
+    "baslik": "Soto Ayam",
+    "foto": "soto_ayam.jpg"
+  },
+  "corba-154": {
+    "baslik": "Yeşil Tavuklu Pozole",
+    "foto": "yesil_tavuklu_pozole.jpg"
+  },
+  "corba-155": {
+    "baslik": "Canh Chua (Vietnam Ekşi Balık Çorbası)",
+    "foto": "canh_chua.jpg"
+  },
+  "corba-156": {
+    "baslik": "Fanesca (Ekvador Paskalya Çorbası)",
+    "foto": "fanesca.jpg"
+  },
+  "corba-157": {
+    "baslik": "Pırasalı Tavuk Çorbası (Cock-a-leekie)",
+    "foto": "pirasali_tavuk_corbasi.jpg"
+  },
+  "corba-158": {
+    "baslik": "İskoç Arpa Çorbası",
+    "foto": "iskoc_arpa_corbasi.jpg"
+  },
+  "corba-159": {
+    "baslik": "Waterzooi (Belçika Tavuk Çorbası)",
+    "foto": "waterzooi.jpg"
+  },
+  "corba-160": {
+    "baslik": "Toskana Çorbası",
+    "foto": "toskana_corbasi.jpg"
+  },
+  "corba-161": {
+    "baslik": "İtalyan Etli Yeşillik Çorbası (Minestra Maritata)",
+    "foto": "italyan_etli_yesillik_corbasi.jpg"
+  },
+  "corba-162": {
+    "baslik": "Fasolada (Yunan Fasulye Çorbası)",
+    "foto": "fasolada.jpg"
+  },
+  "hamur-117": {
+    "baslik": "Cornish Pasty (Etli Patatesli Turta)",
+    "foto": "cornish_pasty.jpg"
+  },
+  "meze-084": {
+    "baslik": "Bitterballen (Hollanda Et Kroketi)",
+    "foto": "bitterballen.jpg"
+  },
+  "sebze-088": {
+    "baslik": "Stamppot (Hollanda Sebzeli Püre ve Sosis)",
+    "foto": "stamppot.jpg"
+  },
+  "bakliyat-088": {
+    "baslik": "Tavuklu Pilav (Arroz con Pollo)",
+    "foto": "tavuklu_pilav.jpg"
+  },
+  "bakliyat-089": {
+    "baslik": "Makluba",
+    "foto": "makluba.jpg"
+  },
+  "meze-085": {
+    "baslik": "Coronation Tavuk (Körili Tavuk Salatası)",
+    "foto": "coronation_tavuk.jpg"
+  },
+  "sebze-089": {
+    "baslik": "Parmesanlı Patlıcan (Parmigiana)",
+    "foto": "parmesanli_patlican.jpg"
+  },
+  "sebze-090": {
+    "baslik": "Alman Usulü Lahana Turşusu (Sauerkraut)",
+    "foto": "alman_usulu_lahana_tursusu.jpg"
+  },
+  "sebze-091": {
+    "baslik": "Aloo Gobi (Patatesli Karnabahar)",
+    "foto": "aloo_gobi.jpg"
+  },
+  "sebze-092": {
+    "baslik": "Palak Paneer",
+    "foto": "palak_paneer.jpg"
+  },
+  "sebze-093": {
+    "baslik": "Baingan Bharta (Közlenmiş Patlıcan Yemeği)",
+    "foto": "baingan_bharta.jpg"
+  },
+  "sebze-094": {
+    "baslik": "Mapo Tofu",
+    "foto": "mapo_tofu.jpg"
+  },
+  "sebze-095": {
+    "baslik": "Fırında Taze Fasulye Güveci",
+    "foto": "firinda_taze_fasulye_guveci.jpg"
+  },
+  "sebze-096": {
+    "baslik": "Kremalı Ispanak",
+    "foto": "kremali_ispanak.jpg"
+  },
+  "sebze-097": {
+    "baslik": "Tereyağlı Haşlanmış Mısır",
+    "foto": "tereyagli_haslanmis_misir.jpg"
+  },
+  "sebze-098": {
+    "baslik": "Agedashi Tofu",
+    "foto": "agedashi_tofu.jpg"
+  },
+  "sebze-099": {
+    "baslik": "Wok'ta Sebze Sote",
+    "foto": "wok_ta_sebze_sote.jpg"
+  },
+  "sebze-100": {
+    "baslik": "Bubble and Squeak",
+    "foto": "bubble_and_squeak.jpg"
+  },
+  "sebze-101": {
+    "baslik": "Colcannon (Lahanalı Patates Püresi)",
+    "foto": "colcannon.jpg"
+  },
+  "sebze-102": {
+    "baslik": "Aligot (Peynirli Patates Püresi)",
+    "foto": "aligot.jpg"
+  },
+  "sebze-103": {
+    "baslik": "Düşes Patates",
+    "foto": "duses_patates.jpg"
+  },
+  "sebze-104": {
+    "baslik": "Poutine",
+    "foto": "poutine.jpg"
+  },
+  "sebze-105": {
+    "baslik": "Paneer Tikka",
+    "foto": "paneer_tikka.jpg"
+  },
+  "sebze-106": {
+    "baslik": "Shahi Paneer",
+    "foto": "shahi_paneer.jpg"
+  },
+  "sebze-107": {
+    "baslik": "Dum Aloo",
+    "foto": "dum_aloo.jpg"
+  },
+  "sebze-108": {
+    "baslik": "Leço (Macar Biber Yahnisi)",
+    "foto": "leco.jpg"
+  },
+  "sebze-109": {
+    "baslik": "Sırp Güveci (Đuveč)",
+    "foto": "sirp_guveci.jpg"
+  },
+  "bakliyat-090": {
+    "baslik": "Chana Masala",
+    "foto": "chana_masala.jpg"
+  },
+  "bakliyat-091": {
+    "baslik": "Dal Makhani",
+    "foto": "dal_makhani.jpg"
+  },
+  "bakliyat-092": {
+    "baslik": "Ful Medames",
+    "foto": "ful_medames.jpg"
+  },
+  "bakliyat-093": {
+    "baslik": "Tavuklu Biryani",
+    "foto": "tavuklu_biryani.jpg"
+  },
+  "bakliyat-094": {
+    "baslik": "Etli Haydarabad Biryanisi",
+    "foto": "etli_haydarabad_biryanisi.jpg"
+  },
+  "bakliyat-095": {
+    "baslik": "Jollof Pilavı",
+    "foto": "jollof_pilavi.jpg"
+  },
+  "bakliyat-096": {
+    "baslik": "Tavuklu Kızarmış Pilav (Fried Rice)",
+    "foto": "tavuklu_kizarmis_pilav.jpg"
+  },
+  "bakliyat-097": {
+    "baslik": "Nasi Goreng",
+    "foto": "nasi_goreng.jpg"
+  },
+  "bakliyat-098": {
+    "baslik": "Bibimbap",
+    "foto": "bibimbap.jpg"
+  },
+  "bakliyat-099": {
+    "baslik": "Kimchili Pilav",
+    "foto": "kimchili_pilav.jpg"
+  },
+  "zeytinyagli-020": {
+    "baslik": "Caponata",
+    "foto": "caponata.jpg"
+  },
+  "zeytinyagli-021": {
+    "baslik": "Pisto (Yumurtalı İspanyol Sebze Yahnisi)",
+    "foto": "pisto.jpg"
+  },
+  "zeytinyagli-022": {
+    "baslik": "Escalivada (Katalan Közlemesi)",
+    "foto": "escalivada.jpg"
+  },
+  "zeytinyagli-023": {
+    "baslik": "Peperonata",
+    "foto": "peperonata.jpg"
+  },
+  "zeytinyagli-024": {
+    "baslik": "Roma Usulü Enginar",
+    "foto": "roma_usulu_enginar.jpg"
+  },
+  "zeytinyagli-025": {
+    "baslik": "Ciambotta (Güney İtalya Türlüsü)",
+    "foto": "ciambotta.jpg"
+  },
+  "zeytinyagli-026": {
+    "baslik": "Acapsandali (Gürcü Sebze Yahnisi)",
+    "foto": "acapsandali.jpg"
+  },
+  "meze-086": {
+    "baslik": "Patatas Bravas",
+    "foto": "patatas_bravas.jpg"
+  },
+  "kahvalti-058": {
+    "baslik": "İspanyol Omleti (Tortilla Española)",
+    "foto": "ispanyol_omleti.jpg"
+  },
+  "meze-087": {
+    "baslik": "Sebze Pakora",
+    "foto": "sebze_pakora.jpg"
+  },
+  "hamur-118": {
+    "baslik": "Samosa",
+    "foto": "samosa.jpg"
+  },
+  "meze-088": {
+    "baslik": "Fırında Dolgulu Mantar",
+    "foto": "firinda_dolgulu_mantar.jpg"
+  },
+  "meze-089": {
+    "baslik": "Mirza Gasemi",
+    "foto": "mirza_gasemi.jpg"
+  },
+  "kahvalti-059": {
+    "baslik": "Zakuska (Romen Sebze Ezmesi)",
+    "foto": "zakuska.jpg"
+  },
+  "kahvalti-060": {
+    "baslik": "Ayvar (Közlenmiş Biber Ezmesi)",
+    "foto": "ayvar.jpg"
+  },
+  "meze-090": {
+    "baslik": "Arancini",
+    "foto": "arancini.jpg"
+  },
+  "bakliyat-100": {
+    "baslik": "Müceddere (Mercimekli Pilav)",
+    "foto": "muceddere.jpg"
+  },
+  "bakliyat-101": {
+    "baslik": "Koşari",
+    "foto": "kosari.jpg"
+  },
+  "bakliyat-102": {
+    "baslik": "Kiçdi (Mercimekli Hint Lapası)",
+    "foto": "kicdi.jpg"
+  },
+  "bakliyat-103": {
+    "baslik": "Gallo Pinto (Fasulyeli Pilav)",
+    "foto": "gallo_pinto.jpg"
+  },
+  "bakliyat-104": {
+    "baslik": "Kırmızı Fasulyeli Pilav",
+    "foto": "kirmizi_fasulyeli_pilav.jpg"
+  },
+  "bakliyat-105": {
+    "baslik": "Hoppin' John (Börülceli Pilav)",
+    "foto": "hoppin_john.jpg"
+  },
+  "bakliyat-106": {
+    "baslik": "Rajma (Hint Usulü Barbunya)",
+    "foto": "rajma.jpg"
+  },
+  "bakliyat-107": {
+    "baslik": "Domates Soslu Fasulye (Baked Beans)",
+    "foto": "domates_soslu_fasulye.jpg"
+  },
+  "bakliyat-108": {
+    "baslik": "Kuzu Etli Cassoulet",
+    "foto": "kuzu_etli_cassoulet.jpg"
+  },
+  "bakliyat-109": {
+    "baslik": "Onigiri (Japon Pilav Topu)",
+    "foto": "onigiri.jpg"
+  },
+  "bakliyat-110": {
+    "baslik": "Omurice (Omletli Pilav)",
+    "foto": "omurice.jpg"
+  },
+  "bakliyat-111": {
+    "baslik": "Katsudon",
+    "foto": "katsudon.jpg"
+  },
+  "bakliyat-112": {
+    "baslik": "Tavuklu Congee (Pirinç Lapası)",
+    "foto": "tavuklu_congee.jpg"
+  },
+  "tatli-127": {
+    "baslik": "Kırmızı Fasulyeli Zongzi",
+    "foto": "kirmizi_fasulyeli_zongzi.jpg"
+  },
+  "bakliyat-113": {
+    "baslik": "Küba Usulü Domatesli Pilav",
+    "foto": "kuba_usulu_domatesli_pilav.jpg"
+  },
+  "bakliyat-114": {
+    "baslik": "Kabil Pilavı",
+    "foto": "kabil_pilavi.jpg"
+  },
+  "bakliyat-115": {
+    "baslik": "Tahdig (Çıtır Tabanlı İran Pilavı)",
+    "foto": "tahdig.jpg"
+  },
+  "bakliyat-116": {
+    "baslik": "Kızılcıklı Pilav (Zereşk Polo)",
+    "foto": "kizilcikli_pilav.jpg"
+  },
+  "bakliyat-117": {
+    "baslik": "Tavuk Mandi",
+    "foto": "tavuk_mandi.jpg"
+  },
+  "bakliyat-118": {
+    "baslik": "Mecbus",
+    "foto": "mecbus.jpg"
+  },
+  "bakliyat-119": {
+    "baslik": "Bezelyeli Pilav (Arroz con Gandules)",
+    "foto": "bezelyeli_pilav.jpg"
+  },
+  "bakliyat-120": {
+    "baslik": "Fasulyeli Hindistan Cevizli Pilav",
+    "foto": "fasulyeli_hindistan_cevizli_pilav.jpg"
+  },
+  "bakliyat-121": {
+    "baslik": "Feijão Tropeiro (Brezilya Fasulye Kavurması)",
+    "foto": "feijao_tropeiro.jpg"
+  },
+  "bakliyat-122": {
+    "baslik": "Frijoles Charros (Kovboy Fasulyesi)",
+    "foto": "frijoles_charros.jpg"
+  },
+  "bakliyat-123": {
+    "baslik": "Frijoles Refritos (Fasulye Ezmesi)",
+    "foto": "frijoles_refritos.jpg"
+  },
+  "bakliyat-124": {
+    "baslik": "Meksika Pilavı",
+    "foto": "meksika_pilavi.jpg"
+  },
+  "bakliyat-125": {
+    "baslik": "Hindistan Cevizli Pilav",
+    "foto": "hindistan_cevizli_pilav.jpg"
+  },
+  "bakliyat-126": {
+    "baslik": "Limonlu Pilav (Hint Usulü)",
+    "foto": "limonlu_pilav.jpg"
+  },
+  "bakliyat-127": {
+    "baslik": "Kimyonlu Pilav (Jeera Rice)",
+    "foto": "kimyonlu_pilav.jpg"
+  },
+  "meze-091": {
+    "baslik": "Supplì (Roma Usulü Pirinç Kroketi)",
+    "foto": "suppli.jpg"
+  },
+  "hamur-119": {
+    "baslik": "Calzone",
+    "foto": "calzone.jpg"
+  },
+  "hamur-120": {
+    "baslik": "Focaccia",
+    "foto": "focaccia.jpg"
+  },
+  "meze-092": {
+    "baslik": "Domatesli Bruschetta",
+    "foto": "domatesli_bruschetta.jpg"
+  },
+  "hamur-121": {
+    "baslik": "Pastırmalı Kiş Loren",
+    "foto": "pastirmali_kis_loren.jpg"
+  },
+  "kahvalti-061": {
+    "baslik": "Croque Monsieur",
+    "foto": "croque_monsieur.jpg"
+  },
+  "tatli-128": {
+    "baslik": "Galette des Rois (Bademli Kral Pastası)",
+    "foto": "galette_des_rois.jpg"
+  },
+  "hamur-122": {
+    "baslik": "Pretzel (Bretzel)",
+    "foto": "pretzel.jpg"
+  },
+  "hamur-123": {
+    "baslik": "Soğanlı Turta (Zwiebelkuchen)",
+    "foto": "soganli_turta.jpg"
+  },
+  "hamur-124": {
+    "baslik": "Baget Ekmek",
+    "foto": "baget_ekmek.jpg"
+  },
+  "kahvalti-062": {
+    "baslik": "Brioş",
+    "foto": "brios.jpg"
+  },
+  "hamur-125": {
+    "baslik": "Sarımsaklı Naan",
+    "foto": "sarimsakli_naan.jpg"
+  },
+  "hamur-126": {
+    "baslik": "Paratha",
+    "foto": "paratha.jpg"
+  },
+  "hamur-127": {
+    "baslik": "Çapati",
+    "foto": "capati.jpg"
+  },
+  "meze-093": {
+    "baslik": "Sebzeli Bahar Rulosu",
+    "foto": "sebzeli_bahar_rulosu.jpg"
+  },
+  "hamur-128": {
+    "baslik": "Etli Baozi (Buharda Çörek)",
+    "foto": "etli_baozi.jpg"
+  },
+  "hamur-129": {
+    "baslik": "Jiaozi (Çin Mantısı)",
+    "foto": "jiaozi.jpg"
+  },
+  "hamur-130": {
+    "baslik": "Mandu (Kore Mantısı)",
+    "foto": "mandu.jpg"
+  },
+  "hamur-131": {
+    "baslik": "Momo (Nepal Mantısı)",
+    "foto": "momo.jpg"
+  },
+  "hamur-132": {
+    "baslik": "Stromboli (Rulo Pizza)",
+    "foto": "stromboli.jpg"
+  },
+  "hamur-133": {
+    "baslik": "Piadina",
+    "foto": "piadina.jpg"
+  },
+  "hamur-134": {
+    "baslik": "Panzerotti",
+    "foto": "panzerotti.jpg"
+  },
+  "hamur-135": {
+    "baslik": "İmeruli Haçapuri",
+    "foto": "imeruli_hacapuri.jpg"
+  },
+  "hamur-136": {
+    "baslik": "Piroşki",
+    "foto": "piroski.jpg"
+  },
+  "kahvalti-063": {
+    "baslik": "Scone",
+    "foto": "scone.jpg"
+  },
+  "kahvalti-064": {
+    "baslik": "İngiliz Muffini",
+    "foto": "ingiliz_muffini.jpg"
+  },
+  "kahvalti-065": {
+    "baslik": "Amerikan Bisküvi Ekmeği",
+    "foto": "amerikan_biskuvi_ekmegi.jpg"
+  },
+  "kahvalti-066": {
+    "baslik": "Club Sandviç",
+    "foto": "club_sandvic.jpg"
+  },
+  "kahvalti-067": {
+    "baslik": "Dana Sosisli Hot Dog",
+    "foto": "dana_sosisli_hot_dog.jpg"
+  },
+  "kahvalti-068": {
+    "baslik": "Bánh Mì",
+    "foto": "banh_mi.jpg"
+  },
+  "hamur-137": {
+    "baslik": "Margherita Pizza",
+    "foto": "margherita_pizza.jpg"
+  },
+  "hamur-138": {
+    "baslik": "Chicago Usulü Derin Pizza",
+    "foto": "chicago_usulu_derin_pizza.jpg"
+  },
+  "hamur-139": {
+    "baslik": "Sicilya Pizzası (Sfincione)",
+    "foto": "sicilya_pizzasi.jpg"
+  },
+  "hamur-140": {
+    "baslik": "Ciabatta",
+    "foto": "ciabatta.jpg"
+  },
+  "hamur-141": {
+    "baslik": "Taralli (Halka Kraker)",
+    "foto": "taralli.jpg"
+  },
+  "meze-094": {
+    "baslik": "Tavuklu Vol-au-vent",
+    "foto": "tavuklu_vol_au_vent.jpg"
+  },
+  "meze-095": {
+    "baslik": "Gougère (Peynirli Profiterol)",
+    "foto": "gougere.jpg"
+  },
+  "hamur-142": {
+    "baslik": "Pissaladière (Soğanlı Nis Pizzası)",
+    "foto": "pissaladiere.jpg"
+  },
+  "hamur-143": {
+    "baslik": "Bierock (Kıymalı Lahanalı Çörek)",
+    "foto": "bierock.jpg"
+  },
+  "hamur-144": {
+    "baslik": "Pierogi (Patatesli Peynirli Leh Mantısı)",
+    "foto": "pierogi.jpg"
+  },
+  "hamur-145": {
+    "baslik": "Lorlu Vareniki (Ukrayna Mantısı)",
+    "foto": "lorlu_vareniki.jpg"
+  },
+  "hamur-146": {
+    "baslik": "Belyaş (Kıymalı Kızarmış Çörek)",
+    "foto": "belyas.jpg"
+  },
+  "hamur-147": {
+    "baslik": "Zahterli Mennuş",
+    "foto": "zahterli_mennus.jpg"
+  },
+  "hamur-148": {
+    "baslik": "Kıymalı Fatayer",
+    "foto": "kiymali_fatayer.jpg"
+  },
+  "hamur-149": {
+    "baslik": "Un Tortilla",
+    "foto": "un_tortilla.jpg"
+  },
+  "hamur-150": {
+    "baslik": "Tavuklu Tamale",
+    "foto": "tavuklu_tamale.jpg"
+  },
+  "kahvalti-069": {
+    "baslik": "Peynirli Arepa",
+    "foto": "peynirli_arepa.jpg"
+  },
+  "hamur-151": {
+    "baslik": "Pupusa",
+    "foto": "pupusa.jpg"
+  },
+  "kahvalti-070": {
+    "baslik": "Peynirli Ekmek Topları (Pão de Queijo)",
+    "foto": "peynirli_ekmek_toplari.jpg"
+  },
+  "hamur-152": {
+    "baslik": "Chimichanga",
+    "foto": "chimichanga.jpg"
+  },
+  "hamur-153": {
+    "baslik": "Okonomiyaki",
+    "foto": "okonomiyaki.jpg"
+  },
+  "hamur-154": {
+    "baslik": "Pajeon (Yeşil Soğanlı Kore Gözlemesi)",
+    "foto": "pajeon.jpg"
+  },
+  "hamur-155": {
+    "baslik": "Puri (Kabaran Hint Ekmeği)",
+    "foto": "puri.jpg"
+  },
+  "hamur-156": {
+    "baslik": "Bhatura (Balon Ekmek)",
+    "foto": "bhatura.jpg"
+  },
+  "meze-096": {
+    "baslik": "Kaçori Chaat",
+    "foto": "kacori_chaat.jpg"
+  },
+  "hamur-157": {
+    "baslik": "Sosis Rulo",
+    "foto": "sosis_rulo.jpg"
+  },
+  "hamur-158": {
+    "baslik": "Pumpernickel (Çavdar Ekmeği)",
+    "foto": "pumpernickel.jpg"
+  },
+  "kahvalti-071": {
+    "baslik": "Kaiser Ekmek",
+    "foto": "kaiser_ekmek.jpg"
+  },
+  "kahvalti-072": {
+    "baslik": "Idli (Buharda Pirinç Keki)",
+    "foto": "idli.jpg"
+  },
+  "kahvalti-073": {
+    "baslik": "Pastırmalı Benedict Yumurta",
+    "foto": "pastirmali_benedict_yumurta.jpg"
+  },
+  "kahvalti-074": {
+    "baslik": "Huevos Rancheros",
+    "foto": "huevos_rancheros.jpg"
+  },
+  "kahvalti-075": {
+    "baslik": "Avokado Tost",
+    "foto": "avokado_tost.jpg"
+  },
+  "kahvalti-076": {
+    "baslik": "Yoğurtlu Ev Yapımı Granola",
+    "foto": "yogurtlu_ev_yapimi_granola.jpg"
+  },
+  "kahvalti-077": {
+    "baslik": "Sütlü Yulaf Lapası",
+    "foto": "sutlu_yulaf_lapasi.jpg"
+  },
+  "kahvalti-078": {
+    "baslik": "Soslu Kahvaltılık Burrito",
+    "foto": "soslu_kahvaltilik_burrito.jpg"
+  },
+  "kahvalti-079": {
+    "baslik": "Tamagoyaki (Japon Rulo Omleti)",
+    "foto": "tamagoyaki.jpg"
+  },
+  "kahvalti-080": {
+    "baslik": "Chilaquiles",
+    "foto": "chilaquiles.jpg"
+  },
+  "kahvalti-081": {
+    "baslik": "Fırın Pankeki (Dutch Baby)",
+    "foto": "firin_pankeki.jpg"
+  },
+  "tatli-129": {
+    "baslik": "Kaiserschmarrn (İmparator Pankeki)",
+    "foto": "kaiserschmarrn.jpg"
+  },
+  "kahvalti-082": {
+    "baslik": "Ekmek İçinde Yumurta",
+    "foto": "ekmek_icinde_yumurta.jpg"
+  },
+  "meze-097": {
+    "baslik": "Dolgulu Yumurta",
+    "foto": "dolgulu_yumurta.jpg"
+  },
+  "meze-098": {
+    "baslik": "İskoç Yumurtası",
+    "foto": "iskoc_yumurtasi.jpg"
+  },
+  "meze-099": {
+    "baslik": "Yumurta Salatası",
+    "foto": "yumurta_salatasi.jpg"
+  },
+  "kahvalti-083": {
+    "baslik": "Domates Soslu Yumurta (Uova in Purgatorio)",
+    "foto": "domates_soslu_yumurta.jpg"
+  },
+  "kahvalti-084": {
+    "baslik": "Köylü Kahvaltısı (Bauernfrühstück)",
+    "foto": "koylu_kahvaltisi.jpg"
+  },
+  "kahvalti-085": {
+    "baslik": "Strammer Max",
+    "foto": "strammer_max.jpg"
+  },
+  "kahvalti-086": {
+    "baslik": "Yumurtalı Kahvaltı Sandviçi",
+    "foto": "yumurtali_kahvalti_sandvici.jpg"
+  },
+  "kahvalti-087": {
+    "baslik": "Crumpet",
+    "foto": "crumpet.jpg"
+  },
+  "kahvalti-088": {
+    "baslik": "Sirniki (Lorlu Pankek)",
+    "foto": "sirniki.jpg"
+  },
+  "kahvalti-089": {
+    "baslik": "Tereyağlı Karabuğday Lapası (Kaşa)",
+    "foto": "tereyagli_karabugday_lapasi.jpg"
+  },
+  "kahvalti-090": {
+    "baslik": "Upma (Sebzeli İrmik)",
+    "foto": "upma.jpg"
+  },
+  "kahvalti-091": {
+    "baslik": "Uttapam (Sebzeli Hint Pankeki)",
+    "foto": "uttapam.jpg"
+  },
+  "kahvalti-092": {
+    "baslik": "Gyeran-jjim (Kore Usulü Buharda Yumurta)",
+    "foto": "gyeran_jjim.jpg"
+  },
+  "meze-100": {
+    "baslik": "Chawanmushi (Japon Yumurta Muhallebisi)",
+    "foto": "chawanmushi.jpg"
+  },
+  "kahvalti-093": {
+    "baslik": "Migas (Sucuklu Ekmek Kavurması)",
+    "foto": "migas.jpg"
+  },
+  "kahvalti-094": {
+    "baslik": "Domatesli Ekmek (Pan con Tomate)",
+    "foto": "domatesli_ekmek.jpg"
+  },
+  "meze-101": {
+    "baslik": "Sezar Salata",
+    "foto": "sezar_salata.jpg"
+  },
+  "meze-102": {
+    "baslik": "Yunan Salatası (Horiatiki)",
+    "foto": "yunan_salatasi.jpg"
+  },
+  "meze-103": {
+    "baslik": "Caprese Salata",
+    "foto": "caprese_salata.jpg"
+  },
+  "meze-104": {
+    "baslik": "Niçoise Salata",
+    "foto": "nicoise_salata.jpg"
+  },
+  "meze-105": {
+    "baslik": "Waldorf Salata",
+    "foto": "waldorf_salata.jpg"
+  },
+  "meze-106": {
+    "baslik": "Cobb Salata",
+    "foto": "cobb_salata.jpg"
+  },
+  "meze-107": {
+    "baslik": "Fattuş",
+    "foto": "fattus.jpg"
+  },
+  "meze-108": {
+    "baslik": "Panzanella (Toskana Ekmek Salatası)",
+    "foto": "panzanella.jpg"
+  },
+  "meze-109": {
+    "baslik": "Gado-gado (Fıstık Soslu Endonezya Salatası)",
+    "foto": "gado_gado.jpg"
+  },
+  "meze-110": {
+    "baslik": "Guakamole",
+    "foto": "guakamole.jpg"
+  },
+  "meze-111": {
+    "baslik": "Rus Salatası (Olivier)",
+    "foto": "rus_salatasi.jpg"
+  },
+  "meze-112": {
+    "baslik": "Pancarlı Vinegret Salatası",
+    "foto": "pancarli_vinegret_salatasi.jpg"
+  },
+  "meze-113": {
+    "baslik": "Kürk Altında Ringa (Şuba)",
+    "foto": "kurk_altinda_ringa.jpg"
+  },
+  "meze-114": {
+    "baslik": "Taco Salata",
+    "foto": "taco_salata.jpg"
+  },
+  "meze-115": {
+    "baslik": "Tapenade (Provence Zeytin Ezmesi)",
+    "foto": "tapenade.jpg"
+  },
+  "meze-116": {
+    "baslik": "Romesco Sos",
+    "foto": "romesco_sos.jpg"
+  },
+  "meze-117": {
+    "baslik": "Chimichurri",
+    "foto": "chimichurri.jpg"
+  },
+  "balik-075": {
+    "baslik": "Skordalia ile Morina Tava",
+    "foto": "skordalia_ile_morina_tava.jpg"
+  },
+  "meze-118": {
+    "baslik": "Dana Etli Larb (Laab)",
+    "foto": "dana_etli_larb.jpg"
+  },
+  "meze-119": {
+    "baslik": "Vietnam Yaz Rulosu (Gỏi Cuốn)",
+    "foto": "vietnam_yaz_rulosu.jpg"
+  },
+  "meze-120": {
+    "baslik": "Burrata ve Çeri Domates",
+    "foto": "burrata_ve_ceri_domates.jpg"
+  },
+  "meze-121": {
+    "baslik": "Dana Carpaccio",
+    "foto": "dana_carpaccio.jpg"
+  },
+  "meze-122": {
+    "baslik": "Otlu Peynirli Crostini",
+    "foto": "otlu_peynirli_crostini.jpg"
+  },
+  "meze-123": {
+    "baslik": "Mozzarella Çubukları",
+    "foto": "mozzarella_cubuklari.jpg"
+  },
+  "meze-124": {
+    "baslik": "Soğan Halkası",
+    "foto": "sogan_halkasi.jpg"
+  },
+  "meze-125": {
+    "baslik": "Dolgulu Jalapeno",
+    "foto": "dolgulu_jalapeno.jpg"
+  },
+  "meze-126": {
+    "baslik": "Dakos (Girit Arpa Peksimeti Salatası)",
+    "foto": "dakos.jpg"
+  },
+  "tatli-130": {
+    "baslik": "Karamel Soslu Panna Cotta",
+    "foto": "karamel_soslu_panna_cotta.jpg"
+  },
+  "tatli-131": {
+    "baslik": "Cannoli",
+    "foto": "cannoli.jpg"
+  },
+  "tatli-132": {
+    "baslik": "Affogato",
+    "foto": "affogato.jpg"
+  },
+  "tatli-133": {
+    "baslik": "Krem Brüle",
+    "foto": "krem_brule.jpg"
+  },
+  "tatli-134": {
+    "baslik": "Krem Karamel",
+    "foto": "krem_karamel.jpg"
+  },
+  "tatli-135": {
+    "baslik": "Çikolatalı Mus",
+    "foto": "cikolatali_mus.jpg"
+  },
+  "tatli-136": {
+    "baslik": "Çikolatalı Ekler",
+    "foto": "cikolatali_ekler.jpg"
+  },
+  "tatli-137": {
+    "baslik": "Fransız Makaronu",
+    "foto": "fransiz_makaronu.jpg"
+  },
+  "tatli-138": {
+    "baslik": "Madlen Keki",
+    "foto": "madlen_keki.jpg"
+  },
+  "tatli-139": {
+    "baslik": "Tarte Tatin (Ters Elmalı Tart)",
+    "foto": "tarte_tatin.jpg"
+  },
+  "tatli-140": {
+    "baslik": "Paris-Brest",
+    "foto": "paris_brest.jpg"
+  },
+  "tatli-141": {
+    "baslik": "Kara Orman Pastası",
+    "foto": "kara_orman_pastasi.jpg"
+  },
+  "tatli-142": {
+    "baslik": "Elmalı Strudel",
+    "foto": "elmali_strudel.jpg"
+  },
+  "tatli-143": {
+    "baslik": "Arı Sokması Pastası (Bienenstich)",
+    "foto": "ari_sokmasi_pastasi.jpg"
+  },
+  "tatli-144": {
+    "baslik": "Berliner (Reçelli Alman Pişisi)",
+    "foto": "berliner.jpg"
+  },
+  "tatli-145": {
+    "baslik": "Lebkuchen (Nürnberg Baharatlı Kurabiyesi)",
+    "foto": "lebkuchen.jpg"
+  },
+  "tatli-146": {
+    "baslik": "Stollen (Alman Yılbaşı Çöreği)",
+    "foto": "stollen.jpg"
+  },
+  "tatli-147": {
+    "baslik": "Amerikan Elmalı Turta",
+    "foto": "amerikan_elmali_turta.jpg"
+  },
+  "tatli-148": {
+    "baslik": "Cevizli Turta (Pekan Pie)",
+    "foto": "cevizli_turta.jpg"
+  },
+  "tatli-149": {
+    "baslik": "Bal Kabaklı Turta",
+    "foto": "bal_kabakli_turta.jpg"
+  },
+  "tatli-150": {
+    "baslik": "Muzlu Kek (Banana Bread)",
+    "foto": "muzlu_kek.jpg"
+  },
+  "tatli-151": {
+    "baslik": "Damla Çikolatalı Kurabiye",
+    "foto": "damla_cikolatali_kurabiye.jpg"
+  },
+  "tatli-152": {
+    "baslik": "Kırmızı Kadife Pasta",
+    "foto": "kirmizi_kadife_pasta.jpg"
+  },
+  "tatli-153": {
+    "baslik": "Misket Limonlu Turta (Key Lime Pie)",
+    "foto": "misket_limonlu_turta.jpg"
+  },
+  "tatli-154": {
+    "baslik": "Şekerli Glazürlü Donut",
+    "foto": "sekerli_glazurlu_donut.jpg"
+  },
+  "tatli-155": {
+    "baslik": "Damla Çikolatalı Kakaolu Muffin",
+    "foto": "damla_cikolatali_kakaolu_muffin.jpg"
+  },
+  "tatli-156": {
+    "baslik": "Vanilyalı ve Kakaolu Cupcake",
+    "foto": "vanilyali_ve_kakaolu_cupcake.jpg"
+  },
+  "tatli-157": {
+    "baslik": "Kinako Şekerli Mochi (Japon Pirinç Keki)",
+    "foto": "kinako_sekerli_mochi.jpg"
+  },
+  "tatli-158": {
+    "baslik": "Dorayaki (Kırmızı Fasulyeli Japon Pankeki)",
+    "foto": "dorayaki.jpg"
+  },
+  "tatli-159": {
+    "baslik": "Mangolu Yapışkan Pirinç",
+    "foto": "mangolu_yapiskan_pirinc.jpg"
+  },
+  "tatli-160": {
+    "baslik": "Gulab Jamun",
+    "foto": "gulab_jamun.jpg"
+  },
+  "tatli-161": {
+    "baslik": "Rasgulla (Şerbetli Peynir Topları)",
+    "foto": "rasgulla.jpg"
+  },
+  "tatli-162": {
+    "baslik": "Gajar ka Halwa (Hint Usulü Havuç Helvası)",
+    "foto": "gajar_ka_halwa.jpg"
+  },
+  "tatli-163": {
+    "baslik": "Sıcak Çikolatalı Churros",
+    "foto": "sicak_cikolatali_churros.jpg"
+  },
+  "tatli-164": {
+    "baslik": "Üç Sütlü Kek (Tres Leches)",
+    "foto": "uc_sutlu_kek.jpg"
+  },
+  "tatli-165": {
+    "baslik": "Çikolata Kaplı Alfajor",
+    "foto": "cikolata_kapli_alfajor.jpg"
+  },
+  "tatli-166": {
+    "baslik": "Brigadeiro (Brezilya Çikolata Topları)",
+    "foto": "brigadeiro.jpg"
+  },
+  "tatli-167": {
+    "baslik": "Pastel de Nata (Portekiz Muhallebili Tartı)",
+    "foto": "pastel_de_nata.jpg"
+  },
+  "tatli-168": {
+    "baslik": "Krema Katalana",
+    "foto": "krema_katalana.jpg"
+  },
+  "tatli-169": {
+    "baslik": "Meyveli Pavlova",
+    "foto": "meyveli_pavlova.jpg"
+  },
+  "tatli-170": {
+    "baslik": "Eton Mess (Çilekli Kırık Beze)",
+    "foto": "eton_mess.jpg"
+  },
+  "tatli-171": {
+    "baslik": "Hurmalı Karamelli Puding (Sticky Toffee)",
+    "foto": "hurmali_karamelli_puding.jpg"
+  },
+  "tatli-172": {
+    "baslik": "Tereyağlı Ekmek Pudingi",
+    "foto": "tereyagli_ekmek_pudingi.jpg"
+  },
+  "tatli-173": {
+    "baslik": "İskoç Tereyağlı Kurabiyesi (Shortbread)",
+    "foto": "iskoc_tereyagli_kurabiyesi.jpg"
+  },
+  "tatli-174": {
+    "baslik": "Victoria Pastası",
+    "foto": "victoria_pastasi.jpg"
+  },
+  "tatli-175": {
+    "baslik": "Fındıklı Semifreddo",
+    "foto": "findikli_semifreddo.jpg"
+  },
+  "tatli-176": {
+    "baslik": "Sicilya Kasatası (Cassata)",
+    "foto": "sicilya_kasatasi.jpg"
+  },
+  "tatli-177": {
+    "baslik": "Sfogliatella (Napoli Deniz Kabuğu Tatlısı)",
+    "foto": "sfogliatella.jpg"
+  },
+  "tatli-178": {
+    "baslik": "Zeppole di San Giuseppe",
+    "foto": "zeppole_di_san_giuseppe.jpg"
+  },
+  "tatli-179": {
+    "baslik": "Bademli Biscotti (Cantucci)",
+    "foto": "bademli_biscotti.jpg"
+  },
+  "tatli-180": {
+    "baslik": "Amaretti (İtalyan Badem Kurabiyesi)",
+    "foto": "amaretti.jpg"
+  },
+  "tatli-181": {
+    "baslik": "Panettone (İtalyan Yılbaşı Çöreği)",
+    "foto": "panettone.jpg"
+  },
+  "tatli-182": {
+    "baslik": "Torta Caprese (Unsuz Çikolatalı Bademli Kek)",
+    "foto": "torta_caprese.jpg"
+  },
+  "tatli-183": {
+    "baslik": "Sacher Pastası",
+    "foto": "sacher_pastasi.jpg"
+  },
+  "tatli-184": {
+    "baslik": "Linzer Tart",
+    "foto": "linzer_tart.jpg"
+  },
+  "tatli-185": {
+    "baslik": "Germknödel (Haşhaşlı Buharda Çörek)",
+    "foto": "germknodel.jpg"
+  },
+  "tatli-186": {
+    "baslik": "Dampfnudel (Buharlı Tatlı Çörek)",
+    "foto": "dampfnudel.jpg"
+  },
+  "tatli-187": {
+    "baslik": "Kırmızı Meyve Pelteği (Rote Grütze)",
+    "foto": "kirmizi_meyve_peltegi.jpg"
+  },
+  "tatli-188": {
+    "baslik": "Tuna Dalgası Keki (Donauwelle)",
+    "foto": "tuna_dalgasi_keki.jpg"
+  },
+  "tatli-189": {
+    "baslik": "Frankfurt Taç Pastası (Frankfurter Kranz)",
+    "foto": "frankfurt_tac_pastasi.jpg"
+  },
+  "tatli-190": {
+    "baslik": "Mozaik Kek (Marmorkuchen)",
+    "foto": "mozaik_kek.jpg"
+  },
+  "tatli-191": {
+    "baslik": "Erikli Kek (Zwetschgenkuchen)",
+    "foto": "erikli_kek.jpg"
+  },
+  "tatli-192": {
+    "baslik": "Vanilyalı Hilal Kurabiye (Vanillekipferl)",
+    "foto": "vanilyali_hilal_kurabiye.jpg"
+  },
+  "tatli-193": {
+    "baslik": "Boston Kremalı Pasta",
+    "foto": "boston_kremali_pasta.jpg"
+  },
+  "tatli-194": {
+    "baslik": "Banana Split",
+    "foto": "banana_split.jpg"
+  },
+  "tatli-195": {
+    "baslik": "Canelé (Bordeaux Karamelize Keki)",
+    "foto": "canele.jpg"
+  },
+  "tatli-196": {
+    "baslik": "Kayısılı Kıtırlı Kek (Streuselkuchen)",
+    "foto": "kayisili_kitirli_kek.jpg"
+  },
+  "tatli-197": {
+    "baslik": "Sıkma Kurabiye (Spritzgebäck)",
+    "foto": "sikma_kurabiye.jpg"
+  },
+  "tatli-198": {
+    "baslik": "Pound Kek (Tereyağlı Baton Kek)",
+    "foto": "pound_kek.jpg"
+  },
+  "tatli-199": {
+    "baslik": "Kakaolu Melek Keki (Angel Food Cake)",
+    "foto": "kakaolu_melek_keki.jpg"
+  },
+  "tatli-200": {
+    "baslik": "Amerikan Vişneli Turta (Cherry Pie)",
+    "foto": "amerikan_visneli_turta.jpg"
+  },
+  "tatli-201": {
+    "baslik": "Kıtırlı Yaban Mersinli Turta",
+    "foto": "kitirli_yaban_mersinli_turta.jpg"
+  },
+  "tatli-202": {
+    "baslik": "Böğürtlenli Cobbler",
+    "foto": "bogurtlenli_cobbler.jpg"
+  },
+  "tatli-203": {
+    "baslik": "Elmalı Crisp (Apple Crisp)",
+    "foto": "elmali_crisp.jpg"
+  },
+  "tatli-204": {
+    "baslik": "Tarçınlı Şekerli Kurabiye (Snickerdoodle)",
+    "foto": "tarcinli_sekerli_kurabiye.jpg"
+  },
+  "tatli-205": {
+    "baslik": "Yulaflı Üzümlü Kurabiye",
+    "foto": "yulafli_uzumlu_kurabiye.jpg"
+  },
+  "tatli-206": {
+    "baslik": "Fıstık Ezmeli Kurabiye",
+    "foto": "fistik_ezmeli_kurabiye.jpg"
+  },
+  "tatli-207": {
+    "baslik": "Blondie (Beyaz Çikolatalı Kare)",
+    "foto": "blondie.jpg"
+  },
+  "tatli-208": {
+    "baslik": "S'more (Marşmelovlu Bisküvi)",
+    "foto": "s_more.jpg"
+  },
+  "tatli-209": {
+    "baslik": "Muzlu Bisküvili Puding (Banana Pudding)",
+    "foto": "muzlu_biskuvili_puding.jpg"
+  },
+  "tatli-210": {
+    "baslik": "Whoopie Pie (Kremalı Kakaolu Kurabiye)",
+    "foto": "whoopie_pie.jpg"
+  },
+  "tatli-211": {
+    "baslik": "Limonlu Bar (Lemon Bars)",
+    "foto": "limonlu_bar.jpg"
+  },
+  "tatli-212": {
+    "baslik": "Amerikan Usulü Çikolatalı Katlı Pasta",
+    "foto": "amerikan_usulu_cikolatali_katli_pasta.jpg"
+  },
+  "tatli-213": {
+    "baslik": "Financier (Bademli Fransız Keki)",
+    "foto": "financier.jpg"
+  },
+  "tatli-214": {
+    "baslik": "Far Breton (Kuru Erikli Fırın Tatlısı)",
+    "foto": "far_breton.jpg"
+  },
+  "tatli-215": {
+    "baslik": "Kouign-amann (Karamelli Tereyağlı Çörek)",
+    "foto": "kouign_amann.jpg"
+  },
+  "tatli-216": {
+    "baslik": "Palmiye Kurabiye (Palmier)",
+    "foto": "palmiye_kurabiye.jpg"
+  },
+  "tatli-217": {
+    "baslik": "Çikolatalı Kruvasan (Pain au Chocolat)",
+    "foto": "cikolatali_kruvasan.jpg"
+  },
+  "tatli-218": {
+    "baslik": "Portakal Soslu Krep (Crêpe Suzette)",
+    "foto": "portakal_soslu_krep.jpg"
+  },
+  "makarna-070": {
+    "baslik": "Köfteli Spagetti (Spaghetti and Meatballs)",
+    "foto": "kofteli_spagetti.jpg"
+  },
+  "corba-163": {
+    "baslik": "Deniz Taraklı Chowder (New England Usulü)",
+    "foto": "deniz_tarakli_chowder.jpg"
+  },
+  "sebze-110": {
+    "baslik": "Akordeon Patates (Hasselback)",
+    "foto": "akordeon_patates.jpg"
+  },
+  "bakliyat-128": {
+    "baslik": "Mantarlı Risotto",
+    "foto": "mantarli_risotto.jpg"
+  },
+  "makarna-071": {
+    "baslik": "Alp Usulü Patatesli Makarna (Älplermagronen)",
+    "foto": "alp_usulu_patatesli_makarna.jpg"
+  },
+  "makarna-072": {
+    "baslik": "Cincinnati Usulü Chili Soslu Spagetti",
+    "foto": "cincinnati_usulu_chili_soslu_spagetti.jpg"
+  },
+  "makarna-073": {
+    "baslik": "Ton Balıklı Fırın Makarna (Tuna Casserole)",
+    "foto": "ton_balikli_firin_makarna.jpg"
+  },
+  "makarna-074": {
+    "baslik": "Timballo (Fırında Kat Kat Makarna)",
+    "foto": "timballo.jpg"
+  },
+  "tatli-219": {
+    "baslik": "Alman Lorlu Keki (Käsekuchen)",
+    "foto": "alman_lorlu_keki.jpg"
+  },
+  "tatli-220": {
+    "baslik": "Fransız Limonlu Tartı (Tarte au Citron)",
+    "foto": "fransiz_limonlu_tarti.jpg"
+  },
+  "tatli-221": {
+    "baslik": "Yüzen Ada (Île Flottante)",
+    "foto": "yuzen_ada.jpg"
+  },
+  "tatli-222": {
+    "baslik": "Pot de Crème (Kavanozda Çikolatalı Krema)",
+    "foto": "pot_de_creme.jpg"
+  },
+  "tatli-223": {
+    "baslik": "Religieuse (Çikolatalı Kremalı İki Katlı Pof)",
+    "foto": "religieuse.jpg"
+  },
+  "tatli-224": {
+    "baslik": "Opera Pastası (Kahveli Çikolatalı Katlı Pasta)",
+    "foto": "opera_pastasi.jpg"
+  },
+  "tatli-225": {
+    "baslik": "Fraisier (Çilekli Kremalı Fransız Pastası)",
+    "foto": "fraisier.jpg"
+  },
+  "tatli-226": {
+    "baslik": "Dondurmalı Mochi",
+    "foto": "dondurmali_mochi.jpg"
+  },
+  "tatli-227": {
+    "baslik": "Castella (Japon Ballı Pandispanyası)",
+    "foto": "castella.jpg"
+  },
+  "tatli-228": {
+    "baslik": "Taiyaki (Balık Şeklinde Fasulye Dolgulu Kek)",
+    "foto": "taiyaki.jpg"
+  },
+  "tatli-229": {
+    "baslik": "Mitarashi Dango (Tatlı Soya Soslu Pirinç Topları)",
+    "foto": "mitarashi_dango.jpg"
+  },
+  "tatli-230": {
+    "baslik": "Hotteok (Kore Esmer Şekerli Pankeki)",
+    "foto": "hotteok.jpg"
+  },
+  "tatli-231": {
+    "baslik": "Patbingsu (Kırmızı Fasulyeli Kar Buzu Tatlısı)",
+    "foto": "patbingsu.jpg"
+  },
+  "tatli-232": {
+    "baslik": "Hong Kong Yumurtalı Tart (Dan Tat)",
+    "foto": "hong_kong_yumurtali_tart.jpg"
+  },
+  "tatli-233": {
+    "baslik": "Ay Keki (Lotuslu Çin Bayram Keki)",
+    "foto": "ay_keki.jpg"
+  },
+  "tatli-234": {
+    "baslik": "Tangyuan (Susam Dolgulu Pirinç Topları)",
+    "foto": "tangyuan.jpg"
+  },
+  "tatli-235": {
+    "baslik": "Matka Kulfi (Toprak Kapta Hint Dondurması)",
+    "foto": "matka_kulfi.jpg"
+  },
+  "tatli-236": {
+    "baslik": "Motichoor Laddu (Hint Nohut Unu Topları)",
+    "foto": "motichoor_laddu.jpg"
+  },
+  "tatli-237": {
+    "baslik": "Barfi (Hint Süt Tatlısı)",
+    "foto": "barfi.jpg"
+  },
+  "tatli-238": {
+    "baslik": "Shrikhand (Safranlı Süzme Yoğurt Tatlısı)",
+    "foto": "shrikhand.jpg"
+  },
+  "tatli-239": {
+    "baslik": "Sopapilla (Tarçınlı Şekerli Kızarmış Hamur)",
+    "foto": "sopapilla.jpg"
+  },
+  "tatli-240": {
+    "baslik": "Ev Yapımı Dulce de Leche (Süt Karameli)",
+    "foto": "ev_yapimi_dulce_de_leche.jpg"
+  },
+  "tatli-241": {
+    "baslik": "Quindim (Hindistan Cevizli Yumurtalı Puding)",
+    "foto": "quindim.jpg"
+  },
+  "tatli-242": {
+    "baslik": "Polvorón (Ağızda Dağılan Bademli Kurabiye)",
+    "foto": "polvoron.jpg"
+  },
+  "tatli-243": {
+    "baslik": "Natillas (İspanyol Tarçınlı Kreması)",
+    "foto": "natillas.jpg"
+  },
+  "tatli-244": {
+    "baslik": "Tarta de Santiago (Galiçya Bademli Keki)",
+    "foto": "tarta_de_santiago.jpg"
+  },
+  "tatli-245": {
+    "baslik": "Bolo de Arroz (Portekiz Pirinç Unlu Keki)",
+    "foto": "bolo_de_arroz.jpg"
+  },
+  "tatli-246": {
+    "baslik": "Melomakarona (Ballı Cevizli Yunan Kurabiyesi)",
+    "foto": "melomakarona.jpg"
+  },
+  "tatli-247": {
+    "baslik": "Mamul (Hurmalı Cevizli İrmik Kurabiyesi)",
+    "foto": "mamul.jpg"
+  },
+  "tatli-248": {
+    "baslik": "Ümmü Ali (Mısır Usulü Sütlü Milföy Tatlısı)",
+    "foto": "ummu_ali.jpg"
+  },
+  "tatli-249": {
+    "baslik": "Faludeh (İran Gül Sulu Erişte Şerbeti)",
+    "foto": "faludeh.jpg"
+  },
+  "tatli-250": {
+    "baslik": "Gez (İsfahan Fıstıklı Nugası)",
+    "foto": "gez.jpg"
+  },
+  "tatli-251": {
+    "baslik": "Şekerbura (Azerbaycan Cevizli Bayram Böreği)",
+    "foto": "sekerbura.jpg"
+  },
+  "tatli-252": {
+    "baslik": "Medovik (Rus Ballı Katlı Pastası)",
+    "foto": "medovik.jpg"
+  },
+  "tatli-253": {
+    "baslik": "Elmalı Pirog (Rus Elma Turtası)",
+    "foto": "elmali_pirog.jpg"
+  },
+  "tatli-254": {
+    "baslik": "Kakaolu Babka (Burgu Çörek)",
+    "foto": "kakaolu_babka.jpg"
+  },
+  "tatli-255": {
+    "baslik": "Dobos Pastası (Karamel Kapaklı Macar Pastası)",
+    "foto": "dobos_pastasi.jpg"
+  },
+  "tatli-256": {
+    "baslik": "Baca Keki (Kürtőskalács)",
+    "foto": "baca_keki.jpg"
+  },
+  "tatli-257": {
+    "baslik": "Rigó Jancsi (Çikolatalı Kremalı Macar Küp Pastası)",
+    "foto": "rigo_jancsi.jpg"
+  },
+  "tatli-258": {
+    "baslik": "Krempita (Kremalı Balkan Milföy Pastası)",
+    "foto": "krempita.jpg"
+  },
+  "tatli-259": {
+    "baslik": "Tufahija (Cevizli Haşlanmış Elma Tatlısı)",
+    "foto": "tufahija.jpg"
+  },
+  "tatli-260": {
+    "baslik": "İsveç Tarçınlı Çöreği (Kanelbulle)",
+    "foto": "isvec_tarcinli_coregi.jpg"
+  },
+  "tatli-261": {
+    "baslik": "Semla (Bademli Kremalı Kakuleli Çörek)",
+    "foto": "semla.jpg"
+  },
+  "tatli-262": {
+    "baslik": "Ebleskiver (Danimarka Top Pankeki)",
+    "foto": "ebleskiver.jpg"
+  },
+  "tatli-263": {
+    "baslik": "Danimarka Çöreği (Kremalı Wienerbrød)",
+    "foto": "danimarka_coregi.jpg"
+  },
+  "tatli-264": {
+    "baslik": "Stroopwafel (Karamelli Hollanda Gofreti)",
+    "foto": "stroopwafel.jpg"
+  },
+  "tatli-265": {
+    "baslik": "Poffertjes (Hollanda Mini Pankekleri)",
+    "foto": "poffertjes.jpg"
+  },
+  "tatli-266": {
+    "baslik": "Spekülos Kurabiye (Baharatlı Kalıp Kurabiye)",
+    "foto": "spekulos_kurabiye.jpg"
+  },
+  "tatli-267": {
+    "baslik": "Liège Waffle (İnci Şekerli Mayalı Waffle)",
+    "foto": "liege_waffle.jpg"
+  },
+  "tatli-268": {
+    "baslik": "Lamington (Hindistan Cevizli Çikolatalı Küp Kek)",
+    "foto": "lamington.jpg"
+  },
+  "tatli-269": {
+    "baslik": "Anzac Kurabiyesi (Yulaflı Hindistan Cevizli Kurabiye)",
+    "foto": "anzac_kurabiyesi.jpg"
+  },
+  "tatli-270": {
+    "baslik": "Nanaimo Bar (Pişmeyen Üç Katlı Kanada Tatlısı)",
+    "foto": "nanaimo_bar.jpg"
+  },
+  "tatli-271": {
+    "baslik": "Tereyağlı Tart (Kanada Butter Tart)",
+    "foto": "tereyagli_tart.jpg"
+  },
+  "tatli-272": {
+    "baslik": "Beignet (New Orleans Pudra Şekerli Pişi)",
+    "foto": "beignet.jpg"
+  },
+  "tatli-273": {
+    "baslik": "Karamelli Muz (Bananas Foster)",
+    "foto": "karamelli_muz.jpg"
+  },
+  "tatli-274": {
+    "baslik": "Fırında Dondurma (Baked Alaska)",
+    "foto": "firinda_dondurma.jpg"
+  },
+  "tatli-275": {
+    "baslik": "Fıstık Ezmeli Fudge (Yumuşak Karamel Şekerleme)",
+    "foto": "fistik_ezmeli_fudge.jpg"
+  },
+  "tatli-276": {
+    "baslik": "Tereyağlı Toffee (İngiliz Karamel Şekerlemesi)",
+    "foto": "tereyagli_toffee.jpg"
+  },
+  "tatli-277": {
+    "baslik": "Trifle (İngiliz Katlı Meyveli Kup Tatlısı)",
+    "foto": "trifle.jpg"
+  },
+  "tatli-278": {
+    "baslik": "Elmalı Böğürtlenli Crumble (Kıtırlı Meyve Tatlısı)",
+    "foto": "elmali_bogurtlenli_crumble.jpg"
+  },
+  "tatli-279": {
+    "baslik": "Jaffa Kek (Portakal Jöleli Çikolatalı Mini Kek)",
+    "foto": "jaffa_kek.jpg"
+  },
+  "tatli-280": {
+    "baslik": "Battenberg Kek (Badem Ezmesi Kaplı Damalı Kek)",
+    "foto": "battenberg_kek.jpg"
+  },
+  "tatli-281": {
+    "baslik": "Bakewell Tart (Ahududu Reçelli Bademli Tart)",
+    "foto": "bakewell_tart.jpg"
+  },
+  "tatli-282": {
+    "baslik": "Banoffee Turta (Muzlu Karamelli Turta)",
+    "foto": "banoffee_turta.jpg"
+  },
+  "tatli-283": {
+    "baslik": "Yaz Pudingi (Meyve Suyunda Bekleyen Ekmek Tatlısı)",
+    "foto": "yaz_pudingi.jpg"
+  },
+  "tatli-284": {
+    "baslik": "Çikolata Trüf",
+    "foto": "cikolata_truf.jpg"
+  },
+  "tatli-285": {
+    "baslik": "Floransa Kurabiyesi (Florentine)",
+    "foto": "floransa_kurabiyesi.jpg"
+  },
+  "tatli-286": {
+    "baslik": "Zuccotto (Floransa Kubbe Pastası)",
+    "foto": "zuccotto.jpg"
+  },
+  "tatli-287": {
+    "baslik": "Büyükanne Tartı (Torta della Nonna)",
+    "foto": "buyukanne_tarti.jpg"
+  },
+  "tatli-288": {
+    "baslik": "Reçelli Crostata (İtalyan Kafesli Tart)",
+    "foto": "recelli_crostata.jpg"
+  },
+  "tatli-289": {
+    "baslik": "Bomboloni (Kremalı İtalyan Pişisi)",
+    "foto": "bomboloni.jpg"
+  },
+  "tatli-290": {
+    "baslik": "Maritozzo (Kremalı Roma Çöreği)",
+    "foto": "maritozzo.jpg"
+  },
+  "tatli-291": {
+    "baslik": "Portakallı Baba (Şerbetli Napoli Keki)",
+    "foto": "portakalli_baba.jpg"
+  },
+  "tatli-292": {
+    "baslik": "Pandoro (Verona Yıldız Çöreği)",
+    "foto": "pandoro.jpg"
+  },
+  "tatli-293": {
+    "baslik": "Struffoli (Ballı Napoli Lokmaları)",
+    "foto": "struffoli.jpg"
+  },
+  "tatli-294": {
+    "baslik": "Limonlu Granita (Sicilya Buzlu Tatlısı)",
+    "foto": "limonlu_granita.jpg"
+  },
+  "tatli-295": {
+    "baslik": "Çilekli Sorbe",
+    "foto": "cilekli_sorbe.jpg"
+  },
+  "makarna-075": {
+    "baslik": "Nohutlu Makarna (Pasta e Ceci)",
+    "foto": "nohutlu_makarna.jpg"
+  },
+  "makarna-076": {
+    "baslik": "Soğanlı Etli Makarna (Genovese Usulü)",
+    "foto": "soganli_etli_makarna.jpg"
+  },
+  "makarna-077": {
+    "baslik": "Balkabaklı Tortelli (Adaçaylı Tereyağıyla)",
+    "foto": "balkabakli_tortelli.jpg"
+  },
+  "makarna-078": {
+    "baslik": "Ispanaklı Lorlu Gnudi (Domates Soslu)",
+    "foto": "ispanakli_lorlu_gnudi.jpg"
+  },
+  "makarna-079": {
+    "baslik": "İrmikli Fırın Gnocchi (Alla Romana)",
+    "foto": "irmikli_firin_gnocchi.jpg"
+  },
+  "makarna-080": {
+    "baslik": "Passatelli (Et Suyunda Galeta Unlu Makarna)",
+    "foto": "passatelli.jpg"
+  },
+  "makarna-081": {
+    "baslik": "Dana Sucuklu Malloreddus (Sardinya Makarnası)",
+    "foto": "dana_sucuklu_malloreddus.jpg"
+  },
+  "makarna-082": {
+    "baslik": "Kuzulu Arpa Şehriye Güveci (Giouvetsi)",
+    "foto": "kuzulu_arpa_sehriye_guveci.jpg"
+  },
+  "makarna-083": {
+    "baslik": "Schupfnudeln (Lahana Turşulu Patates Eriştesi)",
+    "foto": "schupfnudeln.jpg"
+  },
+  "makarna-084": {
+    "baslik": "Dana Etli Maultaschen (Et Suyunda Svabya Mantısı)",
+    "foto": "dana_etli_maultaschen.jpg"
+  },
+  "makarna-085": {
+    "baslik": "Lorlu Makarna (Túrós Csusza)",
+    "foto": "lorlu_makarna.jpg"
+  },
+  "makarna-086": {
+    "baslik": "Karidesli Char Kway Teow (Malezya Usulü Geniş Pirinç Eriştesi)",
+    "foto": "karidesli_char_kway_teow.jpg"
+  },
+  "makarna-087": {
+    "baslik": "Karidesli Hokkien Mee (Sambal Soslu Erişte)",
+    "foto": "karidesli_hokkien_mee.jpg"
+  },
+  "makarna-088": {
+    "baslik": "Mee Siam (Tatlı Ekşi Soslu Pirinç Eriştesi)",
+    "foto": "mee_siam.jpg"
+  },
+  "makarna-089": {
+    "baslik": "Mee Rebus (Tatlı Patates Soslu Erişte)",
+    "foto": "mee_rebus.jpg"
+  },
+  "makarna-090": {
+    "baslik": "Tavuklu Khao Soi (Kuzey Tayland Köri Eriştesi)",
+    "foto": "tavuklu_khao_soi.jpg"
+  },
+  "makarna-091": {
+    "baslik": "Pad Kee Mao (Acı Fesleğenli Geniş Erişte)",
+    "foto": "pad_kee_mao.jpg"
+  },
+  "makarna-092": {
+    "baslik": "Rad Na (Soslu Geniş Pirinç Eriştesi)",
+    "foto": "rad_na.jpg"
+  },
+  "makarna-093": {
+    "baslik": "Mi Quang (Karidesli Tavuklu Zerdeçallı Erişte)",
+    "foto": "mi_quang.jpg"
+  },
+  "makarna-094": {
+    "baslik": "Biangbiang Erişte (Kızgın Yağlı Geniş Çin Eriştesi)",
+    "foto": "biangbiang_eriste.jpg"
+  },
+  "makarna-095": {
+    "baslik": "Liangpi (Soğuk Hamur Eriştesi)",
+    "foto": "liangpi.jpg"
+  },
+  "makarna-096": {
+    "baslik": "Dana Kıymalı Zhajiangmian (Pekin Usulü Soslu Erişte)",
+    "foto": "dana_kiymali_zhajiangmian.jpg"
+  },
+  "makarna-097": {
+    "baslik": "Wuhan Susamlı Erişte (Re Gan Mian)",
+    "foto": "wuhan_susamli_eriste.jpg"
+  },
+  "makarna-098": {
+    "baslik": "Kıymalı Cam Erişte (Ağaca Tırmanan Karıncalar)",
+    "foto": "kiymali_cam_eriste.jpg"
+  },
+  "makarna-099": {
+    "baslik": "Dana Etli Chow Fun (Kanton Usulü Geniş Erişte)",
+    "foto": "dana_etli_chow_fun.jpg"
+  },
+  "makarna-100": {
+    "baslik": "Naengmyeon (Kore Soğuk Et Sulu Eriştesi)",
+    "foto": "naengmyeon.jpg"
+  },
+  "makarna-101": {
+    "baslik": "Jajangmyeon (Siyah Fasulye Soslu Kore Eriştesi)",
+    "foto": "jajangmyeon.jpg"
+  },
+  "makarna-102": {
+    "baslik": "Bibim Guksu (Acı Soslu Soğuk Erişte)",
+    "foto": "bibim_guksu.jpg"
+  },
+  "makarna-103": {
+    "baslik": "Mie Ayam (Endonezya Usulü Tavuklu Erişte)",
+    "foto": "mie_ayam.jpg"
+  },
+  "makarna-104": {
+    "baslik": "Pancit (Filipin Usulü Sebzeli Tavuklu Erişte)",
+    "foto": "pancit.jpg"
+  },
+  "makarna-105": {
+    "baslik": "Chili Mac (Kıymalı Fasulyeli Makarna)",
+    "foto": "chili_mac.jpg"
+  },
+  "makarna-106": {
+    "baslik": "Karayip Usulü Makarna Böreği (Macaroni Pie)",
+    "foto": "karayip_usulu_makarna_boregi.jpg"
+  },
+  "makarna-107": {
+    "baslik": "Chicken Riggies (Acılı Kremalı Tavuklu Rigatoni)",
+    "foto": "chicken_riggies.jpg"
+  },
+  "makarna-108": {
+    "baslik": "Tteokbokki (Acı Soslu Pirinç Keki)",
+    "foto": "tteokbokki.jpg"
+  },
+  "et-251": {
+    "baslik": "Hardal Soslu Biftek (Steak Diane)",
+    "foto": "hardal_soslu_biftek.jpg"
+  },
+  "et-252": {
+    "baslik": "Chateaubriand (Bearnez Soslu Bonfile Rosto)",
+    "foto": "chateaubriand.jpg"
+  },
+  "et-253": {
+    "baslik": "Bœuf à la Mode (Havuçlu Dana Haşlama)",
+    "foto": "b_uf_a_la_mode.jpg"
+  },
+  "et-254": {
+    "baslik": "Blanquette de Veau (Kremalı Dana Yahnisi)",
+    "foto": "blanquette_de_veau.jpg"
+  },
+  "et-255": {
+    "baslik": "Dana Sosisli Toad in the Hole (Fırında Kabaran Sosisli Hamur)",
+    "foto": "dana_sosisli_toad_in_the_hole.jpg"
+  },
+  "et-256": {
+    "baslik": "Patates Püreli Dana Sosis (Bangers and Mash)",
+    "foto": "patates_pureli_dana_sosis.jpg"
+  },
+  "et-257": {
+    "baslik": "Scouse (Liverpool Usulü Dana Yahnisi)",
+    "foto": "scouse.jpg"
+  },
+  "et-258": {
+    "baslik": "Sosatie (Kayısılı Köri Soslu Kuzu Şiş)",
+    "foto": "sosatie.jpg"
+  },
+  "et-259": {
+    "baslik": "Bunny Chow (Ekmek İçinde Kuzu Köri)",
+    "foto": "bunny_chow.jpg"
+  },
+  "et-260": {
+    "baslik": "Potjiekos (Döküm Tencerede Kuzu ve Sebze)",
+    "foto": "potjiekos.jpg"
+  },
+  "et-261": {
+    "baslik": "Suya (Yer Fıstıklı Baharatlı Dana Şiş)",
+    "foto": "suya.jpg"
+  },
+  "et-262": {
+    "baslik": "Nyama Choma (Kenya Usulü Izgara Kuzu)",
+    "foto": "nyama_choma.jpg"
+  },
+  "et-263": {
+    "baslik": "Tteok-galbi (Kore Usulü Kaburga Köftesi)",
+    "foto": "tteok_galbi.jpg"
+  },
+  "et-264": {
+    "baslik": "Galbi-jjim (Kore Usulü Buğulama Dana Kaburga)",
+    "foto": "galbi_jjim.jpg"
+  },
+  "et-265": {
+    "baslik": "Jangjorim (Soya Soslu Dana ve Yumurta)",
+    "foto": "jangjorim.jpg"
+  },
+  "et-266": {
+    "baslik": "Nikujaga (Japon Usulü Etli Patates)",
+    "foto": "nikujaga.jpg"
+  },
+  "et-267": {
+    "baslik": "Japon Köri Pilavı (Kare Raisu)",
+    "foto": "japon_kori_pilavi.jpg"
+  },
+  "et-268": {
+    "baslik": "Hayashi Raisu (Domates Soslu Dana Pilav)",
+    "foto": "hayashi_raisu.jpg"
+  },
+  "et-269": {
+    "baslik": "Menchi Katsu (Pane Kıyma Köftesi)",
+    "foto": "menchi_katsu.jpg"
+  },
+  "et-270": {
+    "baslik": "Yakiniku (Japon Usulü Izgara Et)",
+    "foto": "yakiniku.jpg"
+  },
+  "et-271": {
+    "baslik": "Shuizhu Dana (Acı Yağda Haşlanmış Dana)",
+    "foto": "shuizhu_dana.jpg"
+  },
+  "et-272": {
+    "baslik": "Chuan (Kimyonlu Kuzu Şiş)",
+    "foto": "chuan.jpg"
+  },
+  "et-273": {
+    "baslik": "Kuzu Vindaloo (Sirkeli Acı Goa Körisi)",
+    "foto": "kuzu_vindaloo.jpg"
+  },
+  "et-274": {
+    "baslik": "Laal Maas (Kırmızı Biberli Rajasthan Kuzusu)",
+    "foto": "laal_maas.jpg"
+  },
+  "et-275": {
+    "baslik": "Kosha Mangsho (Bengal Usulü Kuzu Kavurma)",
+    "foto": "kosha_mangsho.jpg"
+  },
+  "et-276": {
+    "baslik": "Galouti Kebap (Ağızda Eriyen Lucknow Köftesi)",
+    "foto": "galouti_kebap.jpg"
+  },
+  "et-277": {
+    "baslik": "Chapli Kebap (Peşaver Usulü Yassı Köfte)",
+    "foto": "chapli_kebap.jpg"
+  },
+  "et-278": {
+    "baslik": "Bihari Kebap (Hardal Yağlı Dana Şiş)",
+    "foto": "bihari_kebap.jpg"
+  },
+  "et-279": {
+    "baslik": "Gheymeh (Sarı Bezelyeli Kuzu Yahni)",
+    "foto": "gheymeh.jpg"
+  },
+  "et-280": {
+    "baslik": "Etli Fatteh (Kızarmış Ekmek Üzerinde Nohut ve Yoğurt)",
+    "foto": "etli_fatteh.jpg"
+  },
+  "et-281": {
+    "baslik": "Ouzi (Etli Pilav Bohçası)",
+    "foto": "ouzi.jpg"
+  },
+  "et-282": {
+    "baslik": "Mrouzia (Ballı Kuru Meyveli Kuzu Tajin)",
+    "foto": "mrouzia.jpg"
+  },
+  "et-283": {
+    "baslik": "Pabellón Criollo (Venezuela Ulusal Tabağı)",
+    "foto": "pabellon_criollo.jpg"
+  },
+  "et-284": {
+    "baslik": "Choripán (Chimichurri Soslu Dana Sucuklu Sandviç)",
+    "foto": "choripan.jpg"
+  },
+  "et-285": {
+    "baslik": "Chiles en Nogada (Cevizli Soslu Dolma Biber)",
+    "foto": "chiles_en_nogada.jpg"
+  },
+  "et-286": {
+    "baslik": "Pastel de Choclo (Mısır Püreli Kıymalı Fırın)",
+    "foto": "pastel_de_choclo.jpg"
+  },
+  "et-287": {
+    "baslik": "Escondidinho (Manyok Püreli Etli Fırın)",
+    "foto": "escondidinho.jpg"
+  },
+  "et-288": {
+    "baslik": "Patty Melt (Karamelize Soğanlı Köfte Tost)",
+    "foto": "patty_melt.jpg"
+  },
+  "et-289": {
+    "baslik": "Reuben Sandviç (Dana Pastırmalı Lahana Turşulu)",
+    "foto": "reuben_sandvic.jpg"
+  },
+  "et-290": {
+    "baslik": "Chicago Usulü İtalyan Dana Sandviç (Italian Beef)",
+    "foto": "chicago_usulu_italyan_dana_sandvic.jpg"
+  },
+  "et-291": {
+    "baslik": "Frito Pie (Mısır Cipsli Chili)",
+    "foto": "frito_pie.jpg"
+  },
+  "et-292": {
+    "baslik": "Hotdish (Patates Toplu Kıymalı Fırın)",
+    "foto": "hotdish.jpg"
+  },
+  "et-293": {
+    "baslik": "Swiss Steak (Domates Soslu Dövme Dana)",
+    "foto": "swiss_steak.jpg"
+  },
+  "et-294": {
+    "baslik": "Beef on Weck (Kimyon Tuzlu Ekmekte Dana Rosto)",
+    "foto": "beef_on_weck.jpg"
+  },
+  "et-295": {
+    "baslik": "Loco Moco (Hawaii Usulü Köfteli Yumurtalı Pilav)",
+    "foto": "loco_moco.jpg"
+  },
+  "et-296": {
+    "baslik": "Mini Burger (Slider)",
+    "foto": "mini_burger.jpg"
+  },
+  "et-297": {
+    "baslik": "Rajniçi (Sırp Usulü Dana Şiş)",
+    "foto": "rajnici.jpg"
+  },
+  "et-298": {
+    "baslik": "Mućkalica (Sırp Usulü Biberli Et Sote)",
+    "foto": "muckalica.jpg"
+  },
+  "et-299": {
+    "baslik": "Kebapçe (Bulgar Köftesi)",
+    "foto": "kebapce.jpg"
+  },
+  "et-300": {
+    "baslik": "Mantar Soslu Şnitzel (Jägerschnitzel)",
+    "foto": "mantar_soslu_snitzel.jpg"
+  },
+  "et-301": {
+    "baslik": "Labskaus (Kuzey Alman Pancarlı Et Püresi)",
+    "foto": "labskaus.jpg"
+  },
+  "et-302": {
+    "baslik": "Currywurst (Köri Soslu Dana Sosis)",
+    "foto": "currywurst.jpg"
+  },
+  "et-303": {
+    "baslik": "Gaisburger Marsch (Svabya Et Yahnisi)",
+    "foto": "gaisburger_marsch.jpg"
+  },
+  "tavuk-111": {
+    "baslik": "Kapsalon (Fırında Peynirli Döner Kutusu)",
+    "foto": "kapsalon.jpg"
+  },
+  "et-304": {
+    "baslik": "Pyttipanna (İsveç Usulü Patatesli Et Kavurması)",
+    "foto": "pyttipanna.jpg"
+  },
+  "et-305": {
+    "baslik": "Arrosticini (Abruzzo Kuzu Şişi)",
+    "foto": "arrosticini.jpg"
+  },
+  "et-306": {
+    "baslik": "Kuzu Caldereta (Filipin Usulü Domatesli Yahni)",
+    "foto": "kuzu_caldereta.jpg"
+  },
+  "tavuk-112": {
+    "baslik": "Tavuk Gulai (Endonezya Usulü Hindistan Cevizli Köri)",
+    "foto": "tavuk_gulai.jpg"
+  },
+  "et-307": {
+    "baslik": "Semur (Tatlı Soya Soslu Dana Yahni)",
+    "foto": "semur.jpg"
+  },
+  "et-308": {
+    "baslik": "Ağlayan Kaplan (Tay Usulü Izgara Dana ve Acı Sos)",
+    "foto": "aglayan_kaplan.jpg"
+  },
+  "tavuk-113": {
+    "baslik": "Tavuk Jalfrezi (Biberli Soteli Hint Körisi)",
+    "foto": "tavuk_jalfrezi.jpg"
+  },
+  "tavuk-114": {
+    "baslik": "Tavuk Do Pyaza (Bol Soğanlı Hint Körisi)",
+    "foto": "tavuk_do_pyaza.jpg"
+  },
+  "tavuk-115": {
+    "baslik": "Madras Usulü Acı Tavuk Köri",
+    "foto": "madras_usulu_aci_tavuk_kori.jpg"
+  },
+  "tavuk-116": {
+    "baslik": "Murgh Musallam (Fırında Bütün Tavuk Köri)",
+    "foto": "murgh_musallam.jpg"
+  },
+  "tavuk-117": {
+    "baslik": "Reşmi Kebap (Kremalı Tavuk Şiş)",
+    "foto": "resmi_kebap.jpg"
+  },
+  "tavuk-118": {
+    "baslik": "Tavuk Lolipop (Hint-Çin Usulü Kanat)",
+    "foto": "tavuk_lolipop.jpg"
+  },
+  "tavuk-119": {
+    "baslik": "Acılı Tavuk (Hint-Çin Usulü)",
+    "foto": "acili_tavuk.jpg"
+  },
+  "tavuk-120": {
+    "baslik": "Tavuk Balti (Birmingham Usulü Tavada Köri)",
+    "foto": "tavuk_balti.jpg"
+  },
+  "tavuk-121": {
+    "baslik": "Tsukune (Teriyaki Soslu Tavuk Köfte Şiş)",
+    "foto": "tsukune.jpg"
+  },
+  "tavuk-122": {
+    "baslik": "Susamlı Tavuk (Bal Soslu Çıtır Tavuk)",
+    "foto": "susamli_tavuk.jpg"
+  },
+  "tavuk-123": {
+    "baslik": "Moo Goo Gai Pan (Mantarlı Tavuk Sote)",
+    "foto": "moo_goo_gai_pan.jpg"
+  },
+  "tavuk-124": {
+    "baslik": "Dapanji (Büyük Tabak Tavuk)",
+    "foto": "dapanji.jpg"
+  },
+  "tavuk-125": {
+    "baslik": "Laziji (Kuru Biberli Çıtır Tavuk)",
+    "foto": "laziji.jpg"
+  },
+  "tavuk-126": {
+    "baslik": "Dilenci Tavuğu (Kilde Pişmiş Tavuk)",
+    "foto": "dilenci_tavugu.jpg"
+  },
+  "tavuk-127": {
+    "baslik": "Soya Soslu Tavuk (Kanton Usulü)",
+    "foto": "soya_soslu_tavuk.jpg"
+  },
+  "tavuk-128": {
+    "baslik": "Tayvan Usulü Çıtır Tavuk (Yan Su Ji)",
+    "foto": "tayvan_usulu_citir_tavuk.jpg"
+  },
+  "tavuk-129": {
+    "baslik": "Dakdoritang (Acılı Kore Tavuk Yahnisi)",
+    "foto": "dakdoritang.jpg"
+  },
+  "tavuk-130": {
+    "baslik": "Dakkochi (Kore Usulü Tavuk Şişi)",
+    "foto": "dakkochi.jpg"
+  },
+  "tavuk-131": {
+    "baslik": "Ayam Penyet (Ezilmiş Kızarmış Tavuk ve Sambal)",
+    "foto": "ayam_penyet.jpg"
+  },
+  "tavuk-132": {
+    "baslik": "Ayam Bakar (Endonezya Usulü Izgara Tavuk)",
+    "foto": "ayam_bakar.jpg"
+  },
+  "tavuk-133": {
+    "baslik": "Ayam Betutu (Bali Usulü Baharatlı Bütün Tavuk)",
+    "foto": "ayam_betutu.jpg"
+  },
+  "tavuk-134": {
+    "baslik": "Ayam Masak Merah (Kırmızı Soslu Malezya Tavuğu)",
+    "foto": "ayam_masak_merah.jpg"
+  },
+  "tavuk-135": {
+    "baslik": "Chicken Inasal (Filipin Usulü Izgara Tavuk)",
+    "foto": "chicken_inasal.jpg"
+  },
+  "tavuk-136": {
+    "baslik": "Tavuk Afritada (Filipin Usulü Domatesli Tavuk)",
+    "foto": "tavuk_afritada.jpg"
+  },
+  "tavuk-137": {
+    "baslik": "King Ranch Tavuk (Tortillalı Fırın Tavuk)",
+    "foto": "king_ranch_tavuk.jpg"
+  },
+  "tavuk-138": {
+    "baslik": "Chicken Bog (Dana Sosisli Tavuklu Pilav)",
+    "foto": "chicken_bog.jpg"
+  },
+  "tavuk-139": {
+    "baslik": "Country Captain (Körili Tavuk Güveç)",
+    "foto": "country_captain.jpg"
+  },
+  "tavuk-140": {
+    "baslik": "Nashville Usulü Acı Tavuk",
+    "foto": "nashville_usulu_aci_tavuk.jpg"
+  },
+  "tavuk-141": {
+    "baslik": "Tavuk ve Waffle (Akçaağaç Şuruplu)",
+    "foto": "tavuk_ve_waffle.jpg"
+  },
+  "meze-127": {
+    "baslik": "Amerikan Tavuk Salatası (Kereviz ve Cevizli)",
+    "foto": "amerikan_tavuk_salatasi.jpg"
+  },
+  "tavuk-142": {
+    "baslik": "Pojarski Kotlet (Pane Tavuk Köftesi)",
+    "foto": "pojarski_kotlet.jpg"
+  },
+  "tavuk-143": {
+    "baslik": "Tavuk Tabaka (Gürcü Usulü Bastırılmış Tavuk)",
+    "foto": "tavuk_tabaka.jpg"
+  },
+  "tavuk-144": {
+    "baslik": "Şkmeruli (Sarımsaklı Sütlü Gürcü Tavuğu)",
+    "foto": "skmeruli.jpg"
+  },
+  "tavuk-145": {
+    "baslik": "Poule au Pot (Fransız Usulü Tavuk Haşlama)",
+    "foto": "poule_au_pot.jpg"
+  },
+  "tavuk-146": {
+    "baslik": "Ají de Gallina (Peru Usulü Kremalı Acı Biberli Tavuk)",
+    "foto": "aji_de_gallina.jpg"
+  },
+  "tavuk-147": {
+    "baslik": "Pepián (Guatemala Tavuk Yahnisi)",
+    "foto": "pepian.jpg"
+  },
+  "tavuk-148": {
+    "baslik": "Galinhada (Safranlı Tavuklu Brezilya Pilavı)",
+    "foto": "galinhada.jpg"
+  },
+  "hamur-159": {
+    "baslik": "Coxinha (Tavuklu Brezilya Kroketi)",
+    "foto": "coxinha.jpg"
+  },
+  "tavuk-149": {
+    "baslik": "Tahçin (Fırında Safranlı Yoğurtlu Tavuklu Pilav)",
+    "foto": "tahcin.jpg"
+  },
+  "tavuk-150": {
+    "baslik": "Poulet Yassa (Limonlu Soğanlı Senegal Tavuğu)",
+    "foto": "poulet_yassa.jpg"
+  },
+  "et-309": {
+    "baslik": "Mafe (Fıstık Ezmeli Batı Afrika Et Yahnisi)",
+    "foto": "mafe.jpg"
+  },
+  "tavuk-151": {
+    "baslik": "Pastilla (Fas Usulü Tavuklu Bademli Börek)",
+    "foto": "pastilla.jpg"
+  },
+  "tavuk-152": {
+    "baslik": "Pekin Ördeği",
+    "foto": "pekin_ordegi.jpg"
+  },
+  "tavuk-153": {
+    "baslik": "Portakallı Ördek (Canard à l'Orange)",
+    "foto": "portakalli_ordek.jpg"
+  },
+  "tavuk-154": {
+    "baslik": "Ördek Konfi (Kendi Yağında Ağır Pişmiş Ördek But)",
+    "foto": "ordek_konfi.jpg"
+  },
+  "tavuk-155": {
+    "baslik": "Backhendl (Viyana Usulü Pane Tavuk)",
+    "foto": "backhendl.jpg"
+  },
+  "tavuk-156": {
+    "baslik": "Katsu Sando (Pane Tavuklu Japon Sandviçi)",
+    "foto": "katsu_sando.jpg"
+  },
+  "tavuk-157": {
+    "baslik": "Taquitos (Tavuklu Kızarmış Rulo Tortilla)",
+    "foto": "taquitos.jpg"
+  },
+  "et-310": {
+    "baslik": "Bo Kho (Vietnam Usulü Baharatlı Dana Yahnisi)",
+    "foto": "bo_kho.jpg"
+  },
+  "et-311": {
+    "baslik": "Mechado (Filipin Usulü Domatesli Dana Yahnisi)",
+    "foto": "mechado.jpg"
+  },
+  "et-312": {
+    "baslik": "Kuurdak (Kırgız Usulü Kuzu Kavurma)",
+    "foto": "kuurdak.jpg"
+  },
+  "sebze-111": {
+    "baslik": "Raclette (Eritilmiş Peynirli Patates)",
+    "foto": "raclette.jpg"
+  },
+  "sebze-112": {
+    "baslik": "Hutspot (Havuçlu Patates Ezmesi)",
+    "foto": "hutspot.jpg"
+  },
+  "balik-076": {
+    "baslik": "İngiliz Usulü Balık Köftesi (Fishcake)",
+    "foto": "ingiliz_usulu_balik_koftesi.jpg"
+  },
+  "balik-077": {
+    "baslik": "Ev Yapımı Balık Çubukları (Fish Finger)",
+    "foto": "ev_yapimi_balik_cubuklari.jpg"
+  },
+  "balik-078": {
+    "baslik": "Cajun Usulü Karartılmış Balık (Blackened Fish)",
+    "foto": "cajun_usulu_karartilmis_balik.jpg"
+  },
+  "balik-079": {
+    "baslik": "Karides Creole (New Orleans Usulü Domatesli Karides)",
+    "foto": "karides_creole.jpg"
+  },
+  "balik-080": {
+    "baslik": "Karides Étouffée (Louisiana Usulü Koyu Soslu Karides)",
+    "foto": "karides_etouffee.jpg"
+  },
+  "balik-081": {
+    "baslik": "Karidesli Po' Boy Sandviç",
+    "foto": "karidesli_po_boy_sandvic.jpg"
+  },
+  "balik-082": {
+    "baslik": "Çıtır Mini Karides (Popcorn Shrimp)",
+    "foto": "citir_mini_karides.jpg"
+  },
+  "balik-083": {
+    "baslik": "Ebi Chili (Japon-Çin Usulü Acı Soslu Karides)",
+    "foto": "ebi_chili.jpg"
+  },
+  "balik-084": {
+    "baslik": "Ballı Cevizli Karides",
+    "foto": "balli_cevizli_karides.jpg"
+  },
+  "hamur-160": {
+    "baslik": "Har Gow (Karidesli Buharda Kristal Mantı)",
+    "foto": "har_gow.jpg"
+  },
+  "meze-128": {
+    "baslik": "Karidesli Kızarmış Ekmek (Shrimp Toast)",
+    "foto": "karidesli_kizarmis_ekmek.jpg"
+  },
+  "meze-129": {
+    "baslik": "Crab Rangoon (Yengeçli Peynirli Çıtır Mantı)",
+    "foto": "crab_rangoon.jpg"
+  },
+  "balik-085": {
+    "baslik": "Chingri Malai Köri (Hindistan Cevizli Bengal Karidesi)",
+    "foto": "chingri_malai_kori.jpg"
+  },
+  "balik-086": {
+    "baslik": "Hardallı Balık (Shorshe Ilish)",
+    "foto": "hardalli_balik.jpg"
+  },
+  "balik-087": {
+    "baslik": "Machher Jhol (Bengal Usulü Patatesli Balık Yahnisi)",
+    "foto": "machher_jhol.jpg"
+  },
+  "balik-088": {
+    "baslik": "Fish Molee (Kerala Usulü Hindistan Cevizli Balık)",
+    "foto": "fish_molee.jpg"
+  },
+  "corba-164": {
+    "baslik": "Bourride (Aioli Soslu Provence Balık Çorbası)",
+    "foto": "bourride.jpg"
+  },
+  "balik-089": {
+    "baslik": "Bacalhau à Brás (Patatesli Yumurtalı Morina)",
+    "foto": "bacalhau_a_bras.jpg"
+  },
+  "balik-090": {
+    "baslik": "Pastéis de Bacalhau (Morina Köftesi)",
+    "foto": "pasteis_de_bacalhau.jpg"
+  },
+  "balik-091": {
+    "baslik": "Sarde in Saor (Venedik Usulü Tatlı-Ekşi Sardalya)",
+    "foto": "sarde_in_saor.jpg"
+  },
+  "balik-092": {
+    "baslik": "Brodetto (Adriyatik Balık Yahnisi)",
+    "foto": "brodetto.jpg"
+  },
+  "balik-093": {
+    "baslik": "Galiçya Usulü Ahtapot (Pulpo a Feira)",
+    "foto": "galicya_usulu_ahtapot.jpg"
+  },
+  "balik-094": {
+    "baslik": "Bacalao al Pil Pil (Sarımsaklı Bask Morinası)",
+    "foto": "bacalao_al_pil_pil.jpg"
+  },
+  "balik-095": {
+    "baslik": "Marmitako (Bask Usulü Ton Balıklı Patates Yahnisi)",
+    "foto": "marmitako.jpg"
+  },
+  "balik-096": {
+    "baslik": "Kibbeling (Hollanda Usulü Çıtır Balık Lokmaları)",
+    "foto": "kibbeling.jpg"
+  },
+  "balik-097": {
+    "baslik": "Jansson'un Ayartması (Hamsili Patates Graten)",
+    "foto": "jansson_un_ayartmasi.jpg"
+  },
+  "meze-130": {
+    "baslik": "Forşmak (Elmalı Ringa Ezmesi)",
+    "foto": "forsmak.jpg"
+  },
+  "balik-098": {
+    "baslik": "Gefilte Balık (Haşlanmış Balık Köftesi)",
+    "foto": "gefilte_balik.jpg"
+  },
+  "balik-099": {
+    "baslik": "Batı Gölü Usulü Sirkeli Balık",
+    "foto": "bati_golu_usulu_sirkeli_balik.jpg"
+  },
+  "balik-100": {
+    "baslik": "Otak-otak (Yaprakta Izgara Balık Ezmesi)",
+    "foto": "otak_otak.jpg"
+  },
+  "balik-101": {
+    "baslik": "Pepes Ikan (Muz Yaprağında Baharatlı Balık)",
+    "foto": "pepes_ikan.jpg"
+  },
+  "balik-102": {
+    "baslik": "Asam Pedas (Ekşi Acı Balık Yahnisi)",
+    "foto": "asam_pedas.jpg"
+  },
+  "balik-103": {
+    "baslik": "Hor Mok (Buharda Balık Körisi)",
+    "foto": "hor_mok.jpg"
+  },
+  "balik-104": {
+    "baslik": "Cha Ca (Zerdeçallı Dereotlu Hanoi Balığı)",
+    "foto": "cha_ca.jpg"
+  },
+  "balik-105": {
+    "baslik": "Kinilaw (Filipin Usulü Sirkeli Çiğ Balık)",
+    "foto": "kinilaw.jpg"
+  },
+  "tatli-296": {
+    "baslik": "Brownie (Islak Çikolatalı Kare)",
+    "foto": "brownie.jpg"
   }
 }

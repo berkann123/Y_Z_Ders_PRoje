@@ -1,8 +1,8 @@
-# Tarif Agent — Kod Rehberi
+# SofrAI (Dolapta Ne Var?) — Kod Rehberi
 
 Bu rehber, VS Code'da kodu adım adım anlatabilmen için hazırlandı.
 - **Nasıl açılır:** VS Code'da bu dosyayı açıp `Ctrl+Shift+V` ile önizlemeye geç. Bağlantılara tıklayınca ilgili satır açılır.
-- **Sayılar gerçek:** Örneklerdeki bütün sayılar uygulamanın gerçek çıktısıdır (641 tarif, Gemini embedding-2).
+- **Sayılar gerçek:** Örneklerdeki bütün sayılar uygulamanın gerçek çıktısıdır (Gemini embedding-2). Tarif sayısı şu an 1791; örnek aramadaki nadirlik ağırlıkları ve sıralama puanları 641 tarifken alındı, yeni tariflerle küçük farklar olabilir.
 - **Kod değişmedi:** Rehber yalnızca açıklama içerir.
 
 ## İçindekiler
@@ -17,7 +17,7 @@ Bu rehber, VS Code'da kodu adım adım anlatabilmen için hazırlandı.
 
 ## 1. 30 saniyede proje
 
-Kullanıcı elindeki malzemeleri serbest bir cümleyle yazar. Sistem malzemeleri ayıklar, 641 tarif arasından en uygun 5 tanesini bulur ve sıralar. Yapay zekâ iki yerde kullanılır:
+Kullanıcı elindeki malzemeleri serbest bir cümleyle yazar. Sistem malzemeleri ayıklar, 1791 tarif arasından en uygun 5 tanesini bulur ve sıralar. Yapay zekâ iki yerde kullanılır:
 1. Gemini, cümleden malzemeleri ayıklar.
 2. Gemini embedding, tarifleri anlam benzerliğiyle bulur.
 
@@ -30,23 +30,24 @@ Sıralama ise bizim tasarladığımız bir formülle yapılır.
 | Ön işleme (çevrimdışı) | Tarif eklenince bir kez | JSON tarifleri okur, temizler, arama indekslerini kurup `data/processed/` içine kaydeder | `src/preprocess.py` |
 | Arama (çevrimiçi) | Her sorguda | İndeksleri yükler, kullanıcının malzemelerini tariflerle karşılaştırır, sıralar | `app.py` → `src/llm.py` → `src/recommender.py` |
 
-> **"Neden iki aşama?"** 641 tarifin vektörünü her aramada yeniden hesaplamak hem yavaş olur hem de Gemini kotasını harcar. Bu yüzden bir kez hesaplayıp dosyaya kaydediyoruz. Aramada yalnızca kullanıcının sorgusu vektöre çevriliyor.
+> **"Neden iki aşama?"** 1791 tarifin vektörünü her aramada yeniden hesaplamak hem yavaş olur hem de Gemini kotasını harcar. Bu yüzden bir kez hesaplayıp dosyaya kaydediyoruz. Aramada yalnızca kullanıcının sorgusu vektöre çevriliyor.
 
 **Dosya haritası** (akış sırasıyla):
 
 | Dosya | Satır | Görevi |
 |---|---|---|
-| [app.py](app.py) | 180 | Arayüz: formu gösterir, aramayı başlatır, kartları çizer |
+| [app.py](app.py) | 269 | Arayüz: formu gösterir, aramayı başlatır, kartları 5'erli gruplar hâlinde çizer |
+| [.streamlit/config.toml](.streamlit/config.toml) | 31 | Arayüzün teması: kiremit kırmızısı zemin, krem yazı, koyu kahve butonlar, tırnaklı başlık yazı tipi |
 | [src/llm.py](src/llm.py) | 219 | Gemini ile konuşan tek dosya: malzeme ayıklama ve embedding |
 | [src/ingredients.py](src/ingredients.py) | 365 | Türkçe malzeme metnini sadeleştirir ve eşleştirir; Gemini yoksa sözlükle ayıklar |
-| [src/recommender.py](src/recommender.py) | 243 | **Sistemin beyni:** benzerlik, karma skor, çeşitlilik |
+| [src/recommender.py](src/recommender.py) | 246 | **Sistemin beyni:** benzerlik, karma skor, çeşitlilik |
 | [src/preprocess.py](src/preprocess.py) | 247 | Tarifleri okur, doğrular, indeksleri kurar |
 | [src/config.py](src/config.py) | 36 | Dosya yolları, model adları, ayarlar |
 | [src/categories.py](src/categories.py) | 40 | 12 yemek kategorisi |
-| [src/images.py](src/images.py) | 99 | Tarifin fotoğrafı ve lisans satırı |
+| [src/images.py](src/images.py) | 105 | Tarifin fotoğrafı ve lisans satırı (temsili fotoğraflar işaretli) |
 | [src/evaluate.py](src/evaluate.py) | 262 | 25 sorguluk test seti ve ölçüm |
 | [src/check.py](src/check.py) | 41 | Kota harcamadan hızlı deneme |
-| [review_photos.py](review_photos.py) | 180 | Fotoğraf eşleşmelerini düzeltme arayüzü |
+| [review_photos.py](review_photos.py) | 194 | Fotoğraf eşleşmelerini düzeltme arayüzü |
 
 ---
 
@@ -58,21 +59,23 @@ Hoca büyük ihtimalle "kullanıcı yazdığında ne oluyor, göster" diyecek. B
 
 | # | Nerede | Ne oluyor | Bu örnekte |
 |---|---|---|---|
-| 1 | [app.py:39-73](app.py#L39) | Form gösterilir. "Tarif bul"a basılınca metin ve ayarlar alınır. | Yöntem: Gemini |
-| 2 | [app.py:81](app.py#L81) → [llm.py:116](src/llm.py#L116) `extract_ingredients` | Talimat (`EXTRACT_PROMPT`) ve metin Gemini'ye gönderilir, JSON cevap döner. | `{"malzemeler": ["kıyma", "patlıcan", "domates"]}` |
+| 1 | [app.py:47-85](app.py#L47) | Form gösterilir. "Tarif bul"a basılınca metin ve ayarlar alınır. | Yöntem: Gemini |
+| 2 | [app.py:105](app.py#L105) → [llm.py:116](src/llm.py#L116) `extract_ingredients` | Talimat (`EXTRACT_PROMPT`) ve metin Gemini'ye gönderilir, JSON cevap döner. | `{"malzemeler": ["kıyma", "patlıcan", "domates"]}` |
 | 3 | [llm.py:105](src/llm.py#L105) `_to_query` → [ingredients.py:230](src/ingredients.py#L230) | Gemini'nin yazdığı adlar tarif verisiyle aynı biçime getirilir. | `["kıyma", "patlıcan", "domates"]` |
 | 3b | *Gemini yoksa:* [llm.py:132](src/llm.py#L132) `dictionary_extract` | Sözlükle ayıklanır. | `["kıyma", "patlıcan"]`; "domateslerim" bulunamaz. **Gemini'yi bu yüzden kullanıyoruz.** |
-| 4 | [app.py:98](app.py#L98) → [recommender.py:160](src/recommender.py#L160) `search` | Arama başlar. | |
-| 5 | [recommender.py:168](src/recommender.py#L168) `Filters.mask` | Kategori ve süre filtresi uygulanır. | "Hepsi": 641 tarifin hepsi |
-| 6 | [recommender.py:145](src/recommender.py#L145) → [llm.py:209](src/llm.py#L209) `embed_query` | Sorgu Gemini'ye gönderilir, 3072 sayılık bir vektör döner. | Gönderilen metin: `task: search result \| query: Malzemeler: kıyma, patlıcan, domates` |
-| 7 | [recommender.py:148](src/recommender.py#L148) `index @ q` | 641×3072 matris ile 3072'lik vektör çarpılır; sonuç her tarif için bir benzerlik puanı. | Karnıyarık: 0,766 |
-| 8 | [recommender.py:175-181](src/recommender.py#L175) | En iyi 300 Gemini adayıyla en iyi 300 TF-IDF adayı birleştirilir. | |
-| 9 | [recommender.py:184](src/recommender.py#L184) | Malzemelerin nadirlik ağırlıkları hesaplanır. | kıyma 3,01 · patlıcan 3,51 · domates 2,52 |
-| 10 | [recommender.py:191-216](src/recommender.py#L191) | Her aday için kapsama, eksik oranı ve skor hesaplanır. | Karnıyarık: 0,560 |
-| 11 | [recommender.py:217-218](src/recommender.py#L217) → `_diversify` | Skora göre sıralanır, çeşitlilik bonusu eklenir. | 1. Karnıyarık |
-| 12 | [app.py:107](app.py#L107) → [app.py:111](app.py#L111) `render_card` | İlk 5 tarif kart olarak çizilir. | |
-| 13 | [app.py:122](app.py#L122) → [images.py:92](src/images.py#L92) `photo_for` | Fotoğraf ve lisans satırı bulunur. | |
-| 14 | [app.py:163](app.py#L163) | "Nasıl çalışıyor?" panelinde süreler ve 20 aday tablosu gösterilir. | |
+| 4 | [app.py:131](app.py#L131) → [recommender.py:182](src/recommender.py#L182) `search` | Arama başlar. | |
+| 5 | [recommender.py:190](src/recommender.py#L190) `Filters.mask` | Kategori (ya da "Yöresel" etiketi) ve süre filtresi uygulanır. | "Hepsi": 1791 tarifin hepsi · "Yöresel": 274 tarif |
+| 6 | [recommender.py:167](src/recommender.py#L167) → [llm.py:209](src/llm.py#L209) `embed_query` | Sorgu Gemini'ye gönderilir, 3072 sayılık bir vektör döner. | Gönderilen metin: `task: search result \| query: Malzemeler: kıyma, patlıcan, domates` |
+| 7 | [recommender.py:170](src/recommender.py#L170) `index @ q` | 1791×3072 matris ile 3072'lik vektör çarpılır; sonuç her tarif için bir benzerlik puanı. | Karnıyarık: 0,766 |
+| 8 | [recommender.py:197-203](src/recommender.py#L197) | En iyi 300 Gemini adayıyla en iyi 300 TF-IDF adayı birleştirilir. | |
+| 9 | [recommender.py:206](src/recommender.py#L206) | Malzemelerin nadirlik ağırlıkları hesaplanır. | kıyma 3,01 · patlıcan 3,51 · domates 2,52 |
+| 10 | [recommender.py:215-242](src/recommender.py#L215) | Her aday için kapsama, eksik oranı ve skor hesaplanır. | Karnıyarık: 0,560 |
+| 11 | [recommender.py:243-244](src/recommender.py#L243) → `_diversify` | Skora göre sıralanır, çeşitlilik bonusu eklenir. | 1. Karnıyarık |
+| 12 | [app.py:145](app.py#L145) | 50 tarifin sıralı listesi `st.session_state`'e kaydedilir. | |
+| 13 | [app.py:237](app.py#L237) → [app.py:185](app.py#L185) `render_card` | İlk 5 tarif kart olarak çizilir. | |
+| 14 | [app.py:196](app.py#L196) → [images.py:94](src/images.py#L94) `photo_for` | Fotoğraf ve lisans satırı bulunur. | |
+| 15 | [app.py:245-250](app.py#L245) | "Bunları beğenmedim, başka 5 tarif göster"e basılırsa sıradaki 5 tarif çizilir. Arama tekrarlanmaz, liste hafızadan gelir. | 6.–10. tarifler |
+| 16 | [app.py:259](app.py#L259) | "Nasıl çalışıyor?" panelinde süreler ve 50 adayın tablosu gösterilir. | |
 
 ---
 
@@ -82,35 +85,48 @@ Hoca büyük ihtimalle "kullanıcı yazdığında ne oluyor, göster" diyecek. B
 
 | Satırlar | Ne yapar |
 |---|---|
-| [1-10](app.py#L1) | Kütüphaneleri ve projenin kendi modüllerini içe aktarır. |
-| [12](app.py#L12) | Tarayıcı sekmesinin başlığını ve geniş sayfa düzenini ayarlar. |
-| [15-16](app.py#L15) | "En fazla süre" listesindeki seçenekleri dakikaya çevirir. `None` sınır yok demek. |
-| [19-21](app.py#L19) | `@st.cache_resource`: Streamlit her tıklamada betiği baştan çalıştırır. Bu satır, indeksleri tutan `Recommender`'ın **yalnızca bir kez** yüklenmesini sağlar. Olmasaydı her tıklamada dosyalar yeniden okunurdu. |
-| [24-28](app.py#L24) | İndeks dosyası yoksa hata mesajı gösterir ve `st.stop()` ile durur. |
-| [32-37](app.py#L32) | Başlık ve tarif sayısı. Gemini anahtarı yoksa kullanıcıya bilgi verir. |
-| [39-73](app.py#L39) | `st.form`: Form içindeki değişiklikler "Tarif bul"a basılana kadar sayfayı yeniden çalıştırmaz. Gelişmiş ayarlarda dört ağırlık kaydırıcısı (w₁–w₄) ve yöntem seçimi var. Yöntem listesi `rec.methods`'tan gelir, yani yalnızca indeksi kurulu yöntemler görünür. |
-| [75-76](app.py#L75) | Butona basılmadıysa ya da metin boşsa betik burada durur. |
-| [78-82](app.py#L78) | Süre ölçümünü başlatır (`time.perf_counter`) ve malzemeleri ayıklar. |
-| [84-88](app.py#L84) | Gemini hata verdiyse küçük bir not gösterir. Hiç malzeme bulunamadıysa uyarır. |
-| [90-91](app.py#L90) | Algılanan malzemeleri gösterir. `query_to_display`, sadeleştirilmiş adı kullanıcının gördüğü ada çevirir ("tavuk göğüs" → "tavuk göğsü"). |
-| [93](app.py#L93) | Seçilen kategori ve süreyle bir `Filters` nesnesi oluşturur. |
-| [96-102](app.py#L96) | Arama. **Gemini çalışmazsa (`MethodUnavailable`) aynı arama TF-IDF ile tekrarlanır.** Sistemin çökmemesini sağlayan satırlar bunlar. |
-| [103-107](app.py#L103) | Süreyi kaydeder. Sonuç yoksa uyarır. `top`, ilk 5 sonuçtur. `top_k=20` istenmesinin nedeni, panelde 20 adayın gösterilmesi. |
-| [111-156](app.py#L111) | `render_card` bir tarif kartı çizer. |
-| [113-118](app.py#L113) | Eksik malzemeleri "alınacaklar" ve "evde olabilir" diye ikiye ayırır. |
-| [122-132](app.py#L122) | Fotoğraf varsa fotoğrafı ve lisans satırını, yoksa kategori emojisini gösterir. |
-| [142](app.py#L142) | Skor çubuğu. `max(0, min(1, skor))` ile değer 0-1 arasına sıkıştırılır. |
-| [147-149](app.py#L147) | Skoru üstteki bir tariften düşük olduğu halde yeni bir malzeme kullandığı için öne geçen tarife "öne alındı" notu yazar. |
-| [152-154](app.py#L152) | `:` ile biten satırlar ("Hamuru için:") kalın başlık olarak, diğerleri madde olarak yazılır. |
-| [159-160](app.py#L159) | Kartları sırayla çizer. `prev_score`, üstteki kartların en yüksek skorudur. |
-| [163-180](app.py#L163) | "Nasıl çalışıyor?" paneli: ayıklama kaynağı, sorgu, yöntem, adım süreleri ve 20 adayın skor tablosu. |
+| [1-11](app.py#L1) | Kütüphaneleri ve projenin kendi modüllerini içe aktarır. |
+| [14](app.py#L14) | Tarayıcı sekmesinin başlığını ("SofrAI · Dolapta Ne Var?") ve ortalı sayfa düzenini (`layout="centered"`: içerik ortada tek sütun) ayarlar. |
+| [17-18](app.py#L17) | "En fazla süre" listesindeki seçenekleri dakikaya çevirir. `None` sınır yok demek. |
+| [20](app.py#L20) | `REGIONAL = "Yöresel"`: "Yemek türü" listesinin son seçeneği ([50](app.py#L50)). Bir kategori değildir; `yöresel` etiketli tarifleri her kategoriden getirir. |
+| [22](app.py#L22) | `SEARCH_K = 50`: bir aramada sıralanan tarif sayısı. Ekranda 5'erli gösterilir, yani 10 grup. |
+| [25-27](app.py#L25) | `@st.cache_resource`: Streamlit her tıklamada betiği baştan çalıştırır. Bu satır, indeksleri tutan `Recommender`'ın **yalnızca bir kez** yüklenmesini sağlar. Olmasaydı her tıklamada dosyalar yeniden okunurdu. |
+| [30-34](app.py#L30) | İndeks dosyası yoksa hata mesajı gösterir ve `st.stop()` ile durur. |
+| [38-44](app.py#L38) | **SOFRAI** başlığı (`st.title`), altında *Dolapta Ne Var?* (`st.header`) ve tarif sayısını söyleyen kısa açıklama. Üçü de `text_alignment="center"` ile ortada, alt alta. `anchor=False`: başlığın yanında bağlantı simgesi çıkmaz. Gemini anahtarı yoksa kullanıcıya bilgi verir. |
+| [47-85](app.py#L47) | `st.form`: Form içindeki değişiklikler "Tarif bul"a basılana kadar sayfayı yeniden çalıştırmaz. Gelişmiş ayarlarda dört ağırlık kaydırıcısı (w₁–w₄) ve yöntem seçimi var. Yöntem listesi `rec.methods`'tan gelir, yani yalnızca indeksi kurulu yöntemler görünür. |
+| [90-91](app.py#L90) | `st.session_state`: sayfa yeniden çalışsa da silinmeyen hafıza. `sayfa`: kaçıncı 5'li grup gösteriliyor (0 = ilk 5). `gizli`: "Bunu gösterme" denen tariflerin kimlikleri. `setdefault` yalnızca ilk açılışta değer verir. |
+| [94-97](app.py#L94) | "Tarif bul"a basılınca eski sonuç silinir, sayfa ve gizlenenler sıfırlanır. |
+| [99-106](app.py#L99) | Arama yalnızca "Tarif bul"a basılınca ve metin boş değilse yapılır. Süre ölçümünü başlatır (`time.perf_counter`) ve malzemeleri ayıklar. |
+| [109-116](app.py#L109) | Gemini hata verdiyse notu `notes` listesine ekler. Hiç malzeme bulunamadıysa uyarır ve durur. |
+| [119-121](app.py#L119) | Seçilen kategori ve süreyle bir `Filters` nesnesi oluşturur. "Yöresel" seçildiyse kategori boş kalır, yerine `tag="yöresel"` verilir. |
+| [123-138](app.py#L123) | Arama, `top_k=SEARCH_K` ile 50 tarif sıralar. **Gemini çalışmazsa (`MethodUnavailable`) aynı arama TF-IDF ile tekrarlanır.** Sistemin çökmemesini sağlayan satırlar bunlar. |
+| [139-144](app.py#L139) | Süreyi kaydeder. Sonuç yoksa uyarır ve durur. |
+| [145-147](app.py#L145) | Sonuç (malzemeler, 50 tarif, yöntem, filtre, süreler, notlar) `st.session_state.sonuc`'a kaydedilir. Butonlara basınca arama tekrarlanmaz, Gemini'ye yeni istek gitmez. |
+| [150-151](app.py#L150) | Henüz arama yapılmadıysa betik burada durur. |
+| [153-161](app.py#L153) | Kayıtlı sonuç okunur. Notlar ve algılanan malzemeler gösterilir. `query_to_display`, sadeleştirilmiş adı kullanıcının gördüğü ada çevirir ("tavuk göğüs" → "tavuk göğsü"). |
+| [164-168](app.py#L164) | `aday`: gizlenenler çıkarılmış liste. `son_sayfa`: son grubun numarası. Son gruptaki tarifler gizlenince sayfa taşmasın diye `min` ile sınırlanır. `bas`: grubun ilk sırası. `top`: ekrandaki 5 tarif. |
+| [172-181](app.py#L172) | Butonlara basınca, sayfa yeniden çalışmadan **önce** çalışan fonksiyonlar (callback). `sayfa_degistir(1)` sonraki gruba, `sayfa_degistir(-1)` önceki gruba geçer. `gizle` tarifi gizlenenlere ekler. `gizlenenleri_geri_getir` listeyi boşaltır. |
+| [185-233](app.py#L185) | `render_card` bir tarif kartı çizer. |
+| [187-192](app.py#L187) | Eksik malzemeleri "alınacaklar" ve "evde olabilir" diye ikiye ayırır. |
+| [196-206](app.py#L196) | Fotoğraf varsa fotoğrafı ve lisans satırını, yoksa kategori emojisini gösterir. |
+| [216](app.py#L216) | Skor çubuğu. `max(0, min(1, skor))` ile değer 0-1 arasına sıkıştırılır. |
+| [221-223](app.py#L221) | Skoru önceki bir tariften düşük olduğu halde yeni bir malzeme kullandığı için öne geçen tarife "öne alındı" notu yazar. |
+| [226-227](app.py#L226) | `:` ile biten satırlar ("Hamuru için:") kalın başlık olarak, diğerleri madde olarak yazılır. |
+| [232-233](app.py#L232) | "Bunu gösterme" butonu. `key` her tarif için farklıdır (`gizle_et-001` gibi). `on_click=gizle, args=(r["id"],)`: basılınca `gizle` o tarifin kimliğiyle çağrılır. |
+| [237-238](app.py#L237) | Kartları sırayla çizer. Sıra numarası `bas + 1`'den başlar; 2. grupta 6, 7, 8… `prev_score`, önceki tariflerin en yüksek skorudur. |
+| [241-244](app.py#L241) | `kalan`: bu gruptan sonra kaç tarif kaldığı. Altına "6–10. tarifler gösteriliyor · bu aramada 50 uygun tarif var" yazar. |
+| [245-253](app.py#L245) | Ortada yan yana üç buton (`horizontal_alignment="center"`): "Önceki 5" (ilk grupta basılamaz), "Bunları beğenmedim, başka 5 tarif göster" (tarif kalmayınca basılamaz), "Gizlenen N tarifi geri getir" (yalnızca gizlenen varsa görünür). |
+| [254-256](app.py#L254) | Liste bitince "Başka tarif kalmadı" kutusu çıkar. |
+| [259-276](app.py#L259) | "Nasıl çalışıyor?" paneli: ayıklama kaynağı, sorgu, yöntem, adım süreleri ve 50 adayın skor tablosu. |
 
 <details><summary><b>Hoca sorarsa</b></summary>
 
 - **`st.stop()` ne yapar?** Betiği o satırda durdurur, altındaki kod çalışmaz.
 - **Streamlit nasıl çalışır?** Kullanıcı bir şeye her tıkladığında `app.py` yukarıdan aşağı yeniden çalışır. Ağır nesneler `@st.cache_resource` ile bellekte tutulur.
-- **Neden 20 sonuç isteniyor ama 5 gösteriliyor?** 5'i kart olarak gösteriliyor. 20'si şeffaflık panelindeki tablo için.
-- **Gemini'nin kotası dolarsa ne olur?** [app.py:99](app.py#L99) hatayı yakalar ve TF-IDF ile arar. Kullanıcı yalnızca küçük bir not görür.
+- **"Başka 5 tarif göster"e basınca arama yeniden mi yapılıyor?** Hayır. İlk aramada 50 tarif sıralanıp `st.session_state`'e kaydedilir. Butonlar yalnızca bu listenin hangi 5'inin gösterileceğini değiştirir. Gemini'ye yeni istek gitmez, kota harcanmaz.
+- **`st.session_state` olmasaydı ne olurdu?** Butona basınca sayfa baştan çalışır, "Tarif bul"a basılmadığı için [app.py:150](app.py#L150)'te durur ve sonuçlar kaybolurdu.
+- **Sonraki 5 tarif neden ilk 5'ten farklı yemekler oluyor?** Çeşitlilik kuralı ([recommender.py:247](src/recommender.py#L247) `_diversify`) 50 tarifi sırayla seçer. Önceki tariflerde kullanılmamış bir malzemeni kullanan tarife bonus verir.
+- **Gemini'nin kotası dolarsa ne olur?** [app.py:134](app.py#L134) hatayı yakalar ve TF-IDF ile arar. Kullanıcı yalnızca küçük bir not görür.
 </details>
 
 ---
@@ -139,7 +155,7 @@ Hoca büyük ihtimalle "kullanıcı yazdığında ne oluyor, göster" diyecek. B
 <details><summary><b>Hoca sorarsa</b></summary>
 
 - **Embedding nedir?** Metni anlamını taşıyan bir sayı dizisine (vektöre) çevirmek. Anlamı yakın metinlerin vektörleri birbirine yakındır. Gemini embedding-2 her metin için 3072 sayı üretir.
-- **Neden normalize ediyorsunuz?** Birim uzunluktaki iki vektörün iç çarpımı doğrudan kosinüs benzerliğidir (−1 ile 1 arası). Böylece 641 tarifin benzerliği tek bir matris çarpımıyla hesaplanır: [recommender.py:148](src/recommender.py#L148).
+- **Neden normalize ediyorsunuz?** Birim uzunluktaki iki vektörün iç çarpımı doğrudan kosinüs benzerliğidir (−1 ile 1 arası). Böylece 1791 tarifin benzerliği tek bir matris çarpımıyla hesaplanır: [recommender.py:170](src/recommender.py#L170).
 - **`temperature` nedir?** Modelin cevaplarındaki rastgelelik. 0,1 neredeyse hiç rastgelelik yok demek; malzeme ayıklamada yaratıcılık istemiyoruz.
 - **Modeli siz mi eğittiniz?** Hayır. Gemini önceden eğitilmiş bir model; biz API ile kullanıyoruz.
 - **Gemini cevap vermezse?** 3 model × 2 deneme. Hepsi başarısız olursa sözlük devreye girer ([llm.py:130-132](src/llm.py#L130)).
@@ -199,7 +215,7 @@ Hoca büyük ihtimalle "kullanıcı yazdığında ne oluyor, göster" diyecek. B
 
 <details><summary><b>Hoca sorarsa</b></summary>
 
-- **Neden bu kadar kural var, neden hepsini Gemini yapmıyor?** 641 tarifin binlerce satırını her ön işlemede Gemini'ye göndermek kota ve zaman harcar. Ayrıca kurallar şeffaf: hangi satırın neden öyle ayrıldığını görebiliyoruz. Gemini yalnızca kullanıcının tek cümlesi için çağrılıyor.
+- **Neden bu kadar kural var, neden hepsini Gemini yapmıyor?** 1791 tarifin binlerce satırını her ön işlemede Gemini'ye göndermek kota ve zaman harcar. Ayrıca kurallar şeffaf: hangi satırın neden öyle ayrıldığını görebiliyoruz. Gemini yalnızca kullanıcının tek cümlesi için çağrılıyor.
 - **Gemini'nin çıktısı da bu fonksiyondan geçiyor mu?** Evet ([llm.py:109](src/llm.py#L109)). Böylece kullanıcı tarafı ile tarif tarafı aynı biçimde olur.
 - **Sözlük "domateslerim"i neden bulamıyor?** Sözlük kelimenin sonundan tek bir ek siliyor; "-lerim" iki ek ("ler" + "im"). Sözlüğün sınırı bu. Gemini bunu çözüyor.
 - **`\b` ne demek?** Regex'te kelime sınırı. `\bkiyma\b` yalnızca tek başına duran "kiyma" kelimesini yakalar.
@@ -219,18 +235,18 @@ Hoca büyük ihtimalle "kullanıcı yazdığında ne oluyor, göster" diyecek. B
 
 | Satırlar | Ne yapar |
 |---|---|
-| [27-29](src/recommender.py#L27) | "Bu malzeme evde bulunur mu?" sonucunu önbellekte tutar; aynı malzeme tekrar tekrar hesaplanmaz. |
-| [31-35](src/recommender.py#L31) | Üç arama yöntemi. Varsayılanı Gemini, çünkü testte en isabetli çıktı. |
-| [38-39](src/recommender.py#L38) | `MethodUnavailable`: "Bu yöntem şu an çalışmıyor" hatası. app.py bunu yakalayıp TF-IDF'e geçer. |
-| [42-49](src/recommender.py#L42) | `Weights`: formüldeki ağırlıklar. `idf` ve `pantry` açılıp kapatılabilir; değerlendirmede her birinin etkisi böyle ölçüldü. |
-| [52-64](src/recommender.py#L52) | `Filters.mask`: Her tarif için Doğru/Yanlış dizisi döndürür; Doğru olanlar aranabilir. Örnek: "Çorbalar + 30 dk" → 15 tarif. Süresi bilinmeyen tarif, süre filtresi seçildiyse gösterilmez. |
-| [68-86](src/recommender.py#L68) | `__init__`: tarif tablosunu, TF-IDF'i ve yerel embedding'i yükler, sayılarının uyuştuğunu kontrol eder. `_recipes_by_name`, her malzemenin geçtiği tarifleri tutar (nadirlik hesabı için). Yerel model ancak seçilince yüklenir, çünkü yüklenmesi ~20 sn sürer. |
-| [88-97](src/recommender.py#L88) | `gemini_index`: Gemini indeksini yükler. İndeksteki metinler güncel tariflerle aynı değilse (tarif değişmiş, indeks eskimiş) `None` döner ve Gemini yöntemi gizlenir. |
-| [99-112](src/recommender.py#L99) | `methods`: arayüzde gösterilecek yöntemler (yalnızca kurulu olanlar). `default_method`: Gemini kuruluysa Gemini, değilse TF-IDF. |
-| [127-136](src/recommender.py#L127) | **`idf`, yani nadirlik:** `log((N+1) / (malzemeyi içeren tarif sayısı + 1))`. Örnekler aşağıda. |
-| [139-157](src/recommender.py#L139) | **`_similarities`**, üç yöntem:<br>• Gemini: sorgu vektörü × indeks ([148](src/recommender.py#L148))<br>• yerel MiniLM: aynısı, bilgisayarda çalışır ([154](src/recommender.py#L154))<br>• TF-IDF: kelime vektörü × TF-IDF matrisi ([157](src/recommender.py#L157))<br>Üçü de 641 tarif için birer benzerlik puanı döndürür. |
-| [160-218](src/recommender.py#L160) | **`search`**: satır satır aşağıda. |
-| [221-243](src/recommender.py#L221) | **`_diversify`**: çeşitlilik (aşağıda örnekli). |
+| [29-31](src/recommender.py#L29) | "Bu malzeme evde bulunur mu?" sonucunu önbellekte tutar; aynı malzeme tekrar tekrar hesaplanmaz. |
+| [33-37](src/recommender.py#L33) | Üç arama yöntemi. Varsayılanı Gemini, çünkü testte en isabetli çıktı. |
+| [40-41](src/recommender.py#L40) | `MethodUnavailable`: "Bu yöntem şu an çalışmıyor" hatası. app.py bunu yakalayıp TF-IDF'e geçer. |
+| [44-68](src/recommender.py#L44) | `Weights`: formüldeki ağırlıklar. `idf` ve `pantry` açılıp kapatılabilir; değerlendirmede her birinin etkisi böyle ölçüldü. |
+| [71-86](src/recommender.py#L71) | `Filters.mask`: Her tarif için Doğru/Yanlış dizisi döndürür; Doğru olanlar aranabilir. Örnek: "Çorbalar + 30 dk" → 17 tarif. Süresi bilinmeyen tarif, süre filtresi seçildiyse gösterilmez. `tag` verilirse yalnızca o etiketi taşıyan tarifler kalır: "yöresel" → 274 tarif, "yöresel + 30 dk" → 25 tarif. |
+| [90-108](src/recommender.py#L90) | `__init__`: tarif tablosunu, TF-IDF'i ve yerel embedding'i yükler, sayılarının uyuştuğunu kontrol eder. `_recipes_by_name`, her malzemenin geçtiği tarifleri tutar (nadirlik hesabı için). Yerel model ancak seçilince yüklenir, çünkü yüklenmesi ~20 sn sürer. |
+| [110-119](src/recommender.py#L110) | `gemini_index`: Gemini indeksini yükler. İndeksteki metinler güncel tariflerle aynı değilse (tarif değişmiş, indeks eskimiş) `None` döner ve Gemini yöntemi gizlenir. |
+| [121-134](src/recommender.py#L121) | `methods`: arayüzde gösterilecek yöntemler (yalnızca kurulu olanlar). `default_method`: Gemini kuruluysa Gemini, değilse TF-IDF. |
+| [149-158](src/recommender.py#L149) | **`idf`, yani nadirlik:** `log((N+1) / (malzemeyi içeren tarif sayısı + 1))`. Örnekler aşağıda. |
+| [161-179](src/recommender.py#L161) | **`_similarities`**, üç yöntem:<br>• Gemini: sorgu vektörü × indeks ([170](src/recommender.py#L170))<br>• yerel MiniLM: aynısı, bilgisayarda çalışır ([176](src/recommender.py#L176))<br>• TF-IDF: kelime vektörü × TF-IDF matrisi ([179](src/recommender.py#L179))<br>Üçü de 1791 tarif için birer benzerlik puanı döndürür. |
+| [182-244](src/recommender.py#L182) | **`search`**: satır satır aşağıda. |
+| [247-269](src/recommender.py#L247) | **`_diversify`**: çeşitlilik (aşağıda örnekli). |
 
 **Nadirlik ağırlıkları** (gerçek değerler, 641 tarif):
 
@@ -248,22 +264,22 @@ Hoca büyük ihtimalle "kullanıcı yazdığında ne oluyor, göster" diyecek. B
 
 | Satır | Ne yapar |
 |---|---|
-| [163-165](src/recommender.py#L163) | Ağırlık ve yöntem verilmediyse varsayılanlar kullanılır. Tekrar eden malzemeler atılır; `dict.fromkeys` sırayı korur. |
-| [168-169](src/recommender.py#L168) | Filtre maskesi. Aday sayısı en fazla 300. |
-| [171-172](src/recommender.py#L171) | `top_n`: filtre dışı tarifleri −∞ yapar, puanı büyükten küçüğe sıralar (`argsort(-x)`), ilk n tanesini alır. |
-| [174-175](src/recommender.py#L174) | Seçilen yöntemle benzerlik hesaplanır, en iyi 300 aday seçilir. |
-| [176-181](src/recommender.py#L176) | **Hibrit aday seçimi.** Embedding yöntemlerinde TF-IDF'in en iyi 300 adayı da eklenir. Anlamsal arama malzemesi birebir tutan tarifi kaçırabiliyor (örnek: "yumurta, domates, biber" → Menemen). `np.unique` tekrarları atar. |
-| [184-185](src/recommender.py#L184) | Her kullanıcı malzemesinin ağırlığı `1 + idf`. "1 +" sayesinde yaygın malzemenin ağırlığı sıfıra düşmez. |
-| [187-188](src/recommender.py#L187) | Eksik malzemenin cezası: evde bulunabilecekse 0,3, değilse 1. |
-| [194](src/recommender.py#L194) | `matched_user`: kullanıcının malzemelerinden tarifte geçenler. |
-| [195-196](src/recommender.py#L195) | **Kullanıcının hiçbir malzemesini kullanmayan tarif önerilmez.** |
-| [197-198](src/recommender.py#L197) | `missing`: tarifte olup kullanıcıda olmayanlar (tuz, su gibi temel malzemeler hariç). |
-| [199](src/recommender.py#L199) | `essential`: tarifin temel olmayan malzemeleri. Sondaki `or core`, tarif yalnızca temel malzemelerden oluşuyorsa sıfıra bölme hatasını önler. |
-| [200](src/recommender.py#L200) | Kapsama = eşleşen malzemelerin ağırlık toplamı / tüm malzemelerin ağırlık toplamı. |
-| [201-202](src/recommender.py#L201) | Eksik oranı = eksiklerin ceza toplamı / temel malzemelerin ceza toplamı. |
-| [203](src/recommender.py#L203) | **Formül.** |
-| [205](src/recommender.py#L205) | Eksik listesinde önce alınması gerekenler, sonra evde olabilecekler. |
-| [217-218](src/recommender.py#L217) | Skora göre sıralanır, çeşitlilik uygulanır. |
+| [185-187](src/recommender.py#L185) | Ağırlık ve yöntem verilmediyse varsayılanlar kullanılır. Tekrar eden malzemeler atılır; `dict.fromkeys` sırayı korur. |
+| [190-191](src/recommender.py#L190) | Filtre maskesi. Aday sayısı en fazla 300. |
+| [193-194](src/recommender.py#L193) | `top_n`: filtre dışı tarifleri −∞ yapar, puanı büyükten küçüğe sıralar (`argsort(-x)`), ilk n tanesini alır. |
+| [196-197](src/recommender.py#L196) | Seçilen yöntemle benzerlik hesaplanır, en iyi 300 aday seçilir. |
+| [198-203](src/recommender.py#L198) | **Hibrit aday seçimi.** Embedding yöntemlerinde TF-IDF'in en iyi 300 adayı da eklenir. Anlamsal arama malzemesi birebir tutan tarifi kaçırabiliyor (örnek: "yumurta, domates, biber" → Menemen). `np.unique` tekrarları atar. |
+| [206-209](src/recommender.py#L206) | Her kullanıcı malzemesinin ağırlığı `1 + idf`. "1 +" sayesinde yaygın malzemenin ağırlığı sıfıra düşmez. |
+| [211-212](src/recommender.py#L211) | Eksik malzemenin cezası: evde bulunabilecekse 0,3, değilse 1. |
+| [218](src/recommender.py#L218) | `matched_user`: kullanıcının malzemelerinden tarifte geçenler. |
+| [219-220](src/recommender.py#L219) | **Kullanıcının hiçbir malzemesini kullanmayan tarif önerilmez.** |
+| [221-222](src/recommender.py#L221) | `missing`: tarifte olup kullanıcıda olmayanlar (tuz, su gibi temel malzemeler hariç). |
+| [223](src/recommender.py#L223) | `essential`: tarifin temel olmayan malzemeleri. Sondaki `or core`, tarif yalnızca temel malzemelerden oluşuyorsa sıfıra bölme hatasını önler. |
+| [224](src/recommender.py#L224) | Kapsama = eşleşen malzemelerin ağırlık toplamı / tüm malzemelerin ağırlık toplamı. |
+| [225-226](src/recommender.py#L225) | Eksik oranı = eksiklerin ceza toplamı / temel malzemelerin ceza toplamı. |
+| [227](src/recommender.py#L227) | **Formül.** |
+| [231](src/recommender.py#L231) | Eksik listesinde önce alınması gerekenler, sonra evde olabilecekler. |
+| [243-244](src/recommender.py#L243) | Skora göre sıralanır, çeşitlilik uygulanır. |
 
 #### Elle hesaplama: "kıyma, patlıcan, domates" → Karnıyarık
 
@@ -301,14 +317,14 @@ Karnıyarık'ın çekirdek malzemeleri: patlıcan, sivri biber, kıyma, soğan, 
 
 | Satır | Ne yapar |
 |---|---|
-| [228](src/recommender.py#L228) | Yalnızca skoru en iyi adaylar arasından seçilir (en az 50; uygulama 20 sonuç istediği için 100). Bonus, skoru kötü bir tarifi yukarı taşıyamaz. |
-| [233-234](src/recommender.py#L233) | İlk sonuç yalnızca skora göre seçilir. |
-| [236](src/recommender.py#L236) | `skor + bonus` en yüksek olan seçilir. |
-| [240-241](src/recommender.py#L240) | Bu tarifle listeye giren yeni malzemeler kaydedilir; arayüzdeki "öne alındı" notu buradan gelir. |
+| [254](src/recommender.py#L254) | Yalnızca skoru en iyi adaylar arasından seçilir (en az 50; uygulama 20 sonuç istediği için 100). Bonus, skoru kötü bir tarifi yukarı taşıyamaz. |
+| [259-260](src/recommender.py#L259) | İlk sonuç yalnızca skora göre seçilir. |
+| [262](src/recommender.py#L262) | `skor + bonus` en yüksek olan seçilir. |
+| [266-267](src/recommender.py#L266) | Bu tarifle listeye giren yeni malzemeler kaydedilir; arayüzdeki "öne alındı" notu buradan gelir. |
 
 <details><summary><b>Hoca sorarsa</b></summary>
 
-- **`index @ q` ne yapıyor?** `@` NumPy'da matris çarpımı. 641×3072'lik tarif matrisi 3072'lik sorgu vektörüyle çarpılır; sonuç 641 benzerlik puanı. Vektörler birim uzunlukta olduğu için bu kosinüs benzerliği.
+- **`index @ q` ne yapıyor?** `@` NumPy'da matris çarpımı. 1791×3072'lik tarif matrisi 3072'lik sorgu vektörüyle çarpılır; sonuç 1791 benzerlik puanı. Vektörler birim uzunlukta olduğu için bu kosinüs benzerliği.
 - **Kapsama 1 ama eksik var, nasıl?** Kapsama kullanıcının malzemelerine bakar (hepsi kullanılıyor mu?). Eksik oranı tarifin malzemelerine bakar (tarifin istediklerinden neler yok?).
 - **Neden 300 aday?** Skor hesabı Python döngüsüyle yapılıyor. 300 aday hem yeterli hem hızlı.
 - **Ağırlıkları (0,4 / 0,35 / 0,25) nasıl seçtiniz?** Test setinde denendi. Her özelliğin katkısı ablation tablosunda ölçüldü (reports/degerlendirme.md). Ağırlıklar Gemini'ye göre yeniden ayarlanmadı, çünkü aynı 25 sorguda ayar yapmak ezberlemeye (overfitting) yol açar.
@@ -327,12 +343,12 @@ Karnıyarık'ın çekirdek malzemeleri: patlıcan, sivri biber, kıyma, soğan, 
 | [43-47](src/preprocess.py#L43) | `_optional`: "isteğe bağlı" satırlar kartta görünür ama aramada sayılmaz, eksik diye de gösterilmez. |
 | [50-61](src/preprocess.py#L50) | Doğrulama yardımcıları: süre ve porsiyon pozitif sayı olmalı, malzemeler liste olmalı. |
 | [64-122](src/preprocess.py#L64) | **`load_recipes`**: 12 kategori dosyasını okur ve her tarifi kontrol eder.<br>• Kimlik "et-001" biçiminde mi ([86](src/preprocess.py#L86))? Daha önce kullanılmış mı ([88](src/preprocess.py#L88))? Başlık boş mu?<br>• **Satır [99-100](src/preprocess.py#L99):** her malzeme satırı `split_ingredient_line`'dan geçer ve `core` (çekirdek malzemeler) oluşur.<br>• Aynı başlıkta iki tarif varsa uyarır.<br>• Sonuç bir pandas tablosu (DataFrame). |
-| [126-139](src/preprocess.py#L126) | `build_vocab`: Sözlük yedeği tariflerdeki malzeme adlarından **otomatik** oluşur (588 ad). Birleşik adların içindeki kelimeler de eklenir; "bostan patlıcan" varsa "patlıcan" da tanınır. |
-| [142-146](src/preprocess.py#L142) | **`build_tfidf`**: `TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)`. Tek kelimeler ve ikili kelimeler ("kuru soğan") terim olur; 641 tarif × 2418 terim. `sublinear_tf`: bir kelime çok tekrar etse de puanı logaritmik artar. |
+| [126-139](src/preprocess.py#L126) | `build_vocab`: Sözlük yedeği tariflerdeki malzeme adlarından **otomatik** oluşur (882 ad). Birleşik adların içindeki kelimeler de eklenir; "bostan patlıcan" varsa "patlıcan" da tanınır. |
+| [142-146](src/preprocess.py#L142) | **`build_tfidf`**: `TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)`. Tek kelimeler ve ikili kelimeler ("kuru soğan") terim olur; 1791 tarif × 7209 terim. `sublinear_tf`: bir kelime çok tekrar etse de puanı logaritmik artar. |
 | [149-151](src/preprocess.py#L149) | `embedding_text`: Tarifin vektöre çevrilen metni, örneğin `Malzemeler: patlıcan, sivri biber, kıyma, ...` |
 | [154-161](src/preprocess.py#L154) | `build_embeddings`: Yerel MiniLM modeliyle 384 boyutlu vektörler üretir (`embeddings.npy`). |
 | [164-168](src/preprocess.py#L164) | `gemini_inputs`: Her tarif için Gemini'ye gönderilen metin. İndeksin güncel olup olmadığı da bu metinlerle karşılaştırılarak anlaşılır. |
-| [171-188](src/preprocess.py#L171) | **`build_gemini_embeddings`**: Eski indeksi önbellek olarak yükler ve **yalnızca yeni ya da değişen tarifleri** gönderir; yeni tarif eklenince 641'in değil 1'in kotası harcanır. Sonuç `emb_gemini-embedding-2.npz` dosyasına yazılır (vektörler, metinler, model adı). |
+| [171-188](src/preprocess.py#L171) | **`build_gemini_embeddings`**: Eski indeksi önbellek olarak yükler ve **yalnızca yeni ya da değişen tarifleri** gönderir; yeni tarif eklenince 1791'in değil 1'in kotası harcanır. Sonuç `emb_gemini-embedding-2.npz` dosyasına yazılır (vektörler, metinler, model adı). |
 | [199-243](src/preprocess.py#L199) | `main`: komut satırı seçenekleri (`argparse`).<br>• Tarif dosyasında hata varsa **hiçbir dosya değiştirilmez** ([215-216](src/preprocess.py#L215)).<br>• Eski indeksler silinip yenileri kurulur.<br>• Gemini indeksleri silinmez, çünkü yeniden kurmak kota harcar. |
 
 <details><summary><b>Hoca sorarsa</b></summary>
@@ -362,8 +378,8 @@ Karnıyarık'ın çekirdek malzemeleri: patlıcan, sivri biber, kıyma, soğan, 
 
 - [34-40](src/images.py#L34): Önce kullanıcının kendi fotoğrafına bakılır (`assets/images/et-001.jpg`).
 - [47-55](src/images.py#L47): Eşleştirme dosyası önbellekte tutulur. **Dosyanın değiştirilme zamanı önbellek anahtarının parçası**, böylece dosya değişince otomatik yeniden okunur.
-- [77-89](src/images.py#L77): `credit_text`: Lisans fotoğrafçının ve lisansın yazılmasını istediği için kaynak satırını üretir.
-- [92-99](src/images.py#L92): `photo_for`: kendi fotoğraf → arşiv fotoğrafı → yoksa `None` (arayüz emoji gösterir).
+- [77-91](src/images.py#L77): `credit_text`: Lisans fotoğrafçının ve lisansın yazılmasını istediği için kaynak satırını üretir. Fotoğraf temsiliyse başına "Temsili fotoğraf (benzer yemek)" eklenir.
+- [94-105](src/images.py#L94): `photo_for`: kendi fotoğraf → arşiv fotoğrafı → yoksa `None` (arayüz emoji gösterir). Eşleştirmede `"temsili": true` yazıyorsa aynı yemeğin fotoğrafı bulunamamış, benzer bir yemeğin fotoğrafı kullanılıyordur; kartta bu yazılır.
 
 ### 3.8 [src/evaluate.py](src/evaluate.py) — ölçüm
 
@@ -391,25 +407,27 @@ Hoca bir satırı gösterip "bu ne?" diye sorabilir:
 
 | Yapı | Örnek satır | Anlamı |
 |---|---|---|
-| `@dataclass` | [recommender.py:42](src/recommender.py#L42) | Alanları ve varsayılan değerleri olan basit sınıf; `__init__` otomatik yazılır. |
+| `@dataclass` | [recommender.py:44](src/recommender.py#L44) | Alanları ve varsayılan değerleri olan basit sınıf; `__init__` otomatik yazılır. |
 | `@dataclass(frozen=True)` | [categories.py:10](src/categories.py#L10) | Oluşturulduktan sonra değiştirilemeyen veri sınıfı. |
-| `@property` | [recommender.py:99](src/recommender.py#L99) | Fonksiyonu özellik gibi kullandırır: `rec.methods()` yerine `rec.methods`. |
-| `@staticmethod` | [recommender.py:114](src/recommender.py#L114) | Nesneye (`self`) ihtiyaç duymayan sınıf fonksiyonu. |
+| `@property` | [recommender.py:121](src/recommender.py#L121) | Fonksiyonu özellik gibi kullandırır: `rec.methods()` yerine `rec.methods`. |
+| `@staticmethod` | [recommender.py:136](src/recommender.py#L136) | Nesneye (`self`) ihtiyaç duymayan sınıf fonksiyonu. |
 | `@lru_cache` | [llm.py:208](src/llm.py#L208) | Aynı girdiyle tekrar çağrılınca sonucu hafızadan verir. |
-| `@st.cache_resource` | [app.py:19](app.py#L19) | Streamlit'in yeniden çalıştırmalarında nesneyi bir kez oluşturup saklar. |
-| `:=` (walrus) | [recommender.py:140](src/recommender.py#L140) | Atama ve kontrolü aynı satırda yapar: `if model := ...:` |
-| Liste üreteci | [recommender.py:194](src/recommender.py#L194) | `[u for u in user if ...]`: filtreleyerek yeni liste kurar. |
-| `any(...)` | [recommender.py:194](src/recommender.py#L194) | En az biri doğruysa `True`. |
-| `dict.fromkeys(...)` | [recommender.py:165](src/recommender.py#L165) | Sırayı koruyarak tekrarları atar. |
-| `A @ B` | [recommender.py:148](src/recommender.py#L148) | NumPy matris çarpımı. |
-| `np.argsort(-x)[:n]` | [recommender.py:172](src/recommender.py#L172) | Büyükten küçüğe sıralanmış ilk n elemanın indeksleri. |
-| `np.where(m, a, b)` | [recommender.py:172](src/recommender.py#L172) | `m` doğruysa a'yı, değilse b'yi alır. |
-| `try / except / raise ... from e` | [recommender.py:144-147](src/recommender.py#L144) | Hatayı yakalar, daha anlaşılır bir hata olarak yeniden fırlatır; asıl hata da saklanır. |
+| `@st.cache_resource` | [app.py:25](app.py#L25) | Streamlit'in yeniden çalıştırmalarında nesneyi bir kez oluşturup saklar. |
+| `st.session_state` | [app.py:90](app.py#L90) | Kullanıcıya özel, sayfa yeniden çalışınca silinmeyen sözlük. |
+| `on_click=f, args=(x,)` | [app.py:232-233](app.py#L232) | Butona basılınca `f(x)` çağrılır; sayfa bundan sonra yeniden çalışır. |
+| `:=` (walrus) | [recommender.py:162](src/recommender.py#L162) | Atama ve kontrolü aynı satırda yapar: `if model := ...:` |
+| Liste üreteci | [recommender.py:218](src/recommender.py#L218) | `[u for u in user if ...]`: filtreleyerek yeni liste kurar. |
+| `any(...)` | [recommender.py:218](src/recommender.py#L218) | En az biri doğruysa `True`. |
+| `dict.fromkeys(...)` | [recommender.py:187](src/recommender.py#L187) | Sırayı koruyarak tekrarları atar. |
+| `A @ B` | [recommender.py:170](src/recommender.py#L170) | NumPy matris çarpımı. |
+| `np.argsort(-x)[:n]` | [recommender.py:194](src/recommender.py#L194) | Büyükten küçüğe sıralanmış ilk n elemanın indeksleri. |
+| `np.where(m, a, b)` | [recommender.py:194](src/recommender.py#L194) | `m` doğruysa a'yı, değilse b'yi alır. |
+| `try / except / raise ... from e` | [recommender.py:166-169](src/recommender.py#L166) | Hatayı yakalar, daha anlaşılır bir hata olarak yeniden fırlatır; asıl hata da saklanır. |
 | `global` | [llm.py:30](src/llm.py#L30) | Fonksiyonun içinden modül düzeyindeki değişkeni değiştirir. |
-| `with ...:` | [app.py:45](app.py#L45) | Bağlam yöneticisi: içindeki öğeler o bölümün (ör. açılır panel) içine yerleşir. |
+| `with ...:` | [app.py:47](app.py#L47) | Bağlam yöneticisi: içindeki öğeler o bölümün (ör. açılır panel) içine yerleşir. |
 | `r"..."` | [ingredients.py:24](src/ingredients.py#L24) | Ham metin: regex'teki `\b` gibi ters bölüler olduğu gibi kalır. |
-| `f"..."` | [app.py:33](app.py#L33) | Değişkenleri metnin içine yerleştirir. |
-| `*liste`, `**sözlük` | [app.py:42](app.py#L42), [evaluate.py:151](src/evaluate.py#L151) | Liste ya da sözlük elemanlarını başka bir liste/sözlüğün içine açar. |
+| `f"..."` | [app.py:40](app.py#L40) | Değişkenleri metnin içine yerleştirir. |
+| `*liste`, `**sözlük` | [app.py:50](app.py#L50), [evaluate.py:151](src/evaluate.py#L151) | Liste ya da sözlük elemanlarını başka bir liste/sözlüğün içine açar. |
 | `list[str] \| None` | [ingredients.py:200](src/ingredients.py#L200) | Tür ipucu: "string listesi ya da None döner". Çalışmayı etkilemez, okumayı kolaylaştırır. |
 | `if __name__ == "__main__":` | [preprocess.py:246](src/preprocess.py#L246) | Dosya doğrudan çalıştırılınca çalışır, başka dosyadan içe aktarılınca çalışmaz. |
 | `python -m src.preprocess` | | Dosyayı paket içinden modül olarak çalıştırır; `from . import config` gibi göreli içe aktarmalar bu sayede çalışır. |
@@ -443,7 +461,7 @@ Kota harcamadan arama (sözlük + TF-IDF):
 
 <details><summary>1. Gemini kapalıyken kullanıcı "domateslerim var" yazarsa ne olur? Hangi satırlar çalışır?</summary>
 
-[llm.py:122](src/llm.py#L122) `available()` False döner ve [llm.py:132](src/llm.py#L132) sözlük çalışır. Sözlük yalnızca tek bir eki silebildiği için "domateslerim"i bulamaz. Hiç malzeme bulunamazsa [app.py:86-88](app.py#L86) uyarı gösterir.
+[llm.py:122](src/llm.py#L122) `available()` False döner ve [llm.py:132](src/llm.py#L132) sözlük çalışır. Sözlük yalnızca tek bir eki silebildiği için "domateslerim"i bulamaz. Hiç malzeme bulunamazsa [app.py:112-116](app.py#L112) uyarı gösterir.
 </details>
 
 <details><summary>2. Karnıyarık'ın 0,560 skoru nasıl hesaplandı?</summary>
@@ -451,7 +469,7 @@ Kota harcamadan arama (sözlük + TF-IDF):
 0,4 × 0,766 + 0,35 × 1,0 − 0,25 × 0,388 = 0,560. Ayrıntısı 3.4 bölümündeki "Elle hesaplama" kısmında.
 </details>
 
-<details><summary>3. app.py:99'daki <code>except</code> olmasaydı ne olurdu?</summary>
+<details><summary>3. app.py:127'deki <code>except</code> olmasaydı ne olurdu?</summary>
 
 Gemini kotası dolduğunda ya da internet kesildiğinde uygulama kırmızı bir hata ekranı gösterirdi. Şu an TF-IDF ile aramaya devam ediyor.
 </details>
@@ -473,7 +491,7 @@ Limon eşleşir: meyveden su sıkılabilir ([ingredients.py:278](src/ingredients
 
 <details><summary>7. "brokoli, limon, enginar, havuç" aramasında Ege Usulü Enginar neden 2. sırada?</summary>
 
-Skoru 0,331 ile Sütlü Brokoli Çorbası'ndan (0,373) düşük. Ama listede henüz olmayan limon ve enginarı kullandığı için 0,121 çeşitlilik bonusu alıyor ve 0,451'e çıkıyor ([recommender.py:236](src/recommender.py#L236)).
+Skoru 0,331 ile Sütlü Brokoli Çorbası'ndan (0,373) düşük. Ama listede henüz olmayan limon ve enginarı kullandığı için 0,121 çeşitlilik bonusu alıyor ve 0,451'e çıkıyor ([recommender.py:262](src/recommender.py#L262)).
 </details>
 
 <details><summary>8. Gemini'nin <code>temperature</code> değeri neden 0,1?</summary>
@@ -488,7 +506,7 @@ Eski indeks önbellek olarak yükleniyor. Yalnızca metni değişen ya da yeni o
 
 <details><summary>10. Bir tarif kullanıcının hiçbir malzemesini kullanmıyorsa ama benzerliği yüksekse önerilir mi?</summary>
 
-Hayır, [recommender.py:195-196](src/recommender.py#L195) onu atlar.
+Hayır, [recommender.py:219-220](src/recommender.py#L219) onu atlar.
 </details>
 
 <details><summary>11. Değerlendirmede neden önce bir "ısınma" araması yapılıyor?</summary>

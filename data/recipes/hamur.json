@@ -384,7 +384,8 @@
     "porsiyon": 6,
     "sure_dk": 60,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -447,7 +448,8 @@
     "sure_dk": 80,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -522,7 +524,8 @@
     "sure_dk": 50,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -912,7 +915,8 @@
     "porsiyon": 6,
     "sure_dk": 60,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1147,7 +1151,8 @@
     "sure_dk": 55,
     "etiketler": [
       "kırmızı et",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1225,7 +1230,8 @@
     "sure_dk": 75,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1288,7 +1294,8 @@
     "sure_dk": 45,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1428,7 +1435,8 @@
     "sure_dk": 60,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1487,7 +1495,8 @@
     "sure_dk": 75,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1687,7 +1696,8 @@
     "sure_dk": 85,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1792,7 +1802,8 @@
     "sure_dk": 85,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1950,5 +1961,3299 @@
       "Sıcak beşamel sosu kreplerin üzerine dökün ve bolca rendelenmiş kaşar peyniri serpin.",
       "Önceden ısıtılmış 220 derece fırında kaşarlar kızarana kadar yaklaşık 30 dakika pişirin ve sıcak servis yapın. Afiyet olsun!"
     ]
+  },
+  {
+    "id": "hamur-057",
+    "baslik": "Şam Böreği",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1 adet yumurta",
+      "1 yemek kaşığı yoğurt",
+      "1 yemek kaşığı sıvı yağ",
+      "1 tatlı kaşığı tuz",
+      "1 su bardağı ılık su",
+      "İçi için:",
+      "400 gr az yağlı kıyma",
+      "2 adet kuru soğan",
+      "Yarım demet maydanoz",
+      "1 çay kaşığı yenibahar",
+      "Tuz",
+      "Karabiber",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Un, yumurta, yoğurt, sıvı yağ, tuz ve ılık suyu yoğurup yumuşak bir hamur elde edin; üzerini örtüp 30 dakika dinlendirin.",
+      "İç harç için soğanları ve maydanozu ince kıyın; kıyma ve baharatlarla birlikte iyice karıştırın.",
+      "Hamuru ceviz büyüklüğünde bezelere ayırıp her birini tabak büyüklüğünde ince açın.",
+      "Hamurun yarısına iç harçtan ince bir kat yayın, diğer yarısını üzerine kapatıp yarım ay şekli verin; kenarlarını bastırarak iyice kapatın.",
+      "Börekleri kızgın yağda iki yüzü de altın rengi olana kadar kızartın; kâğıt havluya alıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Batman yöresine ait bir börektir; \"Batman Şam Böreği\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "hamur-058",
+    "baslik": "Sembusek",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1 paket instant maya",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı şeker",
+      "3 yemek kaşığı sıvı yağ",
+      "1,5 su bardağı ılık su",
+      "İçi için:",
+      "400 gr kıyma",
+      "2 adet kuru soğan",
+      "Yarım demet maydanoz",
+      "1 yemek kaşığı biber salçası",
+      "1 tatlı kaşığı isot (Urfa biberi)",
+      "Tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup yumuşak bir hamur elde edin; üzerini örtüp 40 dakika mayalandırın.",
+      "İç harç için soğanı ve maydanozu ince kıyın; kıyma, salça ve baharatlarla birlikte yoğurun. Harç çiğ olarak kullanılır.",
+      "Hamuru mandalina büyüklüğünde bezelere ayırıp tabak büyüklüğünde açın.",
+      "Hamurun yarısına harçtan ince bir kat yayın, diğer yarısını kapatıp yarım ay şekli verin; kenarlarını parmakla bastırarak kapatın.",
+      "Yağlı kâğıt serili tepsiye dizip 220 derece fırında altı ve üstü kızarana kadar 15-18 dakika pişirin. Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Mardin yöresine aittir; \"Mardin Sembusek\" adıyla Mardin Valiliği adına coğrafi işaret tescillidir."
+  },
+  {
+    "id": "hamur-059",
+    "baslik": "Karaman Kırma Böreği",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 adet yufka",
+      "300 gr yağsız lor peyniri",
+      "1 su bardağı yoğurt",
+      "2 adet yumurta",
+      "Yarım çay bardağı sıvı yağ",
+      "Yarım çay bardağı süt",
+      "Yarım demet maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Yoğurt, yumurta, sıvı yağ ve sütü çırparak sos hazırlayın.",
+      "Loru kıyılmış maydanozla ezerek karıştırın.",
+      "Yağlanmış bir tepsiye bir yufka serin. Diğer yufkaları elinizle buruşturarak, kırar gibi parçalayın ve tepsiye yayın.",
+      "Aralarına lor karışımını serpiştirin; sosu tüm yüzeye eşit şekilde dökün.",
+      "180 derece fırında üzeri kızarana kadar 35-40 dakika pişirin. Ilınınca dilimleyip servis edin. Afiyet olsun!"
+    ],
+    "not": "Karaman yöresine aittir; bölgeye 1800'lerin sonunda yerleşen muhacirlerin geleneğidir. \"Karaman Kırma Böreği\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "hamur-060",
+    "baslik": "Sinop Mantısı",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 adet yumurta",
+      "1 tatlı kaşığı tuz",
+      "1 su bardağı su",
+      "İçi için:",
+      "250 gr kıyma",
+      "1 adet kuru soğan",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "1 su bardağı ceviz içi",
+      "4 yemek kaşığı tereyağı",
+      "1,5 su bardağı yoğurt",
+      "2 diş sarımsak",
+      "Pul biber",
+      "Kuru nane"
+    ],
+    "yapilis": [
+      "Un, yumurta, tuz ve suyu yoğurarak sert bir hamur elde edin; 30 dakika dinlendirin.",
+      "Kıymayı rendelenmiş soğan, tuz ve karabiberle yoğurun.",
+      "Hamuru ince açıp küçük kareler kesin. Her kareye nohut kadar iç koyup köşelerini birleştirerek kapatın.",
+      "Mantıları kaynayan tuzlu suda 10-12 dakika haşlayıp süzün.",
+      "Cevizi iri dövün ve tereyağında 2 dakika kavurup pul biber ekleyin. Yoğurdu ezilmiş sarımsakla çırpın.",
+      "Mantıyı tabağa alın; bir yarısına sarımsaklı yoğurt, diğer yarısına cevizli tereyağı gezdirip nane serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Sinop yöresine aittir; cevizli sunumuyla bilinir. \"Sinop Mantısı\" adıyla coğrafi işaret tescillidir (Türk Patent, 2021)."
+  },
+  {
+    "id": "hamur-061",
+    "baslik": "Hangel",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "1 adet yumurta",
+      "1 tatlı kaşığı tuz",
+      "Yarım su bardağı ılık su",
+      "Üzeri için:",
+      "3 adet kuru soğan",
+      "100 gr tereyağı",
+      "2 su bardağı yoğurt",
+      "2 diş sarımsak"
+    ],
+    "yapilis": [
+      "Un, yumurta, tuz ve ılık suyu yoğurup orta sertlikte bir hamur elde edin; 20 dakika dinlendirin.",
+      "Hamuru yufka inceliğinde açıp 4-5 santimlik kareler kesin.",
+      "Kareleri kaynayan tuzlu suda, hamur iyice pişene kadar 8-10 dakika haşlayıp süzün.",
+      "Soğanları piyazlık doğrayıp tereyağında pembeleşene kadar kavurun. Yoğurdu ezilmiş sarımsakla çırpın.",
+      "Hamurları tabağa alın; üzerine sarımsaklı yoğurdu, en üste de tereyağlı soğanları ekleyip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kars ve çevresine ait, mantıyı andıran bir hamur işidir; \"hingel\" ya da \"hengel\" diye de bilinir. Kaynak: Cumhuriyet, \"Kars'ın geleneksel lezzeti: Hengel\"."
+  },
+  {
+    "id": "hamur-062",
+    "baslik": "Siron",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "6 adet sac yufkası",
+      "1 su bardağı sıcak su",
+      "3 su bardağı yoğurt",
+      "3 diş sarımsak",
+      "100 gr tereyağı",
+      "1 tatlı kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Yufkaları ikiye katlayıp sıkıca rulo yapın; 4-5 santim genişliğinde dilimleyin.",
+      "Dilimleri yağlanmış bir tepsiye dik olarak, birbirine yaslayarak dizin.",
+      "Üzerlerine sıcak suyu gezdirin, tepsinin üzerini kapatıp 10 dakika yumuşamaya bırakın; ardından 180 derece fırında 10 dakika ısıtın.",
+      "Yoğurdu ezilmiş sarımsakla çırpıp sironların üzerine ve aralarına dökün.",
+      "Tereyağını pul biberle kızdırıp en üste gezdirin ve sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Gümüşhane yöresine aittir; geleneksel olarak rulo yufkalar kurutulup saklanır, buharda yumuşatılarak pişirilir. \"Gümüşhane Sironu\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "hamur-063",
+    "baslik": "Babukko",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı karbonat",
+      "1 su bardağı su",
+      "Üzeri için:",
+      "2 su bardağı yoğurt",
+      "3 diş sarımsak",
+      "100 gr tereyağı",
+      "1 tatlı kaşığı pul biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Un, tuz, karbonat ve suyu yoğurup sert bir hamur elde edin.",
+      "Hamuru yuvarlayıp yağlanmış küçük bir tepside kubbe şeklinde bastırın.",
+      "200 derece fırında üzeri kızarıp sertleşene kadar 35-40 dakika pişirin.",
+      "Hamurun üst kısmını kapak gibi kesip ayırın, içini kaşıkla oyup ufalayın ve iç kısmı tekrar hamurun içine yerleştirin. Hamur tamamen soğusun; sıcakken yoğurt eklenirse lapa olur.",
+      "Yoğurdu ezilmiş sarımsakla çırpıp hamurun içine doldurun. Kızdırılmış tereyağını en üste gezdirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Erzincan yöresine aittir; eskiden düğün yemeğiydi. Erzincan'da coğrafi işaret başvurusu yapılan ürünlerdendir."
+  },
+  {
+    "id": "hamur-064",
+    "baslik": "Gebze Bayram Çöreği",
+    "porsiyon": 10,
+    "sure_dk": 180,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı tuz",
+      "2 yemek kaşığı şeker",
+      "1 yemek kaşığı anason",
+      "1 tatlı kaşığı mahlep",
+      "1 tatlı kaşığı çörek otu",
+      "1 çay kaşığı tarçın",
+      "Yarım çay kaşığı dövülmüş karanfil",
+      "Yarım su bardağı sıvı yağ",
+      "2 su bardağı ılık su",
+      "1 adet yumurta sarısı (üzeri için)"
+    ],
+    "yapilis": [
+      "Anasonu 1 su bardağı suyla 5 dakika kaynatıp ılımaya bırakın; bu su çöreğe kokusunu verir.",
+      "Unu geniş bir kaba alın; maya, şeker, tuz, mahlep, tarçın, karanfil ve çörek otunu ekleyip karıştırın.",
+      "Anasonlu suyu, ılık suyu ve sıvı yağı ekleyip yumuşak bir hamur yoğurun. Üzerini örtüp 1,5 saat mayalandırın.",
+      "Hamuru 10 parçaya bölün; her birini yuvarlayıp hafifçe bastırın ve üzerine bıçakla desen çizin. 20 dakika daha dinlendirin.",
+      "Üzerlerine yumurta sarısı sürüp 180 derece fırında 25-30 dakika pişirin. Çörekler kapalı kapta uzun süre bayatlamaz. Afiyet olsun!"
+    ],
+    "not": "Kocaeli'nin Gebze ilçesine aittir; yalnızca bayram arifesinde pişirilir. \"Gebze Bayram Çöreği\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "hamur-065",
+    "baslik": "Yozgat Parmak Çöreği",
+    "porsiyon": 8,
+    "sure_dk": 240,
+    "etiketler": [
+      "vegan",
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg ekmeklik un",
+      "200 gr aktif ekşi maya",
+      "1 tatlı kaşığı kuru maya (isteğe bağlı)",
+      "1 tatlı kaşığı tuz",
+      "2,5 su bardağı ılık su",
+      "Üzeri için:",
+      "1 yemek kaşığı un",
+      "Yarım su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Unu, ekşi mayayı, kuru mayayı ve tuzu karıştırıp ılık suyu azar azar ekleyerek 15 dakika yoğurun.",
+      "Hamurun üzerini örtüp ılık bir yerde iki katına çıkana kadar 2-3 saat mayalandırın.",
+      "Hamuru iki parçaya bölüp oval yassı çörekler şeklinde açın; parmaklarınızla üzerine derin, paralel oluklar açın.",
+      "Un ve sıcak suyu karıştırıp çöreklerin üzerine sürün; 20 dakika daha dinlendirin.",
+      "Önceden ısıtılmış 230 derece fırında üzeri kızarana kadar 25-30 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Yozgat yöresine ait, ekşi mayayla yapılan bir çörektir; adını parmakla açılan oluklardan alır. \"Yozgat Parmak Çöreği\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "hamur-066",
+    "baslik": "Antep Lahmacunu",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı kuru maya",
+      "1,5 su bardağı ılık su",
+      "Harcı için:",
+      "300 gr yağlı kuzu kıyma",
+      "4 diş sarımsak",
+      "2 adet domates",
+      "2 adet sivri biber",
+      "1 adet kırmızı kapya biber",
+      "Yarım demet maydanoz",
+      "1 yemek kaşığı biber salçası",
+      "1 tatlı kaşığı pul biber",
+      "Tuz",
+      "Karabiber",
+      "Servis için:",
+      "1 adet limon",
+      "Yarım demet maydanoz (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Un, tuz, maya ve ılık suyu yoğurup yumuşak bir hamur elde edin. Üzerini örtüp 30 dakika dinlendirin.",
+      "Sarımsağı, domatesleri, biberleri ve maydanozu çok ince kıyın; domateslerin suyunu hafifçe süzün.",
+      "Kıymayı sebzeler, biber salçası, pul biber, tuz ve karabiberle iyice yoğurun.",
+      "Hamuru 8 bezeye ayırın. Her bezeyi unlanmış tezgâhta oklavayla tabak büyüklüğünde ve ince açın.",
+      "Harcı hamurların üzerine ince bir tabaka hâlinde, kenarlara kadar yayın.",
+      "Önceden 250 dereceye ısıtılmış fırının en alt rafında, tepsiyi iyice ısıtarak 6-8 dakika pişirin; kenarları kızarınca çıkarın.",
+      "Üzerine limon sıkıp maydanozla sarın ve sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Gaziantep'e aittir; \"Antep Lahmacunu\" adıyla Gaziantep Ticaret Borsası adına coğrafi işaret tescillidir. Antep usulünde harca soğan yerine sarımsak konur."
+  },
+  {
+    "id": "hamur-067",
+    "baslik": "Konya Etli Ekmek",
+    "porsiyon": 4,
+    "sure_dk": 100,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1 tatlı kaşığı kuru maya",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "Harcı için:",
+      "400 gr kıyma (dana ya da kuzu)",
+      "2 adet kuru soğan",
+      "2 adet domates",
+      "3 adet sivri biber",
+      "Yarım demet maydanoz",
+      "Tuz",
+      "Karabiber",
+      "Servis için:",
+      "1 adet limon",
+      "Közlenmiş sivri biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Un, maya, tuz ve ılık suyu yoğurup yumuşak bir hamur elde edin. Üzerini örtüp 45 dakika mayalanmaya bırakın.",
+      "Soğanları, domatesleri, biberleri ve maydanozu çok ince kıyın. Kıymayla birlikte tuz ve karabiberi ekleyip iyice yoğurun.",
+      "Hamuru 4 bezeye ayırın. Her bezeyi unlanmış tezgâhta 60-70 cm uzunluğunda, ince ve dar bir şerit hâlinde açın.",
+      "Harcı hamurun üzerine kenarlara kadar ince bir tabaka hâlinde bastırarak yayın.",
+      "Önceden 250 dereceye ısıtılmış fırında, kenarları kızarıp harç pişene kadar 8-10 dakika pişirin.",
+      "Fırından çıkınca dilimleyin. Limon ve közlenmiş biberle sıcak servis edin; yanına ayran çok yakışır. Afiyet olsun!"
+    ],
+    "not": "Konya'ya aittir; \"Etliekmek\" adıyla Konya Lokantacılar Odası adına mahreç işareti olarak tescillidir (Türk Patent, tescil no 214)."
+  },
+  {
+    "id": "hamur-068",
+    "baslik": "Beypazarı Kurusu",
+    "porsiyon": 12,
+    "sure_dk": 180,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "5 su bardağı un",
+      "1 su bardağı ılık süt",
+      "125 gr tereyağı",
+      "1 yemek kaşığı toz şeker",
+      "1 yemek kaşığı yaş maya",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı tarçın"
+    ],
+    "yapilis": [
+      "Ilık sütte mayayı ve şekeri eritip 10 dakika köpürmeye bırakın.",
+      "Unu, tuzu ve tarçını geniş bir kapta karıştırın. Erimiş tereyağı ile mayalı sütü ekleyip pürüzsüz, sıkıca bir hamur yoğurun. Üzerini örtüp 1 saat mayalandırın.",
+      "Hamuru parmak kalınlığında uzun rulolar hâlinde açın, 6-7 cm boyunda parçalara kesin ve uçlarını hafifçe sivriltin.",
+      "Parçaları yağlı kâğıt serili tepsiye aralıklı dizin, 20 dakika daha dinlendirin.",
+      "Önceden 180 dereceye ısıtılmış fırında açık renk alana kadar 20 dakika pişirin.",
+      "Fırını 110 dereceye düşürün ve kurularla birlikte 50-60 dakika daha, içleri tamamen kuruyup çıtırlaşana kadar bekletin. Soğuyunca kapalı bir kutuda saklayın; çayla çok yakışır."
+    ],
+    "not": "Ankara'nın Beypazarı ilçesine aittir; \"Beypazarı Kurusu\" adıyla Beypazarı Ticaret Odası adına coğrafi işaret tescillidir (Türk Patent, tescil no 173, 2013). Adını, düşük ısıda iyice kurutularak uzun süre saklanabilmesinden alır."
+  },
+  {
+    "id": "hamur-069",
+    "baslik": "Kayseri Mantısı",
+    "porsiyon": 4,
+    "sure_dk": 150,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 adet yumurta",
+      "1 tatlı kaşığı tuz",
+      "Yarım su bardağı su",
+      "İçi için:",
+      "250 gr kıyma",
+      "1 adet kuru soğan",
+      "Tuz",
+      "Karabiber",
+      "Pişirmek için:",
+      "6 su bardağı et suyu ya da su",
+      "Üzeri için:",
+      "2 su bardağı yoğurt",
+      "2 diş sarımsak",
+      "3 yemek kaşığı tereyağı",
+      "1 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı pul biber",
+      "1 tatlı kaşığı kuru nane",
+      "1 çay kaşığı sumak (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Un, yumurta, tuz ve suyu yoğurup sert bir hamur elde edin. Üzerini örtüp 30 dakika dinlendirin.",
+      "Soğanı rendeleyip suyunu sıkın; kıyma, tuz ve karabiberle karıştırın.",
+      "Hamuru oklavayla çok ince açın ve 1,5-2 cm'lik kareler kesin. Her karenin ortasına nohut tanesinden küçük iç koyun, dört ucunu birleştirip bohça gibi kapatın.",
+      "Mantıları tereyağı sürülmüş tepsiye dizip 180 derece fırında hafif pembeleşene kadar 10-15 dakika kızartın.",
+      "Kızaran mantıları kaynayan et suyuna alıp 10-15 dakika, yumuşayana kadar haşlayın.",
+      "Yoğurdu ezilmiş sarımsakla çırpın. Tereyağını eritip salça ve pul biberi 1 dakika çevirin.",
+      "Mantıyı az suyuyla tabaklara alın, üzerine sarımsaklı yoğurdu ve sosu dökün; nane ve sumak serpip servis edin. Afiyet olsun!"
+    ],
+    "not": "Kayseri'ye aittir; \"Kayseri Mantısı\" adıyla Kayseri Ticaret Odası adına coğrafi işaret tescillidir (Türk Patent, tescil no 113, 2009). Kayseri'de iyi mantının bir kaşığa 40 tane sığacak kadar küçük olması gerektiği söylenir."
+  },
+  {
+    "id": "hamur-070",
+    "baslik": "İzmir Kumrusu",
+    "porsiyon": 4,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Ekmeği için:",
+      "3 su bardağı un",
+      "1 tatlı kaşığı kuru maya",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı toz şeker",
+      "1 su bardağı ılık su",
+      "2 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı üzüm pekmezi",
+      "1 su bardağı susam",
+      "İçi için:",
+      "200 gr kasap sucuk",
+      "100 gr dana salam",
+      "200 gr kaşar peyniri",
+      "2 adet domates",
+      "4 adet sivri biber"
+    ],
+    "yapilis": [
+      "Un, maya, tuz, şeker, ılık su ve sıvı yağı yoğurup yumuşak bir hamur elde edin; üzerini örtüp 1 saat mayalandırın.",
+      "Hamuru 4 bezeye ayırın, her birini 20 cm boyunda, ortası kabarık ve uçları incelen oval ekmekler hâlinde şekillendirin.",
+      "Pekmezi yarım su bardağı suyla açın. Ekmekleri önce pekmezli suya, sonra susama bulayıp tepsiye dizin ve 20 dakika dinlendirin.",
+      "Önceden 200 dereceye ısıtılmış fırında üzerleri kızarana kadar 18-20 dakika pişirin ve ılımaya bırakın.",
+      "Sucuğu ve salamı ince dilimleyip tavada hafifçe çevirin. Domatesleri dilimleyin, kaşarı rendeleyin.",
+      "Ekmekleri yandan yarıp içine sucuk, salam, kaşar, domates ve biber koyun. Tost makinesinde ya da ağır bir tavanın altında bastırarak peynir eriyene kadar ısıtıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "İzmir'e aittir; \"İzmir Kumrusu\" adıyla İzmir Ticaret Odası adına coğrafi işaret tescillidir (Türk Patent, tescil no 262, 2017). Sıcak sucuklu-kaşarlı hâli en bilinenidir; yazın içine peynir, domates ve yeşil biber konan soğuk hâli de yenir."
+  },
+  {
+    "id": "hamur-071",
+    "baslik": "Bafra Pidesi",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 tatlı kaşığı tuz",
+      "1 çay kaşığı kuru maya",
+      "1 su bardağı ılık su",
+      "İçi için:",
+      "300 gr kuzu kıyma",
+      "2 adet kuru soğan",
+      "Tuz",
+      "Karabiber",
+      "Üzeri için:",
+      "3 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Un, tuz, maya ve ılık suyu yoğurup yumuşak bir hamur elde edin; üzerini örtüp 30 dakika dinlendirin.",
+      "Soğanları çok ince doğrayın; kıyma, tuz ve karabiberle çiğ olarak iyice karıştırın.",
+      "Hamuru 4 bezeye ayırın. Her bezeyi 40 cm boyunda, 15 cm eninde, çok ince bir şerit hâlinde açın.",
+      "İç harcı hamurun ortasına ince bir tabaka hâlinde yayın. Uzun kenarları harcın üzerine katlayıp birbirine bastırın; pide tamamen kapalı olsun.",
+      "Üzerini çatalla birkaç yerinden delin. Önceden 250 dereceye ısıtılmış fırında, kızgın tepsi üzerinde 10-12 dakika pişirin.",
+      "Fırından çıkınca üzerine eritilmiş tereyağı sürün, dilimleyip ayranla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Samsun'un Bafra ilçesine aittir; \"Bafra Pidesi\" adıyla coğrafi işaret tescillidir. İnce ve kapalı olması, odun ateşinde çok kısa sürede pişmesi onu Karadeniz pidesinden ayırır."
+  },
+  {
+    "id": "hamur-072",
+    "baslik": "Bursa Cantık Pidesi",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için: 3,5 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "2 yemek kaşığı zeytinyağı",
+      "İçi için: 400 gr kıyma",
+      "2 adet soğan",
+      "2 adet domates",
+      "2 adet sivri biber",
+      "1 yemek kaşığı biber salçası",
+      "Tuz, karabiber, pul biber"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup üzerini örterek 1 saat mayalandırın.",
+      "Kıymayı rendelenmiş soğanla kavurun; doğranmış domates, biber, salça ve baharatları ekleyip suyunu çekene kadar pişirin.",
+      "Hamuru 8 bezeye ayırıp her birini avuç içi büyüklüğünde, kalınca yuvarlak ya da kayık biçiminde açın.",
+      "Kenarlarını hafifçe kıvırıp ortalarına harcı yayın.",
+      "220 derece fırında altları kızarana kadar 15-18 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Bursa'ya özgü içli bir pidedir; hamuru içli pideye göre kalın ve küçüktür. Bursa Cantık 2021'de coğrafi işaret almıştır; Kırım Tatar cantığından tamamen farklıdır."
+  },
+  {
+    "id": "hamur-073",
+    "baslik": "Kıymalı Gözleme",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "1 su bardağı ılık su",
+      "1 çay kaşığı tuz",
+      "İçi için: 300 gr kıyma",
+      "1 adet soğan",
+      "1 yemek kaşığı biber salçası",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber, pul biber",
+      "Üzeri için 3 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Un, su ve tuzla yumuşak bir hamur yoğurup 4 bezeye ayırın, 20 dakika dinlendirin.",
+      "Kıymayı rendelenmiş soğanla kavurun, salça, baharat ve kıyılmış maydanozu ekleyin.",
+      "Bezeleri oklavayla ince açıp yarısına kıymalı harcı yayın ve hamuru katlayarak kapatın.",
+      "Sac ya da geniş tavada iki yüzünü de kızarana kadar pişirin.",
+      "Pişen gözlemenin üzerine tereyağı sürüp dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Sacda pişen yufka hamurunun içine kıymalı harç konarak yapılan, köy kahvaltılarının ve yol üstü sofralarının sevilen gözlemesidir."
+  },
+  {
+    "id": "hamur-074",
+    "baslik": "Kürt Böreği",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "100 gr tereyağı",
+      "Yarım çay bardağı ayçiçek yağı",
+      "Üzeri için pudra şekeri"
+    ],
+    "yapilis": [
+      "Un, tuz ve suyla yumuşak bir hamur yoğurup 30 dakika dinlendirin.",
+      "Tereyağını eritip ayçiçek yağıyla karıştırın.",
+      "Hamuru 4 bezeye ayırıp her birini ince açın, yağlayıp dörde katlayın; katlama ve yağlamayı iki kez daha tekrarlayın.",
+      "Katlanmış hamurları tepsi büyüklüğünde açıp üst üste yağlayarak tepsiye yerleştirin.",
+      "200 derecede kızarana kadar 30-35 dakika pişirin, dilimleyip pudra şekeri serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Küt böreği ya da sade börek olarak da bilinir; yağlı kömbeden türemiş içsiz bir börektir ve üzerine pudra şekeri serpilerek sunulur."
+  },
+  {
+    "id": "hamur-075",
+    "baslik": "Kır Pidesi",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için: 3,5 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "2 yemek kaşığı zeytinyağı",
+      "İçi için: 300 gr kıyma",
+      "1 adet soğan",
+      "100 gr beyaz peynir",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber",
+      "Üzeri için 1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Hamuru yoğurup 1 saat mayalandırın.",
+      "Kıymayı soğanla kavurup soğutun, ufalanmış peynir, maydanoz ve baharatları ekleyin.",
+      "Hamuru 6 bezeye ayırıp her birini oval açın, harcı ortaya yayın.",
+      "Kenarları üstte birleştirip kapalı pide yapın, üzerine yumurta sarısı sürün.",
+      "220 derecede 20 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Börekçilerde satılan kapalı bir pide türüdür; kıymalı, peynirli, ıspanaklı ya da patatesli yapılır."
+  },
+  {
+    "id": "hamur-076",
+    "baslik": "Kırklareli Lahana Pitesi",
+    "porsiyon": 8,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "6 adet yufka",
+      "1 küçük beyaz lahana",
+      "2 adet soğan",
+      "4 yemek kaşığı zeytinyağı",
+      "150 gr beyaz peynir",
+      "2 adet yumurta",
+      "1 su bardağı süt",
+      "50 gr tereyağı",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Lahanayı ince kıyıp zeytinyağında soğanla sönene kadar 15 dakika kavurun, tuz ve karabiberi ekleyip soğutun.",
+      "Peyniri ufalayıp lahanaya katın.",
+      "Yumurta, süt ve eritilmiş tereyağını çırpın.",
+      "Yufkaları sosla ıslatarak tepsiye yayın, aralarına lahanalı harcı paylaştırın.",
+      "Kalan sosu üzerine dökün, 190 derecede 40 dakika kızartın. Afiyet olsun!"
+    ],
+    "not": "Kırklareli geleneksel mutfağında yer alan bir tepsi böreğidir; Rumeli'de tepsi börekleri yöresel söyleyişle pite diye anılır."
+  },
+  {
+    "id": "hamur-077",
+    "baslik": "Puf Böreği",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "Yarım su bardağı yoğurt",
+      "Yarım su bardağı süt",
+      "1 paket kabartma tozu",
+      "1 çay kaşığı tuz",
+      "200 gr beyaz peynir",
+      "Yarım demet maydanoz",
+      "3 su bardağı ayçiçek yağı"
+    ],
+    "yapilis": [
+      "Yoğurt, süt, kabartma tozu ve tuzu karıştırıp unu ekleyerek yumuşak bir hamur yoğurun.",
+      "Peyniri ufalayıp kıyılmış maydanozla karıştırın.",
+      "Hamuru 3 mm inceliğinde açıp bardakla yuvarlaklar kesin.",
+      "Her yuvarlağın ortasına peynir koyup yarım ay biçiminde kapatın, kenarlarını çatalla bastırın.",
+      "Kızgın yağda puf puf kabarıp kızarana kadar kızartın. Afiyet olsun!"
+    ],
+    "not": "Kızartılınca puf diye kabaran, içi peynirli yarım ay biçimli bir börektir; çay saatlerinin klasiğidir."
+  },
+  {
+    "id": "hamur-078",
+    "baslik": "Ödemiş Töngül Pide",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için: 3,5 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "2 yemek kaşığı zeytinyağı",
+      "İçi için: 300 gr kıyma",
+      "200 gr Ödemiş tulum peyniri",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber",
+      "Üzeri için: 2 yemek kaşığı zeytinyağı",
+      "50 gr rendelenmiş tulum peyniri"
+    ],
+    "yapilis": [
+      "Hamuru yoğurup 1 saat mayalandırın.",
+      "Çiğ kıymayı ufalanmış tulum peyniri, kıyılmış maydanoz ve baharatlarla karıştırın.",
+      "Hamuru 6 bezeye ayırıp yuvarlak açın, içini yayıp kenarlarını kıvırın ya da kapalı yapın.",
+      "Pideleri en yüksek ısıda, mümkünse taş zemin üzerinde 12-15 dakika pişirin.",
+      "Fırından çıkınca zeytinyağı sürüp üzerine tulum peyniri rendeleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "İzmir'in Ödemiş ilçesine özgü peynirli içli pidedir; ilk kez 1892'de Sadettin Töngül tarafından yapıldığı bilinir. Ödemiş tulumu ve kıymayla odun fırınında pişirilir."
+  },
+  {
+    "id": "hamur-079",
+    "baslik": "Güveç Pide",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için: 3,5 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "2 yemek kaşığı zeytinyağı",
+      "İçi için: 400 gr kıyma",
+      "2 adet domates",
+      "2 adet sivri biber",
+      "1 adet soğan",
+      "1 demet maydanoz",
+      "1 yemek kaşığı biber salçası",
+      "Tuz, kimyon, pul biber"
+    ],
+    "yapilis": [
+      "Hamuru yoğurup 1 saat mayalandırın.",
+      "Kıymayı ince doğranmış domates, biber, soğan, salça, maydanoz ve baharatlarla çiğ olarak yoğurun.",
+      "Hamuru 6 bezeye ayırıp küçük toprak güveçlerin içine taban ve kenarları kaplayacak şekilde yerleştirin.",
+      "Kıymalı harcı güveçlere doldurun, üstü açık kalsın.",
+      "220 derece fırında 25-30 dakika kıyma pişip hamur kızarana kadar pişirin, maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "İstanbul'da ortaya çıkmış, güveçte pişirilen üstü açık kıymalı bir içli pidedir; Eyüpsultan ile Gaziosmanpaşa arasında sahiplenme rekabeti vardır."
+  },
+  {
+    "id": "hamur-080",
+    "baslik": "Kıbrıs Hellimlisi",
+    "porsiyon": 10,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 adet yumurta",
+      "1 su bardağı yoğurt",
+      "Yarım su bardağı su",
+      "Yarım su bardağı süt",
+      "1 su bardağı ayçiçek yağı",
+      "1 paket kabartma tozu",
+      "3-3,5 su bardağı un",
+      "250 gr hellim peyniri",
+      "1 adet soğan",
+      "1 yemek kaşığı kuru nane",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Soğanı ince doğrayıp biraz yağda kavurun ve soğutun.",
+      "Yumurta, yoğurt, su, süt, yağ ve tuzu çırpın; kabartma tozu ve unu ekleyerek kek kıvamında bir hamur yapın.",
+      "Küp doğranmış ya da rendelenmiş hellimi, soğanı ve naneyi hamura katın.",
+      "Hamuru yağlanmış kalıba döküp üzerine susam serpin.",
+      "180 derecede 40-45 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Kıbrıs mutfağının önemli yiyeceklerinden hellimle yapılan tuzlu bir kek ya da ekmektir; nane ve kavrulmuş soğanla tatlandırılır."
+  },
+  {
+    "id": "hamur-081",
+    "baslik": "Kayseri Piruhisi",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "1 adet yumurta",
+      "Yarım su bardağı su",
+      "1 çay kaşığı tuz",
+      "İçi için: 150 gr tulum peyniri",
+      "1 adet soğan",
+      "Üzeri için: 2 su bardağı tavuk ya da et suyu",
+      "3 yemek kaşığı tereyağı",
+      "2 yemek kaşığı ceviz içi",
+      "1 su bardağı sarımsaklı yoğurt"
+    ],
+    "yapilis": [
+      "Un, yumurta, su ve tuzla sert bir hamur yoğurup 20 dakika dinlendirin.",
+      "Soğanı ince doğrayıp tereyağında kavurun, ufalanmış peynirle karıştırın.",
+      "Hamuru ince açıp 5 cm'lik kareler kesin, ortalarına harç koyup üçgen kapatın.",
+      "Piruhileri yağlanmış tepsiye dizip 200 derecede kızarana kadar 20 dakika pişirin.",
+      "Sıcak et suyunu döküp 10 dakika daha pişirin; sarımsaklı yoğurt, kızdırılmış tereyağı ve cevizle servis edin. Afiyet olsun!"
+    ],
+    "not": "Osmanlı mutfağında yer alan bir mantı çeşididir; adı Rusça pirojki ile akrabadır. Kayseri'de soğanlı peynir içiyle üçgen yapılıp önce kızartılır, sonra et suyuyla pişirilir."
+  },
+  {
+    "id": "hamur-082",
+    "baslik": "Kalecik Çöreği",
+    "porsiyon": 12,
+    "sure_dk": 120,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 su bardağı ılık süt",
+      "Yarım su bardağı ayçiçek yağı",
+      "1 adet yumurta (sarısı üzeri için)",
+      "1 çay kaşığı tuz",
+      "1 yemek kaşığı toz şeker",
+      "İçi için: 1,5 su bardağı çekilmiş ceviz",
+      "1 tatlı kaşığı yenibahar",
+      "2 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Un, maya, süt, yağ, yumurta akı, tuz ve şekerle yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+      "Cevizi yenibahar ve eritilmiş tereyağıyla karıştırın.",
+      "Hamuru 12 bezeye ayırıp her birini açın, cevizli içi serpip rulo yapın ve kendi etrafında halka biçiminde sarın.",
+      "Tepsiye dizip 20 dakika dinlendirin, üzerlerine yumurta sarısı sürün.",
+      "180 derecede 25-30 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Ankara'nın Kalecik ilçesine özgü, içi ceviz ve yenibaharlı bir çörektir; Ankara Kalecik Çöreği 2020'de coğrafi işaret almıştır."
+  },
+  {
+    "id": "hamur-083",
+    "baslik": "Kiliçe Çöreği",
+    "porsiyon": 15,
+    "sure_dk": 120,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "125 gr tereyağı",
+      "1 su bardağı ılık süt",
+      "1 tatlı kaşığı mahlep",
+      "1 tatlı kaşığı çörek otu",
+      "1 çay kaşığı tuz",
+      "2 yemek kaşığı toz şeker",
+      "İçi için: 250 gr çekirdeksiz hurma",
+      "1 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Un, maya, eritilmiş tereyağı, süt, mahlep, çörek otu, tuz ve şekerle yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+      "Hurmaları tereyağıyla tavada ezerek macun kıvamına getirip soğutun.",
+      "Hamurdan ceviz büyüklüğünde parçalar alıp açın, ortasına hurma koyup kapatın ve hafif bastırın.",
+      "Üzerlerine kalıp ya da çatalla desen verip tepsiye dizin.",
+      "180 derecede 20 dakika açık altın rengi olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Kiliçe ya da kulîce, Selçuklu Anadolusu'ndan beri bilinen bir çörektir; Irak Türkmenleri arasında külçe, Hatay'da külçe böreği olarak yaşar. Bayramlarda hurmalı içle yapılır."
+  },
+  {
+    "id": "hamur-084",
+    "baslik": "Ramazan Pidesi",
+    "porsiyon": 2,
+    "sure_dk": 150,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "2 yemek kaşığı zeytinyağı",
+      "Üzeri için: 1 adet yumurta sarısı",
+      "1 yemek kaşığı yoğurt",
+      "1 yemek kaşığı susam",
+      "1 tatlı kaşığı çörek otu"
+    ],
+    "yapilis": [
+      "Un, maya, şeker, tuz, ılık su ve zeytinyağıyla yumuşak, hafif yapışkan bir hamur yoğurup 1 saat mayalandırın.",
+      "Hamuru ikiye bölüp tepsilerde parmaklarınızla yuvarlak yayın, 20 dakika daha dinlendirin.",
+      "Yumurta sarısı ve yoğurdu karıştırıp yüzeye sürün.",
+      "Parmak uçlarınızı una batırıp hamura kenardan 2 cm içeride çerçeve, ortasına da baklava deseni çizin; susam ve çörek otu serpin.",
+      "240 derece fırında 12-15 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Ramazan ayında iftar sofraları için fırınlarda yapılan, üzeri susam ve çörek otlu, parmakla desenlenmiş yumuşak pidedir."
+  },
+  {
+    "id": "hamur-085",
+    "baslik": "Hıdırellez Pidesi",
+    "porsiyon": 8,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "6 adet yufka",
+      "3 adet yumurta",
+      "2 su bardağı süt",
+      "100 gr eritilmiş tereyağı",
+      "250 gr beyaz peynir",
+      "Yarım demet dereotu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Yumurta, süt, eritilmiş tereyağı ve tuzu çırpın.",
+      "Peyniri ufalayıp kıyılmış dereotuyla karıştırın.",
+      "Yufkaları tek tek sosa batırıp buruşturarak yağlanmış tepsiye yerleştirin, aralarına peynir serpin.",
+      "Kalan sosu üzerine dökün ve 20 dakika bekletin.",
+      "190 derecede 35-40 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Süt pidesi olarak da bilinen, Kırklareli geleneksel mutfağına ait bir tepsi böreğidir; Hıdırellez ritüellerinde bu pide yenmeden bayrama girilmez."
+  },
+  {
+    "id": "hamur-086",
+    "baslik": "Çatal",
+    "porsiyon": 20,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "125 gr tereyağı",
+      "Yarım su bardağı ayçiçek yağı",
+      "1 su bardağı yoğurt",
+      "1 yemek kaşığı sirke",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı mahlep",
+      "1 paket kabartma tozu",
+      "4 su bardağı un",
+      "Üzeri için: 1 adet yumurta sarısı",
+      "Susam ve çörek otu"
+    ],
+    "yapilis": [
+      "Eritilmiş tereyağı, yağ, yoğurt, sirke, şeker, tuz ve mahlebi karıştırın.",
+      "Kabartma tozu ve unu ekleyip ele yapışmayan bir hamur yoğurun.",
+      "Ceviz büyüklüğünde parçaları 15 cm uzatıp ikiye katlayın ve çatal biçiminde hafifçe burun.",
+      "Üzerlerine yumurta sarısı sürüp susam ve çörek otuna bastırın, tepsiye dizin.",
+      "180 derecede 20-25 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Simitçilerde ve pastanelerde satılan, yağ, yoğurt, mahlep ve sirkeyle yapılan bir çörektir; tadıyla kandil simidini andırır."
+  },
+  {
+    "id": "hamur-087",
+    "baslik": "Kandil Simidi",
+    "porsiyon": 25,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "125 gr tereyağı",
+      "Yarım su bardağı ayçiçek yağı",
+      "1 adet yumurta (sarısı üzeri için)",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı mahlep",
+      "1 paket kabartma tozu",
+      "3,5 su bardağı un",
+      "Üzeri için susam"
+    ],
+    "yapilis": [
+      "Eritilmiş tereyağı, yağ, yumurta akı, şeker, tuz ve mahlebi karıştırın.",
+      "Kabartma tozu ve unu ekleyip yumuşak bir hamur yoğurun.",
+      "Hamurdan küçük parçalar alıp kalem kalınlığında uzatın ve uçlarını birleştirip küçük halkalar yapın.",
+      "Üzerlerine yumurta sarısı sürüp susama bastırın.",
+      "180 derecede 20 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Kandil gecelerinde dağıtılan, mahlepli küçük simitlerdir; susamlı ya da çörek otlu yapılır ve bugün pastanelerde her gün bulunur."
+  },
+  {
+    "id": "hamur-088",
+    "baslik": "Tahinli Çörek",
+    "porsiyon": 12,
+    "sure_dk": 120,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 su bardağı ılık süt",
+      "Yarım su bardağı ayçiçek yağı",
+      "1 yemek kaşığı toz şeker",
+      "1 çay kaşığı tuz",
+      "İçi için: 1 su bardağı tahin",
+      "Yarım su bardağı toz şeker",
+      "1 tatlı kaşığı tarçın",
+      "Üzeri için 1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Un, maya, süt, yağ, şeker ve tuzla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+      "Hamuru tepsi büyüklüğünde açıp tahini yayın, şeker ve tarçını serpin.",
+      "Hamuru rulo yapıp 12 parçaya kesin, her parçayı kesik yüzü üste gelecek şekilde bastırıp yuvarlak açın.",
+      "Tepsiye dizip 20 dakika dinlendirin ve yumurta sarısı sürün.",
+      "180 derecede 20-25 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Tahin ve şekerle kat kat sarılan mayalı bir çörektir; Anadolu fırınlarının ve evlerinin çay yanı vazgeçilmezidir."
+  },
+  {
+    "id": "hamur-089",
+    "baslik": "Paçanga Böreği",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "4 adet yufka",
+      "150 gr pastırma",
+      "150 gr kaşar peyniri",
+      "2 adet sivri biber",
+      "2 adet domates",
+      "1 adet yumurta",
+      "2 su bardağı ayçiçek yağı"
+    ],
+    "yapilis": [
+      "Yufkaları dörder üçgene kesin.",
+      "Pastırmayı ince doğrayın, kaşarı rendeleyin, biber ve domatesi küçük doğrayın.",
+      "Üçgenlerin geniş kenarına harçtan koyup kenarları içe katlayarak sarın, uçlarını çırpılmış yumurtayla yapıştırın.",
+      "Börekleri kızgın yağda her yüzü kızarana kadar kızartın.",
+      "Kâğıt havluda yağını alıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Pastırmalı ve kaşarlı içiyle yapılan bir yufka böreğidir; İstanbul meyhanelerinin ara sıcak klasiklerindendir."
+  },
+  {
+    "id": "hamur-090",
+    "baslik": "Boşnak Böreği",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "1 su bardağı ayçiçek yağı",
+      "İçi için: 500 gr kıyma",
+      "2 adet soğan",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Un, tuz ve suyla yumuşak bir hamur yoğurup 4 bezeye ayırın, yağlayıp 30 dakika dinlendirin.",
+      "Kıymayı rendelenmiş soğan ve baharatlarla çiğ olarak yoğurun.",
+      "Bezeleri yağlı masada kâğıt inceliğinde elle esneterek açın, kıymayı kenara şerit hâlinde dizin.",
+      "Hamuru rulo yapıp yuvarlak tepsiye ortadan başlayarak salyangoz gibi sarın.",
+      "Üzerine yağ gezdirip 200 derecede 40 dakika kızartın. Afiyet olsun!"
+    ],
+    "not": "Bosna-Hersek'ten Rumeli göçmenleriyle gelen, el açması incecik hamurla kıymalı yapılan salyangoz börektir; Atatürk'ün de sevdiği Selanik böreği bu börektir."
+  },
+  {
+    "id": "hamur-091",
+    "baslik": "Patatesli Kol Böreği",
+    "porsiyon": 8,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "5 adet yufka",
+      "2 adet yumurta",
+      "1 su bardağı süt",
+      "Yarım su bardağı ayçiçek yağı",
+      "İçi için: 4 adet patates",
+      "1 adet soğan",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı pul biber",
+      "Tuz, karabiber",
+      "Üzeri için 1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Patatesleri haşlayıp ezin; soğanı tereyağında kavurup patatese baharatlarla birlikte katın.",
+      "Yumurta, süt ve yağı çırpın.",
+      "Bir yufkayı serip sosla ıslatın, ikiye katlayıp kenarına patatesli harçtan koyun ve uzun bir kol gibi sarın.",
+      "Kolları yuvarlak tepsiye spiral dizin ya da uzun tepsiye yan yana yerleştirin.",
+      "Üzerine yumurta sarısı sürüp 190 derecede 40 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Türk mutfağına özgü bir tepsi böreğidir; peynirli, kıymalı, ıspanaklı ya da patatesli yapılır. Kırım'da kıymalısına sarburma denir."
+  },
+  {
+    "id": "hamur-092",
+    "baslik": "Hatay Kaytaz Böreği",
+    "porsiyon": 10,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "3 yemek kaşığı zeytinyağı",
+      "İçi için: 400 gr kıyma",
+      "2 adet soğan",
+      "2 yemek kaşığı nar ekşisi",
+      "1 tatlı kaşığı pul biber",
+      "Karabiber, tuz"
+    ],
+    "yapilis": [
+      "Un, maya, tuz, su ve zeytinyağıyla hamur yoğurup 1 saat mayalandırın.",
+      "Kıymayı rendelenmiş soğan, nar ekşisi ve baharatlarla çiğ olarak yoğurun.",
+      "Hamuru 10 bezeye ayırıp her birini avuç büyüklüğünde açın, ortalarına harcı yayın.",
+      "Kenarları dört yandan içe katlayıp kare biçim verin ya da daire olarak bırakın.",
+      "220 derecede 15-20 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Kare ya da daire biçimli, nar ekşili kıymalı bir içli pidedir; Hatay Kaytaz Böreği 2022'de coğrafi işaret almıştır."
+  },
+  {
+    "id": "hamur-093",
+    "baslik": "Muska Böreği",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet yufka",
+      "200 gr beyaz peynir",
+      "Yarım demet maydanoz",
+      "1 adet yumurta",
+      "2 su bardağı ayçiçek yağı"
+    ],
+    "yapilis": [
+      "Peyniri ufalayıp kıyılmış maydanoz ve yumurtanın akıyla karıştırın.",
+      "Yufkaları 8 cm genişliğinde uzun şeritler hâlinde kesin.",
+      "Şeridin ucuna bir kaşık iç koyup üçgen biçiminde katlayarak sonuna kadar sarın, ucunu yumurta sarısıyla yapıştırın.",
+      "Muskaları kızgın yağda iki yüzü kızarana kadar kızartın.",
+      "Kâğıt havluda yağını alıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Yufkanın üçgen biçiminde katlanmasıyla muska görünümü alan bir peynirli börektir; fırında da pişirilebilir."
+  },
+  {
+    "id": "hamur-094",
+    "baslik": "Tatar Böreği",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "1 adet yumurta",
+      "Yarım su bardağı su",
+      "1 çay kaşığı tuz",
+      "Servis için: 2 su bardağı sarımsaklı yoğurt",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı pul biber",
+      "1 tatlı kaşığı kuru nane"
+    ],
+    "yapilis": [
+      "Un, yumurta, su ve tuzla sert bir hamur yoğurup 20 dakika dinlendirin.",
+      "Hamuru ince açıp 3 cm'lik kareler, sonra çapraz keserek üçgenler elde edin.",
+      "Üçgenleri unlu tepside 15 dakika kurutun.",
+      "Kaynayan tuzlu suda yüzeye çıkıp yumuşayana kadar 8-10 dakika haşlayıp süzün.",
+      "Tabağa alıp sarımsaklı yoğurt dökün, tereyağında pul biber ve naneyi kızdırıp üzerine gezdirin. Afiyet olsun!"
+    ],
+    "not": "İçsiz mantıya verilen addır; hamur genellikle üçgen kesilir. Eskişehir, Erzurum ve Gaziantep başta olmak üzere birçok yörede bilinir."
+  },
+  {
+    "id": "hamur-095",
+    "baslik": "Aydın Paşa Böreği",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "2 adet yumurta",
+      "1 çay kaşığı tuz",
+      "Az su",
+      "1 su bardağı ayçiçek yağı",
+      "3 su bardağı et suyu",
+      "İçi için: 400 gr kıyma",
+      "1 adet soğan",
+      "Tuz, karabiber",
+      "Servis için: 1,5 su bardağı süzme yoğurt",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Un, yumurta, tuz ve az suyla sert bir hamur yoğurup 6 bezeye ayırın, ince açın.",
+      "Yufkaları tavada yağda iki yüzü hafif kızarana kadar kızartın.",
+      "Kıymayı soğanla kavurup baharatlayın.",
+      "Kızarmış yufkaları sıcak et suyuna batırıp tepsiye dizin, aralarına ve en üste kıyma serpin.",
+      "Üzerine süzme yoğurt yayıp tereyağında kızdırdığınız kırmızı biberi gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Aydın yöresine özgüdür; adında börek geçse de ana yemek olarak sunulur. Kızartılan yufkalar et suyuyla ıslatılıp kıyma ve yoğurtla katlanır."
+  },
+  {
+    "id": "hamur-096",
+    "baslik": "Ayçöreği",
+    "porsiyon": 10,
+    "sure_dk": 120,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 su bardağı ılık süt",
+      "100 gr tereyağı",
+      "1 adet yumurta (sarısı üzeri için)",
+      "3 yemek kaşığı toz şeker",
+      "1 çay kaşığı tuz",
+      "İçi için: 1 su bardağı çekilmiş ceviz",
+      "2 yemek kaşığı kakao",
+      "3 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı tarçın",
+      "Yarım çay bardağı kuru üzüm"
+    ],
+    "yapilis": [
+      "Un, maya, süt, eritilmiş tereyağı, yumurta akı, şeker ve tuzla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+      "İç malzemelerini karıştırın.",
+      "Hamuru 10 bezeye ayırıp her birini oval açın, içi bir kenara koyup rulo yapın.",
+      "Ruloyu hilal gibi kıvırıp üzerine bıçakla çentikler açın.",
+      "Yumurta sarısı sürüp 180 derecede 20-25 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "İçine tarçın, ceviz, kakao ve kuru üzüm konan hilal biçimli bir çörektir; fırınların ve pastanelerin sevilen ürünlerindendir."
+  },
+  {
+    "id": "hamur-097",
+    "baslik": "Sivas Çöreği",
+    "porsiyon": 10,
+    "sure_dk": 120,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 su bardağı ılık süt",
+      "Yarım su bardağı ılık su",
+      "100 gr tereyağı",
+      "1 yemek kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "Üzeri için: 1 adet yumurta sarısı",
+      "3 yemek kaşığı susam"
+    ],
+    "yapilis": [
+      "Tüm hamur malzemelerini yoğurup çok yumuşak bir hamur elde edin ve 1 saat mayalandırın.",
+      "Hamuru 10 bezeye ayırıp her birini uzun bir şerit yapın ve kendi etrafında burarak yuvarlak çörek biçimi verin.",
+      "Tepsiye dizip 30 dakika daha mayalandırın.",
+      "Yumurta sarısı sürüp bolca susam serpin.",
+      "200 derecede 18-20 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Sivas'ta her fırında bulunan yumuşak, susamlı bir sokak lezzetidir; çok kırılgan dokusu nedeniyle Sivas'ın simidi diyenler bile vardır."
+  },
+  {
+    "id": "hamur-098",
+    "baslik": "Haşhaşlı Çörek",
+    "porsiyon": 10,
+    "sure_dk": 120,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 su bardağı ılık süt",
+      "Yarım su bardağı ayçiçek yağı",
+      "1 yemek kaşığı toz şeker",
+      "1 çay kaşığı tuz",
+      "İçi için: 1 su bardağı haşhaş ezmesi",
+      "3 yemek kaşığı toz şeker",
+      "2 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 1 saat mayalandırın.",
+      "Haşhaş ezmesini şeker ve eritilmiş tereyağıyla karıştırın.",
+      "Hamuru 10 bezeye ayırıp her birini ince açın, haşhaşlı karışımı sürün.",
+      "Rulo yapıp kendi etrafında sarın ve elinizle bastırarak yassılaştırın.",
+      "Tepsiye dizip 200 derecede 20 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Haşhaş ezmesiyle kat kat sarılan bir çörektir; Afyon ve Kütahya başta olmak üzere haşhaş yetiştirilen yörelerde çok sevilir."
+  },
+  {
+    "id": "hamur-099",
+    "baslik": "Nohut Mayalı Ekmek",
+    "porsiyon": 1,
+    "sure_dk": 960,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Mayası için: 1 su bardağı kuru nohut",
+      "1 su bardağı ılık su",
+      "1 çay kaşığı tuz",
+      "Hamuru için: 5 su bardağı un",
+      "1 tatlı kaşığı tuz",
+      "1 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Nohutları havanda kırıp ılık su ve tuzla bir kavanoza koyun; ılık bir yerde 12 saat bekletin, üzeri köpürmelidir.",
+      "Köpüklü nohut suyunu süzüp bir su bardağı unla karıştırın ve 1 saat daha kabarmasını bekleyin.",
+      "Kalan un, tuz ve suyu ekleyip yumuşak bir hamur yoğurun, 1,5 saat mayalandırın.",
+      "Hamuru yuvarlayıp tepsiye alın, 30 dakika daha dinlendirin.",
+      "Önceden ısıtılmış 220 derece fırında 35-40 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Nohudun kendiliğinden mayalanmasıyla hazırlanan ekmek, Orta Asya'dan Türk göçleriyle Anadolu ve Rumeli'ye yayılmıştır. Süreye nohudun mayalanması dahildir."
+  },
+  {
+    "id": "hamur-100",
+    "baslik": "Tandır Ekmeği",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "vegan"
+    ],
+    "malzemeler": [
+      "5 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı tuz",
+      "2 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Un, maya, tuz ve ılık suyla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+      "Hamuru 6 bezeye ayırıp 15 dakika dinlendirin.",
+      "Bezeleri elle ya da oklavayla 1 cm kalınlığında oval açın.",
+      "Geleneksel olarak tandır duvarına yapıştırılır; evde ise önceden ısıtılmış ters çevrilmiş sac ya da 250 derece fırında taş üzerinde 6-8 dakika pişirin.",
+      "Sıcakken bezle örterek yumuşak kalmasını sağlayın. Afiyet olsun!"
+    ],
+    "not": "Toprağa gömülü tandır fırınının duvarına yapıştırılarak pişirilen yassı ekmektir; Anadolu köylerinde imece usulü yapılır."
+  },
+  {
+    "id": "hamur-101",
+    "baslik": "Siyez Ekmeği",
+    "porsiyon": 1,
+    "sure_dk": 180,
+    "etiketler": [
+      "vegan",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 su bardağı siyez unu",
+      "1 su bardağı tam buğday unu",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı pekmez",
+      "2 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Tüm malzemeleri karıştırıp yapışkan ve yumuşak bir hamur yoğurun; siyez unu suyu yavaş çeker.",
+      "Üzerini örtüp 1,5 saat mayalandırın.",
+      "Hamuru unlu tezgâhta katlayarak toparlayın ve yağlanmış kalıba alın.",
+      "30 dakika daha mayalandırıp üzerine bıçakla çentik atın.",
+      "220 derece fırında 40-45 dakika pişirin, tel ızgarada soğutun. Afiyet olsun!"
+    ],
+    "not": "Kastamonu ve İhsangazi yöresinde binlerce yıldır yetiştirilen kadim siyez buğdayının unuyla yapılan, koyu renkli ve besleyici bir ekmektir."
+  },
+  {
+    "id": "hamur-102",
+    "baslik": "Sarımsaklı Ekmek",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet ekmek ya da baget",
+      "75 gr tereyağı",
+      "3 diş sarımsak",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "50 gr rendelenmiş kaşar (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tereyağını oda sıcaklığında yumuşatıp ezilmiş sarımsak ve maydanozla karıştırın.",
+      "Ekmeği tabanı kopmayacak şekilde dilimleyin ya da boyuna ikiye kesin.",
+      "Sarımsaklı tereyağını dilimlerin arasına ve yüzeyine sürün; isterseniz kaşar serpin.",
+      "200 derece fırında 8-10 dakika, kenarları çıtırlaşana kadar pişirin.",
+      "Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Sarımsaklı tereyağıyla fırında kızartılan ekmektir; çorba ve ızgaraların yanında sık sunulur."
+  },
+  {
+    "id": "hamur-103",
+    "baslik": "Yufka Ekmeği",
+    "porsiyon": 10,
+    "sure_dk": 90,
+    "etiketler": [
+      "vegan"
+    ],
+    "malzemeler": [
+      "5 su bardağı un",
+      "1 tatlı kaşığı tuz",
+      "2 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Un, tuz ve suyla orta sertlikte bir hamur yoğurup 30 dakika dinlendirin.",
+      "Hamuru 10 bezeye ayırın.",
+      "Bezeleri oklavayla ince ve geniş yufkalar hâlinde açın.",
+      "Kızgın sacda ya da geniş tavada her yüzünü 30-40 saniye, kabarcıklar oluşana kadar pişirin.",
+      "Kurutup üst üste dizin; kullanmadan önce üzerine su serpip nemlendirin. Afiyet olsun!"
+    ],
+    "not": "Sacda pişirilip kurutularak aylarca saklanabilen ince ekmektir; Anadolu köylerinde kışlık olarak topluca yapılır."
+  },
+  {
+    "id": "hamur-104",
+    "baslik": "Ekşi Mayalı Ekmek",
+    "porsiyon": 1,
+    "sure_dk": 1440,
+    "etiketler": [
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Ekşi maya için: 100 gr aktif ekşi maya",
+      "Hamuru için: 500 gr ekmeklik un",
+      "350 ml ılık su",
+      "10 gr tuz"
+    ],
+    "yapilis": [
+      "Un ve suyu karıştırıp 1 saat dinlendirin, sonra ekşi mayayı ve tuzu ekleyip iyice karıştırın.",
+      "İlk 2 saat boyunca her 30 dakikada bir hamuru kenarlarından çekip katlayın.",
+      "Hamuru oda sıcaklığında 4-5 saat hacmi artana kadar bekletin.",
+      "Yuvarlayıp unlanmış bir kaseye alın ve buzdolabında 12-14 saat bekletin.",
+      "Döküm tencereyi 250 derecede ısıtın, hamuru çizip kapağı kapalı 25, açık 20 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Fabrika mayası yerine kendiliğinden mayalanan un-su karışımıyla yapılır; Anadolu'da 'ekşi hamur' denen bu mayalama çok eski bir gelenektir."
+  },
+  {
+    "id": "hamur-105",
+    "baslik": "Vakfıkebir Ekmeği",
+    "porsiyon": 1,
+    "sure_dk": 1080,
+    "etiketler": [
+      "vegan",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 su bardağı ekşi maya",
+      "1 kg tam buğday ekmeklik un",
+      "2 tatlı kaşığı tuz",
+      "3 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Ekşi mayayı bir su bardağı un ve biraz suyla karıştırıp bir gece bekletin.",
+      "Mayayı kalan un, tuz ve suyla 15 dakika yoğurup sıkı bir hamur yapın.",
+      "Hamuru 3-4 saat ılık bir yerde mayalandırın.",
+      "Büyük ve yuvarlak bir somun biçimi verip 1 saat daha dinlendirin.",
+      "Mümkünse taş fırında, evde 230 derecede 60 dakika pişirin; ilk yarım saat fırına bir kap su koyun. Afiyet olsun!"
+    ],
+    "not": "Trabzon'un Vakfıkebir ilçesine özgü, taş fırında pişen büyük ve yuvarlak ekşi mayalı ekmektir; kolay bayatlamaz. Vakfıkebir Ekmeği 2018'de coğrafi işaret almıştır."
+  },
+  {
+    "id": "hamur-106",
+    "baslik": "Peksimet",
+    "porsiyon": 30,
+    "sure_dk": 180,
+    "etiketler": [
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı tuz",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı anason",
+      "Yarım su bardağı zeytinyağı",
+      "1,5 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Tüm malzemeleri yoğurup 1 saat mayalandırın.",
+      "Hamuru iki uzun somun biçiminde şekillendirip tepsiye alın, 30 dakika daha bekletin.",
+      "200 derecede 30 dakika pişirin ve ılımaya bırakın.",
+      "Somunları 1,5 cm kalınlığında dilimleyip tepsiye dizin.",
+      "120 derece fırında dilimler tamamen kuruyup çıtırlaşana kadar 1 saat kurutun. Afiyet olsun!"
+    ],
+    "not": "Nemi en aza indirilerek uzun süre bozulmadan saklanan bir ekmektir; Ege'de, özellikle İzmir'de çayla ve zeytinyağlılarla yenir."
+  },
+  {
+    "id": "hamur-107",
+    "baslik": "Islak Hamburger",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "500 gr dana kıyma",
+      "1 adet soğan",
+      "1 dilim bayat ekmek içi",
+      "Tuz, karabiber, kimyon",
+      "6 adet hamburger ekmeği",
+      "Sosu için: 3 yemek kaşığı tereyağı",
+      "2 yemek kaşığı domates salçası",
+      "3 diş sarımsak",
+      "1 adet domates (rendelenmiş)",
+      "1 su bardağı su",
+      "1 adet küp şeker"
+    ],
+    "yapilis": [
+      "Kıymayı rendelenmiş soğan, ekmek içi ve baharatlarla yoğurup yassı köfteler yapın ve tavada pişirin.",
+      "Tereyağında ezilmiş sarımsağı çevirip salça, rendelenmiş domates, su ve küp şekeri ekleyerek 10 dakika kaynatın.",
+      "Ekmekleri ikiye kesip iç yüzlerini sosa batırın, köfteleri koyup kapatın.",
+      "Hamburgerleri bir kaba dizip üzerlerine kalan sosu gezdirin.",
+      "Kabı streçle kapatıp buhar alması için ılık bir yerde 15-20 dakika bekletin. Afiyet olsun!"
+    ],
+    "not": "Taksim hamburgeri olarak da bilinen, sarımsaklı salçalı sosla ıslatılıp buharda bekletilen bir İstanbul sokak lezzetidir."
+  },
+  {
+    "id": "hamur-108",
+    "baslik": "Peynirli Tepsi Böreği",
+    "porsiyon": 8,
+    "sure_dk": 75,
+    "etiketler": [
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "6 adet yufka",
+      "2 adet yumurta",
+      "1 su bardağı süt",
+      "Yarım su bardağı ayçiçek yağı",
+      "300 gr beyaz peynir",
+      "Yarım demet maydanoz",
+      "Üzeri için: 1 adet yumurta sarısı",
+      "Susam ve çörek otu"
+    ],
+    "yapilis": [
+      "Yumurta, süt ve yağı çırpın; peyniri maydanozla karıştırın.",
+      "Yağlanmış tepsiye iki yufkayı kenarları sarkacak şekilde serip sosla ıslatın.",
+      "Üzerine yufkaları buruşturarak sosla ıslatıp dizin, iki katta bir peynir serpin.",
+      "Sarkan kenarları üste kapatıp üzerine yumurta sarısı sürün, susam ve çörek otu serpin.",
+      "Dilimleyip 190 derecede 40-45 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Tepside kat kat yufkayla hazırlanan bu börek Türkiye'nin hemen her evinde misafir ve çay sofralarının baş tacıdır."
+  },
+  {
+    "id": "hamur-109",
+    "baslik": "Darı Ekmeği",
+    "porsiyon": 1,
+    "sure_dk": 90,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 su bardağı darı unu",
+      "1 su bardağı mısır unu",
+      "1 paket kabartma tozu",
+      "1 tatlı kaşığı tuz",
+      "2 yemek kaşığı zeytinyağı",
+      "2 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Darı unu, mısır unu, kabartma tozu ve tuzu karıştırın.",
+      "Zeytinyağı ve ılık suyu ekleyip koyu bir hamur yapın; gluten olmadığı için yoğurmaya gerek yoktur.",
+      "Hamuru yağlanmış kalıba yayıp yüzeyini ıslak elle düzeltin.",
+      "200 derece fırında 45-50 dakika, kürdan temiz çıkana kadar pişirin.",
+      "Kalıpta 10 dakika bekletip dilimleyin. Afiyet olsun!"
+    ],
+    "not": "Darı unuyla hazırlanan glutensiz bir ekmektir; Karadeniz'de mısır ekmeğiyle birlikte yapılan eski bir ekmek çeşididir."
+  },
+  {
+    "id": "hamur-110",
+    "baslik": "Mersin Sıkması",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "1 su bardağı ılık su",
+      "1 çay kaşığı tuz",
+      "İçi için: 250 gr çökelek ya da ezilmiş beyaz peynir",
+      "3 dal taze soğan",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı pul biber",
+      "Üzeri için 3 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Un, su ve tuzla yumuşak bir hamur yoğurup 4 bezeye ayırın, 20 dakika dinlendirin.",
+      "Çökeleği kıyılmış taze soğan, maydanoz ve pul biberle karıştırın.",
+      "Bezeleri ince açıp kızgın sacda ya da tavada iki yüzünü hafifçe pişirin.",
+      "Sıcak bazlamaların üzerine tereyağı sürüp içi yayın ve sıkıca rulo yapın.",
+      "Ruloyu elinizle bastırarak sıkın ve sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Yörük kökenli, Mersin ve Adana yöresine özgü bir kahvaltılıktır; ekmek pişirme bitince sacda yapılan bazlamaların içi doldurulup yuvarlanarak sıkılmasından adını alır."
+  },
+  {
+    "id": "hamur-111",
+    "baslik": "Kars Fıçını",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "1 su bardağı ayran",
+      "1 çay kaşığı karbonat",
+      "1 çay kaşığı tuz",
+      "2 yemek kaşığı ayçiçek yağı",
+      "İçi için: 400 gr kıyma",
+      "2 adet soğan",
+      "Tuz, karabiber",
+      "Üzeri için 2 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Un, ayran, karbonat, tuz ve yağla yumuşak bir hamur yoğurup 20 dakika dinlendirin.",
+      "Kıymayı rendelenmiş soğan, tuz ve karabiberle çiğ olarak yoğurun.",
+      "Hamuru ikiye bölün; birini tepsi büyüklüğünde yuvarlak açıp yağlanmış tepsiye serin ve kıymayı yayın.",
+      "Diğer parçayı da açıp üzerine kapatın, kenarlarını kıvırıp ortasına buhar deliği açın.",
+      "200 derecede 35-40 dakika pişirin, sıcakken tereyağı sürüp dilimleyin. Afiyet olsun!"
+    ],
+    "not": "Fıççın ya da hıçın olarak da bilinen, Kafkas kökenli kıymalı bir böreğdir; Kars ve Sarıkamış'ta fıçın adıyla yapılır, Karaçay pizzası da denir."
+  },
+  {
+    "id": "hamur-112",
+    "baslik": "Dızmana",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı toz şeker",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık süt",
+      "Yarım su bardağı ayçiçek yağı",
+      "İçi için: 250 gr çökelek",
+      "1 su bardağı yoğurt",
+      "1 adet yumurta"
+    ],
+    "yapilis": [
+      "Un, maya, şeker, tuz, süt ve yağla yumuşak bir hamur yoğurup 1 saat mayalandırın.",
+      "Çökelek, yoğurt ve yumurta akını karıştırıp iç hazırlayın.",
+      "Hamuru ikiye bölün; yarısını tepsiye yayıp içi sürün, diğer yarısını açıp üzerine kapatın.",
+      "Üzerini parmakla bastırarak çukurlaştırın, yumurta sarısı sürüp 20 dakika dinlendirin.",
+      "190 derecede 30-35 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Göçmen böreği ya da Eskişehir çöreği olarak da bilinir; Trakya'ya göç eden Bulgaristan Türklerinin mayalı hamura peynir, çökelek ve yoğurt koyarak yaptığı bir çörektir."
+  },
+  {
+    "id": "hamur-113",
+    "baslik": "Develi Cıvıklısı",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için: 3,5 su bardağı un",
+      "1 paket kuru maya",
+      "1 tatlı kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "İçi için: 400 gr koyun eti (satırla kıyılmış)",
+      "100 gr koyun kuyruk yağı",
+      "2 adet soğan",
+      "2 adet domates",
+      "2 adet sivri biber",
+      "1 tatlı kaşığı pul biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Hamuru yoğurup 1 saat mayalandırın.",
+      "Eti ve kuyruk yağını satırla ya da bıçakla çok ince kıyın; ince doğranmış soğan, domates, biber ve baharatlarla yoğurun.",
+      "Hamuru 6 bezeye ayırıp her birini ince ve uzun açın.",
+      "Harcı hamurun tamamına ince ve eşit bir tabaka hâlinde yayın.",
+      "En yüksek ısıdaki fırında, mümkünse taş zeminde 8-10 dakika pişirin, dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Kayseri'nin Develi ilçesine özgü bir etli pidedir; satırla kıyılan koyun eti ve kuyruk yağından hazırlanan harç taş fırında pişirilir. Develi Cıvıklısı coğrafi işaret tescillidir."
+  },
+  {
+    "id": "hamur-114",
+    "baslik": "Etli Empanada",
+    "porsiyon": 12,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "150 gr soğuk tereyağı",
+      "1 adet yumurta",
+      "Yarım su bardağı ılık su",
+      "1 çay kaşığı tuz",
+      "İç harcı için:",
+      "400 gr dana kıyma",
+      "2 adet soğan",
+      "1 adet kırmızı biber",
+      "2 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı tatlı toz biber",
+      "2 adet haşlanmış yumurta",
+      "10 adet yeşil zeytin",
+      "Tuz, karabiber",
+      "Üzeri için:",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Unu tuzla karıştırıp soğuk tereyağını ufalayın; yumurta ve suyu ekleyip yumuşak bir hamur yoğurun ve 30 dakika buzdolabında dinlendirin.",
+      "Yağda soğan ve biberi kavurup kıymayı ekleyin; kimyon, toz biber, tuz ve karabiberle suyunu çekene kadar pişirip soğutun.",
+      "Hamuru 3 mm kalınlıkta açıp 12 cm'lik yuvarlaklar kesin.",
+      "Her yuvarlağa bir kaşık harç, bir parça haşlanmış yumurta ve doğranmış zeytin koyun; yarım ay şeklinde kapatıp kenarlarını parmakla kıvırarak (repulgue) kapatın.",
+      "Üzerlerine yumurta sarısı sürüp 200 °C fırında 20-25 dakika kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Arjantin usulüdür; hamur kızgın yağda kızartılarak da pişirilebilir."
+  },
+  {
+    "id": "hamur-115",
+    "baslik": "Kabak Çiçekli Quesadilla",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "4 adet büyük mısır ya da un tortilla",
+      "12 adet kabak çiçeği",
+      "200 gr hellim ya da Oaxaca tipi ipliksi peynir (rendelenmiş ya da didiklenmiş)",
+      "1 adet küçük soğan",
+      "1 adet yeşil sivri biber",
+      "1 yemek kaşığı sıvı yağ",
+      "Birkaç yaprak taze kişniş ya da epazote",
+      "Tuz",
+      "Servis için:",
+      "Domates salsası, avokado"
+    ],
+    "yapilis": [
+      "Kabak çiçeklerinin saplarını ve içindeki erkek organı çıkarıp yıkayın ve iri doğrayın.",
+      "Yağda ince doğranmış soğan ve sivri biberi 3 dakika soteleyin; kabak çiçeklerini ve tuzu ekleyip 2 dakika çevirin.",
+      "Tortillanın yarısına peyniri, kabak çiçeği harcını ve kişnişi yayın; diğer yarısını kapatın.",
+      "Kuru tavada her yüzünü 2-3 dakika, peynir uzayacak kadar eriyene kadar pişirin.",
+      "Salsa ve avokadoyla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Meksika'nın orta bölgesinde, yaz aylarında kabak çiçeği (flor de calabaza) ile yapılan geleneksel quesadilladır."
+  },
+  {
+    "id": "hamur-116",
+    "baslik": "Karidesli Haşlama Wonton",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "30 adet kare wonton yaprağı",
+      "250 gr karides (ince kıyılmış)",
+      "150 gr tavuk kıyması",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "1 çay kaşığı susam yağı",
+      "3 dal yeşil soğan (kıyılmış)",
+      "1 adet yumurta akı",
+      "Beyaz biber, tuz",
+      "Sosu için:",
+      "3 yemek kaşığı soya sosu",
+      "1 yemek kaşığı siyah pirinç sirkesi ya da elma sirkesi",
+      "1 yemek kaşığı acı biber yağı",
+      "1 diş sarımsak (rendelenmiş)",
+      "Servis için:",
+      "4 dal yeşil soğan, kişniş"
+    ],
+    "yapilis": [
+      "Karides, tavuk kıyması, soya sosu, zencefil, susam yağı, yeşil soğan, yumurta akı, tuz ve beyaz biberi iyice yoğurun.",
+      "Her yaprağın ortasına bir tatlı kaşığı iç koyun; kenarları ıslatıp içi saracak şekilde toplayarak küçük keseler yapın.",
+      "Wontonları bol kaynar suda 3-4 dakika, yüzeye çıkıp yaprakları şeffaflaşana kadar haşlayın.",
+      "Sos malzemelerini karıştırın.",
+      "Wontonları kevgirle tabağa alıp bolca yeşil soğan ve kişniş serpin; sosla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kanton mutfağında wonton çorba içinde de sunulur; içine domuz eti de konur, burada karides ve tavuk kullanılmıştır."
+  },
+  {
+    "id": "hamur-117",
+    "baslik": "Cornish Pasty (Etli Patatesli Turta)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "200 gr soğuk tereyağı",
+      "1 çay kaşığı tuz",
+      "Yaklaşık 3/4 su bardağı soğuk su",
+      "İç harcı için:",
+      "500 gr dana bonfile ya da antrikot (küçük küp)",
+      "2 adet patates (ince küçük dilim)",
+      "1 adet şalgam ya da yarım kereviz kökü (ince dilim)",
+      "1 adet soğan (ince doğranmış)",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "30 gr tereyağı",
+      "1 adet yumurta (üzeri için)"
+    ],
+    "yapilis": [
+      "Unu tuz ve soğuk tereyağıyla ufalayıp soğuk suyu azar azar ekleyerek hamur yapın; streçe sarıp 30 dakika buzdolabında dinlendirin.",
+      "Hamuru 6 parçaya bölüp her birini tabak büyüklüğünde daire açın.",
+      "Dairelerin yarısına sırasıyla patates, şalgam, soğan ve eti yerleştirin; her katı tuz ve karabiberle tatlandırıp üstüne bir parça tereyağı koyun.",
+      "Hamuru ikiye katlayıp kenarları bastırın ve parmaklarınızla burarak örgü gibi kıvırın; üzerine yumurta sürüp ortasına küçük bir buhar deliği açın.",
+      "200 °C fırında 20 dakika, ardından 170 °C'de 30-35 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Cornwall madencilerinin öğle yemeğiydi; kalın kıvrımlı kenarı kirli ellerle tutulup atılan sap görevi görürdü."
+  },
+  {
+    "id": "hamur-118",
+    "baslik": "Samosa",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 su bardağı un",
+      "4 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı ajwain ya da çörek otu",
+      "Yarım çay kaşığı tuz",
+      "Yaklaşık yarım su bardağı soğuk su",
+      "İç harcı için:",
+      "4 adet haşlanmış patates (kaba ezilmiş)",
+      "Yarım su bardağı bezelye",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "1 adet yeşil sivri biber",
+      "1 çay kaşığı kimyon tohumu",
+      "1 çay kaşığı garam masala",
+      "1 çay kaşığı kişniş",
+      "1 çay kaşığı amchur ya da limon suyu",
+      "Kişniş, tuz",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Un, tuz, ajwain ve yağı parmak uçlarıyla ufalayın; suyu azar azar ekleyip sert bir hamur yoğurun ve 30 dakika dinlendirin.",
+      "Yağda kimyonu çıtırdatıp zencefil, sivri biber ve bezelyeyi 2 dakika soteleyin; patates ve baharatları ekleyip karıştırın ve soğutun.",
+      "Hamuru 6 parçaya bölüp oval açın ve ortadan ikiye kesin; her yarımı koni şeklinde kıvırıp kenarını suyla yapıştırın.",
+      "Konileri harçla doldurup ağızlarını bastırarak kapatın.",
+      "Ilık (150 °C) yağda kısık ateşte 12-15 dakika, kabarcıklı ve altın rengi olana kadar yavaşça kızartın; çatni ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Orta Asya'dan Hindistan'a geçmiştir; bizim sambusek ve 'samsa'larımızın akrabasıdır."
+  },
+  {
+    "id": "hamur-119",
+    "baslik": "Calzone",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 paket kuru maya (10 gr)",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı ılık su",
+      "İç harcı için:",
+      "250 gr ricotta ya da lor",
+      "200 gr mozzarella (rendelenmiş)",
+      "150 gr dana salam ya da hindi füme (şerit)",
+      "1 su bardağı domates sosu",
+      "Fesleğen, kekik",
+      "1 adet yumurta (üzeri için)"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup üzerini örterek 1 saat mayalandırın.",
+      "Ricotta, mozzarella, salam ve fesleğeni karıştırın.",
+      "Hamuru 4'e bölüp her birini 20 cm daire açın; yarısına birer kaşık domates sosu ve iç harcı koyun.",
+      "Hamuru ikiye katlayıp kenarlarını çatalla bastırarak kapatın; üzerine yumurta sürüp küçük bir yarık açın.",
+      "250 °C fırında 15-18 dakika altın rengi olana kadar pişirin; üzerine domates sosu ve kekik ekleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Napoli'nin 'pantolon paçası' anlamına gelen kapalı pizzasıdır; özgün tarifteki domuz salamı yerine dana salam kullanılmıştır."
+  },
+  {
+    "id": "hamur-120",
+    "baslik": "Focaccia",
+    "porsiyon": 8,
+    "sure_dk": 180,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "5 su bardağı un",
+      "1 paket kuru maya (10 gr)",
+      "1 çay kaşığı şeker",
+      "2 çay kaşığı tuz",
+      "2 su bardağı ılık su",
+      "Yarım su bardağı sızma zeytinyağı",
+      "2 dal taze biberiye",
+      "1 çay kaşığı iri deniz tuzu"
+    ],
+    "yapilis": [
+      "Un, maya, şeker, tuz, su ve 2 yemek kaşığı zeytinyağını yapışkan bir hamur olana kadar karıştırın; üzerini örtüp 1,5 saat, iki katına çıkana kadar mayalandırın.",
+      "Tepsiye 4 yemek kaşığı zeytinyağı döküp hamuru yerleştirin ve parmaklarla tepsiye yayın; 45 dakika daha dinlendirin.",
+      "Parmak uçlarınızla hamurun her yerine derin çukurlar açın.",
+      "Kalan zeytinyağını gezdirip biberiye yaprakları ve iri deniz tuzu serpin.",
+      "220 °C fırında 22-25 dakika, üstü altın rengi ve tabanı çıtır olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Liguria'nın, özellikle Cenova'nın zeytinyağlı yassı ekmeğidir."
+  },
+  {
+    "id": "hamur-121",
+    "baslik": "Pastırmalı Kiş Loren",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 su bardağı un",
+      "125 gr soğuk tereyağı",
+      "1 adet yumurta sarısı",
+      "3-4 yemek kaşığı soğuk su",
+      "Bir tutam tuz",
+      "İç harcı için:",
+      "150 gr dana pastırma ya da dana füme (küçük doğranmış)",
+      "4 adet yumurta",
+      "1 su bardağı krema",
+      "1 su bardağı süt",
+      "100 gr gravyer ya da kaşar (rendelenmiş)",
+      "Bir tutam muskat",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Un, tuz ve soğuk tereyağını ufalayıp yumurta sarısı ve soğuk suyla toplayın; 30 dakika buzdolabında dinlendirin.",
+      "Hamuru açıp 26 cm tart kalıbına yerleştirin; çatalla delip üzerine yağlı kâğıt ve kuru fasulye koyarak 190 °C'de 15 dakika ön pişirin.",
+      "Pastırmayı yağsız tavada 2 dakika kızartıp hamurun tabanına serpin.",
+      "Yumurta, krema, süt, peynir, muskat ve karabiberi çırpıp hamurun içine dökün.",
+      "180 °C fırında 30-35 dakika, ortası hafif titrek ve üstü altın rengi olana kadar pişirin; ılık servis edin. Afiyet olsun!"
+    ],
+    "not": "Fransa'nın Lorraine bölgesinin tuzlu tartıdır; özgün tarifteki domuz pastırması yerine dana pastırma kullanılmıştır."
+  },
+  {
+    "id": "hamur-122",
+    "baslik": "Pretzel (Bretzel)",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı un",
+      "1 paket kuru maya (10 gr)",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "30 gr tereyağı ya da margarin (eritilmiş)",
+      "1,5 su bardağı ılık su",
+      "Haşlama suyu için:",
+      "2 litre su",
+      "4 yemek kaşığı karbonat",
+      "Üzeri için iri tuz ya da susam"
+    ],
+    "yapilis": [
+      "Un, maya, şeker, tuz, yağ ve ılık suyu yoğurarak pürüzsüz, sert bir hamur yapın; 1 saat mayalandırın.",
+      "Hamuru 8 parçaya bölüp her birini 60 cm'lik, ortası kalın, uçları ince ip şeklinde açın.",
+      "İpi U şeklinde tutup uçlarını iki kez birbirine dolayın ve ortadaki kalın kısmın üzerine bastırarak pretzel şekli verin; 15 dakika dinlendirin.",
+      "Suyu karbonatla kaynatıp her pretzeli 30 saniye haşlayın ve yağlı kâğıt serili tepsiye alın; iri tuz serpin.",
+      "220 °C fırında 12-15 dakika koyu kahverengi olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Güney Almanya'nın simge ekmeğidir; karbonatlı su ona kendine özgü koyu kabuğunu ve tadını verir."
+  },
+  {
+    "id": "hamur-123",
+    "baslik": "Soğanlı Turta (Zwiebelkuchen)",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2,5 su bardağı un",
+      "1 paket kuru maya",
+      "1 çay kaşığı şeker",
+      "Yarım çay kaşığı tuz",
+      "2 yemek kaşığı tereyağı",
+      "3/4 su bardağı ılık süt",
+      "İç harcı için:",
+      "1 kg soğan (ince yarım ay)",
+      "2 yemek kaşığı tereyağı",
+      "1 çay kaşığı kimyon tohumu",
+      "200 ml ekşi krema",
+      "3 adet yumurta",
+      "1 yemek kaşığı un",
+      "Tuz, karabiber, muskat"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 45 dakika mayalandırın.",
+      "Soğanları tereyağında kısık ateşte 20 dakika, renk almadan yumuşayana kadar pişirip soğutun.",
+      "Ekşi krema, yumurta, un, kimyon, tuz, karabiber ve muskatı çırpıp soğanlarla karıştırın.",
+      "Hamuru yağlı tepsiye ince yayıp kenarlarını hafifçe kaldırın; soğanlı karışımı üzerine dökün.",
+      "200 °C fırında 35-40 dakika, üstü kızarana kadar pişirin; ılık servis edin. Afiyet olsun!"
+    ],
+    "not": "Güneybatı Almanya'da sonbaharda bağ bozumu döneminde yapılan soğanlı turtadır."
+  },
+  {
+    "id": "hamur-124",
+    "baslik": "Baget Ekmek",
+    "porsiyon": 3,
+    "sure_dk": 240,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "4 su bardağı ekmeklik un",
+      "1,5 su bardağı ılık su",
+      "1 çay kaşığı kuru maya",
+      "1,5 çay kaşığı tuz"
+    ],
+    "yapilis": [
+      "Un ve suyu karıştırıp 30 dakika dinlendirin; mayayı ve tuzu ekleyip 10 dakika yoğurun.",
+      "Hamuru 2 saat boyunca, her 30 dakikada bir katlayarak mayalandırın.",
+      "3 parçaya bölüp yuvarlayın, 20 dakika dinlendirin; ardından her birini 35-40 cm'lik uzun çubuklar halinde şekillendirin.",
+      "Unlanmış bezin kıvrımlarında 45 dakika son mayalanmaya bırakın; üzerlerine jiletle çapraz yarıklar açın.",
+      "250 °C'ye ısıtılmış fırına tabanına bir kap sıcak su koyarak buharla 20-25 dakika koyu altın rengi olana kadar pişirin; tel ızgarada soğutun. Afiyet olsun!"
+    ],
+    "not": "Fransız bagetinin yapım geleneği 2022'de UNESCO Somut Olmayan Kültürel Miras listesine girmiştir."
+  },
+  {
+    "id": "hamur-125",
+    "baslik": "Sarımsaklı Naan",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "1 çay kaşığı kuru maya",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı kabartma tozu",
+      "Yarım su bardağı yoğurt",
+      "Yarım su bardağı ılık süt",
+      "2 yemek kaşığı sıvı yağ",
+      "Üzeri için:",
+      "50 gr tereyağı (eritilmiş)",
+      "3 diş sarımsak (ince kıyılmış)",
+      "2 yemek kaşığı kıyılmış kişniş"
+    ],
+    "yapilis": [
+      "Un, maya, şeker, tuz ve kabartma tozunu karıştırın; yoğurt, süt ve yağı ekleyip yumuşak bir hamur yoğurun ve 1,5 saat mayalandırın.",
+      "Hamuru 8 bezeye bölüp her birini damla şeklinde 5 mm kalınlıkta açın.",
+      "Döküm tavayı çok kızdırın; hamurun bir yüzünü hafifçe ıslatıp ıslak yüzü tavaya gelecek şekilde koyun.",
+      "Kabarcıklar oluşunca tavayı ters çevirip hamurun üst yüzünü doğrudan ocak ateşinde birkaç saniye közleyin (ya da kapağı kapatıp 1 dakika pişirin).",
+      "Sıcak naanlara sarımsaklı tereyağı sürüp kişniş serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Geleneksel olarak tandır fırınının iç duvarına yapıştırılarak pişirilir."
+  },
+  {
+    "id": "hamur-126",
+    "baslik": "Paratha",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "3 su bardağı tam buğday unu (atta) ya da un",
+      "1 çay kaşığı tuz",
+      "2 yemek kaşığı sıvı yağ",
+      "Yaklaşık 1 su bardağı ılık su",
+      "Katlar ve pişirmek için:",
+      "4 yemek kaşığı sade yağ ya da tereyağı (eritilmiş)",
+      "2 yemek kaşığı un"
+    ],
+    "yapilis": [
+      "Un, tuz, yağ ve suyu yumuşak bir hamur olana kadar yoğurup 30 dakika dinlendirin.",
+      "8 bezeye bölüp her birini ince bir daire açın; üzerine sade yağ sürüp un serpin.",
+      "Hamuru yelpaze gibi katlayıp rulo yapın, ruloyu da salyangoz gibi kıvırın ya da üçgen şeklinde katlayın.",
+      "Yeniden 15-18 cm açın.",
+      "Kızgın tavada her iki yüzünü sade yağ sürerek bastırarak kabarcıklı ve altın rengi olana kadar pişirin; yoğurt ya da turşuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Hindistan ve Pakistan'ın katmerli yassı ekmeğidir; bizim katmere çok benzer."
+  },
+  {
+    "id": "hamur-127",
+    "baslik": "Çapati",
+    "porsiyon": 10,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan"
+    ],
+    "malzemeler": [
+      "2 su bardağı tam buğday unu (atta)",
+      "Yarım çay kaşığı tuz",
+      "1 yemek kaşığı sıvı yağ",
+      "Yaklaşık 3/4 su bardağı ılık su",
+      "Tereyağı ya da sade yağ (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Un, tuz, yağ ve suyu yoğurup yumuşak, ele yapışmayan bir hamur yapın; 20 dakika örtüp dinlendirin.",
+      "Hamuru 10 bezeye bölüp unlayarak ince, 15 cm'lik daireler açın.",
+      "Kızgın sacda ya da döküm tavada bir yüzünü küçük kabarcıklar oluşana kadar 30 saniye pişirin.",
+      "Çevirip diğer yüzünü 30 saniye pişirin, ardından doğrudan ocak ateşine tutarak ya da bezle bastırarak balon gibi kabarmasını sağlayın.",
+      "İsterseniz tereyağı sürüp bez içinde sıcak tutarak dal ve sebze yemekleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Hindistan'da günlük ekmektir; bizim sac ekmeği ve yufkamıza akrabadır."
+  },
+  {
+    "id": "hamur-128",
+    "baslik": "Etli Baozi (Buharda Çörek)",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 paket kuru maya",
+      "2 yemek kaşığı şeker",
+      "1 çay kaşığı kabartma tozu",
+      "1 yemek kaşığı sıvı yağ",
+      "1 su bardağı ılık süt ya da su",
+      "İç harcı için:",
+      "400 gr dana kıyma",
+      "3 dal yeşil soğan (ince kıyılmış)",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı istiridye sosu",
+      "1 çay kaşığı susam yağı",
+      "1 çay kaşığı şeker",
+      "Yarım su bardağı soğuk su",
+      "Beyaz biber"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup pürüzsüz bir hamur yapın ve 1 saat mayalandırın.",
+      "Kıymaya soslar, zencefil, şeker ve biberi ekleyip tek yöne karıştırın; suyu azar azar yedirin ve yeşil soğanı ekleyin.",
+      "Hamuru 12 bezeye bölüp kenarları ince, ortası kalın daireler açın; ortaya bir kaşık iç koyun.",
+      "Kenarları ortaya doğru pili pili toplayıp kapatın ve döndürerek tepede bir düğüm oluşturun; çörekleri yağlı kâğıt üzerinde 20 dakika dinlendirin.",
+      "Kaynar suyun üzerindeki buharlıkta 15 dakika pişirip ocağı kapatın ve kapağı açmadan 5 dakika bekletin. Afiyet olsun!"
+    ],
+    "not": "Kuzey Çin'in sabah kahvaltısıdır; özgün tariflerde domuz eti kullanılır, burada dana kullanılmıştır."
+  },
+  {
+    "id": "hamur-129",
+    "baslik": "Jiaozi (Çin Mantısı)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 su bardağı su",
+      "Bir tutam tuz",
+      "İç harcı için:",
+      "300 gr dana kıyma",
+      "2 su bardağı Çin lahanası (ince kıyılmış ve tuzlanıp suyu sıkılmış)",
+      "3 dal yeşil soğan",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "2 yemek kaşığı soya sosu",
+      "1 çay kaşığı susam yağı",
+      "Beyaz biber",
+      "Sosu için:",
+      "3 yemek kaşığı soya sosu",
+      "2 yemek kaşığı siyah pirinç sirkesi ya da elma sirkesi",
+      "1 çay kaşığı acı biber yağı",
+      "1 diş sarımsak"
+    ],
+    "yapilis": [
+      "Un, su ve tuzla sert bir hamur yoğurup 30 dakika dinlendirin.",
+      "İç harcı malzemelerini yapışkan bir kıvama gelene kadar tek yöne karıştırın.",
+      "Hamuru ince bir rulo yapıp ceviz büyüklüğünde parçalara kesin ve her birini 8 cm'lik ince daireler açın.",
+      "Her dairenin ortasına bir tatlı kaşığı iç koyup ikiye katlayın ve kenarlarını pili pili büzerek kapatın.",
+      "Bol kaynar suda yüzeye çıktıktan sonra bir kez soğuk su ekleyip tekrar kaynayınca çıkarın; sirkeli soya sosuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Çin Yeni Yılı'nda aileler bir araya gelip jiaozi sarar; şekli eski Çin para külçesine benzediği için bereket simgesidir."
+  },
+  {
+    "id": "hamur-130",
+    "baslik": "Mandu (Kore Mantısı)",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "40 adet yuvarlak mantı yaprağı (hazır ya da ev yapımı)",
+      "250 gr dana kıyma",
+      "150 gr tofu (suyu sıkılmış, ezilmiş)",
+      "1 su bardağı kimchi (ince kıyılmış, suyu sıkılmış) ya da lahana",
+      "50 gr cam eriştesi (haşlanmış, ince kıyılmış)",
+      "3 dal yeşil soğan",
+      "2 diş sarımsak",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı susam yağı",
+      "Karabiber",
+      "Sosu için:",
+      "Soya sosu, sirke, pul biber"
+    ],
+    "yapilis": [
+      "İç harcı malzemelerini iyice yoğurun.",
+      "Her yaprağın ortasına bir kaşık iç koyup kenarlarını ıslatın.",
+      "Yarım ay şeklinde kapatıp iki ucunu birleştirerek yuvarlak şekil verin ya da kenarlarını pililendirin.",
+      "Mantuları buharlıkta 10-12 dakika pişirin (isterseniz tavada altlarını kızartın ya da çorbada haşlayın).",
+      "Sirkeli soya sosuyla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kore'de Yeni Yıl'da 'mandu-guk' çorbası olarak da içilir; özgün tariflerde domuz eti de kullanılır."
+  },
+  {
+    "id": "hamur-131",
+    "baslik": "Momo (Nepal Mantısı)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "asya",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 su bardağı su",
+      "1 yemek kaşığı sıvı yağ",
+      "Bir tutam tuz",
+      "İç harcı için:",
+      "400 gr tavuk kıyması",
+      "1 adet soğan (çok ince kıyılmış)",
+      "3 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "Yarım demet kişniş",
+      "1 çay kaşığı kimyon",
+      "Yarım çay kaşığı zerdeçal",
+      "Tuz, karabiber",
+      "Domates açarı için:",
+      "3 adet domates (közlenmiş)",
+      "2 adet kuru kırmızı biber",
+      "1 diş sarımsak",
+      "1 yemek kaşığı susam (kavrulmuş)",
+      "1 yemek kaşığı limon suyu"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 30 dakika dinlendirin; iç harcı malzemelerini karıştırın.",
+      "Hamuru küçük bezelere bölüp kenarları ince 8 cm'lik daireler açın.",
+      "Ortasına bir kaşık iç koyup kenarları parmak uçlarıyla pili pili yukarı toplayarak kese şeklinde kapatın.",
+      "Yağlanmış buharlıkta 12-15 dakika pişirin.",
+      "Açar malzemelerini blenderdan geçirip momolarla servis edin. Afiyet olsun!"
+    ],
+    "not": "Nepal ve Tibet'in en sevilen yemeğidir; Himalayalar'ın her köşesinde bulunur."
+  },
+  {
+    "id": "hamur-132",
+    "baslik": "Stromboli (Rulo Pizza)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Pizza hamuru (3 su bardağı un ile hazırlanmış, mayalanmış)",
+      "150 gr hindi füme (ince dilim)",
+      "100 gr dana salam ya da dana sucuk (ince dilim)",
+      "250 gr mozzarella (rendelenmiş)",
+      "1 su bardağı ıspanak ya da közlenmiş biber",
+      "4 yemek kaşığı domates sosu",
+      "1 çay kaşığı kekik",
+      "1 adet yumurta",
+      "Domates sosu (servis için)"
+    ],
+    "yapilis": [
+      "Hamuru unlu tezgâhta 30x40 cm dikdörtgen açın.",
+      "Kenarlardan 2 cm boşluk bırakarak domates sosu sürün; hindi füme, salam, ıspanak ve mozzarellayı katlar halinde dizin, kekik serpin.",
+      "Uzun kenarından sıkıca rulo yapıp uçlarını içe kıvırın ve birleşme yeri altta kalacak şekilde tepsiye koyun.",
+      "Üzerine yumurta sürüp birkaç yarık açın.",
+      "200 °C fırında 25-30 dakika altın rengi olana kadar pişirin; 10 dakika dinlendirip dilimleyerek domates sosuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Philadelphia'daki İtalyan-Amerikan pizzacıların icadıdır; özgün tarifteki domuz salamı yerine dana ve hindi kullanılmıştır."
+  },
+  {
+    "id": "hamur-133",
+    "baslik": "Piadina",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "4 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı tuz",
+      "Yarım çay kaşığı kabartma tozu",
+      "Yaklaşık 3/4 su bardağı ılık süt",
+      "İç harcı için:",
+      "12 dilim hindi füme",
+      "250 gr stracchino, labne ya da taze krem peynir",
+      "2 avuç roka"
+    ],
+    "yapilis": [
+      "Un, tuz ve kabartma tozunu karıştırıp zeytinyağı ve sütü ekleyerek yumuşak bir hamur yoğurun; 30 dakika dinlendirin.",
+      "Hamuru 6 parçaya bölüp her birini 3 mm kalınlıkta, 22-25 cm'lik daireler açın.",
+      "Kızgın, yağsız tavada her yüzünü 1-2 dakika, kahverengi benekler oluşana kadar pişirin.",
+      "Sıcak piadinanın yarısına krem peynir sürüp hindi füme ve roka koyun.",
+      "İkiye katlayıp hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Romagna kıyılarının yassı ekmeğidir; özgün tarifteki prosciutto yerine hindi füme kullanılmıştır."
+  },
+  {
+    "id": "hamur-134",
+    "baslik": "Panzerotti",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 paket kuru maya",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "2 yemek kaşığı zeytinyağı",
+      "1 su bardağı ılık su",
+      "İç harcı için:",
+      "250 gr mozzarella (küçük küp, suyu süzülmüş)",
+      "1 su bardağı koyu domates sosu",
+      "1 çay kaşığı kekik",
+      "Fesleğen",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 1 saat mayalandırın.",
+      "Mozzarella, domates sosu, kekik ve fesleğeni karıştırın.",
+      "Hamuru 12 parçaya bölüp her birini 12 cm'lik daireler açın; yarısına bir kaşık iç koyun.",
+      "İkiye katlayıp kenarlarını çatalla sıkıca bastırarak kapatın.",
+      "175 °C yağda her yüzünü 2-3 dakika altın rengi olana kadar kızartın; sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney İtalya'nın Puglia bölgesinin kızartılmış küçük calzonesidir."
+  },
+  {
+    "id": "hamur-135",
+    "baslik": "İmeruli Haçapuri",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "kafkas",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 çay kaşığı kuru maya",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "1 su bardağı ılık yoğurt ya da matsoni",
+      "2 yemek kaşığı sıvı yağ",
+      "İç harcı için:",
+      "300 gr çeçil ya da tel peynir (rendelenmiş)",
+      "200 gr tuzsuz beyaz peynir ya da hellim (rendelenmiş)",
+      "1 adet yumurta",
+      "30 gr tereyağı (servis için)"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup yumuşak bir hamur yapın ve 1 saat mayalandırın.",
+      "Peynirleri yumurtayla karıştırıp topak haline getirin.",
+      "Hamuru 2'ye bölüp her birini 20 cm daire açın; ortasına peynir topunu koyup kenarlarını kese gibi toplayarak kapatın.",
+      "Birleşim yeri altta kalacak şekilde çevirip elle 1 cm kalınlığında yuvarlak yassı şekil verin; ortasına buhar deliği açın.",
+      "220 °C fırında ya da kapaklı tavada her yüzünü 6-8 dakika pişirin; sıcakken tereyağı sürüp dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Gürcistan'ın en yaygın haçapurisidir; Gürcüler haçapuri fiyatlarıyla enflasyonu ölçen bir 'haçapuri endeksi' bile kullanır."
+  },
+  {
+    "id": "hamur-136",
+    "baslik": "Piroşki",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 yemek kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "1 adet yumurta",
+      "1 su bardağı ılık süt",
+      "50 gr tereyağı (eritilmiş)",
+      "İç harcı için:",
+      "300 gr dana kıyma",
+      "200 gr mantar (ince kıyılmış)",
+      "1 adet soğan",
+      "2 yemek kaşığı tereyağı",
+      "Yarım demet dereotu",
+      "Tuz, karabiber",
+      "1 adet yumurta (üzeri için)"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 1 saat mayalandırın.",
+      "Tereyağında soğan, mantar ve kıymayı suyunu çekene kadar kavurun; dereotu, tuz ve karabiberle tatlandırıp soğutun.",
+      "Hamuru 16 bezeye bölüp her birini avuç içi büyüklüğünde açın; ortasına iç koyup kenarlarını birleştirerek oval şekil verin.",
+      "Birleşim yeri altta kalacak şekilde tepsiye dizip 20 dakika dinlendirin ve üzerlerine yumurta sürün.",
+      "190 °C fırında 20-25 dakika altın rengi olana kadar pişirin (isterseniz yağda da kızartabilirsiniz). Afiyet olsun!"
+    ],
+    "not": "Rus mutfağının elde yenen küçük böreğidir; patatesli, lahanalı ve yumurtalı çeşitleri de vardır."
+  },
+  {
+    "id": "hamur-137",
+    "baslik": "Margherita Pizza",
+    "porsiyon": 4,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un (tercihen tip 00)",
+      "1 çay kaşığı kuru maya",
+      "1 çay kaşığı tuz",
+      "1 su bardağı ılık su",
+      "1 yemek kaşığı zeytinyağı",
+      "Üzeri için:",
+      "1 su bardağı San Marzano ya da olgun domates püresi (tuzlanmış)",
+      "250 gr taze mozzarella (fior di latte, parçalanmış)",
+      "1 demet fesleğen",
+      "Sızma zeytinyağı"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini 10 dakika yoğurup 2 saat ya da bir gece buzdolabında mayalandırın; ardından 2 bezeye bölüp 1 saat dinlendirin.",
+      "Fırını en yüksek sıcaklıkta (250-280 °C), içinde döküm tava ya da pizza taşıyla 30 dakika ısıtın.",
+      "Bezeleri elle, kenarları kalın kalacak şekilde ortadan dışa doğru 28-30 cm açın.",
+      "Üzerine ince bir kat domates püresi yayın, mozzarella parçalarını dağıtın ve zeytinyağı gezdirin.",
+      "Taşın üzerinde 6-8 dakika, kenarlar kabarıp benek benek kızarana kadar pişirin; taze fesleğen yapraklarıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "1889'da Napoli'de Kraliçe Margherita onuruna İtalyan bayrağının renkleriyle hazırlandığı anlatılır."
+  },
+  {
+    "id": "hamur-138",
+    "baslik": "Chicago Usulü Derin Pizza",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "Yarım su bardağı mısır unu",
+      "1 paket kuru maya",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "1 su bardağı ılık su",
+      "80 gr tereyağı (eritilmiş)",
+      "İç harcı için:",
+      "400 gr mozzarella (dilimlenmiş)",
+      "300 gr dana sucuk ya da baharatlı dana kıyma (kavrulmuş)",
+      "1 kutu küp domates (800 gr, süzülmüş)",
+      "2 diş sarımsak",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı fesleğen",
+      "50 gr parmesan (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 1,5 saat mayalandırın.",
+      "Domatesi sarımsak, kekik, fesleğen ve tuzla karıştırıp 15 dakika pişirerek koyu bir sos yapın.",
+      "Yağlanmış 26 cm'lik derin kalıba hamuru yayıp kenarlarını 4-5 cm yukarı kaldırın.",
+      "Tabana önce mozzarella dilimlerini, ardından sucuğu, en üste domates sosunu yayıp parmesan serpin.",
+      "220 °C fırında 30-35 dakika, kenarlar altın rengi olana kadar pişirin; 10 dakika dinlendirip dilimleyin. Afiyet olsun!"
+    ],
+    "not": "Turta gibi derin kalıpta pişen bu pizzada peynir altta, sos üstte olur."
+  },
+  {
+    "id": "hamur-139",
+    "baslik": "Sicilya Pizzası (Sfincione)",
+    "porsiyon": 8,
+    "sure_dk": 180,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "deniz ürünü",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un (yarısı irmik olabilir)",
+      "1 paket kuru maya",
+      "1 çay kaşığı şeker",
+      "2 çay kaşığı tuz",
+      "1,5 su bardağı ılık su",
+      "4 yemek kaşığı zeytinyağı",
+      "Sosu için:",
+      "2 adet soğan (ince dilim)",
+      "1 kutu domates püresi (400 gr)",
+      "4 adet ançüez fileto (kıyılmış)",
+      "1 çay kaşığı kekik",
+      "Üzeri için:",
+      "100 gr kaşar ya da caciocavallo (küp)",
+      "Yarım su bardağı galeta unu",
+      "2 yemek kaşığı rendelenmiş pecorino ya da parmesan",
+      "Zeytinyağı"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini karıştırıp 2 saat mayalandırın; yağlı tepsiye yayıp 30 dakika daha dinlendirin.",
+      "Zeytinyağında soğanları 15 dakika yumuşatın; ançüezi ve domates püresini ekleyip 20 dakika koyulaşana kadar pişirin.",
+      "Peynir küplerini hamura bastırın, üzerine sosu kalınca yayın.",
+      "Galeta ununu peynir, kekik ve zeytinyağıyla karıştırıp sosun üzerine serpin.",
+      "220 °C fırında 25-30 dakika, tabanı çıtır olana kadar pişirin; kare dilimler halinde servis edin. Afiyet olsun!"
+    ],
+    "not": "Palermo'nun süngerimsi, kalın tepsi pizzasıdır; adı Latince 'sünger' kelimesinden gelir."
+  },
+  {
+    "id": "hamur-140",
+    "baslik": "Ciabatta",
+    "porsiyon": 2,
+    "sure_dk": 300,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Ön maya (biga) için:",
+      "1 su bardağı un",
+      "Yarım su bardağı su",
+      "Çeyrek çay kaşığı kuru maya",
+      "Hamuru için:",
+      "3 su bardağı ekmeklik un",
+      "1,5 su bardağı ılık su",
+      "1 çay kaşığı kuru maya",
+      "2 çay kaşığı tuz",
+      "1 yemek kaşığı zeytinyağı"
+    ],
+    "yapilis": [
+      "Ön maya malzemelerini karıştırıp üzerini örterek 12-16 saat oda sıcaklığında bekletin.",
+      "Ön mayayı hamur malzemeleriyle karıştırın; çok yumuşak ve yapışkan bir hamur olacak.",
+      "Hamuru 2 saat boyunca her 30 dakikada bir ıslak elle gerip katlayarak mayalandırın.",
+      "Bol unlu tezgâha döküp söndürmeden ikiye bölün; uzun yassı terlik şekli verip unlu bezde 45 dakika dinlendirin.",
+      "250 °C fırında buharla 20-25 dakika, kabuğu altın rengi olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Adı İtalyanca 'terlik' demektir; iri gözenekli iç yapısı yüksek su oranından gelir."
+  },
+  {
+    "id": "hamur-141",
+    "baslik": "Taralli (Halka Kraker)",
+    "porsiyon": 8,
+    "sure_dk": 80,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "Yarım su bardağı zeytinyağı",
+      "3/4 su bardağı ılık su",
+      "1 çay kaşığı tuz",
+      "1 yemek kaşığı rezene tohumu ya da karabiber"
+    ],
+    "yapilis": [
+      "Un, tuz ve rezeneyi karıştırın; zeytinyağı ve suyu ekleyip pürüzsüz bir hamur yoğurun ve 20 dakika dinlendirin.",
+      "Hamurdan fındık büyüklüğünde parçalar alıp 10 cm'lik ince çubuklar yapın ve uçlarını birleştirerek halka şekli verin.",
+      "Halkaları kaynar suya atıp yüzeye çıkınca kevgirle alın ve bezde kurutun.",
+      "Yağlı kâğıt serili tepsiye dizin.",
+      "190 °C fırında 30-35 dakika, altın rengi ve çıtır olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Puglia'nın bizim kandil simidine benzeyen kraker halkalarıdır; burada şarap yerine su kullanılmıştır."
+  },
+  {
+    "id": "hamur-142",
+    "baslik": "Pissaladière (Soğanlı Nis Pizzası)",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "deniz ürünü",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Mayalı pizza hamuru (3 su bardağı un ile hazırlanmış)",
+      "1 kg soğan (ince yarım ay)",
+      "5 yemek kaşığı zeytinyağı",
+      "2 dal kekik",
+      "1 adet defne yaprağı",
+      "12 adet ançüez fileto",
+      "20 adet siyah Nis zeytini",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Soğanları zeytinyağı, kekik ve defneyle kısık ateşte 40 dakika, renk almadan reçel kıvamında yumuşayana kadar pişirin.",
+      "Hamuru yağlı tepsiye ince yayın.",
+      "Soğanları hamurun üzerine kalınca yayın.",
+      "Ançüezleri baklava deseni oluşturacak şekilde dizip her karenin ortasına bir zeytin koyun.",
+      "220 °C fırında 20-25 dakika pişirin; ılık ya da oda sıcaklığında servis edin. Afiyet olsun!"
+    ],
+    "not": "Nis'in soğanlı yassı ekmeğidir; adı ançüez ezmesi 'pissalat'tan gelir."
+  },
+  {
+    "id": "hamur-143",
+    "baslik": "Bierock (Kıymalı Lahanalı Çörek)",
+    "porsiyon": 12,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "3 yemek kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "1 adet yumurta",
+      "1 su bardağı ılık süt",
+      "50 gr tereyağı",
+      "İç harcı için:",
+      "500 gr dana kıyma",
+      "1 adet soğan",
+      "4 su bardağı beyaz lahana (ince kıyılmış)",
+      "Tuz, karabiber",
+      "Eritilmiş tereyağı (üzeri için)"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 1 saat mayalandırın.",
+      "Kıymayı soğanla kavurun; lahanayı ekleyip yumuşayana kadar 10 dakika pişirin, tuz ve karabiberle tatlandırıp soğutun.",
+      "Hamuru 12 parçaya bölüp avuç içi büyüklüğünde kare açın; ortasına bolca iç koyun.",
+      "Köşeleri ortada birleştirip kenarları kapatın ve birleşim yeri altta olacak şekilde tepsiye dizin; 20 dakika dinlendirin.",
+      "190 °C fırında 20-25 dakika pişirip sıcakken tereyağı sürün. Afiyet olsun!"
+    ],
+    "not": "Volga Almanlarının Amerika'nın Nebraska ve Kansas eyaletlerine taşıdığı kıymalı çöreklerdir."
+  },
+  {
+    "id": "hamur-144",
+    "baslik": "Pierogi (Patatesli Peynirli Leh Mantısı)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "polonya",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 adet yumurta",
+      "3/4 su bardağı ılık su",
+      "2 yemek kaşığı sıvı yağ",
+      "Bir tutam tuz",
+      "İç harcı için:",
+      "4 adet haşlanmış patates (ezilmiş)",
+      "200 gr lor ya da çökelek",
+      "1 adet soğan (ince doğranmış, kavrulmuş)",
+      "Tuz, karabiber",
+      "Servis için:",
+      "50 gr tereyağı",
+      "1 adet soğan (kızartılmış)",
+      "Ekşi krema"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 30 dakika dinlendirin.",
+      "Patates, lor, kavrulmuş soğan, tuz ve karabiberi karıştırın.",
+      "Hamuru ince açıp 8 cm'lik daireler kesin; her birinin ortasına bir kaşık iç koyup yarım ay şeklinde katlayın ve kenarlarını sıkıca bastırın.",
+      "Kaynar tuzlu suda yüzeye çıktıktan sonra 2-3 dakika daha haşlayın.",
+      "Süzüp tereyağında kızarmış soğanla harmanlayın; ekşi kremayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Polonya'nın ulusal yemeğidir; bu 'ruskie' çeşidi patates ve peynirle yapılır."
+  },
+  {
+    "id": "hamur-145",
+    "baslik": "Lorlu Vareniki (Ukrayna Mantısı)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "ukrayna",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 su bardağı kefir ya da ayran",
+      "1 adet yumurta",
+      "Yarım çay kaşığı karbonat",
+      "Bir tutam tuz",
+      "İç harcı için:",
+      "400 gr lor ya da süzme çökelek",
+      "1 adet yumurta sarısı",
+      "Yarım demet dereotu (ince kıyılmış)",
+      "Tuz",
+      "Servis için:",
+      "Ekşi krema",
+      "2 yemek kaşığı eritilmiş tereyağı"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 30 dakika dinlendirin.",
+      "Loru yumurta sarısı, dereotu ve tuzla ezerek pürüzsüz bir iç harcı hazırlayın.",
+      "Hamuru ince açıp 8 cm'lik daireler kesin; ortalarına bir kaşık iç koyup yarım ay şeklinde kapatın ve kenarlarını sıkıca bastırın.",
+      "Kaynar tuzlu suda yüzeye çıktıktan sonra 3 dakika haşlayıp süzün.",
+      "Tereyağı gezdirip yanında bolca ekşi kremayla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Ukrayna'nın ulusal yemeklerindendir; patatesli, lahanalı ve yazın vişneli çeşitleri de yapılır."
+  },
+  {
+    "id": "hamur-146",
+    "baslik": "Belyaş (Kıymalı Kızarmış Çörek)",
+    "porsiyon": 12,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "tatar",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "4 su bardağı un",
+      "1 paket kuru maya",
+      "1 yemek kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "1,5 su bardağı ılık süt",
+      "3 yemek kaşığı sıvı yağ",
+      "İç harcı için:",
+      "500 gr dana ya da kuzu kıyma",
+      "2 adet soğan (rendelenmiş)",
+      "3 yemek kaşığı su",
+      "Tuz, karabiber",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 1 saat mayalandırın.",
+      "Kıymayı rendelenmiş soğan, su, tuz ve karabiberle iyice yoğurun.",
+      "Hamuru 12 bezeye bölüp avuç içi büyüklüğünde açın; ortasına bir kaşık çiğ kıyma koyup kenarları pili pili toplayın ve ortada kıymanın göründüğü küçük bir delik bırakın.",
+      "Elinizle hafifçe bastırarak yassılaştırın.",
+      "Orta ısıdaki yağa önce delikli yüzü alta gelecek şekilde bırakıp her yüzünü 4-5 dakika, içi pişene kadar kızartın. Afiyet olsun!"
+    ],
+    "not": "Tatar ve Başkurt mutfağının içi çiğ kıymayla doldurulup kızartılan çöreğidir."
+  },
+  {
+    "id": "hamur-147",
+    "baslik": "Zahterli Mennuş",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 paket kuru maya",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "3 yemek kaşığı zeytinyağı",
+      "1 su bardağı ılık su",
+      "Üzeri için:",
+      "5 yemek kaşığı zahter (kekik, sumak ve susam karışımı)",
+      "Yarım su bardağı zeytinyağı",
+      "Servis için:",
+      "Domates, salatalık, nane, zeytin, labne"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 1 saat mayalandırın.",
+      "Zahteri zeytinyağıyla karıştırıp sürülebilir bir harç yapın.",
+      "Hamuru 6 parçaya bölüp her birini 15-18 cm daire açın; parmak uçlarıyla bastırıp kenarlarını hafifçe kaldırın.",
+      "Üzerlerine zahterli yağı yayın.",
+      "250 °C fırında 7-8 dakika, kenarları kızarana kadar pişirin; domates, salatalık, nane ve labneyle sarıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Lübnan'ın kahvaltı ekmeğidir; fırınlardan sıcak sıcak alınıp yenir."
+  },
+  {
+    "id": "hamur-148",
+    "baslik": "Kıymalı Fatayer",
+    "porsiyon": 8,
+    "sure_dk": 100,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "3 su bardağı un",
+      "1 paket kuru maya",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı tuz",
+      "4 yemek kaşığı zeytinyağı",
+      "1 su bardağı ılık su",
+      "İç harcı için:",
+      "400 gr dana ya da kuzu kıyma",
+      "2 adet soğan (ince kıyılmış)",
+      "2 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı yedi baharat",
+      "1 yemek kaşığı sumak",
+      "1 yemek kaşığı nar ekşisi",
+      "2 yemek kaşığı çam fıstığı (isteğe bağlı)",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Hamur malzemelerini yoğurup 1 saat mayalandırın.",
+      "Zeytinyağında soğanı ve kıymayı suyunu çekene kadar kavurun; yedi baharat, sumak, nar ekşisi, çam fıstığı, tuz ve karabiberle tatlandırıp soğutun.",
+      "Hamuru ince açıp 10 cm'lik daireler kesin; ortalarına bir kaşık iç koyun.",
+      "Dairenin üç kenarını ortada birleştirip sıkıca bastırarak üçgen şekil verin.",
+      "Tepsiye dizip zeytinyağı sürün ve 200 °C fırında 15-18 dakika altın rengi olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Levant'ın üçgen hamur işleridir; ıspanaklı, peynirli ve kıymalı çeşitleri vardır."
+  },
+  {
+    "id": "hamur-149",
+    "baslik": "Un Tortilla",
+    "porsiyon": 12,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "3 su bardağı un",
+      "1 çay kaşığı kabartma tozu",
+      "1 çay kaşığı tuz",
+      "5 yemek kaşığı sıvı yağ ya da margarin",
+      "1 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Un, kabartma tozu ve tuzu karıştırıp yağı parmak uçlarıyla ufalayın.",
+      "Ilık suyu azar azar ekleyerek yumuşak bir hamur yoğurun; 12 bezeye bölüp 20 dakika örterek dinlendirin.",
+      "Her bezeyi unlu tezgâhta 20 cm'lik ince daireler açın.",
+      "Kızgın, yağsız tavada her yüzünü 30-45 saniye, kabarcıklar ve kahverengi benekler oluşana kadar pişirin.",
+      "Pişen tortillaları temiz bir bezin içinde üst üste koyarak yumuşak tutun; taco, burrito ve dürümlerde kullanın. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-150",
+    "baslik": "Tavuklu Tamale",
+    "porsiyon": 8,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "8 adet muz yaprağı (25x30 cm, ateşte hafifçe yumuşatılmış) ya da 20 adet ıslatılmış mısır yaprağı",
+      "Hamuru (masa) için:",
+      "3 su bardağı masa harina (nikstamalize mısır unu)",
+      "2,5 su bardağı ılık tavuk suyu",
+      "150 gr sıvı yağ ya da margarin",
+      "1 çay kaşığı kabartma tozu",
+      "1 çay kaşığı tuz",
+      "İç harcı için:",
+      "400 gr haşlanmış tavuk (didiklenmiş)",
+      "1 su bardağı kırmızı ya da yeşil salsa",
+      "1 çay kaşığı kimyon"
+    ],
+    "yapilis": [
+      "Yağı mikserle 2 dakika köpürtün; masa harina, kabartma tozu ve tuzu tavuk suyuyla dönüşümlü ekleyerek yumuşak, sürülebilir bir hamur çırpın.",
+      "Tavuğu salsa ve kimyonla karıştırın.",
+      "Muz yaprağının ortasına 4-5 yemek kaşığı hamuru dikdörtgen şeklinde yayın; ortasına tavuklu harçtan koyun.",
+      "Yaprağın uzun kenarlarını üst üste katlayıp kısa kenarları da altına kıvırarak sıkı bir paket yapın.",
+      "Paketleri buharlıkta 1-1,5 saat, hamur yapraktan kolayca ayrılana kadar pişirin; yaprağı açıp tabakta servis edin. Afiyet olsun!"
+    ],
+    "not": "Orta Amerika'da muz yaprağına, Meksika'da mısır yaprağına sarılarak yapılan bayram yemeğidir."
+  },
+  {
+    "id": "hamur-151",
+    "baslik": "Pupusa",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı masa harina (mısır unu)",
+      "2,5 su bardağı ılık su",
+      "1 çay kaşığı tuz",
+      "İç harcı için:",
+      "250 gr mozzarella ya da kaşar (rendelenmiş)",
+      "1 su bardağı fasulye ezmesi (frijoles refritos)",
+      "Curtido (lahana turşusu salatası) için:",
+      "Yarım beyaz lahana (ince kıyılmış)",
+      "1 adet havuç (rendelenmiş)",
+      "Yarım soğan",
+      "Yarım su bardağı elma sirkesi",
+      "1 çay kaşığı kekik",
+      "Domates sosu (servis için)"
+    ],
+    "yapilis": [
+      "Curtido malzemelerini karıştırıp en az 1 saat bekletin.",
+      "Masa harinayı tuz ve suyla yumuşak bir hamur haline getirin; 8 top yapın.",
+      "Her topun ortasını başparmakla çukurlaştırıp içine peynir ve fasulye koyun ve kapatarak yeniden top yapın.",
+      "Topu avuçlar arasında 1 cm kalınlığında yassılaştırın.",
+      "Yağsız döküm tavada her yüzünü 4-5 dakika pişirin; curtido ve domates sosuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "El Salvador'un ulusal yemeğidir; Kasım'ın ikinci pazarı 'Ulusal Pupusa Günü'dür."
+  },
+  {
+    "id": "hamur-152",
+    "baslik": "Chimichanga",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "4 adet büyük un tortilla",
+      "400 gr didiklenmiş haşlanmış dana eti ya da tavuk",
+      "1 su bardağı frijoles refritos (fasulye ezmesi)",
+      "1 adet soğan",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı toz biber",
+      "Yarım su bardağı domates sosu",
+      "150 gr cheddar (rendelenmiş)",
+      "Kızartmak için sıvı yağ",
+      "Servis için:",
+      "Guakamole, ekşi krema, pico de gallo, marul"
+    ],
+    "yapilis": [
+      "Soğanı yağda yumuşatıp eti, kimyon, toz biber ve domates sosuyla 5 dakika pişirin.",
+      "Tortillaların ortasına fasulye ezmesi, et ve peynir koyun.",
+      "Yanlarını içe katlayıp sıkıca rulo yapın ve kürdanla tutturun.",
+      "180 °C yağda her yüzünü 2-3 dakika altın rengi ve çıtır olana kadar kızartın.",
+      "Kürdanları çıkarıp marul yatağında guakamole, ekşi krema ve pico de gallo ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Arizona'daki Meksika restoranlarında bir burritonun yanlışlıkla kızgın yağa düşürülmesiyle doğduğu anlatılır."
+  },
+  {
+    "id": "hamur-153",
+    "baslik": "Okonomiyaki",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "1,5 su bardağı un",
+      "1 su bardağı dashi ya da su",
+      "3 adet yumurta",
+      "4 su bardağı beyaz lahana (ince kıyılmış)",
+      "4 dal yeşil soğan",
+      "200 gr karides ya da kalamar (küçük doğranmış)",
+      "2 yemek kaşığı turşu zencefil (kıyılmış)",
+      "2 yemek kaşığı sıvı yağ",
+      "Servis için:",
+      "Okonomiyaki sosu (ya da ketçap, Worcestershire ve bal karışımı)",
+      "Japon mayonezi",
+      "Aonori (yosun tozu) ve palamut talaşı"
+    ],
+    "yapilis": [
+      "Unu dashiyle pürüzsüz olana kadar çırpın; yumurtaları ekleyin.",
+      "Lahana, yeşil soğan, deniz ürünleri ve turşu zencefili ekleyip hafifçe karıştırın.",
+      "Yağlanmış tavaya karışımın dörtte birini 2 cm kalınlığında yuvarlak şekilde dökün.",
+      "Orta ateşte her yüzünü 4-5 dakika, altın rengi olana ve içi pişene kadar pişirin.",
+      "Üzerine okonomiyaki sosu ve mayonez gezdirip aonori ve palamut talaşı serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'sevdiğin gibi pişir' anlamına gelir; Osaka ve Hiroşima'nın sokak lezzetidir."
+  },
+  {
+    "id": "hamur-154",
+    "baslik": "Pajeon (Yeşil Soğanlı Kore Gözlemesi)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "1 su bardağı un",
+      "2 yemek kaşığı pirinç unu ya da nişasta",
+      "1 su bardağı soğuk su",
+      "1 adet yumurta",
+      "Yarım çay kaşığı tuz",
+      "2 demet yeşil soğan (uzun parçalar)",
+      "150 gr karides ve kalamar (küçük doğranmış, isteğe bağlı)",
+      "1 adet kırmızı acı biber",
+      "4 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "3 yemek kaşığı soya sosu",
+      "1 yemek kaşığı sirke",
+      "1 çay kaşığı pul biber",
+      "1 çay kaşığı susam"
+    ],
+    "yapilis": [
+      "Un, pirinç unu, soğuk su, yumurta ve tuzu çırparak akışkan bir hamur yapın.",
+      "Tavada 2 yemek kaşığı yağı kızdırıp yeşil soğanları yan yana dizin.",
+      "Üzerine deniz ürünlerini ve biberi serpip hamuru soğanları birbirine bağlayacak şekilde dökün.",
+      "Orta-yüksek ateşte 4 dakika, altı çıtır olana kadar pişirin; çevirip kenarından kalan yağı ekleyerek diğer yüzünü 3-4 dakika kızartın.",
+      "Dilimleyip soya-sirke sosuyla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kore'de yağmurlu günlerde yenmesi gelenektir; tavadaki cızırtının yağmur sesine benzediği söylenir."
+  },
+  {
+    "id": "hamur-155",
+    "baslik": "Puri (Kabaran Hint Ekmeği)",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan"
+    ],
+    "malzemeler": [
+      "2 su bardağı tam buğday unu",
+      "1 yemek kaşığı irmik",
+      "Yarım çay kaşığı tuz",
+      "1 yemek kaşığı sıvı yağ",
+      "Yaklaşık yarım su bardağı su",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Un, irmik, tuz ve yağı karıştırıp suyu azar azar ekleyerek sert bir hamur yoğurun; 20 dakika dinlendirin.",
+      "Hamuru ceviz büyüklüğünde bezelere bölün.",
+      "Her bezeyi yağlanmış tezgâhta 10-12 cm'lik daireler açın.",
+      "Yağı iyice kızdırın; puriyi yağa bırakıp kepçeyle hafifçe bastırarak balon gibi kabarmasını sağlayın.",
+      "Çevirip diğer yüzünü 20 saniye kızartın; kâğıt havluya alıp patates köri ya da chole ile sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "hamur-156",
+    "baslik": "Bhatura (Balon Ekmek)",
+    "porsiyon": 4,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı un",
+      "2 yemek kaşığı irmik",
+      "Yarım su bardağı yoğurt",
+      "Yarım çay kaşığı kabartma tozu",
+      "Çeyrek çay kaşığı karbonat",
+      "1 çay kaşığı şeker",
+      "Yarım çay kaşığı tuz",
+      "1 yemek kaşığı sıvı yağ",
+      "Yaklaşık yarım su bardağı ılık su",
+      "Kızartmak için sıvı yağ",
+      "Servis için:",
+      "Nohut körisi (chole), soğan halkaları ve turşu"
+    ],
+    "yapilis": [
+      "Un, irmik, kabartma tozu, karbonat, şeker ve tuzu karıştırın; yoğurt, yağ ve suyu ekleyerek yumuşak bir hamur yoğurun.",
+      "Üzerini örtüp ılık yerde 2 saat dinlendirin.",
+      "Hamuru 8 parçaya bölüp her birini 15-18 cm oval açın.",
+      "Derin tavada yağı iyice kızdırın; bhaturayı yağa bırakıp kepçeyle hafifçe bastırarak balon gibi kabarmasını sağlayın ve her yüzünü 30-40 saniye kızartın.",
+      "Kâğıt havluya alıp sıcak sıcak nohut körisi, soğan ve turşuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Delhi ve Pencap'ta nohut körisiyle birlikte 'chole bhature' olarak sabah kahvaltısında yenir."
+  },
+  {
+    "id": "hamur-157",
+    "baslik": "Sosis Rulo",
+    "porsiyon": 12,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "kırmızı et",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 paket milföy hamuru (dikdörtgen levha)",
+      "500 gr dana sosis içi ya da baharatlı dana kıyma",
+      "1 adet soğan (rendelenmiş, suyu sıkılmış)",
+      "3 yemek kaşığı galeta unu",
+      "1 çay kaşığı adaçayı ya da kekik",
+      "Tuz, karabiber",
+      "1 adet yumurta (üzeri için)",
+      "Susam ya da çörek otu"
+    ],
+    "yapilis": [
+      "Kıymayı soğan, galeta unu, adaçayı, tuz ve karabiberle yoğurun.",
+      "Milföy levhalarını uzunlamasına ikiye kesin.",
+      "Her şeridin ortasına uzun bir silindir halinde kıyma yerleştirin.",
+      "Hamuru kıymanın üzerine katlayıp kenarı yumurtayla yapıştırın ve çatalla bastırın; 5-6 cm'lik parçalara kesip üzerlerine yumurta sürün ve susam serpin.",
+      "200 °C fırında 25 dakika, hamur kabarıp altın rengi olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "İngiliz fırınlarının en çok satan atıştırmalığıdır; özgün tarifteki domuz sosisi yerine dana kullanılmıştır."
+  },
+  {
+    "id": "hamur-158",
+    "baslik": "Pumpernickel (Çavdar Ekmeği)",
+    "porsiyon": 12,
+    "sure_dk": 240,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "vegan",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 su bardağı çavdar unu",
+      "1 su bardağı kırma çavdar ya da kırma buğday (bir gece ıslatılmış)",
+      "1 su bardağı tam buğday unu",
+      "1 paket kuru maya",
+      "2 yemek kaşığı pekmez ya da şeker kamışı melası",
+      "1 yemek kaşığı kakao",
+      "1 çay kaşığı kimyon tohumu",
+      "1,5 çay kaşığı tuz",
+      "1,5 su bardağı ılık su"
+    ],
+    "yapilis": [
+      "Tüm malzemeleri karıştırıp yapışkan, ağır bir hamur elde edin.",
+      "Yağlanmış baton kek kalıbına bastırarak yerleştirin ve ıslak spatulayla yüzeyini düzeltin.",
+      "Üzerini örtüp 2 saat kabarmaya bırakın.",
+      "Kalıbın üzerini folyoyla sıkıca kapatıp 150 °C fırında 2,5-3 saat, ardından folyosuz 15 dakika pişirin.",
+      "Tamamen soğuduktan sonra bezle sarıp bir gün bekletin ve ince dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Vestfalya'nın uzun ve düşük ısıda pişen, koyu renkli çavdar ekmeğidir; geleneksel olarak 16-24 saat pişirilir."
+  },
+  {
+    "id": "hamur-159",
+    "baslik": "Coxinha (Tavuklu Brezilya Kroketi)",
+    "porsiyon": 20,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "brezilya",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "İç harcı için:",
+      "500 gr tavuk göğsü",
+      "1 adet soğan ve 2 diş sarımsak (doğranmış)",
+      "1 yemek kaşığı domates salçası",
+      "100 gr krem peynir",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "Tuz, karabiber",
+      "Hamuru için:",
+      "2 su bardağı tavuk haşlama suyu",
+      "1 yemek kaşığı tereyağı",
+      "2 su bardağı un",
+      "Kaplaması için:",
+      "2 adet yumurta (çırpılmış)",
+      "2 su bardağı galeta unu",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Tavuğu tuzlu suda haşlayıp didikleyin, suyunu ayırın; soğan ve sarımsağı kavurup tavuk, salça, krem peynir, maydanoz, tuz ve karabiberle harcı hazırlayın.",
+      "2 su bardağı tavuk suyunu tereyağıyla kaynatıp unu bir kerede ekleyin ve hamur tencereden ayrılana kadar karıştırın; ılıyınca pürüzsüz olana kadar yoğurun.",
+      "Hamurdan ceviz büyüklüğünde parçalar alıp avuçta yayın, ortasına harç koyup kapatın ve damla (tavuk budu) şekli verin.",
+      "Kroketleri yumurtaya batırıp galeta ununa bulayın.",
+      "175 °C'deki yağda altın rengi olana kadar kızartıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'küçük tavuk budu' demektir; São Paulo'nun 19. yüzyıl sokaklarından çıkıp Brezilya'nın her büfesinde satılan kroket olmuştur."
+  },
+  {
+    "id": "hamur-160",
+    "baslik": "Har Gow (Karidesli Buharda Kristal Mantı)",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "İç harcı için:",
+      "300 gr karides (ayıklanmış, yarısı ince kıyılmış yarısı iri doğranmış)",
+      "1 yemek kaşığı bambu filizi (ince kıyılmış, isteğe bağlı)",
+      "1 çay kaşığı mısır nişastası",
+      "1 çay kaşığı susam yağı",
+      "Yarım çay kaşığı şeker ve tuz",
+      "Bir tutam beyaz karabiber",
+      "Hamuru için:",
+      "1 su bardağı buğday nişastası",
+      "1/4 su bardağı tapyoka ya da patates nişastası",
+      "3/4 su bardağı kaynar su",
+      "1 yemek kaşığı sıvı yağ",
+      "Servis için soya sosu ve acı biber yağı"
+    ],
+    "yapilis": [
+      "Karides ve diğer iç malzemelerini yapışkan bir kıvam alana kadar karıştırıp 30 dakika buzdolabında bekletin.",
+      "Nişastaları karıştırıp kaynar suyu bir kerede dökün ve hızla karıştırın; yağı ekleyip pürüzsüz, yarı saydam bir hamur yoğurun ve nemli bezle örtün.",
+      "Hamurdan fındık büyüklüğünde parçalar alıp yağlanmış bıçak sırtıyla bastırarak 7 cm çapında ince daireler yapın.",
+      "Her dairenin ortasına bir çay kaşığı harç koyup bir kenarını pliseler yaparak diğer kenarla birleştirin ve yarım ay şekli verin.",
+      "Yağlı kâğıt serili buharlıkta kaynar suyun üzerinde 6-7 dakika, hamur saydamlaşana kadar pişirip soya sosu ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Kanton dim sum sofrasının ustalık ölçütüdür; iyi bir har gow'da en az 7-10 pli bulunur ve içi saydam hamurdan görünür."
   }
 ]

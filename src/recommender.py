@@ -7,6 +7,8 @@ Skor = w_sim * benzerlik + w_cov * kapsama - w_miss * eksik_oranı
                 "limon"dan daha çok puan getirir.
   eksik_oranı : tarifin temel malzemelerinden kullanıcıda olmayanların oranı (0-1).
                 Soğan, sarımsak gibi evde genelde bulunanlar 0.3 malzeme sayılır.
+  ana malzeme : yazılanların en nadirini kullanmayan tarif ayrıca w_key kadar ceza alır.
+Ağırlıklar yönteme göre değişir (METHOD_WEIGHTS).
 Sıralama: skorlar hesaplandıktan sonra listede henüz kullanılmamış bir malzemeni
 kullanan tariflere w_div oranında bonus verilerek sonuçlar çeşitlendirilir.
 """
@@ -45,19 +47,43 @@ class Weights:
     cov: float = 0.35
     miss: float = 0.25
     div: float = 0.25   # listede henüz kullanılmamış malzemeni kullanan tarife verilen bonus
+    key: float = 0.0    # ana malzemeni (yazdıklarının en nadiri) kullanmayan tarife ceza
     idf: bool = True     # kapsamada nadirlik ağırlığı (kapatılırsa her malzeme eşit sayılır)
     pantry: bool = True  # soğan, sarımsak gibi eksikler hafif sayılsın mı
+    rerank: bool = False  # Gemini yönteminde ilk sonucu, en iyi adaylar arasından Gemini seçsin mi
+
+
+# Her yöntemin kendi ağırlıkları: test setinin ayar kısmında taranıp seçildi,
+# ayrı ölçüm setinde doğrulandı (bkz. python -m src.tune, reports/agirlik_ayari.md).
+# Listede olmayan yöntem Weights() varsayılanlarını kullanır.
+METHOD_WEIGHTS: dict[str, Weights] = {
+    # TF-IDF: 1000 tarif testi ve etiketli sorgular birlikte ayarlandı (src.tarif_testi);
+    # görmediği yarılarda Bulma@5 %92,6 -> %94,2, İsabet@5 %46,8 -> %47,4, ilk sonuç %71 -> %76.
+    "tfidf": Weights(sim=0.32, cov=0.48, miss=0.2, div=0.3, key=0.16),
+    "embedding": Weights(sim=0.45, cov=0.25, miss=0.3, div=0.3, key=0.25),
+    # Gemini'nin benzerliği tek başına en isabetlisi: kapsama ve eksik cezası isabeti düşürdü.
+    # İlk sonucu Gemini seçer (ilk sonuç doğruluğu %86 -> %92, 63 sorgu).
+    "gemini": Weights(sim=1.0, cov=0.0, miss=0.0, div=0.6, key=0.0, rerank=True),
+}
+
+
+def default_weights(method: str) -> Weights:
+    """Yöntemin varsayılan ağırlıkları ("gemini:<model>" da Gemini'ninkileri alır)."""
+    return METHOD_WEIGHTS.get(method.split(":")[0], Weights())
 
 
 @dataclass
 class Filters:
     group: str | None = None        # ör. "Çorba"; None = hepsi
     max_minutes: int | None = None  # toplam süre üst sınırı; None = sınırsız
+    tag: str | None = None          # ör. "yöresel": yalnızca bu etiketi taşıyan tarifler (her kategoriden)
 
     def mask(self, df: pd.DataFrame) -> np.ndarray:
         m = np.ones(len(df), dtype=bool)
         if self.group:
             m &= (df["group"] == self.group).to_numpy()
+        if self.tag:
+            m &= df["tags"].map(lambda tags: self.tag in tags).to_numpy(dtype=bool)
         if self.max_minutes:
             # Süresi bilinmeyen tarifler, süre filtresi seçildiyse gösterilmez
             m &= (df["total_min"] <= self.max_minutes).fillna(False).to_numpy()
@@ -160,8 +186,8 @@ class Recommender:
     def search(self, user: list[str], method: str | None = None, weights: Weights | None = None,
                filters: Filters | None = None, top_k: int = config.TOP_K,
                n_candidates: int = 300) -> list[dict]:
-        w = weights or Weights()
         method = method or self.default_method
+        w = weights or default_weights(method)
         user = list(dict.fromkeys(u for u in user if u))
         if not user:
             return []
@@ -183,6 +209,8 @@ class Recommender:
         # 1 + idf: nadir malzeme daha değerli, ama yumurta gibi yaygın malzemeler de sıfırlanmasın
         weight = {u: 1.0 + self.idf(u) if w.idf else 1.0 for u in user}
         total_weight = sum(weight.values()) or 1.0
+        # Ana malzeme: yazılanların en nadiri ("lahana, pirinç, kıyma" -> lahana)
+        key_ing = max(user, key=self.idf) if w.key and len(user) > 1 else None
 
         def miss_weight(r: str) -> float:
             return PANTRY_WEIGHT if w.pantry and _pantry(r) else 1.0
@@ -201,6 +229,8 @@ class Recommender:
             miss_ratio = (sum(miss_weight(r) for r in missing)
                           / sum(miss_weight(r) for r in essential))
             score = w.sim * float(sims[i]) + w.cov * coverage - w.miss * miss_ratio
+            if key_ing is not None and key_ing not in matched_user:
+                score -= w.key
             # Eksik listesinde önce gerçekten alınması gerekenler, sonra evde olabilecekler
             missing.sort(key=_pantry)
             results.append({
@@ -215,7 +245,28 @@ class Recommender:
                 "score": score,
             })
         results.sort(key=lambda r: r["score"], reverse=True)
-        return self._diversify(results, weight, w.div, top_k or len(results))
+        ranked = self._diversify(results, weight, w.div, top_k or len(results))
+        if w.rerank and self._gemini_model(method) and ranked:
+            ranked = self._llm_first(user, results[:config.RERANK_N], ranked)
+        return ranked
+
+    @staticmethod
+    def _llm_first(user: list[str], head: list[dict], ranked: list[dict]) -> list[dict]:
+        """Skoru en iyi adayları Gemini'ye sıralatır; Gemini'nin 1. seçtiği tarif listenin başına
+        geçer, gerisi skor sırasıyla kalır. Testte ilk 5'in tamamını Gemini'ye bırakmak isabeti
+        artırmadı, ilk sonucu ise belirgin iyileştirdi (bkz. reports/degerlendirme.md).
+        Gemini'ye ulaşılamazsa liste değişmez, arama çökmez."""
+        try:
+            order = llm.rerank(user, [(r["title"], [c for c in r["core"] if not is_staple(c)] or r["core"])
+                                      for r in head])
+        except Exception:  # noqa: BLE001 - kota, ağ ya da bozuk cevap: skor sırası kullanılır
+            return ranked
+        first = head[order[0]]
+        first["llm_rank"] = 1   # arayüzde "Gemini sırası" olarak gösterilir
+        first["new_ingredients"] = []
+        first.setdefault("rank_score", first["score"])
+        rest = [r for r in ranked if r is not first]
+        return [first] + rest[:len(ranked) - 1]
 
     @staticmethod
     def _diversify(results: list[dict], weight: dict[str, float], bonus: float,

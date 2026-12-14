@@ -2,3 +2,12 @@
 .venv/
 __pycache__/
 data/processed/
+.pytest_cache/
+
+# Ham veri arşivi (207 MB, GitHub'ın 100 MB dosya sınırını aşar)
+archive.zip
+# Fotoğraf eşleştirme yedekleri (eski haller git geçmişinde)
+*.yedek*
+# Bilgisayara özel araç klasörleri
+.agents/
+.claude/

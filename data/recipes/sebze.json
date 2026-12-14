@@ -36,7 +36,8 @@
     "porsiyon": 4,
     "sure_dk": 75,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "yöresel"
     ],
     "malzemeler": [
       "300 gr kuşbaşı et",
@@ -64,7 +65,8 @@
     "porsiyon": 4,
     "sure_dk": 50,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "1 bağ semizotu",
@@ -1540,7 +1542,8 @@
     "etiketler": [
       "vejetaryen",
       "vegan",
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "5 adet kabak",
@@ -1702,5 +1705,1700 @@
       "Mantarlar iyice kızarıp kenarları nar gibi olana kadar kavurmaya devam edin. Üzerine kıyılmış maydanoz serpip sıcak servis yapın. Afiyet olsun!"
     ],
     "not": "Yalnızca sarımsak, tuz ve kekikle de çok lezzetli olur. Aynı yöntemle kültür mantarı da yapılabilir. İyice kavrulan mantar mangalda pişmiş eti andıran bir lezzet kazanır."
+  },
+  {
+    "id": "sebze-058",
+    "baslik": "Rize Etli Karalahana Sarması",
+    "porsiyon": 6,
+    "sure_dk": 100,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg karalahana (iri yapraklı)",
+      "400 gr kıyma",
+      "1 su bardağı pirinç",
+      "2 adet kuru soğan",
+      "1 yemek kaşığı domates salçası",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz",
+      "Karabiber",
+      "Pul biber",
+      "2 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Karalahana yapraklarını yıkayın, kalın damarlarını inceltin. Kaynar tuzlu suda 3-4 dakika haşlayıp süzün.",
+      "Kıymayı, yıkanmış pirinci, rendelenmiş soğanı, salçayı, naneyi ve baharatları yoğurun.",
+      "Yaprakları kare parçalar hâlinde kesin. Her parçaya bir kaşık iç koyup kenarlarını içe kıvırarak sıkıca sarın.",
+      "Sarmaları tencereye yan yana dizin, üzerlerine tereyağı parçaları koyun. Kayması için üstüne ters bir tabak kapatın.",
+      "Sıcak suyu ekleyip kapağı kapalı olarak kısık ateşte 50-60 dakika pişirin. Yoğurtla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Rize yöresine aittir; \"Rize Etli Karalahana Sarması\" adıyla Rize Ticaret ve Sanayi Odası adına coğrafi işaret tescillidir."
+  },
+  {
+    "id": "sebze-059",
+    "baslik": "Şımşıpe",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "500 gr koyun kıyması",
+      "1,5 su bardağı pirinç",
+      "4 adet küçük patlıcan",
+      "4 adet küçük kabak",
+      "4 adet dolmalık biber",
+      "3 adet orta boy kuru soğan",
+      "10 adet pazı yaprağı",
+      "1 yemek kaşığı biber salçası",
+      "Yarım su bardağı ekşi sumak suyu",
+      "Tuz",
+      "Karabiber",
+      "2 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Patlıcan, kabak ve biberlerin içini oyun. Soğanları soyup ortadan yarıp katmanlarını ayırın. Pazı yapraklarını kaynar suda 1 dakika haşlayın.",
+      "Kıymayı yıkanmış pirinç, salça, tuz ve karabiberle yoğurup iç harcı hazırlayın.",
+      "Sebzeleri ve soğan katmanlarını harçla doldurun; pazı yapraklarına da harç koyup sarın.",
+      "Tencerenin dibine sarmaları, üzerine dolmaları dik olarak yerleştirin.",
+      "Sumak suyunu ve sıcak suyu ekleyin, üzerine ters bir tabak kapatın. Kısık ateşte pirinçler yumuşayana kadar 1 saat pişirin. Afiyet olsun!"
+    ],
+    "not": "Şırnak yöresine ait, sebze ve yaprak dolmalarının sumak suyunda birlikte pişirildiği bir yemektir; \"Şımşıpe\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "sebze-060",
+    "baslik": "Bayburt Lor Dolması",
+    "porsiyon": 6,
+    "sure_dk": 80,
+    "etiketler": [
+      "vejetaryen",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "30 adet pazı ya da evelik yaprağı",
+      "400 gr lor peyniri",
+      "3 yemek kaşığı kaymak",
+      "1 su bardağı haşlanmış pilavlık bulgur",
+      "4 dal yeşil soğan",
+      "1 çay kaşığı karabiber",
+      "Tuz",
+      "3 yemek kaşığı tereyağı",
+      "1 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Yaprakları kaynar suda 1-2 dakika haşlayıp süzün; kalın saplarını kesin.",
+      "Loru kaymakla ezin. Haşlanmış bulguru, ince kıyılmış yeşil soğanı, tuz ve karabiberi ekleyip karıştırın.",
+      "Her yaprağa bir kaşık iç koyup kenarlarını kıvırarak sarın.",
+      "Dolmaları yağlanmış bir fırın kabına dizin, üzerine tereyağı parçaları koyup sıcak suyu ekleyin.",
+      "Üzerini folyoyla kapatıp 180 derece fırında 30 dakika, ardından folyoyu açıp 10 dakika daha pişirin. Sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Bayburt yöresine aittir; yabani evelik otunun yaprağıyla yapılır, bulunamazsa pazı kullanılır. \"Bayburt Lor Dolması\" adıyla coğrafi işaret tescillidir (2017)."
+  },
+  {
+    "id": "sebze-061",
+    "baslik": "Ordu Fındık Tirmidi Kavurması",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "vegan",
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg fındık tirmidi (tirmit mantarı)",
+      "2 adet kuru soğan",
+      "4 yemek kaşığı sıvı yağ",
+      "Tuz",
+      "2 adet yeşil biber (isteğe bağlı)",
+      "1 adet domates (isteğe bağlı)",
+      "Pul biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tirmitleri yıkayıp süzün; elinizle hafifçe sıkarak suyunu çıkarın ve iri doğrayın.",
+      "Soğanları piyazlık doğrayıp sıvı yağda pembeleşene kadar kavurun. İsterseniz biberleri de ekleyin.",
+      "Tirmitleri ekleyip karıştırın. Kapağı kapalı olarak orta ateşte, suyunu çekene kadar 15-20 dakika pişirin.",
+      "İsterseniz rendelenmiş domatesi ekleyip 5 dakika daha pişirin; tuz ve pul biberle tatlandırın.",
+      "Mısır ekmeğiyle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Ordu yöresine aittir; tirmit, fındık bahçelerinde kendiliğinden yetişen bir mantardır. Bulunamazsa kanlıca ya da istiridye mantarı kullanılabilir. \"Ordu Fındık Tirmidi Kavurması\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "sebze-062",
+    "baslik": "Yumurtalı İsput",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg ıspanak",
+      "1 adet kuru soğan",
+      "2 yemek kaşığı tereyağı",
+      "4 adet yumurta",
+      "Tuz",
+      "Pul biber",
+      "Yoğurt (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Ispanakları iyice yıkayıp iri doğrayın.",
+      "Soğanı ince doğrayıp geniş bir tavada tereyağında pembeleşene kadar kavurun.",
+      "Ispanakları ekleyip sönene ve suyunu çekene kadar karıştırarak pişirin; tuzunu ayarlayın.",
+      "Ispanağın üzerinde dört çukur açıp yumurtaları kırın. Kapağı kapatıp yumurtaların beyazı pişene kadar 5 dakika bekletin.",
+      "Pul biber serpip isterseniz yoğurtla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Bartın yöresine aittir; yörede ıspanağa \"isput\" denir. \"Bartın Yumurtalı İsput Yemeği\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "sebze-063",
+    "baslik": "Melki Köftesi",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vegan",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "400 gr melki (Kanlıca) mantarı",
+      "1 adet soğan",
+      "4 yemek kaşığı un",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz, karabiber",
+      "Kızartmak için yarım su bardağı zeytinyağı"
+    ],
+    "yapilis": [
+      "Mantarları ayıklayıp yıkayın, kaynar suda 5 dakika haşlayıp iyice süzün ve ince kıyın.",
+      "Soğanı rendeleyip suyunu sıkın.",
+      "Mantar, soğan, un, kıyılmış maydanoz, nane, tuz ve karabiberi yoğurarak harç hazırlayın.",
+      "Harçtan ceviz büyüklüğünde parçalar alıp yassı köfteler yapın.",
+      "Zeytinyağında her iki yüzünü kızartıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Çintar ya da Kanlıca mantarı köftesi olarak da bilinir; Çanakkale ve Ege'de melki mantarı, soğan, un ve otlarla yapılan bir köftedir."
+  },
+  {
+    "id": "sebze-064",
+    "baslik": "Zeytinyağlı Acur Dolması",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet orta boy acur",
+      "1 su bardağı pirinç",
+      "2 adet soğan",
+      "1 adet domates",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı pul biber",
+      "Yarım su bardağı zeytinyağı",
+      "1 tatlı kaşığı toz şeker",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Acurları 8-10 cm boyunda kesip içlerini kaşıkla oyun, kabuklarını hafifçe kazıyın.",
+      "Soğanı zeytinyağının yarısıyla kavurup yıkanmış pirinci ekleyin, 3 dakika çevirin.",
+      "Rendelenmiş domates, maydanoz, nane, pul biber, şeker ve tuzu katıp ocaktan alın.",
+      "Acurları iç harçla doldurup tencereye dik olarak dizin, kalan zeytinyağını ve 1,5 su bardağı sıcak suyu ekleyin.",
+      "Üzerine ters bir tabak kapatıp kısık ateşte 40 dakika pişirin, soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Acurun içine pirinç ya da bulgur başta olmak üzere yöresine göre değişen iç malzemeler konarak yapılan bir dolmadır; zeytinyağlı, etli ya da kıymalı çeşitleri vardır."
+  },
+  {
+    "id": "sebze-065",
+    "baslik": "Kıymalı Ayva Dolması",
+    "porsiyon": 4,
+    "sure_dk": 80,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "4 adet orta boy ayva",
+      "250 gr kıyma",
+      "Yarım su bardağı pirinç",
+      "1 adet soğan",
+      "1 çay kaşığı tarçın",
+      "1 çay kaşığı yenibahar",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı üzüm pekmezi",
+      "1 su bardağı sıcak su",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Ayvaları yıkayıp ikiye kesin, çekirdek yataklarını ve etlerinin bir kısmını oyarak çanak hâline getirin.",
+      "Kıyma, yıkanmış pirinç, rendelenmiş soğan, tarçın, yenibahar, tuz ve karabiberi yoğurun.",
+      "Ayva çanaklarını harçla doldurup geniş bir tencereye ya da fırın kabına dizin.",
+      "Oyulan ayva etlerini aralara yerleştirin; pekmezi sıcak suda eritip tereyağıyla birlikte üzerine gezdirin.",
+      "Kapağı kapalı kısık ateşte 50 dakika, ayvalar yumuşayana kadar pişirip ılık servis edin. Afiyet olsun!"
+    ],
+    "not": "16. yüzyıldan beri Osmanlı mutfağında yapılan dolmalardandır ve İstanbul mutfağında yer alır; Nevşehir'de pekmezli ve kıymalı çeşitleri yapılır."
+  },
+  {
+    "id": "sebze-066",
+    "baslik": "Elma Dolması",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "6 adet ekşi yeşil elma",
+      "250 gr kıyma",
+      "3 yemek kaşığı pirinç",
+      "1 adet soğan",
+      "2 yemek kaşığı kuş üzümü",
+      "1 çay kaşığı tarçın",
+      "2 yemek kaşığı tereyağı",
+      "1 su bardağı sıcak su",
+      "1 tatlı kaşığı toz şeker",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Elmaların sap tarafından kapak kesip içlerini kaşıkla oyun, kabuklarını soymayın.",
+      "Kıyma, pirinç, rendelenmiş soğan, kuş üzümü, tarçın, tuz ve karabiberi karıştırın.",
+      "Elmaları harçla doldurup kapaklarını kapatın ve fırın kabına dizin.",
+      "Sıcak suya tereyağı ve şekeri ekleyip kabın dibine dökün.",
+      "Üzerini folyoyla kapatıp 180 derecede 35 dakika, folyoyu açıp 10 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Tuffâhiyye olarak da bilinir; Osmanlı mutfağında yapılan bir dolmadır ve İstanbul mutfağında yer alır. Erzincan'da zeytinyağlı çeşidi de yapılır."
+  },
+  {
+    "id": "sebze-067",
+    "baslik": "Kuru Erik Dolması",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "20 adet iri kuru mürdüm eriği",
+      "200 gr kıyma",
+      "3 yemek kaşığı pirinç",
+      "1 küçük soğan",
+      "2 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı toz şeker",
+      "1,5 su bardağı sıcak su",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Erikleri ılık suda 30 dakika bekletip çekirdeklerini dikkatlice çıkarın.",
+      "Kıyma, pirinç, rendelenmiş soğan, tuz ve karabiberi yoğurun.",
+      "Eriklerin içine harçtan doldurup ağızlarını kapatın.",
+      "Dolmaları tencereye dizip tereyağı, şeker ve sıcak suyu ekleyin.",
+      "Kapağı kapalı kısık ateşte 35-40 dakika, suyu azalıp sos koyulaşana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Osmanlı mutfağında yapılan dolmalardandır; kuru erik, pirinç, kıyma, tereyağı ve şekerle hazırlanır."
+  },
+  {
+    "id": "sebze-068",
+    "baslik": "Tokat Efelik Dolması",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "40 adet evelik (efelik, labada) yaprağı (taze ya da kurutulmuş)",
+      "1,5 su bardağı iri bulgur",
+      "2 adet soğan",
+      "2 yemek kaşığı domates salçası",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "1 tatlı kaşığı pul biber",
+      "Tuz, karabiber",
+      "2 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Kurutulmuş yaprakları sıcak suda yumuşatın; taze yaprakları kaynar suda 1-2 dakika haşlayın.",
+      "Soğanı tereyağının yarısıyla kavurup salçanın yarısını ekleyin, bulguru ve baharatları katıp ocaktan alın.",
+      "Yaprakların ortasına harç koyup kenarlarını içe kıvırarak sarın.",
+      "Sarmaları tencereye sıkıca dizin, kalan salçayı sıcak suda açıp tereyağıyla birlikte üzerine dökün.",
+      "Üzerine ters tabak kapatıp kısık ateşte 45 dakika pişirin, yoğurtla servis edin. Afiyet olsun!"
+    ],
+    "not": "Evelik ya da labada dolması Anadolu ve Kafkasya'da sevilerek yenir; Tokat'ta efelik dolması iri bulgur, soğan, salça, tereyağı ve naneyle yapılır."
+  },
+  {
+    "id": "sebze-069",
+    "baslik": "Etli Kabak Dolması",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "6 adet dolmalık kabak",
+      "300 gr orta yağlı kıyma",
+      "Yarım su bardağı pirinç",
+      "1 adet soğan (rendelenmiş)",
+      "1 adet domates (rendelenmiş)",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz, karabiber, pul biber",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "2 su bardağı sıcak su",
+      "Servis için sarımsaklı yoğurt"
+    ],
+    "yapilis": [
+      "Kabakları ikiye bölüp kaşıkla içlerini oyun.",
+      "Kıyma, pirinç, soğan, domates, maydanoz ve baharatları iyice yoğurun.",
+      "Kabakları harçla doldurup tencereye dik olarak dizin.",
+      "Salçayı sıcak suda eritip tereyağıyla birlikte üzerine dökün.",
+      "Kapağı kapalı kısık ateşte 45 dakika pişirip sarımsaklı yoğurtla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kabağın içine pirinç ya da bulgur başta olmak üzere yöresine göre değişen iç malzemeler konarak yapılır; etli çeşidi yoğurtla sıcak sunulur."
+  },
+  {
+    "id": "sebze-070",
+    "baslik": "Etli Patlıcan Dolması",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "8 adet küçük dolmalık patlıcan",
+      "300 gr orta yağlı kıyma",
+      "Yarım su bardağı pirinç",
+      "1 adet soğan (rendelenmiş)",
+      "1 adet domates (rendelenmiş)",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz, karabiber, pul biber",
+      "1 yemek kaşığı biber salçası",
+      "2 yemek kaşığı tereyağı",
+      "2 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Patlıcanların saplarını kesip içlerini oyacakla boşaltın, tuzlu suda 15 dakika bekletip süzün.",
+      "Kıyma, pirinç, soğan, domates, maydanoz ve baharatları yoğurun.",
+      "Patlıcanları harçla doldurup ağızlarına birer domates dilimi kapatın.",
+      "Tencereye dizip salçalı sıcak suyu ve tereyağını ekleyin.",
+      "Kapağı kapalı kısık ateşte 45-50 dakika pişirip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Patlıcanın içine pirinç ya da bulgur başta olmak üzere iç malzemeler konarak yapılan bir dolmadır; zeytinyağlı ve kıymalı çeşitleri vardır."
+  },
+  {
+    "id": "sebze-071",
+    "baslik": "Etli Biber Dolması",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "8 adet dolmalık biber",
+      "300 gr orta yağlı kıyma",
+      "Yarım su bardağı pirinç",
+      "1 adet soğan (rendelenmiş)",
+      "1 adet domates (rendelenmiş)",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz, karabiber, pul biber",
+      "1 adet domates (kapak için)",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "2 su bardağı sıcak su",
+      "Servis için yoğurt"
+    ],
+    "yapilis": [
+      "Biberlerin sap kısmından kapak kesip çekirdeklerini temizleyin.",
+      "Kıyma, pirinç, soğan, domates, maydanoz ve baharatları yoğurun.",
+      "Biberleri harçla dörtte üç oranında doldurup ağızlarına domates dilimi kapatın.",
+      "Tencereye dik dizip salçalı sıcak suyu ve tereyağını ekleyin.",
+      "Kapağı kapalı kısık ateşte 40-45 dakika pişirip yoğurtla servis edin. Afiyet olsun!"
+    ],
+    "not": "Dolmalık ya da kapya biberin içine pirinç veya bulgurlu harç konarak yapılır; etli çeşidi sıcak, yoğurtla sunulur."
+  },
+  {
+    "id": "sebze-072",
+    "baslik": "Etli Lahana Sarması",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet orta boy beyaz lahana",
+      "400 gr kıyma",
+      "1 su bardağı pirinç",
+      "1 adet soğan",
+      "1 yemek kaşığı biber salçası",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "1 adet limonun suyu",
+      "Tuz, karabiber, pul biber, kuru nane",
+      "3 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Lahananın sapını oyup bütün hâlde kaynar suya bırakın, yumuşayan yaprakları teker teker ayırın ve kalın damarlarını inceltin.",
+      "Kıyma, pirinç, rendelenmiş soğan, salçaların yarısı ve baharatları yoğurun.",
+      "Yaprakları parçalara ayırıp harçtan koyarak parmak kalınlığında sarın.",
+      "Tencerenin dibine kalan lahana parçalarını serip sarmaları dizin; kalan salça, tereyağı, limon suyu ve sıcak suyu ekleyin.",
+      "Üzerine ters tabak kapatıp kısık ateşte 50 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Lahana dolması ya da kelem dolması olarak da bilinir; beyaz lahana yaprağına pirinç ya da bulgurlu harç sarılarak yapılır."
+  },
+  {
+    "id": "sebze-073",
+    "baslik": "Etli Yaprak Sarması",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "50 adet salamura asma yaprağı",
+      "400 gr kıyma",
+      "1 su bardağı pirinç",
+      "1 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı kuru nane",
+      "Tuz, karabiber, pul biber",
+      "3 su bardağı sıcak su",
+      "Servis için sarımsaklı yoğurt"
+    ],
+    "yapilis": [
+      "Yaprakları kaynar suda 2 dakika haşlayıp tuzunu alın ve süzün.",
+      "Kıyma, pirinç, rendelenmiş soğan, salçanın yarısı ve baharatları yoğurun.",
+      "Yaprakların damarlı yüzüne az miktarda harç koyup kenarlarını kıvırarak ince sarın.",
+      "Sarmaları tencereye sıkıca dizin; kalan salçayı sıcak suda eritip tereyağıyla üzerine dökün.",
+      "Üzerine ters tabak kapatıp kısık ateşte 50 dakika pişirin, sarımsaklı yoğurtla servis edin. Afiyet olsun!"
+    ],
+    "not": "Asma yaprağı dolması olarak da bilinir; yaprağın içine pirinç ya da bulgurlu harç konarak yapılır. Etli çeşidi sıcak ve yoğurtla sunulur."
+  },
+  {
+    "id": "sebze-074",
+    "baslik": "Şalgam Dolması",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "6 adet orta boy şalgam",
+      "250 gr kıyma",
+      "Yarım su bardağı pirinç",
+      "1 adet soğan",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber",
+      "2 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Şalgamları soyup kapak keserek içlerini oyacakla boşaltın.",
+      "Oyulmuş şalgamları kaynar suda 8-10 dakika haşlayıp süzün; çıkan içleri ince kıyın.",
+      "Kıyma, pirinç, rendelenmiş soğan, kıyılmış şalgam içi, maydanoz ve baharatları yoğurun.",
+      "Şalgamları doldurup tencereye dizin, salçayı sıcak suda açıp tereyağıyla birlikte ekleyin.",
+      "Kapağı kapalı kısık ateşte 40 dakika pişirip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Şalgamın içine pirinç ya da bulgur başta olmak üzere yöresine göre değişen iç malzemeler konarak yapılan bir dolmadır."
+  },
+  {
+    "id": "sebze-075",
+    "baslik": "Ispanaklı Boranı",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg ıspanak",
+      "Yarım su bardağı iri bulgur",
+      "1 adet soğan",
+      "3 su bardağı sıcak su",
+      "Tuz",
+      "Üzeri için 1,5 su bardağı yoğurt",
+      "3 diş sarımsak",
+      "3 yemek kaşığı tereyağı",
+      "1 tatlı kaşığı pul biber",
+      "Yanında kuru soğan"
+    ],
+    "yapilis": [
+      "Ispanakları ayıklayıp yıkayın ve iri doğrayın.",
+      "Bulguru sıcak suyla tencereye alıp 10 dakika pişirin.",
+      "Ispanakları ve ince doğranmış soğanı ekleyip tuzlayın, kapağı kapalı 15 dakika daha haşlayın.",
+      "Suyunu süzüp ıspanaklı bulguru servis tabağına alın, üzerine sarımsaklı yoğurdu yayın.",
+      "Tereyağında pul biberi kızdırıp gezdirin, yanında kuru soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Urfa ve Isparta başta olmak üzere birçok yörede farklı biçimlerde yapılır; Yalvaç ve Mecitözü'nde ıspanaklı ve fasulyeli çeşitleri vardır. Bulgurla haşlanır, sarımsaklı yoğurt ve tereyağıyla sunulur."
+  },
+  {
+    "id": "sebze-076",
+    "baslik": "Ege Usulü Ekmek Dolması",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "6 adet küçük yuvarlak dolmalık ekmek ya da yumuşak sandviç ekmeği",
+      "300 gr kıyma",
+      "Yarım su bardağı pirinç",
+      "1 adet soğan",
+      "2 yemek kaşığı dolmalık fıstık",
+      "1 çay kaşığı tarçın",
+      "1 yemek kaşığı domates salçası",
+      "3 yemek kaşığı tereyağı",
+      "2 su bardağı et suyu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Ekmeklerin üst kısmından kapak kesip içlerini kabuğu delmeden boşaltın.",
+      "Soğanı tereyağında fıstıkla kavurup kıymayı ekleyin, pirinç, tarçın, tuz ve karabiberi katıp yarım su bardağı suyla pirinç yarı pişene kadar pişirin.",
+      "Ekmekleri harçla doldurup kapaklarını kapatın.",
+      "Ekmekleri geniş bir tencereye dizin; salçayı et suyunda eritip kalan tereyağıyla birlikte üzerine gezdirin.",
+      "Kapağı kapalı kısık ateşte 15-20 dakika, ekmekler sosu çekene kadar pişirip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Fodula ya da nân-ı harcî olarak da bilinir; Osmanlı saray mutfağındaki dolma kültürünün halk mutfağına yansımasıdır. İzmir ve Manisa'da, özellikle Ramazan'da fırınlarda satılan yumuşak dolmalık ekmeklerle yapılır."
+  },
+  {
+    "id": "sebze-077",
+    "baslik": "Kapuska",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 küçük beyaz lahana",
+      "250 gr kıyma",
+      "1 adet soğan",
+      "3 yemek kaşığı pirinç",
+      "1 yemek kaşığı domates salçası",
+      "1 yemek kaşığı biber salçası",
+      "3 yemek kaşığı sıvı yağ",
+      "2 su bardağı sıcak su",
+      "Tuz, karabiber, pul biber"
+    ],
+    "yapilis": [
+      "Lahanayı iri şeritler hâlinde doğrayın.",
+      "Kıymayı yağda kavurup doğranmış soğanı ekleyin, salçaları katıp çevirin.",
+      "Lahanayı ekleyip hacmi azalana kadar kavurun.",
+      "Yıkanmış pirinci, baharatları ve sıcak suyu ekleyin.",
+      "Kapağı kapalı kısık ateşte 30 dakika pişirip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Adını Rusçada lahana anlamına gelen kapusta kelimesinden alan bir tencere yemeğidir; genellikle kıyma ya da pastırmayla yapılır ve esnaf lokantalarının klasikleri arasındadır."
+  },
+  {
+    "id": "sebze-078",
+    "baslik": "Bayburt Kara Pancar Yemeği",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "kırmızı et",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 demet kurutulmuş evelik (kara pancar) otu",
+      "500 gr kemikli kuzu ya da koyun eti",
+      "1 adet soğan",
+      "Yarım su bardağı iri bulgur",
+      "Yarım su bardağı yeşil mercimek",
+      "1 yemek kaşığı domates salçası",
+      "2 yemek kaşığı tereyağı",
+      "Tuz, pul biber",
+      "6 su bardağı su"
+    ],
+    "yapilis": [
+      "Kuru evelik otunu ılık suda 1 saat bekletip süzün ve iri doğrayın.",
+      "Eti suyla haşlayıp köpüğünü alın, yumuşayana kadar 1 saat pişirin.",
+      "Mercimeği ekleyip 15 dakika pişirin.",
+      "Tereyağında soğanı ve salçayı kavurup tencereye ekleyin, bulguru ve evelikleri katın.",
+      "Tuz ve pul biberle tatlandırıp kısık ateşte 25 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Evelik ya da labada yemeği olarak da bilinir. Bayburt'ta kurutulmuş kemikli et, soğan, bulgur, yeşil mercimek ve kurutulmuş evelik otuyla yapılır; Bayburt Kara Pancar Yemeği 2021'de coğrafi işaret almıştır."
+  },
+  {
+    "id": "sebze-079",
+    "baslik": "Yeşil Domates Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "vegan"
+    ],
+    "malzemeler": [
+      "8 adet yeşil domates",
+      "Yarım su bardağı yarma (dövme buğday)",
+      "2 adet soğan",
+      "2 adet sivri biber",
+      "1 yemek kaşığı biber salçası",
+      "4 yemek kaşığı zeytinyağı",
+      "1,5 su bardağı sıcak su",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Yarmayı bir gece önceden ıslatıp süzün.",
+      "Soğanı ve biberi zeytinyağında kavurup salçayı ekleyin.",
+      "Yeşil domatesleri iri küp doğrayıp tencereye ekleyin ve birkaç dakika çevirin.",
+      "Yarmayı, sıcak suyu, tuzu ve pul biberi ekleyin.",
+      "Kapağı kapalı kısık ateşte yarma yumuşayana kadar 30 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Bahçe bozumu zamanında dalında kalan yeşil domatesleri değerlendirmek için yapılan, yeşil domates ve yarmayla hazırlanan bir Anadolu yemeğidir."
+  },
+  {
+    "id": "sebze-080",
+    "baslik": "Konya Ildız Kökü Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "600 gr yerelması (ıldız kökü)",
+      "1 adet havuç",
+      "1 adet patates",
+      "1 adet soğan",
+      "2 yemek kaşığı pirinç",
+      "1 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı toz kırmızı biber",
+      "4 yemek kaşığı zeytinyağı",
+      "2 su bardağı et suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Yerelmalarını soyup kararmaması için limonlu suda bekletin, iri küp doğrayın.",
+      "Soğanı zeytinyağında kavurup salçayı ve kırmızı biberi ekleyin.",
+      "Havucu ve patatesi küp doğrayıp yerelmasıyla birlikte tencereye ekleyin.",
+      "Yıkanmış pirinci, et suyunu ve tuzu ekleyin.",
+      "Kapağı kapalı kısık ateşte sebzeler yumuşayana kadar 30 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Konya'da ıldız kökü denen yerelması; havuç, patates, pirinç, salça ve et suyuyla pişirilir. Konya Ildız Kökü Yemeği 2021'de coğrafi işaret almıştır."
+  },
+  {
+    "id": "sebze-081",
+    "baslik": "Aydın Şevketibostan Yemeği",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "kırmızı et",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg şevketibostan",
+      "400 gr kuzu eti (kuşbaşı)",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "2 su bardağı sıcak su",
+      "Tuz",
+      "Terbiyesi için: 1 adet yumurta sarısı",
+      "1 adet limonun suyu"
+    ],
+    "yapilis": [
+      "Şevketibostanların dikenli yapraklarını ve kabuğunu bıçakla sıyırıp köklerini 5 cm boyunda kesin, kararmaması için limonlu suda bekletin.",
+      "Kuzu etini zeytinyağında suyunu çekene kadar kavurup doğranmış soğanı ve sarımsağı ekleyin.",
+      "Sıcak suyu ekleyip et yumuşayana kadar 40 dakika pişirin.",
+      "Şevketibostanları ve tuzu ekleyip 25 dakika daha pişirin.",
+      "Yumurta sarısını limon suyuyla çırpıp yemeğin suyundan alarak ılıtın, tencereye ekleyip bir taşım kaynatarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Aydın'ın coğrafi işaretli yöresel yemeklerindendir; şevketibostan, kuzu eti, soğan, sarımsak ve zeytinyağıyla yapılır, İzmir mutfağında da yer alır."
+  },
+  {
+    "id": "sebze-082",
+    "baslik": "Kabak Çintmesi",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 adet kabak",
+      "2 adet soğan",
+      "2 adet domates",
+      "2 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "1 tatlı kaşığı pul biber",
+      "Tuz",
+      "İsteğe göre yanında yoğurt"
+    ],
+    "yapilis": [
+      "Soğanları ince doğrayıp zeytinyağıyla kapalı tencerede, rengi dönene kadar kısık ateşte kavurun.",
+      "Rendelenmiş domatesi ve ezilmiş sarımsağı ekleyip 5 dakika pişirin.",
+      "Kabakları küçük küpler hâlinde doğrayıp tencereye ekleyin.",
+      "Tuz ve pul biberi katıp kapağı kapalı kısık ateşte kabaklar yumuşayana kadar 15 dakika pişirin.",
+      "Sıcak ya da ılık olarak, isterseniz yoğurtla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kabak çitmesi ya da çıtma kabak olarak da bilinir; Antalya, Adana ve Hatay gibi güney illerine özgü bir sebze yemeğidir."
+  },
+  {
+    "id": "sebze-083",
+    "baslik": "Ispanak Mücveri",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "500 gr ıspanak",
+      "3 adet yumurta",
+      "100 gr beyaz peynir",
+      "4 dal taze soğan",
+      "Yarım demet dereotu",
+      "5 yemek kaşığı un",
+      "1 çay kaşığı kabartma tozu",
+      "Tuz, karabiber",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Ispanakları yıkayıp ince kıyın, tuzla hafifçe ovup suyunu sıkın.",
+      "Taze soğan ve dereotunu kıyıp ıspanakla karıştırın.",
+      "Yumurtaları, ufalanmış peyniri, unu, kabartma tozunu ve baharatları ekleyip harç hazırlayın.",
+      "Tavada yağı kızdırıp harçtan kaşıkla dökerek yassı mücverler yapın.",
+      "İki yüzünü kızartıp kâğıt havluya alın, yoğurtla servis edin. Afiyet olsun!"
+    ],
+    "not": "Ana malzemesi ıspanak olan bir mücverdir; Osmanlı mutfağında da yer alır."
+  },
+  {
+    "id": "sebze-084",
+    "baslik": "Taze Fasulye Mücveri",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "400 gr taze fasulye",
+      "3 adet yumurta",
+      "1 adet soğan",
+      "Yarım demet maydanoz",
+      "5 yemek kaşığı un",
+      "50 gr beyaz peynir",
+      "Tuz, karabiber",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Fasulyelerin uçlarını ve kılçıklarını ayıklayıp tuzlu suda 10 dakika haşlayın, süzüp ince doğrayın.",
+      "Soğanı rendeleyip suyunu sıkın, maydanozu kıyın.",
+      "Fasulye, soğan, maydanoz, yumurta, un, peynir ve baharatları karıştırın.",
+      "Kızgın yağa harçtan kaşıkla dökerek yassı mücverler yapın.",
+      "Her iki yüzünü kızartıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Osmanlı mutfağında yer alan bir mücverdir; basılı ilk Türkçe yemek kitabı Melceü't-Tabbâhîn'de de tarifi vardır."
+  },
+  {
+    "id": "sebze-085",
+    "baslik": "Yumurtalı Taze Fasulye",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "400 gr taze fasulye",
+      "1 adet soğan",
+      "3 adet yumurta",
+      "2 yemek kaşığı tereyağı",
+      "Tuz, karabiber, pul biber"
+    ],
+    "yapilis": [
+      "Fasulyeleri ayıklayıp küçük parçalar hâlinde doğrayın, tuzlu suda 8 dakika haşlayıp süzün.",
+      "Soğanı tereyağında pembeleşene kadar kavurun.",
+      "Fasulyeleri ekleyip 5 dakika çevirin, tuz ve baharatları katın.",
+      "Yumurtaları fasulyelerin üzerine kırıp hafifçe karıştırın.",
+      "Kapağı kapalı kısık ateşte yumurtalar pişene kadar bekletip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Hakkari mutfağında ve Kuzey Kafkas mutfağında bulunan bir yumurta yemeğidir."
+  },
+  {
+    "id": "sebze-086",
+    "baslik": "Karalahana Ezmesi",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 demet karalahana",
+      "2 yemek kaşığı iç yağı (ince doğranmış)",
+      "3 yemek kaşığı mısır unu",
+      "1 adet kuru kırmızı (koza) biber",
+      "1 çay kaşığı tane karabiber",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Lahana yapraklarını yıkayıp ince ince doğrayın.",
+      "Kaynar suda gazı çıkana kadar 10 dakika haşlayıp ilk suyunu dökün.",
+      "Üzerine sıcak su, koza biber, tane karabiber, tuz ve sıvı yağ ekleyip lahanalar ezilecek kıvama gelene kadar 30 dakika pişirin.",
+      "Lahanaları blenderla ezin, mısır ununu ve iç yağını ekleyip bir taşım daha kaynatın.",
+      "Üzerine tereyağı ekleyip mısır ekmeğiyle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Lazca luqu ncaxeri denen bu yemek karalahana, iç yağı ve mısır unuyla yapılır; Rize ve Artvin başta olmak üzere Doğu Karadeniz'de mısır ekmeğiyle sıcak tüketilir."
+  },
+  {
+    "id": "sebze-087",
+    "baslik": "İzmir Patlıcan Pabucağı",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "kırmızı et",
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 adet orta boy patlıcan",
+      "300 gr kıyma",
+      "1 adet soğan",
+      "2 adet sivri biber",
+      "2 adet domates",
+      "Yarım demet maydanoz",
+      "100 gr rendelenmiş kaşar",
+      "Kızartmak için sıvı yağ",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Patlıcanları boyuna ikiye kesip içlerini kaşıkla oyarak pabuç şeklinde çanaklar yapın; tuzlu suda bekletip kurulayın.",
+      "Çanakları kızgın yağda hafifçe kızartıp kâğıt havluya alın.",
+      "Kıymayı soğan ve biberle kavurup doğranmış domatesin yarısını, maydanozu ve baharatları ekleyin.",
+      "Patlıcanları fırın kabına dizip harçla doldurun, üzerine kalan domates dilimlerini ve kaşarı yerleştirin.",
+      "Az su ekleyip 190 derecede 25 dakika, kaşar kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "İzmir'de yapılan bir patlıcan dolmasıdır; adını pabuç biçimindeki görünüşünden alır. Karnıyarığa benzer, kabakla yapılan çeşidi de vardır."
+  },
+  {
+    "id": "sebze-088",
+    "baslik": "Stamppot (Hollanda Sebzeli Püre ve Sosis)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hollanda",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg patates",
+      "500 gr karalahana (ince kıyılmış) ya da havuç ve soğan",
+      "1 su bardağı ılık süt",
+      "50 gr tereyağı",
+      "1 adet büyük halka dana füme sosis (rookworst tipi)",
+      "1 yemek kaşığı hardal",
+      "Tuz, karabiber, muskat",
+      "Servis için:",
+      "Et sosu (jus) ya da tereyağı"
+    ],
+    "yapilis": [
+      "Patatesleri soyup iri doğrayın; tencereye alıp üzerine karalahanayı koyun ve tuzlu suyla 20 dakika haşlayın.",
+      "Sosisi ayrı bir tencerede kaynamaya yakın sıcak suda 15 dakika ısıtın.",
+      "Patates ve lahanayı süzüp tereyağı ve sütle birlikte ezerek kaba bir püre yapın.",
+      "Hardal, tuz, karabiber ve muskatla tatlandırın.",
+      "Püreyi tabağa alıp ortasına bir çukur açın, çukura sos ya da eritilmiş tereyağı koyun; dilimlenmiş sosisle servis edin. Afiyet olsun!"
+    ],
+    "not": "Hollanda'nın kış yemeğidir; özgün rookworst sosisi domuz etinden yapılır, burada dana füme sosis kullanılmıştır."
+  },
+  {
+    "id": "sebze-089",
+    "baslik": "Parmesanlı Patlıcan (Parmigiana)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet büyük patlıcan (1 cm dilim)",
+      "Kızartmak için zeytinyağı",
+      "1 kutu domates püresi (700 gr)",
+      "2 diş sarımsak",
+      "1 demet fesleğen",
+      "300 gr mozzarella (dilimlenmiş)",
+      "100 gr parmesan (rendelenmiş)",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Patlıcan dilimlerini tuzlayıp 30 dakika bekletin, suyunu sıkıp kurulayın.",
+      "Dilimleri zeytinyağında her yüzü altın rengi olana kadar kızartıp kâğıt havluya alın.",
+      "Zeytinyağında sarımsağı kokutup domates püresini, birkaç fesleğen yaprağını ve tuzu ekleyerek 15 dakika koyulaşana kadar pişirin.",
+      "Fırın kabına sırasıyla sos, patlıcan, mozzarella, parmesan ve fesleğen katlarını 3-4 kat olacak şekilde dizin; en üste sos ve parmesan gelsin.",
+      "190 °C fırında 35-40 dakika pişirin; 15 dakika dinlendirip dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney İtalya'nın, özellikle Sicilya ve Napoli'nin klasiğidir."
+  },
+  {
+    "id": "sebze-090",
+    "baslik": "Alman Usulü Lahana Turşusu (Sauerkraut)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "750 gr lahana turşusu (süzülmüş, hafif yıkanmış)",
+      "1 adet soğan",
+      "2 yemek kaşığı tereyağı",
+      "1 adet ekşi elma (rendelenmiş)",
+      "1 su bardağı sebze suyu",
+      "1 yemek kaşığı şeker",
+      "4 adet ardıç tanesi",
+      "2 adet defne yaprağı",
+      "1 çay kaşığı kimyon tohumu",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Tereyağında ince doğranmış soğanı yumuşatın.",
+      "Lahana turşusunu, elmayı, şekeri, ardıç, defne ve kimyonu ekleyip 5 dakika çevirin.",
+      "Sebze suyunu ekleyip kapağı kapalı, kısık ateşte 40 dakika, lahana yumuşayıp tatlar birleşene kadar pişirin.",
+      "Suyu kalmışsa kapağı açıp çektirin; karabiberle tatlandırın.",
+      "Köfte, sosis, patates püresi ya da fırın etlerinin yanında sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Almanya ve Alsas'ın kış garnitürüdür; elma ve ardıç turşunun ekşiliğini yumuşatır."
+  },
+  {
+    "id": "sebze-091",
+    "baslik": "Aloo Gobi (Patatesli Karnabahar)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet karnabahar (küçük çiçekler)",
+      "3 adet patates (küp)",
+      "1 adet soğan",
+      "2 adet domates",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 adet yeşil sivri biber",
+      "4 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon tohumu",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı kişniş",
+      "1 çay kaşığı garam masala",
+      "Yarım çay kaşığı kırmızı toz biber",
+      "Taze kişniş",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Yağda kimyon tohumlarını çıtırdatın; ince doğranmış soğanı altın rengi olana kadar kavurun.",
+      "Zencefil-sarımsak ezmesi ve sivri biberi ekleyip 1 dakika kavurun; doğranmış domates ve baharatları ekleyip 5 dakika pişirin.",
+      "Patatesleri ve karnabaharı ekleyip baharatla iyice kaplayın.",
+      "Kapağı kapalı, kısık ateşte arada karıştırarak 20 dakika, sebzeler yumuşayana kadar pişirin; gerekirse birkaç kaşık su ekleyin.",
+      "Garam masala ve kişnişle tatlandırıp roti ya da pilavla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-092",
+    "baslik": "Palak Paneer",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr ıspanak",
+      "250 gr paneer ya da hellim (küp)",
+      "1 adet soğan",
+      "1 adet domates",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 adet yeşil sivri biber",
+      "2 yemek kaşığı sade yağ ya da tereyağı",
+      "1 çay kaşığı kimyon tohumu",
+      "1 çay kaşığı garam masala",
+      "Yarım çay kaşığı zerdeçal",
+      "3 yemek kaşığı krema",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Ispanağı kaynar suda 2 dakika haşlayıp buzlu suya alın; sivri biberle blenderdan geçirin.",
+      "Paneer küplerini tavada az yağla her yüzü hafif kızarana kadar çevirin.",
+      "Yağda kimyonu çıtırdatıp ince doğranmış soğanı kavurun; zencefil-sarımsak ezmesi, domates ve baharatları ekleyip 5 dakika pişirin.",
+      "Ispanak püresini ekleyip 5 dakika kaynatın; tuzla tatlandırın.",
+      "Paneeri ve kremayı ekleyip 2 dakika ısıtın; naan ya da pilavla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-093",
+    "baslik": "Baingan Bharta (Közlenmiş Patlıcan Yemeği)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet büyük patlıcan",
+      "1 adet soğan",
+      "2 adet domates",
+      "3 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "1 adet yeşil sivri biber",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon tohumu",
+      "1 çay kaşığı kişniş",
+      "Yarım çay kaşığı zerdeçal",
+      "1 çay kaşığı garam masala",
+      "Taze kişniş",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları ocak ateşinde ya da mangalda kabukları kömürleşip içleri yumuşayana kadar közleyin; kabuklarını soyup ezin.",
+      "Yağda kimyon tohumlarını çıtırdatıp ince doğranmış soğanı altın rengi olana kadar kavurun.",
+      "Sarımsak, zencefil ve sivri biberi ekleyip 1 dakika, ardından domates ve baharatları ekleyip 5 dakika pişirin.",
+      "Ezilmiş patlıcanı ekleyip 10 dakika, karıştırarak suyunu çekene kadar pişirin.",
+      "Garam masala, tuz ve kişnişle tatlandırıp roti ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Közlenmiş patlıcan sevenler için Hint mutfağının bizim patlıcan ezmelerine akraba bir yemeğidir."
+  },
+  {
+    "id": "sebze-094",
+    "baslik": "Mapo Tofu",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "400 gr yumuşak tofu (2 cm küp)",
+      "150 gr dana kıyma",
+      "2 yemek kaşığı doubanjiang (acı fasulye ezmesi) ya da gochujang",
+      "1 yemek kaşığı fermente siyah fasulye (isteğe bağlı)",
+      "1 çay kaşığı Sichuan biberi (kavrulup dövülmüş)",
+      "2 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "1 yemek kaşığı acı biber yağı",
+      "1 yemek kaşığı soya sosu",
+      "1 su bardağı tavuk suyu",
+      "1 yemek kaşığı nişasta (3 yemek kaşığı suyla açılmış)",
+      "2 dal yeşil soğan",
+      "2 yemek kaşığı sıvı yağ"
+    ],
+    "yapilis": [
+      "Tofu küplerini tuzlu sıcak suda 2 dakika bekletip süzün.",
+      "Wokta yağda kıymayı kızarana kadar kavurun; doubanjiang, siyah fasulye, sarımsak ve zencefili ekleyip 1 dakika kavurun.",
+      "Tavuk suyu ve soya sosunu ekleyip kaynatın; tofuyu ekleyip parçalamadan 5 dakika pişirin.",
+      "Nişastalı suyu iki seferde ekleyip sos parlayıp tofuyu sarana kadar wok'u sallayın.",
+      "Acı biber yağı, Sichuan biberi ve yeşil soğan serpip pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Sichuan mutfağının dili uyuşturan 'mala' (acı ve uyuşturucu) tadının en ünlü örneğidir."
+  },
+  {
+    "id": "sebze-095",
+    "baslik": "Fırında Taze Fasulye Güveci",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "600 gr taze fasulye (ikiye kesilmiş)",
+      "250 gr mantar (dilimlenmiş)",
+      "2 yemek kaşığı tereyağı",
+      "2 diş sarımsak",
+      "2 yemek kaşığı un",
+      "1 su bardağı sebze suyu",
+      "1 su bardağı süt",
+      "1 çay kaşığı soya sosu",
+      "Tuz, karabiber",
+      "Çıtır soğan için:",
+      "2 adet soğan (ince halka)",
+      "Yarım su bardağı un",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Soğan halkalarını una bulayıp kızgın yağda çıtır olana kadar kızartın.",
+      "Fasulyeleri tuzlu suda 5 dakika haşlayıp buzlu suya alın ve süzün.",
+      "Tereyağında mantar ve sarımsağı suyunu çekene kadar soteleyin; unu ekleyip 1 dakika kavurun, sebze suyu ve sütle kremalı bir sos yapın; soya sosu, tuz ve karabiberle tatlandırın.",
+      "Fasulyeleri sosla karıştırıp fırın kabına yayın, çıtır soğanların yarısını karıştırın.",
+      "190 °C fırında 20 dakika pişirin; kalan çıtır soğanı üzerine serpip 5 dakika daha pişirin. Afiyet olsun!"
+    ],
+    "not": "Amerika'da Şükran Günü sofrasının vazgeçilmez yan yemeğidir."
+  },
+  {
+    "id": "sebze-096",
+    "baslik": "Kremalı Ispanak",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "kırmızı et",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "700 gr ıspanak",
+      "2 yemek kaşığı tereyağı",
+      "1 adet arpacık soğan",
+      "2 diş sarımsak",
+      "1 su bardağı krema",
+      "3 yemek kaşığı krem peynir",
+      "40 gr parmesan (rendelenmiş)",
+      "Bir tutam muskat",
+      "Tuz, karabiber",
+      "50 gr dana pastırma (çıtır kızartılmış, servis için)"
+    ],
+    "yapilis": [
+      "Ispanağı kaynar suda 1 dakika haşlayıp buzlu suya alın; suyunu iyice sıkıp iri kıyın.",
+      "Tereyağında ince kıyılmış arpacık soğan ve sarımsağı 3 dakika yumuşatın.",
+      "Kremayı ve krem peyniri ekleyip pürüzsüz bir sos olana kadar kaynatın.",
+      "Ispanağı ve parmesanı ekleyip 3-4 dakika, sos ıspanağı sarana kadar pişirin.",
+      "Muskat, tuz ve karabiberle tatlandırın; üzerine çıtır pastırma kırıntıları serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerikan steakhouse restoranlarının klasik garnitürüdür."
+  },
+  {
+    "id": "sebze-097",
+    "baslik": "Tereyağlı Haşlanmış Mısır",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 adet taze mısır koçanı (kabukları soyulmuş)",
+      "1 yemek kaşığı şeker",
+      "50 gr yumuşak tereyağı",
+      "Tuz, karabiber",
+      "1 yemek kaşığı kıyılmış maydanoz ya da frenk soğanı (isteğe bağlı)",
+      "Tahta çubuklar (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Büyük tencerede suyu şekerle kaynatın (tuz mısırı sertleştirdiği için suya eklenmez).",
+      "Mısırları kaynar suya koyup 6-8 dakika, taneleri parlak sarı ve yumuşak olana kadar haşlayın.",
+      "Tereyağını yeşillikle karıştırın.",
+      "Mısırları süzüp sıcakken tereyağı sürün.",
+      "Tuz ve karabiber serpip isterseniz koçanlara tahta çubuk takarak hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-098",
+    "baslik": "Agedashi Tofu",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "400 gr yumuşak ya da orta sertlikte tofu (8 küp)",
+      "4 yemek kaşığı patates nişastası",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "1 su bardağı dashi ya da sebze suyu",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı şeker",
+      "Servis için:",
+      "3 yemek kaşığı rendelenmiş beyaz turp (daikon)",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "Yeşil soğan, palamut talaşı (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tofuyu kâğıt havluya sarıp üzerine hafif ağırlık koyarak 15 dakika suyunu çektirin; küplere kesin.",
+      "Sos malzemelerini küçük tencerede kaynatıp sıcak tutun.",
+      "Tofu küplerini nişastaya bulayıp fazlasını silkeleyin.",
+      "175 °C yağda 3-4 dakika, dışı çıtır ve açık altın rengi olana kadar kızartın.",
+      "Tofuları sığ kâselere koyup sıcak sosu kenarından dökün; üzerine turp, zencefil ve yeşil soğan koyarak hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Dışı çıtır, içi muhallebi gibi yumuşak tofunun sıcak sosta yumuşamadan yenmesi gerekir."
+  },
+  {
+    "id": "sebze-099",
+    "baslik": "Wok'ta Sebze Sote",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "1 adet brokoli (küçük çiçekler)",
+      "1 adet kırmızı biber",
+      "1 adet havuç (ince dilim)",
+      "150 gr mantar",
+      "1 su bardağı bezelye ya da kar bezelyesi",
+      "2 su bardağı fasulye filizi",
+      "1 adet kabak",
+      "3 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "3 yemek kaşığı soya sosu",
+      "1 yemek kaşığı hoisin sosu",
+      "1 çay kaşığı şeker",
+      "1 çay kaşığı nişasta",
+      "Yarım su bardağı su",
+      "1 çay kaşığı susam yağı"
+    ],
+    "yapilis": [
+      "Sos malzemelerini bir kapta çırpın.",
+      "Wok'u dumanı tütecek kadar kızdırıp yağı ekleyin.",
+      "Önce havuç ve brokoliyi 2 dakika, ardından biber, kabak ve mantarı ekleyip 2 dakika yüksek ateşte sürekli çevirin.",
+      "Bezelye ve fasulye filizini, sarımsak ve zencefili ekleyip 1 dakika daha çevirin.",
+      "Sosu dökün ve parlayıp sebzeleri sarana kadar 1 dakika karıştırın; pilav ya da erişteyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Sebzelerin çıtırlığını korumak için wok çok sıcak olmalı ve tava kalabalık olmamalıdır."
+  },
+  {
+    "id": "sebze-100",
+    "baslik": "Bubble and Squeak",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 su bardağı haşlanmış patates (ezilmiş)",
+      "2 su bardağı haşlanmış lahana ya da Brüksel lahanası (iri kıyılmış)",
+      "1 adet havuç (haşlanmış, küp)",
+      "1 adet soğan (ince doğranmış)",
+      "3 yemek kaşığı tereyağı",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Kızarmış yumurta"
+    ],
+    "yapilis": [
+      "Tereyağının yarısında soğanı 5 dakika yumuşatın.",
+      "Patates, lahana, havuç ve soğanı karıştırıp tuz ve karabiberle tatlandırın.",
+      "Karışımı kalan tereyağı kızdırılmış tavaya bastırarak yayın ya da 8 köfte şekli verin.",
+      "Orta ateşte 6-8 dakika, altı koyu kızarana kadar dokunmadan pişirin; çevirip diğer yüzünü de kızartın.",
+      "Kızarmış yumurtayla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "İngiltere'de pazar yemeğinden artan sebzeleri değerlendirme yemeğidir; adını tavada çıkardığı cızırtı sesinden alır."
+  },
+  {
+    "id": "sebze-101",
+    "baslik": "Colcannon (Lahanalı Patates Püresi)",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "irlanda",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg unlu patates",
+      "3 su bardağı karalahana ya da beyaz lahana (ince kıyılmış)",
+      "4 dal yeşil soğan",
+      "1 su bardağı süt",
+      "100 gr tereyağı",
+      "Tuz, beyaz biber"
+    ],
+    "yapilis": [
+      "Patatesleri tuzlu suda 20 dakika haşlayıp süzün.",
+      "Lahanayı tereyağının bir kısmında 5 dakika yumuşayana kadar soteleyin.",
+      "Sütü ince doğranmış yeşil soğanla ısıtın.",
+      "Patatesleri ezip sıcak sütü ve tereyağının bir kısmını ekleyerek püre yapın; lahanayı karıştırıp tuz ve biberle tatlandırın.",
+      "Püreyi kâseye alıp ortasına çukur açın ve kalan tereyağını eriterek bu çukura koyun. Afiyet olsun!"
+    ],
+    "not": "İrlanda'da Cadılar Bayramı'nda içine yüzük ya da bozuk para saklanarak yapılır."
+  },
+  {
+    "id": "sebze-102",
+    "baslik": "Aligot (Peynirli Patates Püresi)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg unlu patates",
+      "2 diş sarımsak",
+      "100 gr tereyağı",
+      "Yarım su bardağı krema",
+      "400 gr taze tulum, kaşar ve mozzarella karışımı (tome fraîche yerine, rendelenmiş)",
+      "Tuz, beyaz biber",
+      "4 adet dana sosis (ızgarada pişirilmiş, servis için)"
+    ],
+    "yapilis": [
+      "Patatesleri sarımsakla tuzlu suda haşlayıp süzün.",
+      "Patatesleri ve sarımsağı süzgeçten geçirerek pürüzsüz ezin.",
+      "Tencereye alıp tereyağı ve ılık kremayı ekleyerek kısık ateşte karıştırın.",
+      "Peyniri azar azar ekleyip tahta kaşıkla kuvvetlice, sekiz çizerek karıştırın; püre uzayıp parlak bir kurdele kıvamına gelmeli.",
+      "Tuz ve biberle tatlandırıp hemen, ızgara dana sosis yanında servis edin. Afiyet olsun!"
+    ],
+    "not": "Fransa'nın Aubrac yaylalarından gelir; kaşıkla kaldırıldığında metrelerce uzaması ünlüdür."
+  },
+  {
+    "id": "sebze-103",
+    "baslik": "Düşes Patates",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "vejetaryen",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg unlu patates",
+      "50 gr tereyağı",
+      "3 adet yumurta sarısı",
+      "Bir tutam muskat",
+      "Tuz, beyaz biber",
+      "1 adet yumurta (üzeri için)"
+    ],
+    "yapilis": [
+      "Patatesleri tuzlu suda haşlayıp süzün ve tencerede 1-2 dakika ısıtarak suyunu buharlaştırın.",
+      "Patatesleri süzgeçten geçirip tereyağı, yumurta sarıları, muskat, tuz ve biberle pürüzsüz bir püre yapın.",
+      "Püreyi yıldız uçlu sıkma torbasına doldurup yağlı kâğıt serili tepsiye gül şeklinde sıkın.",
+      "Üzerlerine çırpılmış yumurtayı fırçayla hafifçe sürün.",
+      "200 °C fırında 20-25 dakika, uçları altın rengi olana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-104",
+    "baslik": "Poutine",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "kanada",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "1 kg patates (kalın parmak)",
+      "Kızartmak için sıvı yağ",
+      "250 gr taze çökelek, dil peyniri ya da hellim (küçük parçalar)",
+      "Sosu için:",
+      "3 yemek kaşığı tereyağı",
+      "3 yemek kaşığı un",
+      "2 su bardağı sebze ya da et suyu",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı Worcestershire sosu",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Patatesleri 160 °C yağda 6 dakika ön pişirip çıkarın.",
+      "Tereyağında unu koyu kahverengi olana kadar kavurun; et suyunu, soya ve Worcestershire sosunu ekleyip koyulaşana kadar kaynatın.",
+      "Patatesleri 190 °C yağda çıtır ve altın rengi olana kadar ikinci kez kızartın.",
+      "Sıcak patatesleri kâseye alıp peynir parçalarını üzerine serpin.",
+      "Kaynar sosu üzerine dökün ki peynir yumuşasın; hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Kanada'nın Québec eyaletinin simgesidir; özgün tarif taze, gıcırdayan 'cheese curd' peyniriyle yapılır."
+  },
+  {
+    "id": "sebze-105",
+    "baslik": "Paneer Tikka",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen",
+      "ızgara",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr paneer ya da hellim (iri küp)",
+      "1 adet yeşil biber (iri küp)",
+      "1 adet kırmızı soğan (dörde bölünüp yaprakları ayrılmış)",
+      "1 adet kırmızı biber (iri küp)",
+      "Marine için:",
+      "Yarım su bardağı süzme yoğurt",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 çay kaşığı Kashmir biberi ya da toz biber",
+      "1 çay kaşığı garam masala",
+      "Yarım çay kaşığı zerdeçal",
+      "1 çay kaşığı kuru çemen otu yaprağı",
+      "1 yemek kaşığı limon suyu",
+      "1 yemek kaşığı sıvı yağ",
+      "Tuz",
+      "Nane-yoğurt sosu ve limon (servis için)"
+    ],
+    "yapilis": [
+      "Marine malzemelerini karıştırıp paneer ve sebzeleri ekleyin; 30 dakika bekletin.",
+      "Şişlere sırayla paneer, biber ve soğan dizin.",
+      "Izgarada, mangalda ya da 230 °C fırın ızgarasında 10-12 dakika, kenarları kömürleşene kadar çevirerek pişirin.",
+      "Pişerken bir kez tereyağı sürün.",
+      "Chaat masala serpip limon ve nane-yoğurt sosuyla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "sebze-106",
+    "baslik": "Shahi Paneer",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "300 gr paneer ya da hellim (küp)",
+      "2 adet soğan",
+      "3 adet domates",
+      "15 adet kaju",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "3 yemek kaşığı tereyağı",
+      "2 adet kakule",
+      "1 adet defne yaprağı",
+      "1 çay kaşığı Kashmir biberi",
+      "1 çay kaşığı garam masala",
+      "Yarım su bardağı krema",
+      "1 çay kaşığı şeker",
+      "Bir tutam safran (sütte ıslatılmış)",
+      "Tuz",
+      "Jülyen zencefil ve uzun dilimlenmiş yeşil sivri biber (servis için)"
+    ],
+    "yapilis": [
+      "Soğan, domates ve kajuyu az suyla 10 dakika haşlayıp blenderdan geçirerek pürüzsüz bir sos yapın.",
+      "Tereyağında kakule ve defneyi kokutup zencefil-sarımsak ezmesini kavurun.",
+      "Sosu, Kashmir biberini ve tuzu ekleyip yağı ayrılana kadar 10 dakika pişirin.",
+      "Krema, şeker, garam masala ve safranı ekleyip 3 dakika kaynatın.",
+      "Paneeri ekleyip 3 dakika ısıtın; jülyen zencefil, yeşil biber ve kişniş serpip naan ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'şahane, kraliyete layık' anlamına gelir; Babür sarayı mutfağının kremalı soslarından gelir."
+  },
+  {
+    "id": "sebze-107",
+    "baslik": "Dum Aloo",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr küçük patates (haşlanmış, kabuğu soyulmuş)",
+      "1 su bardağı yoğurt",
+      "1 yemek kaşığı Kashmir biberi",
+      "1 çay kaşığı zencefil tozu",
+      "2 çay kaşığı rezene tozu",
+      "Yarım çay kaşığı tarçın",
+      "3 adet karanfil",
+      "2 adet kakule",
+      "4 yemek kaşığı sade yağ",
+      "Bir tutam asafoetida (isteğe bağlı)",
+      "Tuz",
+      "Taze kişniş"
+    ],
+    "yapilis": [
+      "Patatesleri çatalla delip yağda her yüzü altın rengi olana kadar kızartın.",
+      "Yoğurdu Kashmir biberi, zencefil ve rezene tozuyla pürüzsüz çırpın.",
+      "Kalan yağda karanfil, kakule, tarçın ve asafoetidayı 30 saniye kavurun; ocağı kısıp yoğurtlu karışımı sürekli karıştırarak ekleyin.",
+      "Patatesleri ve yarım su bardağı suyu ekleyin; kapağı sıkıca kapatıp çok kısık ateşte ('dum') 15-20 dakika pişirin.",
+      "Sos koyulaşınca tuzla tatlandırıp kişnişle, pilav ya da roti yanında servis edin. Afiyet olsun!"
+    ],
+    "not": "Keşmir usulüdür; 'dum' kapağı kapalı, buharında ağır ağır pişirme demektir."
+  },
+  {
+    "id": "sebze-108",
+    "baslik": "Leço (Macar Biber Yahnisi)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "macar",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg sarı ve yeşil çarliston ya da kapya biber (halka)",
+      "4 adet domates (iri doğranmış)",
+      "2 adet soğan (halka)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tatlı toz biber",
+      "1 çay kaşığı şeker",
+      "Tuz",
+      "İsteğe göre:",
+      "200 gr dana sucuk ya da 3 adet yumurta"
+    ],
+    "yapilis": [
+      "Yağda soğanları 6 dakika yumuşatın.",
+      "Ocaktan alıp toz biberi karıştırın.",
+      "Biberleri ekleyip kapağı kapalı 10 dakika pişirin.",
+      "Domatesleri, şekeri ve tuzu ekleyip 15 dakika suyunu çekip koyulaşana kadar pişirin.",
+      "İsterseniz dilimlenmiş sucuğu ya da çırpılmış yumurtaları ekleyip 3-4 dakika pişirin; ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Macaristan'ın yaz sebzesi yahnisidir; bizim biberli menemene akrabadır."
+  },
+  {
+    "id": "sebze-109",
+    "baslik": "Sırp Güveci (Đuveč)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "balkan",
+      "vegan",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "Yarım su bardağı pirinç",
+      "3 adet patates (küp)",
+      "2 adet soğan",
+      "3 adet kapya biber",
+      "2 adet patlıcan",
+      "2 adet kabak",
+      "2 adet havuç",
+      "1 su bardağı taze fasulye",
+      "4 adet domates",
+      "4 yemek kaşığı ayçiçek ya da zeytinyağı",
+      "2 yemek kaşığı domates salçası",
+      "1 yemek kaşığı tatlı toz biber",
+      "1,5 su bardağı sıcak su",
+      "Tuz, karabiber",
+      "Maydanoz"
+    ],
+    "yapilis": [
+      "Yağda doğranmış soğanı yumuşatıp salçayı ve toz biberi kavurun.",
+      "Doğranmış biber, havuç ve taze fasulyeyi ekleyip 8 dakika pişirin.",
+      "Patates, patlıcan, kabak ve yıkanmış pirinci ekleyip karıştırın; karışımı tek kişilik toprak güveçlere ya da büyük bir güvece paylaştırın.",
+      "Üzerine domates halkalarını dizip sıcak su, tuz ve karabiber ekleyin.",
+      "Güveçlerin ağzını folyoyla kapatıp 180 °C fırında 45 dakika, folyoyu açıp 15 dakika daha pişirin; maydanozla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Türkçe 'güveç'ten gelir; Balkanlar'da etli ve etsiz yapılır."
+  },
+  {
+    "id": "sebze-110",
+    "baslik": "Akordeon Patates (Hasselback)",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "dünya mutfağı",
+      "isveç",
+      "vejetaryen",
+      "glutensiz",
+      "fırın"
+    ],
+    "malzemeler": [
+      "8 adet orta boy patates (kabuklu, iyice yıkanmış)",
+      "60 gr tereyağı (eritilmiş)",
+      "2 yemek kaşığı zeytinyağı",
+      "3 diş sarımsak (ince kıyılmış)",
+      "1 çay kaşığı deniz tuzu",
+      "Yarım çay kaşığı karabiber",
+      "1 yemek kaşığı taze biberiye ya da kekik",
+      "3 yemek kaşığı rendelenmiş parmesan (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Patatesleri iki tahta kaşığın arasına yerleştirip tabana kadar inmeden 3 mm arayla ince ince kesin.",
+      "Eritilmiş tereyağı, zeytinyağı ve sarımsağı karıştırın.",
+      "Patatesleri fırın kabına dizip yağlı karışımın yarısını dilimlerin arasına gelecek şekilde sürün; tuz, karabiber ve biberiye serpin.",
+      "200 °C fırında 30 dakika pişirin; kalan yağı sürüp dilimler açılmış ve kenarları çıtırlaşmış olana kadar 25-30 dakika daha pişirin.",
+      "Son 5 dakikada isterseniz parmesan serpip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Adını 1953'te bu patatesi ilk kez sunan Stockholm'deki Hasselbacken restoranından alır."
+  },
+  {
+    "id": "sebze-111",
+    "baslik": "Raclette (Eritilmiş Peynirli Patates)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "isviçre",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "800 gr küçük patates (kabuklu)",
+      "600 gr raclette peyniri (ya da eritmeye uygun yağlı kaşar/gravyer, dilimlenmiş)",
+      "1 kavanoz kornişon turşu",
+      "1 kavanoz arpacık soğan turşusu",
+      "Taze karabiber ve tatlı toz biber",
+      "İsteğe bağlı olarak:",
+      "Haşlanmış mısır, mantar ve közlenmiş biber",
+      "Dana füme ya da hindi füme dilimleri"
+    ],
+    "yapilis": [
+      "Patatesleri kabuklarıyla tuzlu suda yumuşayana kadar haşlayıp sıcak tutun.",
+      "Raclette makineniz varsa peynir dilimlerini küçük tavacıklara koyup eriyene ve köpürene kadar ızgaranın altında tutun.",
+      "Makine yoksa peynir dilimlerini fırın kabına dizip 220 °C fırının üst ızgarasında 4-5 dakika eritin.",
+      "Sıcak patatesleri tabağa alıp ikiye bölün.",
+      "Eriyen peyniri spatulayla patateslerin üzerine sıyırın; karabiber serpip turşularla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Fransızca 'kazımak' anlamındaki 'racler' sözcüğünden gelir; İsviçre'nin Valais kantonunda çobanlar peynir kalıbını ateşe tutup eriyen kısmı patatesin üzerine kazırdı."
+  },
+  {
+    "id": "sebze-112",
+    "baslik": "Hutspot (Havuçlu Patates Ezmesi)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hollanda",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg unlu patates (soyulup doğranmış)",
+      "600 gr havuç (doğranmış)",
+      "3 adet soğan (doğranmış)",
+      "60 gr tereyağı",
+      "Yarım su bardağı sıcak süt",
+      "Bir tutam muskat",
+      "Tuz, karabiber",
+      "Servis için (isteğe bağlı) dana sosis ya da haşlanmış dana döş ve hardal"
+    ],
+    "yapilis": [
+      "Havuçları tencerenin dibine, soğanları ortaya, patatesleri en üste dizin.",
+      "Malzemelerin yarısına gelecek kadar tuzlu su ekleyip kapağı kapalı 20-25 dakika, hepsi yumuşayana kadar pişirin.",
+      "Suyunu süzün ama biraz ayırın.",
+      "Tereyağı, sıcak süt ve muskatı ekleyip patates ezici ile kaba bir püre olacak şekilde ezin; gerekirse ayırdığınız suyla kıvamını ayarlayın.",
+      "Tuz ve karabiberle tatlandırıp ortasına bir çukur açıp tereyağı koyarak, isterseniz sosis ve hardalla servis edin. Afiyet olsun!"
+    ],
+    "not": "Hollanda'da 1574'teki Leiden kuşatmasının sona ermesiyle Hollandalıların İspanyol askerlerinin geride bıraktığı kazandan buldukları yemek olarak her 3 Ekim'de yenir."
   }
 ]

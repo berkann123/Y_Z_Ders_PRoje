@@ -205,7 +205,8 @@
     "sure_dk": 60,
     "etiketler": [
       "fırın",
-      "misafir sofrası"
+      "misafir sofrası",
+      "yöresel"
     ],
     "malzemeler": [
       "1 kg hamsi balığı",
@@ -519,7 +520,8 @@
     "porsiyon": 4,
     "sure_dk": 65,
     "etiketler": [
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "1 adet büyük balık (dilediğiniz türden, ör. somon)",
@@ -781,6 +783,9 @@
     "baslik": "Balık Ekmek",
     "porsiyon": 3,
     "sure_dk": 30,
+    "etiketler": [
+      "yöresel"
+    ],
     "malzemeler": [
       "1 paket uskumru balığı (dondurulmuş)",
       "Kıvırcık marul (3 yaprak)",
@@ -882,7 +887,8 @@
     "porsiyon": 6,
     "sure_dk": 70,
     "etiketler": [
-      "fırın"
+      "fırın",
+      "yöresel"
     ],
     "malzemeler": [
       "Pilavı için:",
@@ -965,5 +971,2302 @@
       "Bir tavada sıvı yağın bir kısmını ısıtın. Küp doğranmış havuçları ekleyip çevirin. Sarımsağı ve kalan kekiği ekleyip çevirin; semizotunu ve haşlanmış mor lahanayı ekleyin, tuz ve karabiberle tatlandırıp ocaktan alın.",
       "Orkinos balıklarının her yanını tuzlayın. Başka bir tavada kalan yağı ısıtıp balıkları rengi değişene kadar pişirin. Karnabahar püresi ve sebzelerle servis edin."
     ]
+  },
+  {
+    "id": "balik-035",
+    "baslik": "Karadeniz Hamsi Tava",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "deniz ürünü",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 kg hamsi",
+      "1 su bardağı mısır unu",
+      "1 tatlı kaşığı tuz",
+      "1 su bardağı sıvı yağ",
+      "Servis için:",
+      "1 adet limon",
+      "1 adet kırmızı soğan",
+      "Yarım demet roka (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Hamsilerin başlarını koparıp karınlarını açın, kılçıklarını ayıklayın; kuyrukları kalsın. Bol suda yıkayıp süzgece alın.",
+      "Hamsileri tuzlayıp kâğıt havluyla iyice kurulayın; ıslak balık mısır ununu tutmaz.",
+      "Hamsileri mısır ununa bulayıp fazla ununu silkeleyin. Geniş tavaya kuyrukları ortada buluşacak şekilde yelpaze gibi dizin.",
+      "Yağı ayrı bir tavada kızdırıp hamsilerin üzerine dökün; alt yüzü kızarınca bir kapak yardımıyla tek parça hâlinde çevirin.",
+      "Her iki yüzü çıtır olunca kâğıt havlu üzerine alın. Limon, kırmızı soğan ve rokayla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Karadeniz'e, özellikle Trabzon ve Rize mutfağına aittir; Trabzon Büyükşehir Belediyesinin yöresel tarif kitapçığında balık yemekleri arasında yer alır."
+  },
+  {
+    "id": "balik-036",
+    "baslik": "Sebzeli Hamsi",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "deniz ürünü",
+      "fırın",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "400 gr hamsi (ayıklanmış, kılçıkları alınmış)",
+      "1 adet patlıcan",
+      "1 adet patates",
+      "1 adet kabak",
+      "1 adet kırmızı biber",
+      "2 adet yeşil biber",
+      "1 adet soğan",
+      "2 adet domates",
+      "3 dal taze soğan",
+      "Yarım demet maydanoz",
+      "4-5 dal taze nane",
+      "1 su bardağı mısır unu",
+      "Yarım su bardağı zeytinyağı",
+      "Yarım su bardağı su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcan, patates, kabak, biberler, soğan ve domatesi küçük küpler hâlinde doğrayın.",
+      "Taze soğan, maydanoz ve naneyi kıyıp sebzelerle derin bir kapta birleştirin, yağı ve tuzu ekleyin.",
+      "Hamsileri, mısır ununu ve suyu ekleyip hamsiler dağılmayacak şekilde karıştırın.",
+      "Karışımı yağlanmış geniş bir tepsiye yayıp düzeltin.",
+      "Önceden ısıtılmış 200 derecelik fırında üzeri kızarana kadar 40 dakika pişirin. Afiyet olsun!"
+    ],
+    "not": "Lazca 'kapça geçveyi' denen bu yemek hamsinin patlıcan, patates, kabak, biber ve mısır unuyla fırında pişirilmesiyle yapılır; Rize ve Artvin'de yaygındır. Salamura hamsi kullanılacaksa önce suda bekletilip tuzu alınmalıdır."
+  },
+  {
+    "id": "balik-037",
+    "baslik": "Sirkede Hamsi",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr iri hamsi (önceden en az 2 gün dondurulmuş)",
+      "1 su bardağı üzüm sirkesi",
+      "1 tatlı kaşığı tuz",
+      "Yarım su bardağı zeytinyağı",
+      "3 diş sarımsak",
+      "Yarım demet maydanoz"
+    ],
+    "yapilis": [
+      "Çözülmüş hamsilerin baş ve kılçıklarını ayıklayıp fileto hâline getirin, soğuk suyla durulayın.",
+      "Filetoları cam bir kaba dizip sirke ve tuzu üzerlerine dökün.",
+      "Kabı kapatıp buzdolabında etler beyazlayana kadar 4-6 saat bekletin.",
+      "Sirkesini süzüp filetoları servis tabağına dizin.",
+      "Üzerine ince kıyılmış sarımsak ve maydanoz serpip zeytinyağı gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Filetosu çıkarılmış hamsinin sirkede bekletilip zeytinyağı, sarımsak ve maydanozla sunulduğu bir mezedir. Çiğ balık sirkede pişmediği için güvenlik açısından önceden dondurulmuş balık kullanılmalıdır."
+  },
+  {
+    "id": "balik-038",
+    "baslik": "Hamsi Pilakisi",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr hamsi (ayıklanmış)",
+      "1 adet soğan",
+      "1 adet havuç",
+      "1 adet patates",
+      "2 diş sarımsak",
+      "1 adet domates",
+      "Yarım su bardağı zeytinyağı",
+      "Yarım su bardağı sıcak su",
+      "1 adet limon",
+      "Yarım demet maydanoz",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Soğan ve sarımsağı zeytinyağında hafifçe kavurun, küp doğranmış havuç ve patatesi ekleyip 5 dakika çevirin.",
+      "Rendelenmiş domatesi ve sıcak suyu ekleyip sebzeler yumuşayana kadar 15 dakika pişirin.",
+      "Sebzeleri geniş bir tavaya yayıp hamsileri üzerine dizin.",
+      "Üzerine limon dilimleri koyup kapağı kapalı kısık ateşte 10 dakika pişirin.",
+      "Soğumaya bırakıp maydanoz serperek soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Hamsiyle yapılan bir pilakidir; Evliya Çelebi'nin Seyahatnâme'sinde yer alan tek yemek tarifi olmasıyla bilinir."
+  },
+  {
+    "id": "balik-039",
+    "baslik": "Hamsili Yumurta",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "10 adet hamsi (ayıklanmış)",
+      "4 adet yumurta",
+      "2 yemek kaşığı tereyağı",
+      "1 adet sivri biber",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Hamsileri yıkayıp kurulayın, hafifçe tuzlayın.",
+      "Tavada tereyağını eritip hamsileri yelpaze gibi dizin ve her iki yüzünü 2'şer dakika kızartın.",
+      "Doğranmış biberi hamsilerin arasına serpin.",
+      "Yumurtaları hamsilerin üzerine kırın; hamsiler yumurtaya batacak şekilde yerleşsin.",
+      "Kapağı kapalı kısık ateşte yumurtalar istediğiniz kıvama gelene kadar pişirip karabiberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Taze ya da salamura hamsiyle yapılan bir Karadeniz yumurta yemeğidir; hamsi tavaya yumurta kırılarak hazırlanır. Ölçü olarak 2 yumurtaya 5 hamsi ideal kabul edilir."
+  },
+  {
+    "id": "balik-040",
+    "baslik": "Hamsi Çığırtası",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "deniz ürünü",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "250 gr hamsi (ayıklanmış, iri doğranmış)",
+      "1 demet pazı",
+      "4 dal taze soğan ya da 1 küçük pırasanın yeşil kısmı",
+      "1 su bardağı ince mısır unu",
+      "2 yemek kaşığı buğday unu",
+      "1 su bardağı ılık su",
+      "Tuz, pul biber",
+      "Kızartmak için zeytinyağı ya da tereyağı"
+    ],
+    "yapilis": [
+      "Pazıyı ve taze soğanı ince ince kıyın.",
+      "Mısır unu, buğday unu, su, tuz ve pul biberi karıştırıp koyu bir harç hazırlayın.",
+      "Harca yeşillikleri ve doğranmış hamsileri ekleyip karıştırın.",
+      "Tavada yağı kızdırıp harçtan kaşıkla alarak yassı köfteler hâlinde dökün.",
+      "Her iki yüzünü kızarana kadar pişirip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Bir çeşit Karadeniz mücveridir; pazı, taze soğan ya da pırasa yaprağı, mısır unu ve hamsiyle yapılır, zeytinyağı ya da tereyağında kızartılır."
+  },
+  {
+    "id": "balik-041",
+    "baslik": "Hamsikoli",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "deniz ürünü",
+      "fırın",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "400 gr hamsi (ayıklanmış, kılçıkları alınmış)",
+      "2,5 su bardağı mısır unu",
+      "1 demet pazı",
+      "4 dal taze soğan",
+      "Yarım demet maydanoz",
+      "Yarım demet dereotu",
+      "1 adet pırasa (ince doğranmış)",
+      "Yarım su bardağı zeytinyağı",
+      "1,5 su bardağı ılık su",
+      "Tuz, pul biber"
+    ],
+    "yapilis": [
+      "Pazı, taze soğan, pırasa, maydanoz ve dereotunu ince kıyıp tuzla hafifçe ovun.",
+      "Mısır ununu yeşillikler, zeytinyağı, tuz, pul biber ve ılık suyla karıştırıp koyu bir harç yapın.",
+      "Yağlanmış tepsinin dibine hamsilerin yarısını sırtları aşağıda olacak şekilde dizin.",
+      "Harcı üzerine yayıp düzeltin, kalan hamsileri sırtları yukarıda kalacak şekilde üstüne kapatın.",
+      "200 derecede 40 dakika, hamsiler kızarana kadar pişirip dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Hamsili ekmek olarak da bilinir; hamsi, mısır unu, zeytinyağı ve çeşitli sebzelerle yapılan bir Doğu Karadeniz yemeğidir, özellikle Rize'de yaygındır."
+  },
+  {
+    "id": "balik-042",
+    "baslik": "Lüfer Külbastı",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "deniz ürünü",
+      "ızgara",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet orta boy lüfer (fileto çıkarılmış)",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet limonun suyu",
+      "3-4 adet defne yaprağı",
+      "1 çay kaşığı karabiber",
+      "Tuz",
+      "Servis için roka ve kırmızı soğan"
+    ],
+    "yapilis": [
+      "Lüfer filetolarını yıkayıp kurulayın.",
+      "Zeytinyağı, limon suyu, ufalanmış defne yaprağı ve karabiberi karıştırıp filetoları 15 dakika bu karışımda bekletin.",
+      "Izgarayı ya da döküm tavayı iyice kızdırın.",
+      "Filetoları önce derili yüzü altta kalacak şekilde 3-4 dakika, sonra diğer yüzünü 2 dakika pişirin.",
+      "Tuzunu serpip roka ve kırmızı soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Külbastı, ince etin közde ya da kızgın ızgarada hızlıca pişirilmesidir; lüfer külbastısı İstanbul balık sofralarının sevilen bir lezzetidir."
+  },
+  {
+    "id": "balik-043",
+    "baslik": "Palamut Külbastı",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "deniz ürünü",
+      "ızgara",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet palamut (fileto çıkarılmış)",
+      "3 yemek kaşığı zeytinyağı",
+      "1 tatlı kaşığı kekik",
+      "1 tatlı kaşığı pul biber",
+      "Tuz",
+      "Servis için limon ve kırmızı soğan salatası"
+    ],
+    "yapilis": [
+      "Palamut filetolarını yıkayıp kurulayın, derili yüzlerine bıçakla birkaç çentik atın.",
+      "Zeytinyağı, kekik ve pul biberi karıştırıp filetolara sürün.",
+      "Izgarayı iyice kızdırın.",
+      "Filetoları derili yüzleri altta 4 dakika, ters çevirip 2-3 dakika pişirin.",
+      "Tuzlayıp limon ve kırmızı soğan salatasıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kılıç ve palamut balığının etiyle yapılan külbastı çeşitlerindendir; palamut sonbaharda en lezzetli olduğu mevsimdedir."
+  },
+  {
+    "id": "balik-044",
+    "baslik": "Balık Papaz Yahnisi (Balık Buğulama)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet levrek ya da kefal dilimi",
+      "2 adet soğan",
+      "2 adet domates",
+      "4 diş sarımsak",
+      "1 adet limon",
+      "2 adet sivri biber",
+      "Yarım su bardağı zeytinyağı",
+      "Yarım su bardağı sıcak su",
+      "2 adet defne yaprağı",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Soğanları halka, domatesleri dilim, sarımsakları ince doğrayın.",
+      "Geniş bir tencerenin dibine soğanların yarısını yayıp üzerine balık dilimlerini dizin.",
+      "Balıkların üzerine kalan soğanı, domates ve biber dilimlerini, sarımsağı, limon dilimlerini ve defne yapraklarını yerleştirin.",
+      "Zeytinyağı, sıcak su, tuz ve karabiberi gezdirip kapağı kapalı kısık ateşte 25 dakika buğulayın.",
+      "Maydanoz serperek ılık ya da soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Melceü't-Tabbâhîn'de yapımı en kolay papaz yahnisi olarak geçer ve günümüzde balık buğulama olarak da bilinir; güncel tariflerde limon dilimler hâlinde konur."
+  },
+  {
+    "id": "balik-045",
+    "baslik": "Tandır Usulü Van Balığı",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "deniz ürünü",
+      "fırın",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "8 adet inci kefali (Van balığı), temizlenmiş",
+      "3 yemek kaşığı tereyağı",
+      "1 adet limon",
+      "1 tatlı kaşığı pul biber",
+      "Tuz",
+      "Servis için soğan, maydanoz ve sumak"
+    ],
+    "yapilis": [
+      "Balıkları yıkayıp kurulayın, içlerini ve dışlarını tuzlayın.",
+      "Tereyağını eritip pul biberle karıştırın.",
+      "Balıkları yağlı kâğıt serilmiş tepsiye dizip tereyağlı karışımı sürün.",
+      "Önceden ısıtılmış 220 derecelik fırında 20-25 dakika, derileri kızarana kadar pişirin.",
+      "Sumaklı soğan, maydanoz ve limonla servis edin. Afiyet olsun!"
+    ],
+    "not": "Van Gölü'ne özgü inci kefalinden yapılır; geleneksel olarak tandıra yapıştırılarak pişirilir. Bu tarif evde fırında uygulanabilen bir uyarlamadır. İnci kefalinin üreme döneminde (nisan-haziran) avlanması yasaktır."
+  },
+  {
+    "id": "balik-046",
+    "baslik": "Ev Yapımı Lakerda",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg iri palamut ya da torik (önceden en az 2 gün dondurulmuş)",
+      "1,5 su bardağı iri kaya tuzu",
+      "4-5 adet defne yaprağı",
+      "Servis için 1 adet kırmızı soğan",
+      "Zeytinyağı",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Balığın baş ve kuyruğunu kesip içini temizleyin, 4-5 cm kalınlığında takozlar hâlinde dilimleyin.",
+      "Takozları soğuk suda 2-3 saat, suyunu birkaç kez değiştirerek kanı çıkana kadar bekletin.",
+      "Cam ya da seramik bir kabın dibine tuz serpin, takozları aralarına tuz ve defne yaprağı koyarak dizin.",
+      "Üzerine ağırlık koyup buzdolabında 2-3 gün bekletin, sonra tuzunu yıkayıp kurulayın.",
+      "İnce dilimleyip kırmızı soğan halkaları, zeytinyağı ve karabiberle servis edin. Afiyet olsun!"
+    ],
+    "not": "Torik ya da palamudun tuzlanıp bastırılarak uzun süre saklanmak üzere hazırlanmış etidir; meyhanelerin klasik mezelerindendir. Hazırlık süresine buzdolabında bekleme (2-3 gün) dahil değildir."
+  },
+  {
+    "id": "balik-047",
+    "baslik": "Çiroz Salatası",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet çiroz (kurutulmuş uskumru)",
+      "1 demet dereotu",
+      "3 dal taze soğan",
+      "3 yemek kaşığı üzüm sirkesi",
+      "4 yemek kaşığı zeytinyağı"
+    ],
+    "yapilis": [
+      "Çirozları közde ya da ızgara tavada her iki yüzünü 1-2 dakika ısıtın.",
+      "Bir bezin içinde ovarak ya da tokmakla hafifçe vurarak etlerini yumuşatın.",
+      "Baş, kılçık ve derilerini ayıklayıp etlerini lif lif ayırın.",
+      "Etleri sirkede 10 dakika bekletip süzün.",
+      "Üzerine bol dereotu ve taze soğan serpip zeytinyağı gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Çiroz, kış sonunda zayıflayan uskumrunun tuzlanıp güneşte kurutulmasıyla yapılır; dereotlu ve sirkeli salatası meyhane sofralarının bilinen mezelerindendir."
+  },
+  {
+    "id": "balik-048",
+    "baslik": "Midye Tava",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "40 adet midye içi (temizlenmiş)",
+      "1 su bardağı un",
+      "1 su bardağı soğuk maden suyu",
+      "1 çay kaşığı kabartma tozu",
+      "Tuz",
+      "Kızartmak için ayçiçek yağı",
+      "Tarator için: 1 dilim bayat ekmek içi",
+      "Yarım su bardağı ceviz içi",
+      "2 diş sarımsak",
+      "2 yemek kaşığı sirke",
+      "3 yemek kaşığı zeytinyağı"
+    ],
+    "yapilis": [
+      "Ekmek içi, ceviz, sarımsak, sirke ve zeytinyağını blenderdan geçirip tarator sosu hazırlayın.",
+      "Un, kabartma tozu, tuz ve soğuk maden suyunu çırparak akışkan bir hamur yapın.",
+      "Midye içlerini kurulayıp unlayın, sonra hamura bulayın.",
+      "Midyeleri tahta şişlere 4-5'er adet dizip kızgın yağda altın rengi olana kadar kızartın.",
+      "Kâğıt havluya alıp sıcakken tarator sosuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Midyelerin kızartılmasıyla hazırlanan bir meze ve sokak lezzetidir; basılı ilk Türkçe yemek kitabı Melceü't-Tabbâhîn'de de tarifi vardır."
+  },
+  {
+    "id": "balik-049",
+    "baslik": "Kalamar Dolması",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "8 adet orta boy temizlenmiş kalamar tüpü (dokunaçlarıyla)",
+      "Yarım su bardağı pirinç",
+      "1 adet soğan",
+      "2 yemek kaşığı dolmalık fıstık",
+      "2 yemek kaşığı kuş üzümü",
+      "Yarım demet dereotu",
+      "Yarım demet maydanoz",
+      "Yarım su bardağı zeytinyağı",
+      "1 adet domates",
+      "Tuz, karabiber, yenibahar"
+    ],
+    "yapilis": [
+      "Kalamar dokunaçlarını ince kıyın; soğanı zeytinyağında fıstıkla birlikte kavurup dokunaçları ekleyin.",
+      "Yıkanmış pirinci, kuş üzümünü, baharatları ve yarım su bardağı suyu ekleyip suyunu çekene kadar pişirin, yeşillikleri katın.",
+      "Harcı kalamar tüplerine üçte iki oranında doldurup ağızlarını kürdanla kapatın.",
+      "Kalamarları tencereye dizip rendelenmiş domates ve 1 su bardağı sıcak suyu ekleyin.",
+      "Kapağı kapalı kısık ateşte 30 dakika pişirip ılık servis edin. Afiyet olsun!"
+    ],
+    "not": "Kalamarın iç harçla doldurulmasıyla yapılan bir dolmadır; Ege, Akdeniz ve Marmara kıyılarında, Ayvalık ve Girit mutfağında da yapılır."
+  },
+  {
+    "id": "balik-050",
+    "baslik": "Fish and Chips",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "4 adet morina ya da mezgit fileto (180 gr'lık)",
+      "1 kg patates",
+      "Kızartmak için ayçiçek yağı",
+      "Hamuru için:",
+      "1,5 su bardağı un",
+      "1 çay kaşığı kabartma tozu",
+      "1 çay kaşığı tuz",
+      "1 su bardağı soğuk maden suyu",
+      "Tartar sosu için:",
+      "4 yemek kaşığı mayonez",
+      "1 yemek kaşığı kıyılmış kornişon turşu",
+      "1 yemek kaşığı kapari",
+      "1 yemek kaşığı limon suyu",
+      "Maydanoz",
+      "Limon dilimleri (servis için)"
+    ],
+    "yapilis": [
+      "Patatesleri kalın parmak şeklinde kesip soğuk suda bekletin, kurulayın ve 160 °C yağda 6-7 dakika ön pişirin.",
+      "Un, kabartma tozu ve tuzu karıştırıp soğuk maden suyunu ekleyerek akışkan bir hamur yapın.",
+      "Balık filetolarını kurulayıp tuzlayın; hafifçe una bulayıp hamura batırın.",
+      "180 °C yağda balıkları 5-6 dakika, hamur kabarıp altın rengi olana kadar kızartın; patatesleri de aynı ısıda ikinci kez çıtırlaşana kadar kızartın.",
+      "Tartar sosu malzemelerini karıştırıp balık ve patatesleri limon dilimleri ve sosla servis edin. Afiyet olsun!"
+    ],
+    "not": "İngiltere'de hamura genellikle bira katılır; burada aynı kabarıklığı maden suyu verir."
+  },
+  {
+    "id": "balik-051",
+    "baslik": "Tereyağlı Dil Balığı (Meunière)",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "2 adet dil balığı (temizlenmiş, derisi alınmış)",
+      "3 yemek kaşığı un",
+      "1 yemek kaşığı sıvı yağ",
+      "70 gr tereyağı",
+      "1 adet limonun suyu",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "Tuz, beyaz biber",
+      "Servis için:",
+      "Haşlanmış taze fasulye ya da patates, limon dilimleri"
+    ],
+    "yapilis": [
+      "Balıkları tuz ve biberle tatlandırıp una bulayın, fazlasını silkeleyin.",
+      "Geniş tavada yağ ve 20 gr tereyağını kızdırıp balıkları her yüzünü 3-4 dakika altın rengi olana kadar pişirin ve ılık tabaklara alın.",
+      "Tavayı silip kalan tereyağını orta ateşte fındık rengi alıp güzel kokana kadar köpürtün.",
+      "Ocaktan alıp limon suyunu ve maydanozu ekleyin.",
+      "Köpüklü tereyağını hemen balıkların üzerine dökün; limon ve haşlanmış sebzelerle servis edin. Afiyet olsun!"
+    ],
+    "not": "Julia Child'ın Fransız mutfağına âşık olmasına yol açtığını anlattığı yemektir."
+  },
+  {
+    "id": "balik-052",
+    "baslik": "Gambas al Ajillo",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr karides (ayıklanmış)",
+      "Yarım su bardağı sızma zeytinyağı",
+      "8 diş sarımsak (ince dilimlenmiş)",
+      "2 adet kuru acı biber ya da 1 çay kaşığı pul biber",
+      "1 çay kaşığı tatlı toz biber",
+      "2 yemek kaşığı limon suyu",
+      "Yarım demet maydanoz",
+      "Tuz",
+      "Taze ekmek (servis için)"
+    ],
+    "yapilis": [
+      "Karidesleri kurulayıp tuz serpin.",
+      "Toprak güveç ya da küçük tavada zeytinyağını kısık ateşte ısıtıp sarımsak ve acı biberi 2-3 dakika, sarımsaklar hafif renk alana kadar pişirin.",
+      "Ateşi açıp karidesleri ekleyin; her yüzünü 1-1,5 dakika pembeleşene kadar pişirin.",
+      "Toz biberi, limon suyunu ve kıyılmış maydanozu ekleyip karıştırın.",
+      "Yağ cızırdarken güveçte, yağa batırmak için bolca ekmekle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "balik-053",
+    "baslik": "Cioppino",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "500 gr beyaz etli balık (levrek, lahos; iri küp)",
+      "500 gr midye",
+      "300 gr karides",
+      "300 gr kalamar halkası",
+      "4 yemek kaşığı zeytinyağı",
+      "1 adet soğan",
+      "1 adet rezene ya da 2 sap kereviz",
+      "4 diş sarımsak",
+      "1 çay kaşığı pul biber",
+      "2 yemek kaşığı domates salçası",
+      "1 kutu domates (800 gr)",
+      "1 litre balık suyu",
+      "1 çay kaşığı kekik",
+      "1 adet defne yaprağı",
+      "Tuz, karabiber",
+      "Fesleğen ve maydanoz",
+      "Ekşi mayalı ekmek (servis için)"
+    ],
+    "yapilis": [
+      "Zeytinyağında doğranmış soğan, rezene ve sarımsağı yumuşatın; pul biber ve salçayı ekleyip 1 dakika kavurun.",
+      "Domates, balık suyu, kekik ve defneyi ekleyip 25 dakika kaynatın.",
+      "Balık parçalarını ve kalamarı ekleyip 4 dakika pişirin.",
+      "Midyeleri ve karidesleri ekleyip kapağı kapalı 4-5 dakika, midyeler açılana kadar pişirin.",
+      "Tuz ve karabiberle tatlandırıp yeşilliklerle, ekşi mayalı ekmek eşliğinde servis edin. Afiyet olsun!"
+    ],
+    "not": "San Francisco'daki İtalyan balıkçıların günün avından yaptığı yahnidir; özgün tarifteki şarap yerine balık suyu kullanılmıştır."
+  },
+  {
+    "id": "balik-054",
+    "baslik": "Amok (Hindistan Cevizli Balık)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "asya",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr beyaz etli balık fileto (küp)",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "1 adet yumurta",
+      "1 yemek kaşığı balık sosu ya da soya sosu",
+      "1 çay kaşığı şeker",
+      "2 su bardağı ıspanak ya da noni yaprağı",
+      "Muz yaprağı ya da küçük kâseler",
+      "Kroeung ezmesi için:",
+      "2 sap limon otu",
+      "1 parça galangal ya da zencefil (3 cm)",
+      "1 parça zerdeçal kökü ya da 1 çay kaşığı toz zerdeçal",
+      "4 diş sarımsak",
+      "2 adet arpacık soğan",
+      "4 adet kafir limon yaprağı",
+      "2 adet kurutulmuş kırmızı biber (ıslatılmış)"
+    ],
+    "yapilis": [
+      "Kroeung ezmesi malzemelerini havanda ya da robotta ince bir macun haline getirin.",
+      "Ezmeyi hindistan cevizi sütünün yarısı, yumurta, balık sosu ve şekerle çırpın; balıkları ekleyip karıştırın.",
+      "Muz yapraklarından kâse yapın ya da küçük kâselerin dibine ıspanak yaprakları yerleştirin.",
+      "Balıklı karışımı kâselere paylaştırıp buharda 20-25 dakika, krema gibi sertleşene kadar pişirin.",
+      "Üzerine kalan hindistan cevizi sütünü gezdirip ince kıyılmış limon yaprağı serperek pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kamboçya'nın ulusal yemeği sayılır."
+  },
+  {
+    "id": "balik-055",
+    "baslik": "Ceviche",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr çok taze levrek ya da lahos fileto (küçük küp)",
+      "10 adet misket limonunun suyu",
+      "1 adet kırmızı soğan (çok ince halka)",
+      "1 adet sarı ya da kırmızı acı biber (ince kıyılmış)",
+      "1 diş sarımsak",
+      "Yarım demet kişniş",
+      "1 çay kaşığı tuz",
+      "Servis için:",
+      "Haşlanmış tatlı patates, haşlanmış mısır, marul"
+    ],
+    "yapilis": [
+      "Balık küplerini soğuk cam kâseye alıp tuz serpin.",
+      "Taze sıkılmış limon suyunu, rendelenmiş sarımsağı ve acı biberi ekleyip karıştırın; balıkların üzeri limon suyuyla kaplanmalı.",
+      "Buzdolabında 10-15 dakika, balıkların dışı beyazlaşana ama içi hafif şeffaf kalana kadar bekletin.",
+      "Soğanı buzlu suda 5 dakika bekletip süzün; balığa soğan ve kıyılmış kişnişi ekleyin.",
+      "Hemen, soğuk olarak tatlı patates, mısır ve marulla servis edin; kâsede kalan limonlu suya 'leche de tigre' denir ve içilir. Afiyet olsun!"
+    ],
+    "not": "Peru'nun ulusal yemeğidir; balık ısıyla değil limon suyunun asidiyle 'pişer', bu yüzden çok taze ve güvenilir balık kullanılmalıdır."
+  },
+  {
+    "id": "balik-056",
+    "baslik": "Balık Turtası",
+    "porsiyon": 6,
+    "sure_dk": 70,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "deniz ürünü",
+      "fırın"
+    ],
+    "malzemeler": [
+      "400 gr beyaz etli balık fileto (mezgit, morina)",
+      "200 gr somon fileto",
+      "200 gr karides",
+      "3 su bardağı süt",
+      "1 adet defne yaprağı",
+      "50 gr tereyağı",
+      "3 yemek kaşığı un",
+      "2 adet haşlanmış yumurta",
+      "1 su bardağı bezelye",
+      "Yarım demet maydanoz ve dereotu",
+      "Tuz, beyaz biber",
+      "Püresi için:",
+      "1 kg patates",
+      "50 gr tereyağı",
+      "50 gr cheddar (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Balıkları sütte defne yaprağıyla 5 dakika kaynatmadan haşlayın; balıkları iri parçalara ayırıp sütü süzün.",
+      "Tereyağında unu kavurup balık sütünü azar azar ekleyerek koyu bir sos yapın; yeşillik, tuz ve biberle tatlandırın.",
+      "Balıkları, çiğ karidesleri, bezelyeyi ve dörde bölünmüş yumurtaları fırın kabına yayıp sosu üzerine dökün.",
+      "Patatesleri haşlayıp tereyağıyla püre yapın; sosun üzerine yayıp çatalla çizin ve cheddar serpin.",
+      "200 °C fırında 30 dakika, üstü kızarıp kenarları köpürene kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "balik-057",
+    "baslik": "Yengeç Köftesi",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "450 gr yengeç eti (ayıklanmış ya da konserve)",
+      "1 adet yumurta",
+      "3 yemek kaşığı mayonez",
+      "1 çay kaşığı Dijon hardalı",
+      "1 çay kaşığı Worcestershire sosu",
+      "1 çay kaşığı Old Bay ya da tatlı toz biber ve kereviz tuzu karışımı",
+      "1 yemek kaşığı limon suyu",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "Yarım su bardağı kraker kırıntısı ya da galeta unu",
+      "2 yemek kaşığı tereyağı",
+      "Limon dilimleri ve tartar sosu (servis için)",
+      "Hamburger ekmeği ve patates kızartması (sandviç servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Yumurta, mayonez, hardal, Worcestershire sosu, baharat, limon suyu ve maydanozu çırpın.",
+      "Yengeç etini parçalamadan ekleyip kraker kırıntısıyla yavaşça karıştırın.",
+      "8 adet kalın köfte şekillendirip buzdolabında 30 dakika dinlendirin.",
+      "Tavada tereyağını kızdırıp köfteleri her yüzünü 3-4 dakika altın rengi olana kadar pişirin.",
+      "Limon dilimleri ve tartar sosuyla servis edin ya da hamburger ekmeğinde, yanında patates kızartmasıyla sandviç olarak sunun. Afiyet olsun!"
+    ],
+    "not": "Amerika'nın Maryland eyaletinin simgesidir; iyi bir yengeç köftesinde dolgu malzemesi az, yengeç eti çoktur."
+  },
+  {
+    "id": "balik-058",
+    "baslik": "Istakoz Sandviç",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "500 gr haşlanmış ıstakoz eti (iri parçalar)",
+      "3 yemek kaşığı mayonez",
+      "1 sap kereviz (çok ince doğranmış)",
+      "1 yemek kaşığı limon suyu",
+      "1 yemek kaşığı kıyılmış frenk soğanı",
+      "Tuz, karabiber",
+      "4 adet sosisli ekmeği (üstten yarılmış)",
+      "2 yemek kaşığı tereyağı",
+      "Patates cipsi (servis için, isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Istakoz etini mayonez, kereviz, limon suyu, frenk soğanı, tuz ve karabiberle hafifçe karıştırın; buzdolabında soğutun.",
+      "Ekmeklerin dış yan yüzlerine tereyağı sürün.",
+      "Ekmekleri tavada her iki yanını altın rengi olana kadar kızartın.",
+      "Sıcak ekmeklerin içini soğuk ıstakoz salatasıyla bolca doldurun.",
+      "Hemen, patates cipsi ve turşuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Maine usulüdür; Connecticut usulünde ıstakoz soğuk mayonezle değil sıcak tereyağıyla konur."
+  },
+  {
+    "id": "balik-059",
+    "baslik": "Hindistan Cevizli Karides",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "500 gr iri karides (kuyruk kısmı bırakılarak ayıklanmış)",
+      "Yarım su bardağı un",
+      "2 adet yumurta",
+      "1 su bardağı rendelenmiş hindistan cevizi",
+      "Yarım su bardağı panko",
+      "Kızartmak için sıvı yağ",
+      "Tuz",
+      "Sosu için:",
+      "4 yemek kaşığı tatlı acı biber sosu",
+      "1 yemek kaşığı misket limonu suyu"
+    ],
+    "yapilis": [
+      "Karidesleri kurulayıp tuz serpin.",
+      "Hindistan cevizini panko ile karıştırın.",
+      "Karidesleri kuyruklarından tutarak una, çırpılmış yumurtaya ve hindistan cevizli karışıma bastırarak bulayın.",
+      "175 °C yağda 2-3 dakika altın rengi olana kadar kızartıp kâğıt havluya alın.",
+      "Tatlı acı biber sosunu limon suyuyla karıştırıp karideslerle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "balik-060",
+    "baslik": "Gravlaks",
+    "porsiyon": 8,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "isveç",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg derili somon fileto (kılçıkları alınmış)",
+      "Yarım su bardağı iri tuz",
+      "Yarım su bardağı şeker",
+      "1 yemek kaşığı iri çekilmiş karabiber",
+      "2 demet dereotu",
+      "Hardallı dereotu sosu için:",
+      "3 yemek kaşığı Dijon hardalı",
+      "1 yemek kaşığı bal",
+      "1 yemek kaşığı elma sirkesi",
+      "4 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı kıyılmış dereotu"
+    ],
+    "yapilis": [
+      "Tuz, şeker ve karabiberi karıştırın.",
+      "Somonun yarısını derisi altta kalacak şekilde cam kaba koyup üzerine karışımın yarısını ve bolca dereotu yayın.",
+      "Kalan karışım ve dereotunu üstte bırakıp diğer filetoyu derisi üstte kalacak şekilde kapatın; streç filme sarın.",
+      "Üzerine ağırlık koyup buzdolabında 48-72 saat bekletin, 12 saatte bir çevirin ve biriken suyu dökün.",
+      "Baharatı sıyırıp somonu çapraz, çok ince dilimleyin; hardallı dereotu sosu ve çavdar ekmeğiyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Hazırlık 30 dakikadır, kürlenme 2-3 gün sürer; adı İsveççe 'gömülü somon' anlamına gelir."
+  },
+  {
+    "id": "balik-061",
+    "baslik": "Balık Sandviç (Fischbrötchen)",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "4 adet çıtır sandviç ekmeği",
+      "4 adet marine ringa fileto (Bismarck) ya da tütsülenmiş uskumru",
+      "1 adet kırmızı soğan (ince halka)",
+      "2 adet kornişon turşu (dilimlenmiş)",
+      "4 yaprak marul",
+      "Remoulade sosu için:",
+      "3 yemek kaşığı mayonez",
+      "1 yemek kaşığı kıyılmış turşu",
+      "1 çay kaşığı kapari",
+      "1 çay kaşığı hardal",
+      "Dereotu"
+    ],
+    "yapilis": [
+      "Remoulade sosu malzemelerini karıştırın.",
+      "Ekmekleri yandan açıp iç yüzlerine sos sürün.",
+      "Marul yapraklarını yerleştirin.",
+      "Balık filetolarını, soğan halkalarını ve turşu dilimlerini dizin.",
+      "Ekmekleri kapatıp hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Hamburg ve Kuzey Almanya'nın liman büfelerinin klasiğidir."
+  },
+  {
+    "id": "balik-062",
+    "baslik": "Ton Balıklı Poke",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "500 gr sashimi kalitesinde ton balığı (2 cm küp)",
+      "1 adet küçük tatlı beyaz soğan (ince dilimlenmiş)",
+      "4 dal yeşil soğan",
+      "3 yemek kaşığı soya sosu",
+      "1 yemek kaşığı susam yağı",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "1 çay kaşığı pul biber",
+      "1 yemek kaşığı kavrulmuş susam",
+      "Yarım çay kaşığı deniz tuzu",
+      "Servis için:",
+      "Beyaz pilav ya da marul yaprakları (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Ton balığını keskin bıçakla küp doğrayıp soğuk bir kâseye alın.",
+      "Soğanı ince dilimleyin, yeşil soğanı kıyın.",
+      "Soya sosu, susam yağı, zencefil ve pul biberi karıştırın.",
+      "Sosu balığa döküp soğanlar, susam ve tuzla nazikçe harmanlayın; buzdolabında 15 dakika bekletin.",
+      "Soğuk olarak tek başına ya da pilav üzerinde servis edin. Afiyet olsun!"
+    ],
+    "not": "Hawaii dilinde 'doğranmış' anlamına gelir; özgün hali pilavsız, ton balığı (ahi) ile yapılır. Çiğ balık kullanıldığı için çok taze ve güvenilir balık seçilmelidir."
+  },
+  {
+    "id": "balik-063",
+    "baslik": "Kızarmış Ekmekte Somon Tartar",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr sashimi kalitesinde somon fileto",
+      "1 adet arpacık soğan",
+      "1 yemek kaşığı kapari",
+      "2 adet kornişon turşu",
+      "1 yemek kaşığı kıyılmış dereotu",
+      "1 yemek kaşığı kıyılmış frenk soğanı",
+      "1 adet limonun suyu ve kabuğu",
+      "2 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı Dijon hardalı",
+      "Tuz, karabiber",
+      "4 yemek kaşığı labne ya da krem peynir",
+      "8 dilim baget ya da ekşi mayalı ekmek (kızartılmış)"
+    ],
+    "yapilis": [
+      "Somonu keskin bıçakla 5 mm'lik küçük küpler halinde doğrayıp buzdolabında soğutun.",
+      "Arpacık soğan, kapari ve turşuyu çok ince kıyın.",
+      "Limon suyu, kabuğu, zeytinyağı ve hardalı çırpın.",
+      "Servisten hemen önce somonu kıyılmış malzemeler, yeşillikler ve sosla karıştırıp tuz ve karabiberle tatlandırın.",
+      "Kızarmış ekmeklere labne sürüp üzerine somon tartarı yığın; birkaç kapari ve dereotu yaprağıyla süsleyip hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "balik-064",
+    "baslik": "Karidesli Mısır Lapası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 su bardağı iri mısır irmiği (grits ya da polenta)",
+      "4 su bardağı su ya da süt-su karışımı",
+      "50 gr tereyağı",
+      "100 gr cheddar (rendelenmiş)",
+      "500 gr karides (ayıklanmış)",
+      "100 gr dana pastırma ya da dana sucuk (küçük doğranmış)",
+      "3 diş sarımsak",
+      "1 adet yeşil biber",
+      "1 çay kaşığı Cajun baharatı ya da tatlı toz biber",
+      "1 adet limonun suyu",
+      "4 dal yeşil soğan",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Suyu tuzla kaynatıp mısır irmiğini çırparak ekleyin; kısık ateşte arada karıştırarak 20-25 dakika koyulaşana kadar pişirin. Tereyağı ve cheddarı karıştırın.",
+      "Tavada pastırmayı kızartıp çıkarın.",
+      "Aynı tavada doğranmış biber ve sarımsağı 2 dakika soteleyin; Cajun baharatıyla tatlandırılmış karidesleri ekleyip 3 dakika pişirin.",
+      "Limon suyu, pastırma ve yeşil soğanı ekleyip karıştırın.",
+      "Peynirli mısır lapasını kâselere alıp üzerine karidesleri sosuyla birlikte koyun. Afiyet olsun!"
+    ],
+    "not": "Güney Carolina'nın kıyı mutfağından gelir; özgün tarifteki domuz pastırması yerine dana pastırma kullanılmıştır."
+  },
+  {
+    "id": "balik-065",
+    "baslik": "Fırında Deniz Tarağı",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü",
+      "fırın"
+    ],
+    "malzemeler": [
+      "24 adet deniz tarağı ya da kum midyesi (temizlenmiş)",
+      "50 gr tereyağı (yumuşak)",
+      "2 diş sarımsak",
+      "1 adet arpacık soğan",
+      "Yarım kırmızı biber (çok ince doğranmış)",
+      "Yarım su bardağı galeta unu",
+      "2 yemek kaşığı rendelenmiş parmesan",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "50 gr dana pastırma (çok ince doğranmış)",
+      "1 adet limon",
+      "İri tuz (tepsiye yaymak için)"
+    ],
+    "yapilis": [
+      "Tarakları az suyla tencerede kapağı kapalı ağızları açılana kadar ısıtın; üst kabuklarını atın.",
+      "Tereyağını ezilmiş sarımsak, kıyılmış arpacık soğan, biber, maydanoz ve limon kabuğu rendesiyle karıştırın.",
+      "Her tarağın üzerine biraz tereyağı karışımı ve pastırma koyun; galeta unu ve parmesan serpin.",
+      "Tarakları iri tuz serilmiş tepsiye dengeli dizip 220 °C fırında 8-10 dakika üstleri kızarana kadar pişirin.",
+      "Limon dilimleriyle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Rhode Island'dan çıkan bir mezedir; özgün tarifteki domuz pastırması yerine dana pastırma kullanılmıştır."
+  },
+  {
+    "id": "balik-066",
+    "baslik": "Midye ve Patates (Moules-frites)",
+    "porsiyon": 2,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "belçika",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "1,5 kg kabuklu midye (temizlenmiş)",
+      "2 yemek kaşığı tereyağı",
+      "2 adet arpacık soğan",
+      "2 sap kereviz",
+      "2 diş sarımsak",
+      "1 su bardağı balık suyu",
+      "100 ml krema",
+      "Yarım demet maydanoz",
+      "Karabiber",
+      "Patates kızartması için:",
+      "4 adet büyük patates",
+      "Kızartmak için sıvı yağ",
+      "Tuz",
+      "Mayonez (servis için)"
+    ],
+    "yapilis": [
+      "Patatesleri kalın kesip 160 °C yağda 6 dakika ön pişirin.",
+      "Geniş tencerede tereyağında ince doğranmış arpacık soğan, kereviz ve sarımsağı 3 dakika yumuşatın.",
+      "Midyeleri ve balık suyunu ekleyip kapağı kapalı, yüksek ateşte tencereyi sallayarak 4-5 dakika, kabuklar açılana kadar pişirin; açılmayanları atın.",
+      "Kremayı, maydanozu ve karabiberi ekleyip bir taşım kaynatın; bu arada patatesleri 190 °C yağda çıtırlaşana kadar kızartıp tuzlayın.",
+      "Midyeleri suyuyla birlikte büyük kâselerde, yanında patates kızartması ve mayonezle servis edin. Afiyet olsun!"
+    ],
+    "not": "Belçika'nın ulusal yemeği sayılır; özgün tarifteki beyaz şarap yerine balık suyu kullanılmıştır."
+  },
+  {
+    "id": "balik-067",
+    "baslik": "Brandade",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "deniz ürünü",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr tuzlu morina (bir gün önceden suda bekletilip tuzu alınmış)",
+      "2 su bardağı süt",
+      "1 adet defne yaprağı",
+      "3 adet patates (haşlanmış)",
+      "4 diş sarımsak",
+      "Yarım su bardağı zeytinyağı",
+      "Yarım su bardağı krema",
+      "Karabiber, muskat",
+      "Kızarmış ekmek (servis için)"
+    ],
+    "yapilis": [
+      "Tuzu alınmış morinayı süt ve defne yaprağıyla 10 dakika kaynatmadan haşlayın; derisini ve kılçıklarını ayıklayıp didikleyin.",
+      "Sarımsağı zeytinyağında hafifçe ısıtın.",
+      "Balığı tencerede tahta kaşıkla ezerken sarımsaklı zeytinyağını ve ılık kremayı azar azar ekleyin.",
+      "Haşlanmış patatesleri ezip karıştırın; karabiber ve muskatla tatlandırın.",
+      "Fırın kabına yayıp 200 °C fırında 15 dakika üstü kızarana kadar pişirin; kızarmış ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Fransa'nın Nîmes ve Provence bölgesinin morina ezmesidir."
+  },
+  {
+    "id": "balik-068",
+    "baslik": "Karides Satay",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "deniz ürünü",
+      "ızgara",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr iri karides (ayıklanmış)",
+      "4 sap limon otu (şiş olarak)",
+      "Marine için:",
+      "2 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı kişniş",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı esmer şeker",
+      "1 yemek kaşığı sıvı yağ",
+      "Fıstık sosu için:",
+      "4 yemek kaşığı fıstık ezmesi",
+      "Yarım su bardağı hindistan cevizi sütü",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı misket limonu suyu",
+      "1 çay kaşığı tatlı acı biber sosu",
+      "1 çay kaşığı esmer şeker"
+    ],
+    "yapilis": [
+      "Marine malzemelerini karıştırıp karideslere sürün ve 20 dakika bekletin.",
+      "Limon otu saplarının dış yapraklarını soyup ucunu sivriltin ve karidesleri bu saplara dizin.",
+      "Fıstık sosu malzemelerini küçük bir tencerede kısık ateşte pürüzsüz olana kadar ısıtın; gerekirse biraz su ekleyin.",
+      "Şişleri kızgın ızgarada ya da döküm tavada her yüzünü 2'şer dakika, karidesler pembeleşip hafif kömürleşene kadar pişirin.",
+      "Fıstık sosu, salatalık ve kırmızı soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Limon otu şiş olarak kullanıldığında karideslere hafif bir narenciye kokusu geçer."
+  },
+  {
+    "id": "balik-069",
+    "baslik": "Kızarmış Balık (Pescado Frito)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "1 kg küçük balık (hamsi, istavrit, barbunya ya da kalamar karışık; temizlenmiş)",
+      "1 su bardağı nohut unu ya da un",
+      "Yarım su bardağı irmik",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı tatlı toz biber",
+      "Kızartmak için zeytinyağı ya da ayçiçek yağı",
+      "2 adet limon"
+    ],
+    "yapilis": [
+      "Balıkları yıkayıp kâğıt havluyla iyice kurulayın ve tuzlayın.",
+      "Un, irmik ve toz biberi geniş bir kapta karıştırın.",
+      "Balıkları un karışımına bulayıp elekte fazlasını silkeleyin.",
+      "180 °C yağda parti parti 2-4 dakika, altın rengi ve çıtır olana kadar kızartın; kâğıt havluya alın.",
+      "Hemen, limon dilimleri ve salatayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Endülüs'ün 'pescaíto frito' geleneğidir; Cádiz ve Málaga'da külah içinde sokakta yenir."
+  },
+  {
+    "id": "balik-070",
+    "baslik": "Acı Soslu Yengeç",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "singapur",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "2 adet büyük yengeç (temizlenmiş, parçalanmış)",
+      "3 yemek kaşığı sıvı yağ",
+      "4 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "3 adet kırmızı acı biber",
+      "2 adet arpacık soğan",
+      "4 yemek kaşığı tatlı acı biber sosu",
+      "4 yemek kaşığı ketçap",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı şeker",
+      "1 su bardağı su",
+      "1 yemek kaşığı nişasta",
+      "2 adet yumurta",
+      "Kişniş ve yeşil soğan",
+      "Servis için:",
+      "Kızarmış ya da buharda pişmiş mantou çörekleri"
+    ],
+    "yapilis": [
+      "Sarımsak, zencefil, acı biber ve arpacık soğanı havanda ya da robotta ezin.",
+      "Wokta yağı ısıtıp ezmeyi 2 dakika kavurun.",
+      "Yengeç parçalarını ekleyip 2 dakika çevirin; acı sos, ketçap, soya sosu, şeker ve suyu ekleyip kapağı kapalı 8-10 dakika, kabuklar kızarana kadar pişirin.",
+      "Nişastayı biraz suyla açıp ekleyin; ocağı kısıp çırpılmış yumurtayı ince bir şerit halinde dökerek sosa karıştırın.",
+      "Kişniş ve yeşil soğan serpip sosa batırmak için mantou çörekleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Singapur'un ulusal yemeği sayılır; sos ekmekle sıyrılarak yenir."
+  },
+  {
+    "id": "balik-071",
+    "baslik": "Karabiberli Yengeç",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "singapur",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "2 adet büyük yengeç (temizlenmiş, parçalanmış)",
+      "Kızartmak için sıvı yağ",
+      "3 yemek kaşığı nişasta",
+      "60 gr tereyağı",
+      "6 diş sarımsak (kıyılmış)",
+      "2 adet arpacık soğan",
+      "2 yemek kaşığı iri çekilmiş karabiber",
+      "10 yaprak köri yaprağı",
+      "2 yemek kaşığı istiridye sosu",
+      "1 yemek kaşığı koyu soya sosu",
+      "1 yemek kaşığı şeker",
+      "Yarım su bardağı su"
+    ],
+    "yapilis": [
+      "Yengeç parçalarını nişastaya bulayıp kızgın yağda 3-4 dakika kızartın ve çıkarın.",
+      "Karabiberi kuru tavada 1 dakika kavurun.",
+      "Wokta tereyağını eritip sarımsak, arpacık soğan ve köri yapraklarını kokusu çıkana kadar kavurun; karabiberi ekleyin.",
+      "İstiridye sosu, soya sosu, şeker ve suyu ekleyip kaynatın; yengeçleri ekleyip sos koyulaşıp kabukları sarana kadar 3-4 dakika çevirin.",
+      "Muz yaprağı serilmiş tabakta pilav ya da ekmekle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "balik-072",
+    "baslik": "Izgara Balık (Ikan Bakar)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "deniz ürünü",
+      "ızgara",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet bütün levrek ya da çipura (temizlenmiş, 600 gr'lık)",
+      "2 adet misket limonunun suyu",
+      "Baharat ezmesi için:",
+      "5 adet arpacık soğan",
+      "4 diş sarımsak",
+      "3 adet kırmızı acı biber",
+      "1 parça zencefil (3 cm)",
+      "1 çay kaşığı zerdeçal",
+      "3 yemek kaşığı tatlı soya sosu (kecap manis)",
+      "1 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı tuz",
+      "Servis için:",
+      "Sambal, salatalık, pilav, muz yaprağı"
+    ],
+    "yapilis": [
+      "Balıkların iki yüzüne derin çentikler açıp limon suyu ve tuzla ovun; 15 dakika bekletin.",
+      "Arpacık soğan, sarımsak, acı biber, zencefil ve zerdeçalı robotta ezip tatlı soya sosu ve yağla karıştırın.",
+      "Ezmenin yarısını balıkların içine ve yüzlerine sürüp 20 dakika marine edin.",
+      "Balıkları muz yaprağına ya da yağlanmış ızgara teline koyup kömür ateşinde her yüzünü 8-10 dakika, kalan ezmeyle yağlayarak pişirin.",
+      "Sambal, salatalık ve pilavla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "balik-073",
+    "baslik": "Unadon (Yılan Balıklı Pilav)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "2 adet yılan balığı fileto (ızgara ya da hazır kebabı yapılmış) ya da somon fileto",
+      "2 su bardağı haşlanmış Japon pirinci",
+      "Tare sosu için:",
+      "4 yemek kaşığı soya sosu",
+      "3 yemek kaşığı elma suyu",
+      "2 yemek kaşığı şeker",
+      "Servis için:",
+      "Sanşo biberi ya da limon kabuğu rendesi",
+      "Kavrulmuş susam, nori şeritleri"
+    ],
+    "yapilis": [
+      "Tare sosu malzemelerini küçük tencerede kısık ateşte 5-6 dakika, şurup kıvamına gelene kadar kaynatın.",
+      "Yılan balığı filetolarını ızgarada ya da tavada derili yüzünden başlayarak her yüzünü 2-3 dakika pişirin.",
+      "Filetolara iki-üç kez tare sosu sürüp her seferinde 30 saniye ızgara altında karamelize edin.",
+      "Sıcak pirinci kâselere alıp üzerine birkaç kaşık sos gezdirin.",
+      "Balıkları pirincin üzerine yerleştirip kalan sosu gezdirin; sanşo biberi ve susamla servis edin. Afiyet olsun!"
+    ],
+    "not": "Japonya'da yazın en sıcak günü olan 'Doyo no Ushi no Hi' günü güç vermesi için yenir."
+  },
+  {
+    "id": "balik-074",
+    "baslik": "Escabeche (Sirkeli Balık)",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg küçük bütün balık (istavrit, sardalya ya da küçük uskumru; temizlenmiş)",
+      "3 yemek kaşığı un",
+      "1 su bardağı zeytinyağı",
+      "1 adet soğan (ince halka)",
+      "2 adet havuç (jülyen)",
+      "6 diş sarımsak (dilimlenmiş)",
+      "1 su bardağı beyaz sirke",
+      "Yarım su bardağı su",
+      "2 adet defne yaprağı",
+      "1 çay kaşığı tane karabiber",
+      "2 çay kaşığı tatlı toz biber",
+      "1 dal kekik",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı şeker",
+      "Yarım demet maydanoz"
+    ],
+    "yapilis": [
+      "Balıkları tuzlayıp una bulayın ve zeytinyağının bir kısmında her yüzünü 3-4 dakika kızartıp geniş, derin bir kaba yan yana dizin.",
+      "Kalan yağda soğan halkalarını, jülyen havucu ve sarımsağı 5 dakika yumuşatın.",
+      "Defne, karabiber ve kekiği ekleyin; ocaktan alıp toz biberi karıştırın.",
+      "Sirke, su, tuz ve şekeri ekleyip 5 dakika kaynatın.",
+      "Sıcak marine sosunu sebzeleriyle birlikte balıkların üzerine dökün; soğuyunca buzdolabında en az 12 saat bekletip maydanoz serperek soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Hazırlık 40 dakikadır, bekleme süresi 12 saattir; buzdolabında bir hafta dayanır."
+  },
+  {
+    "id": "balik-075",
+    "baslik": "Skordalia ile Morina Tava",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "yunan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "Skordalia için:",
+      "3 adet patates (haşlanmış, sıcakken ezilmiş)",
+      "5 diş sarımsak",
+      "Yarım su bardağı sızma zeytinyağı",
+      "2 yemek kaşığı limon suyu ya da sirke",
+      "3 yemek kaşığı ceviz ya da badem (dövülmüş, isteğe bağlı)",
+      "Tuz",
+      "Balık için:",
+      "600 gr morina ya da mezgit fileto (porsiyonluk)",
+      "1 su bardağı un",
+      "Yarım su bardağı soğuk maden suyu",
+      "Kızartmak için sıvı yağ",
+      "Limon dilimleri"
+    ],
+    "yapilis": [
+      "Sarımsakları tuzla havanda ezip macun haline getirin.",
+      "Sıcak patates püresine sarımsağı ekleyip zeytinyağını ve limon suyunu dönüşümlü olarak azar azar yedirin; isterseniz cevizi katın ve kremsi bir ezme elde edin.",
+      "Unu maden suyu ve bir tutam tuzla çırparak akışkan bir kaplama hamuru yapın.",
+      "Balıkları tuzlayıp hamura bulayın ve 175 °C yağda 4-5 dakika altın rengi olana kadar kızartın.",
+      "Sıcak balıkları skordalia ve limonla servis edin. Afiyet olsun!"
+    ],
+    "not": "Yunanistan'da 25 Mart Bağımsızlık Günü'nde bakaliaros (morina) tava ile skordalia yemek gelenektir."
+  },
+  {
+    "id": "balik-076",
+    "baslik": "İngiliz Usulü Balık Köftesi (Fishcake)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "balık"
+    ],
+    "malzemeler": [
+      "400 gr beyaz balık filetosu (mezgit, morina) ya da somon",
+      "1 su bardağı süt",
+      "500 gr unlu patates (haşlanıp ezilmiş)",
+      "2 dal yeşil soğan (ince doğranmış)",
+      "2 yemek kaşığı kıyılmış maydanoz ve dereotu",
+      "1 limonun kabuğu rendesi",
+      "1 çay kaşığı hardal",
+      "Tuz, karabiber",
+      "Kaplaması için un, 1 çırpılmış yumurta ve galeta unu",
+      "Kızartmak için sıvı yağ",
+      "Tartar sosu için:",
+      "4 yemek kaşığı mayonez, 1 yemek kaşığı kıyılmış kornişon, 1 yemek kaşığı kapari, limon suyu"
+    ],
+    "yapilis": [
+      "Balığı sütte 6-8 dakika haşlayıp süzün, derisini ve kılçıklarını ayıklayıp iri parçalara ayırın.",
+      "Patates püresine balık, yeşil soğan, yeşillikler, limon kabuğu, hardal, tuz ve karabiberi ekleyip balık parçaları dağılmayacak şekilde hafifçe karıştırın.",
+      "Karışımdan 8 yuvarlak köfte yapıp 30 dakika buzdolabında dinlendirin.",
+      "Köfteleri una, yumurtaya ve galeta ununa bulayıp orta ateşte yağda her yüzünü 3-4 dakika altın rengi olana kadar kızartın.",
+      "Tartar sosu malzemelerini karıştırıp köftelerle birlikte limon dilimleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "İngiltere'de artan balık ve patatesleri değerlendirmek için yapılan, Viktorya döneminden kalma ev yemeğidir."
+  },
+  {
+    "id": "balik-077",
+    "baslik": "Ev Yapımı Balık Çubukları (Fish Finger)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "balık",
+      "pratik"
+    ],
+    "malzemeler": [
+      "500 gr kalın beyaz balık filetosu (morina, mezgit ya da levrek, kılçıksız)",
+      "Tuz, karabiber",
+      "Yarım su bardağı un",
+      "2 adet yumurta (çırpılmış)",
+      "1,5 su bardağı galeta unu ya da panko",
+      "1 çay kaşığı tatlı toz biber",
+      "1 limonun kabuğu rendesi",
+      "Kızartmak için sıvı yağ",
+      "Servis için patates püresi, haşlanmış bezelye ve ketçap ya da tartar sosu"
+    ],
+    "yapilis": [
+      "Balık filetolarını 2 cm genişliğinde ve 8 cm uzunluğunda çubuklar halinde kesin; tuz ve karabiber serpin.",
+      "Galeta ununu toz biber ve limon kabuğuyla karıştırın.",
+      "Balık çubuklarını sırasıyla una, yumurtaya ve galeta ununa bulayın.",
+      "Tavada orta ateşte yağda her yüzünü 2-3 dakika altın rengi olana kadar kızartın (ya da yağlayıp 220 °C fırında 12-15 dakika pişirin).",
+      "Patates püresi, bezelye ve sosla servis edin. Afiyet olsun!"
+    ],
+    "not": "1955'te İngiltere'de piyasaya çıkan ve çocukların balıkla tanışmasını sağlayan donmuş ürünün ev yapımı halidir."
+  },
+  {
+    "id": "balik-078",
+    "baslik": "Cajun Usulü Karartılmış Balık (Blackened Fish)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "balık",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 adet beyaz balık filetosu (levrek, lahos ya da yayın balığı)",
+      "60 gr tereyağı (eritilmiş)",
+      "Cajun baharatı için:",
+      "1 yemek kaşığı tatlı toz biber",
+      "1 çay kaşığı acı toz biber",
+      "1 çay kaşığı sarımsak tozu",
+      "1 çay kaşığı soğan tozu",
+      "1 çay kaşığı kekik ve 1 çay kaşığı fesleğen",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı tuz",
+      "Servis için limon, pilav ve lahana salatası"
+    ],
+    "yapilis": [
+      "Baharat karışımının tüm malzemelerini birleştirin.",
+      "Balık filetolarını kurulayıp eritilmiş tereyağına batırın ve her iki yüzünü baharat karışımına bastırarak kaplayın.",
+      "Döküm tavayı çok yüksek ateşte dumanı tütene kadar 5 dakika ısıtın (havalandırmayı açın).",
+      "Filetoları tavaya koyup her yüzünü 2-3 dakika, baharat kabuğu koyulaşıp kararana ve balık pişene kadar pişirin; pişerken üzerine biraz tereyağı gezdirin.",
+      "Limon, pilav ve lahana salatasıyla hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "1980'lerde New Orleans'lı şef Paul Prudhomme'un ünlendirdiği, baharatların kızgın tavada yanmadan karartılmasına dayanan Cajun tekniğidir."
+  },
+  {
+    "id": "balik-079",
+    "baslik": "Karides Creole (New Orleans Usulü Domatesli Karides)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "600 gr karides (ayıklanmış)",
+      "3 yemek kaşığı tereyağı",
+      "1 adet soğan, 1 adet yeşil biber ve 2 sap kereviz (doğranmış) — 'kutsal üçlü'",
+      "3 diş sarımsak",
+      "400 gr konserve domates",
+      "1 yemek kaşığı domates salçası",
+      "1 su bardağı balık ya da tavuk suyu",
+      "1 çay kaşığı Cajun baharatı ya da tatlı toz biber",
+      "Yarım çay kaşığı kekik ve 1 defne yaprağı",
+      "1 çay kaşığı Worcestershire sosu ve birkaç damla acı sos",
+      "Tuz, karabiber",
+      "Servis için beyaz pilav ve yeşil soğan"
+    ],
+    "yapilis": [
+      "Tereyağında soğan, biber ve kerevizi yumuşayana kadar 8 dakika kavurun; sarımsağı ekleyin.",
+      "Salçayı ekleyip 1 dakika kavurun; domates, et suyu, baharatlar, defne yaprağı, Worcestershire ve acı sosu ekleyin.",
+      "Kısık ateşte 20 dakika sos koyulaşana kadar pişirin.",
+      "Karidesleri ekleyip pembeleşene kadar 3-4 dakika pişirin; tuz ve karabiberi ayarlayın.",
+      "Beyaz pilavın üzerine dökerek yeşil soğan serpip servis edin. Afiyet olsun!"
+    ],
+    "not": "New Orleans'ın Kreol mutfağının domates soslu klasiğidir; soğan, biber ve kerevizden oluşan temel karışıma Louisiana'da 'kutsal üçlü' denir."
+  },
+  {
+    "id": "balik-080",
+    "baslik": "Karides Étouffée (Louisiana Usulü Koyu Soslu Karides)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "600 gr karides (ayıklanmış)",
+      "80 gr tereyağı",
+      "1/4 su bardağı un",
+      "1 adet soğan, 1 adet yeşil biber ve 2 sap kereviz (ince doğranmış)",
+      "3 diş sarımsak",
+      "2 su bardağı karides kabuğu ya da balık suyu",
+      "1 yemek kaşığı Cajun baharatı",
+      "1 çay kaşığı kekik",
+      "1 defne yaprağı",
+      "Birkaç damla acı sos",
+      "3 dal yeşil soğan ve 2 yemek kaşığı maydanoz (kıyılmış)",
+      "Tuz",
+      "Servis için beyaz pilav ve sarımsaklı ekmek"
+    ],
+    "yapilis": [
+      "Tereyağını eritip unu ekleyin ve sürekli karıştırarak fıstık ezmesi renginde bir roux olana kadar 10-12 dakika kavurun.",
+      "Soğan, biber ve kerevizi ekleyip yumuşayana kadar 5 dakika pişirin; sarımsağı katın.",
+      "Et suyunu azar azar çırparak ekleyin; Cajun baharatı, kekik ve defne yaprağıyla 15 dakika koyulaşana kadar pişirin.",
+      "Karidesleri ekleyip 4-5 dakika pişirin; yeşil soğan, maydanoz ve acı sosu katın.",
+      "Pilavın etrafına sosu dökerek sarımsaklı ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Fransızca 'boğulmuş' anlamına gelir; Louisiana'nın Cajun mutfağında deniz ürünlerinin koyu bir sosa gömülmesinden adını alır."
+  },
+  {
+    "id": "balik-081",
+    "baslik": "Karidesli Po' Boy Sandviç",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "500 gr orta boy karides (ayıklanmış)",
+      "1 su bardağı ayran",
+      "1 su bardağı mısır unu ve yarım su bardağı un",
+      "1 yemek kaşığı Cajun baharatı",
+      "Kızartmak için sıvı yağ",
+      "4 adet çıtır baget ekmek (sandviçlik)",
+      "Remoulade sosu için:",
+      "1/2 su bardağı mayonez",
+      "1 yemek kaşığı hardal",
+      "1 yemek kaşığı kıyılmış kornişon turşu",
+      "1 çay kaşığı tatlı toz biber ve birkaç damla acı sos",
+      "Arası için:",
+      "İnce kıyılmış marul, domates dilimleri ve turşu"
+    ],
+    "yapilis": [
+      "Karidesleri ayranla 15 dakika bekletin; remoulade sosu malzemelerini karıştırın.",
+      "Mısır unu, un ve Cajun baharatını karıştırın; karidesleri süzüp bu karışıma bulayın.",
+      "175 °C'deki yağda karidesleri 2-3 dakika, çıtır ve altın rengi olana kadar kızartın.",
+      "Bagetleri uzunlamasına açıp içine bolca remoulade sürün.",
+      "Marul, domates ve turşuyu yerleştirip üzerine sıcak karidesleri doldurarak hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "1929'da New Orleans'taki tramvay grevinde 'zavallı çocuklar'a (poor boys) bedava dağıtılan sandviçlerden adını almıştır."
+  },
+  {
+    "id": "balik-082",
+    "baslik": "Çıtır Mini Karides (Popcorn Shrimp)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü",
+      "pratik"
+    ],
+    "malzemeler": [
+      "500 gr küçük karides (ayıklanmış)",
+      "1 adet yumurta",
+      "Yarım su bardağı süt",
+      "1 su bardağı un",
+      "Yarım su bardağı galeta unu ya da mısır unu",
+      "1 çay kaşığı tatlı toz biber",
+      "1 çay kaşığı sarımsak tozu",
+      "Yarım çay kaşığı acı toz biber",
+      "Tuz, karabiber",
+      "Kızartmak için sıvı yağ",
+      "Servis için kokteyl sos ya da tartar sosu ve limon"
+    ],
+    "yapilis": [
+      "Yumurta ve sütü çırpın.",
+      "Un, galeta unu ve tüm baharatları karıştırın.",
+      "Karidesleri önce yumurtalı süte, sonra un karışımına bulayın; çıtır kaplama için işlemi bir kez daha tekrarlayın.",
+      "180 °C'deki yağda karidesleri gruplar halinde 1,5-2 dakika, altın rengi olana kadar kızartın.",
+      "Kâğıt havluya alıp sıcakken limon ve sosla servis edin. Afiyet olsun!"
+    ],
+    "not": "1970'lerde Amerikan deniz ürünü zincirlerinin patlamış mısır gibi avuç avuç yenen atıştırmalık olarak sunduğu çıtır karidestir."
+  },
+  {
+    "id": "balik-083",
+    "baslik": "Ebi Chili (Japon-Çin Usulü Acı Soslu Karides)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "500 gr büyük karides (ayıklanmış)",
+      "1 yemek kaşığı mısır nişastası ve bir tutam tuz",
+      "2 yemek kaşığı sıvı yağ",
+      "2 diş sarımsak ve 1 tatlı kaşığı zencefil (ince kıyılmış)",
+      "1 dal yeşil soğan (ince kıyılmış)",
+      "1 yemek kaşığı acı fasulye ezmesi (doubanjiang)",
+      "Sosu için:",
+      "4 yemek kaşığı ketçap",
+      "1 yemek kaşığı şeker",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı pirinç sirkesi",
+      "Yarım su bardağı tavuk suyu",
+      "1 çay kaşığı mısır nişastası (1 yemek kaşığı suyla açılmış)",
+      "1 çay kaşığı susam yağı"
+    ],
+    "yapilis": [
+      "Karidesleri nişasta ve tuzla karıştırıp 10 dakika bekletin.",
+      "Wok'ta yağın yarısında karidesleri her yüzü pembeleşene kadar 1-2 dakika pişirip alın.",
+      "Kalan yağda sarımsak, zencefil ve doubanjiang'ı kavurun.",
+      "Ketçap, şeker, soya sosu, sirke ve tavuk suyunu ekleyip kaynatın; nişastalı suyla koyulaştırın.",
+      "Karidesleri ve yeşil soğanı sosa ekleyip çevirin, susam yağı gezdirip pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "1950'lerde Japonya'ya yerleşen Sichuanlı şef Chen Kenmin'in Çin'in acı karidesini Japon damak tadına göre ketçapla uyarladığı yemektir."
+  },
+  {
+    "id": "balik-084",
+    "baslik": "Ballı Cevizli Karides",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "500 gr büyük karides (ayıklanmış)",
+      "Şekerli ceviz için:",
+      "1 su bardağı ceviz içi",
+      "1/2 su bardağı şeker",
+      "1/4 su bardağı su",
+      "Kaplaması için:",
+      "2 adet yumurta akı",
+      "1/2 su bardağı mısır nişastası",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "1/3 su bardağı mayonez",
+      "2 yemek kaşığı bal",
+      "1 yemek kaşığı şekerli yoğunlaştırılmış süt",
+      "1 çay kaşığı limon suyu",
+      "Servis için buharda brokoli ve portakal dilimleri"
+    ],
+    "yapilis": [
+      "Şeker ve suyu kaynatıp cevizleri ekleyin ve şurup koyulaşana kadar 2 dakika pişirin; cevizleri yağlı kâğıda yayıp soğutun.",
+      "Sos malzemelerini çırpın.",
+      "Karidesleri yumurta akına batırıp nişastaya bulayın.",
+      "175 °C'deki yağda karidesleri 2-3 dakika, çıtır ve açık altın rengi olana kadar kızartıp süzün.",
+      "Sıcak karidesleri sosla nazikçe harmanlayıp brokoli ve portakal dilimleri üzerine yerleştirin, şekerli cevizleri serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Hong Kong'da doğup Amerikan-Çin restoranlarında ünlenen, mayonezli ballı sosuyla tatlı-tuzlu bir karides yemeğidir."
+  },
+  {
+    "id": "balik-085",
+    "baslik": "Chingri Malai Köri (Hindistan Cevizli Bengal Karidesi)",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr büyük karides (kabuğu soyulmuş, kuyruğu bırakılmış)",
+      "1 çay kaşığı zerdeçal ve tuz (marinasyon için)",
+      "3 yemek kaşığı sade yağ ya da hardal yağı",
+      "1 çubuk tarçın, 4 kakule, 4 karanfil, 2 defne yaprağı",
+      "1 adet soğan (rendelenmiş)",
+      "1 yemek kaşığı zencefil ezmesi",
+      "1 çay kaşığı kimyon tozu",
+      "1 çay kaşığı kırmızı toz biber",
+      "400 ml hindistan cevizi sütü",
+      "2 adet yeşil acı biber (yarılmış)",
+      "1 çay kaşığı şeker",
+      "Yarım çay kaşığı garam masala",
+      "Tuz",
+      "Servis için beyaz pilav"
+    ],
+    "yapilis": [
+      "Karidesleri zerdeçal ve tuzla ovup yağda her yüzünü 1 dakika kızartıp alın.",
+      "Aynı yağda bütün baharatları kavurup rendelenmiş soğanı ekleyin ve açık altın rengi olana kadar pişirin.",
+      "Zencefil ezmesi, kimyon ve toz biberi ekleyip 1 dakika çevirin.",
+      "Hindistan cevizi sütü, yeşil biber, şeker ve tuzu ekleyip 5 dakika kaynatın; karidesleri ekleyip 3-4 dakika daha pişirin.",
+      "Garam masala serpip beyaz pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Bengal mutfağının düğün ve bayram yemeğidir; adındaki 'malai' kaymak demektir, ama sos aslında hindistan cevizi sütüyle yapılır."
+  },
+  {
+    "id": "balik-086",
+    "baslik": "Hardallı Balık (Shorshe Ilish)",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 dilim yağlı balık (ilish ya da uskumru, palamut)",
+      "1 çay kaşığı zerdeçal ve tuz (marinasyon için)",
+      "Hardal ezmesi için:",
+      "2 yemek kaşığı sarı hardal tohumu",
+      "1 yemek kaşığı siyah hardal tohumu",
+      "2 adet yeşil acı biber",
+      "Bir tutam tuz",
+      "3-4 yemek kaşığı su",
+      "Pişirmek için:",
+      "4 yemek kaşığı hardal yağı ya da sıvı yağ",
+      "Yarım çay kaşığı çörek otu",
+      "1 çay kaşığı zerdeçal",
+      "3 adet yeşil acı biber (yarılmış)",
+      "Servis için beyaz pilav"
+    ],
+    "yapilis": [
+      "Hardal tohumlarını 30 dakika suda bekletip yeşil biber ve tuzla birlikte az suyla pürüzsüz bir ezme haline getirin.",
+      "Balık dilimlerini zerdeçal ve tuzla ovup 10 dakika bekletin.",
+      "Tavada yağı dumanı çıkana kadar ısıtıp ılıtın; çörek otunu çıtlatın.",
+      "Hardal ezmesi, zerdeçal ve 1 su bardağı suyu ekleyip kaynatın; balıkları ve yarılmış biberleri sosa yerleştirin.",
+      "Kapağı kapalı kısık ateşte 8-10 dakika, balıklar pişene kadar pişirin; üzerine biraz çiğ hardal yağı gezdirip pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Bengal'in muson mevsiminde nehirlere dönen ilish (hilsa) balığıyla yapılan en sevilen yemeğidir; keskin hardal sosu onun imzasıdır."
+  },
+  {
+    "id": "balik-087",
+    "baslik": "Machher Jhol (Bengal Usulü Patatesli Balık Yahnisi)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 dilim beyaz etli balık (sazan, levrek ya da lüfer)",
+      "1 çay kaşığı zerdeçal ve tuz",
+      "4 yemek kaşığı hardal yağı ya da sıvı yağ",
+      "2 adet patates (uzunlamasına dilimlenmiş)",
+      "1 adet patlıcan (iri parçalar, isteğe bağlı)",
+      "1 çay kaşığı panch phoron (kimyon, çörek otu, rezene, hardal ve çemen karışımı)",
+      "1 adet domates (doğranmış)",
+      "1 yemek kaşığı zencefil ezmesi",
+      "1 çay kaşığı kimyon tozu ve 1 çay kaşığı kırmızı toz biber",
+      "2 adet yeşil acı biber (yarılmış)",
+      "2 su bardağı sıcak su",
+      "Taze kişniş",
+      "Servis için beyaz pilav"
+    ],
+    "yapilis": [
+      "Balıkları zerdeçal ve tuzla ovup kızgın yağda her yüzünü hafif kızarana kadar kızartıp alın.",
+      "Aynı yağda patates ve patlıcanı hafif renk alana kadar kızartıp alın.",
+      "Panch phoron'u yağda çıtlatıp domates, zencefil ve toz baharatları ekleyin; yağı ayrılana kadar 5 dakika kavurun.",
+      "Sıcak su, patates, patlıcan ve yeşil biberleri ekleyip patatesler yumuşayana kadar 10 dakika pişirin; balıkları ekleyip 5 dakika daha kaynatın.",
+      "Kişniş serpip suyu bol olarak beyaz pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Bengal ve Odisha'nın gündelik 'balık ve pilav' sofrasının vazgeçilmezidir; 'jhol' sulu ve hafif bir sos demektir."
+  },
+  {
+    "id": "balik-088",
+    "baslik": "Fish Molee (Kerala Usulü Hindistan Cevizli Balık)",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr beyaz balık filetosu (levrek, lahos ya da çupra, iri parçalar)",
+      "1 çay kaşığı zerdeçal, yarım çay kaşığı karabiber ve tuz",
+      "1 yemek kaşığı limon suyu",
+      "3 yemek kaşığı hindistan cevizi yağı ya da sıvı yağ",
+      "1 çay kaşığı hardal tanesi ve 10 adet köri yaprağı",
+      "1 adet soğan (ince dilimlenmiş)",
+      "1 parça zencefil (jülyen) ve 3 diş sarımsak (dilimlenmiş)",
+      "3 adet yeşil acı biber (yarılmış)",
+      "400 ml hindistan cevizi sütü",
+      "1 adet domates (halka doğranmış)",
+      "Servis için appam ya da beyaz pilav"
+    ],
+    "yapilis": [
+      "Balıkları zerdeçal, karabiber, tuz ve limon suyuyla 15 dakika marine edip yağda her yüzünü 1 dakika mühürleyip alın.",
+      "Aynı yağda hardal tanesi ve köri yapraklarını çıtlatın; soğan, zencefil, sarımsak ve yeşil biberi renk vermeden yumuşatın.",
+      "Hindistan cevizi sütünün sulu kısmını ekleyip 5 dakika kaynatın.",
+      "Balıkları sosa yerleştirip 5 dakika pişirin; koyu hindistan cevizi sütünü ve domates halkalarını ekleyip kaynatmadan 2 dakika ısıtın.",
+      "Üzerine biraz hindistan cevizi yağı gezdirip appam ya da pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kerala'nın Portekiz etkili hafif ve kremamsı balık yemeğidir; adının İspanyolca-Portekizce 'molho' (sos) sözcüğünden geldiği düşünülür."
+  },
+  {
+    "id": "balik-089",
+    "baslik": "Bacalhau à Brás (Patatesli Yumurtalı Morina)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "portekiz",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr tuzlu kurutulmuş morina (24 saat suda bekletilmiş) ya da taze morina filetosu",
+      "400 gr kibrit doğranmış patates (ya da hazır çıtır kibrit patates)",
+      "2 adet soğan (ince yarım ay doğranmış)",
+      "3 diş sarımsak (ince kıyılmış)",
+      "1/3 su bardağı zeytinyağı",
+      "6 adet yumurta (çırpılmış)",
+      "Kıyılmış maydanoz",
+      "Siyah zeytin",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Morinayı haşlayıp derisini ve kılçıklarını ayıklayarak ince lifler halinde didikleyin.",
+      "Patatesleri kızgın yağda çıtır olana kadar kızartıp süzün.",
+      "Geniş tavada zeytinyağında soğan ve sarımsağı yumuşayıp altın rengi olana kadar kavurun; morinayı ekleyip 3-4 dakika çevirin.",
+      "Patatesleri ekleyip karıştırın; ateşi kısıp çırpılmış yumurtaları dökün ve yumurta kremamsı kalacak şekilde, tam pişmeden hızla karıştırın.",
+      "Maydanoz ve zeytinle süsleyip hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Lizbon'un Bairro Alto semtinde Brás adlı bir meyhanecinin icadı olduğu söylenir; Portekiz'in 'yılın her günü için bir morina tarifi' geleneğinin en sevilenlerindendir."
+  },
+  {
+    "id": "balik-090",
+    "baslik": "Pastéis de Bacalhau (Morina Köftesi)",
+    "porsiyon": 25,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "portekiz",
+      "balık"
+    ],
+    "malzemeler": [
+      "300 gr tuzlu kurutulmuş morina (24 saat suda bekletilmiş) ya da taze morina",
+      "500 gr unlu patates (haşlanıp ezilmiş)",
+      "1 adet küçük soğan (rendelenmiş)",
+      "3 yemek kaşığı kıyılmış maydanoz",
+      "3 adet yumurta",
+      "Bir tutam muskat",
+      "Tuz, karabiber",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Morinayı 10 dakika haşlayıp derisini ve kılçıklarını ayıklayın; bir bezin içinde ovarak çok ince liflere ayırın.",
+      "Patates püresi, morina, soğan, maydanoz, muskat ve karabiberi karıştırın.",
+      "Yumurtaları birer birer ekleyip her seferinde iyice çırparak hafif ve kabarık bir karışım elde edin; tuzunu kontrol edin.",
+      "İki yemek kaşığı yardımıyla karışımdan üç yüzlü oval (quenelle) şekiller verin.",
+      "175 °C'deki yağda çevirerek 3-4 dakika, altın rengi olana kadar kızartın; ılık ya da soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Portekiz'in her kahvesinde ve pastanesinde bulunan morina köftesidir; Lizbon'da 'pastéis', Porto'da 'bolinhos' denir."
+  },
+  {
+    "id": "balik-091",
+    "baslik": "Sarde in Saor (Venedik Usulü Tatlı-Ekşi Sardalya)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "balık"
+    ],
+    "malzemeler": [
+      "600 gr sardalya (ayıklanıp kelebek açılmış)",
+      "Yarım su bardağı un",
+      "Kızartmak için sıvı yağ",
+      "Tuz",
+      "Saor için:",
+      "4 adet beyaz soğan (ince dilimlenmiş)",
+      "4 yemek kaşığı zeytinyağı",
+      "1 su bardağı beyaz üzüm sirkesi",
+      "1 yemek kaşığı şeker",
+      "3 yemek kaşığı kuru üzüm (ılık suda bekletilmiş)",
+      "3 yemek kaşığı çam fıstığı",
+      "2 adet defne yaprağı ve birkaç karabiber tanesi"
+    ],
+    "yapilis": [
+      "Sardalyaları una bulayıp kızgın yağda her yüzünü 1-2 dakika kızartın, tuzlayıp kâğıt havluya alın.",
+      "Zeytinyağında soğanları kısık ateşte 20 dakika, yumuşayıp saydamlaşana kadar renk vermeden pişirin.",
+      "Sirke, şeker, defne ve karabiberi ekleyip 5 dakika kaynatın; kuru üzüm ve çam fıstığını katın.",
+      "Bir kâseye sardalya ve soğanlı sosu kat kat dizin; en üstte soğan olsun.",
+      "Üzerini kapatıp buzdolabında en az 24 saat bekletin ve oda sıcaklığında servis edin. Afiyet olsun!"
+    ],
+    "not": "Venedik denizcilerinin balığı uzun yolculuklarda saklamak için sirkeli soğanda bekletme yöntemidir; Türk mutfağındaki 'balık pilakisi' ve 'sirkeli' hazırlıklarına benzer."
+  },
+  {
+    "id": "balik-092",
+    "baslik": "Brodetto (Adriyatik Balık Yahnisi)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "balık"
+    ],
+    "malzemeler": [
+      "1,5 kg karışık balık ve deniz ürünü (iskorpit, kırlangıç, kalamar, karides, midye)",
+      "1/2 su bardağı zeytinyağı",
+      "1 adet soğan (ince doğranmış)",
+      "4 diş sarımsak",
+      "1 adet acı biber",
+      "3 yemek kaşığı beyaz üzüm sirkesi",
+      "500 gr domates püresi",
+      "1 su bardağı balık suyu",
+      "1 demet maydanoz (kıyılmış)",
+      "Tuz, karabiber",
+      "Servis için kızarmış ekmek dilimleri"
+    ],
+    "yapilis": [
+      "Geniş, sığ bir tencerede zeytinyağında soğan, sarımsak ve acı biberi yumuşatın.",
+      "Kalamarları ekleyip 5 dakika pişirin; sirkeyi ekleyip buharlaştırın.",
+      "Domates püresi ve balık suyunu ekleyip 15 dakika pişirin.",
+      "Balıkları pişme sürelerine göre kat kat yerleştirin (önce kalın etli balıklar, sonra ince filetolar, en son karides ve midye); tencereyi sallayarak karıştırın ve kapağı kapalı 15 dakika pişirin.",
+      "Maydanoz serpip kızarmış ekmeklerin üzerine dökerek servis edin. Afiyet olsun!"
+    ],
+    "not": "İtalya'nın Adriyatik kıyısındaki balıkçıların satamadıkları küçük balıklarla yaptığı yahnidir; Ancona'da tam 13 çeşit balıkla pişirilmesi gelenektir."
+  },
+  {
+    "id": "balik-093",
+    "baslik": "Galiçya Usulü Ahtapot (Pulpo a Feira)",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,5 kg ahtapot (dondurulup çözdürülmüş)",
+      "1 adet soğan",
+      "4 adet orta boy patates (kabuklu)",
+      "1/3 su bardağı sızma zeytinyağı",
+      "1 yemek kaşığı tatlı füme kırmızı toz biber (pimenton)",
+      "1 çay kaşığı acı toz biber",
+      "İri deniz tuzu"
+    ],
+    "yapilis": [
+      "Büyük bir tencerede suyu soğanla kaynatın; ahtapotu başından tutup üç kez kaynar suya daldırıp çıkararak kollarının kıvrılmasını sağlayın.",
+      "Ahtapotu suya bırakıp kısık ateşte 40-50 dakika, çatal kolayca girene kadar pişirin; ocağı kapatıp 15 dakika suyunda bekletin.",
+      "Patatesleri ahtapotun suyunda 20-25 dakika haşlayın; kabuklarını soyup kalın dilimler kesin.",
+      "Ahtapot kollarını makasla 1 cm kalınlıkta halkalara kesin.",
+      "Ahşap tabağa patatesleri, üzerine ahtapotu dizin; iri tuz, iki çeşit toz biber ve bolca zeytinyağı gezdirerek sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Galiçya'nın panayırlarında (feira) bakır kazanlarda pişirilip ahşap tabaklarda satılan ahtapottur."
+  },
+  {
+    "id": "balik-094",
+    "baslik": "Bacalao al Pil Pil (Sarımsaklı Bask Morinası)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet derili morina filetosu (tuzu alınmış ya da taze)",
+      "1 su bardağı sızma zeytinyağı",
+      "6 diş sarımsak (ince dilimlenmiş)",
+      "1-2 adet kuru acı biber (guindilla, halka doğranmış)",
+      "Tuz",
+      "Servis için kıyılmış maydanoz ve ekmek"
+    ],
+    "yapilis": [
+      "Toprak bir güveçte zeytinyağını kısık ateşte ısıtıp sarımsak ve biberi altın rengi olana kadar kızartıp yağdan alın.",
+      "Yağı biraz ılıtıp morina filetolarını derisi yukarı bakacak şekilde yerleştirin ve çok kısık ateşte 5-6 dakika pişirin; çevirip 3-4 dakika daha pişirin.",
+      "Balıkları tabağa alın; yağı ılıtın.",
+      "Güveci dairesel hareketlerle sallayarak (ya da süzgeçle karıştırarak) balığın bıraktığı jelatinin yağla birleşip koyu, sarımsı bir emülsiyon sos oluşturmasını sağlayın.",
+      "Balıkları sosa geri koyup üzerine sarımsak ve biberleri serpin; maydanozla ekmek eşliğinde servis edin. Afiyet olsun!"
+    ],
+    "not": "Bilbao'nun ünlü yemeğidir; adı yağın içinde pişerken çıkan 'pil pil' sesinden gelir. Sos yalnızca balığın jelatini ve zeytinyağıyla bağlanır."
+  },
+  {
+    "id": "balik-095",
+    "baslik": "Marmitako (Bask Usulü Ton Balıklı Patates Yahnisi)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr taze ton balığı ya da palamut (iri küp)",
+      "1 kg patates (kırılarak doğranmış)",
+      "1 adet soğan ve 1 adet yeşil biber (doğranmış)",
+      "1 adet kırmızı kapya biber (doğranmış)",
+      "3 diş sarımsak",
+      "1 adet domates (rendelenmiş)",
+      "1 yemek kaşığı közlenmiş kırmızı biber ezmesi ya da tatlı toz biber",
+      "4 yemek kaşığı zeytinyağı",
+      "1 litre balık suyu",
+      "Tuz",
+      "Kıyılmış maydanoz"
+    ],
+    "yapilis": [
+      "Zeytinyağında soğan, biberler ve sarımsağı yumuşayana kadar 10 dakika kavurun.",
+      "Domates ve biber ezmesini ekleyip 3 dakika pişirin.",
+      "Patatesleri bıçakla kırarak (tam kesmeden) doğrayıp ekleyin; nişastalarını salsın diye 2 dakika çevirin.",
+      "Balık suyunu ekleyip patatesler yumuşayana ve suyu koyulaşana kadar 20-25 dakika pişirin.",
+      "Ocağı kapatıp tuzlanmış balık küplerini ekleyin, kapağı kapatıp 5 dakika sıcakta pişmeye bırakın ve maydanoz serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Bask balıkçılarının ton balığı avı sırasında teknede, 'marmita' denen kazanda pişirdiği yemektir."
+  },
+  {
+    "id": "balik-096",
+    "baslik": "Kibbeling (Hollanda Usulü Çıtır Balık Lokmaları)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "hollanda",
+      "balık"
+    ],
+    "malzemeler": [
+      "600 gr beyaz balık filetosu (morina ya da mezgit, lokma büyüklüğünde)",
+      "Hamuru için:",
+      "1 su bardağı un",
+      "1 adet yumurta",
+      "3/4 su bardağı soğuk maden suyu",
+      "1 çay kaşığı kabartma tozu",
+      "1 çay kaşığı balık baharatı ya da tatlı toz biber, yarım çay kaşığı sarımsak tozu",
+      "Tuz, karabiber",
+      "Kızartmak için sıvı yağ",
+      "Remoulade ya da sarımsaklı sos ve limon dilimleri"
+    ],
+    "yapilis": [
+      "Balık parçalarını tuz ve karabiberle tatlandırın.",
+      "Un, kabartma tozu, baharatlar, yumurta ve soğuk maden suyunu topak kalmayacak şekilde çırpıp akışkan bir hamur hazırlayın.",
+      "Balık parçalarını hamura batırıp fazlasını süzün.",
+      "180 °C'deki yağda parçaları gruplar halinde 3-4 dakika, altın rengi ve çıtır olana kadar kızartın.",
+      "Kâğıt külahlarda sarımsaklı ya da remoulade sosu ve limonla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Hollanda pazarlarının balık tezgâhlarında satılan çıtır balık lokmalarıdır; eskiden morinanın yanak etleriyle yapılırdı."
+  },
+  {
+    "id": "balik-097",
+    "baslik": "Jansson'un Ayartması (Hamsili Patates Graten)",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "isveç",
+      "balık",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg patates (kibrit doğranmış)",
+      "2 adet soğan (ince yarım ay doğranmış)",
+      "1 kutu (125 gr) baharatlı hamsi ya da çaça filetosu (suyu ayrılmış)",
+      "50 gr tereyağı",
+      "300 ml krema",
+      "100 ml süt",
+      "Karabiber",
+      "Üzeri için 2 yemek kaşığı galeta unu (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Soğanları yarım tereyağında yumuşayana kadar renk vermeden 10 dakika kavurun.",
+      "Yağlanmış fırın kabına patateslerin yarısını yayın; üzerine soğanları ve hamsi filetolarını dizin, kalan patatesle kapatın.",
+      "Krema, süt ve hamsi konservesinin suyunu karıştırıp patateslerin üzerine dökün; karabiber serpin.",
+      "Kalan tereyağını küçük parçalar halinde üzerine dağıtıp isterseniz galeta unu serpin.",
+      "200 °C fırında 50-60 dakika, patatesler yumuşayıp üstü altın rengi olana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "İsveç'in Noel ve yaz ortası sofralarının vazgeçilmez gratenidir; adını yemeğe dayanamayan dindar bir adam ya da 20. yüzyıl başının bir opera sanatçısından aldığı anlatılır."
+  },
+  {
+    "id": "balik-098",
+    "baslik": "Gefilte Balık (Haşlanmış Balık Köftesi)",
+    "porsiyon": 8,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "yahudi mutfağı",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg beyaz etli balık filetosu (sazan, levrek, mezgit karışımı)",
+      "2 adet soğan (rendelenmiş)",
+      "2 adet yumurta",
+      "3 yemek kaşığı matzo unu ya da galeta unu",
+      "1 yemek kaşığı şeker",
+      "Tuz, beyaz karabiber",
+      "Haşlama suyu için:",
+      "Balık kemik ve başları (varsa)",
+      "2 adet soğan (dilimlenmiş)",
+      "3 adet havuç (halka doğranmış)",
+      "1 yemek kaşığı şeker ve tuz",
+      "Servis için kırmızı yaban turpu sosu (chrain) ve havuç dilimleri"
+    ],
+    "yapilis": [
+      "Balık kemikleri, soğan, havuç, şeker, tuz ve 2 litre suyu kaynatıp 30 dakika pişirin; kemikleri çıkarın.",
+      "Balık filetolarını kıyma makinesinden geçirip rendelenmiş soğan, yumurta, matzo unu, şeker, tuz ve karabiberle 5 dakika yoğurarak hafif bir karışım elde edin.",
+      "Islak ellerle karışımdan oval köfteler yapın.",
+      "Köfteleri hafif kaynayan suya bırakıp kapağı aralık 1 saat pişirin.",
+      "Köfteleri havuçlarla birlikte soğutun; üzerine birer havuç dilimi koyup yaban turpu sosuyla soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Aşkenaz Yahudilerinin Şabat ve Hamursuz Bayramı yemeğidir; adı Yidişçe 'doldurulmuş balık' demektir, eskiden harç balığın derisine doldurulurdu."
+  },
+  {
+    "id": "balik-099",
+    "baslik": "Batı Gölü Usulü Sirkeli Balık",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "balık"
+    ],
+    "malzemeler": [
+      "1 adet bütün sazan ya da levrek (yaklaşık 800 gr, temizlenmiş)",
+      "1 parça zencefil (dilimlenmiş)",
+      "3 dal yeşil soğan",
+      "Sosu için:",
+      "4 yemek kaşığı siyah sirke ya da üzüm sirkesi",
+      "3 yemek kaşığı soya sosu",
+      "3 yemek kaşığı şeker",
+      "1 su bardağı balık haşlama suyu",
+      "1 yemek kaşığı mısır nişastası (2 yemek kaşığı suyla açılmış)",
+      "1 tatlı kaşığı ince jülyen zencefil"
+    ],
+    "yapilis": [
+      "Balığı sırtından ikiye açıp (başı birleşik kalacak şekilde) yassılaştırın.",
+      "Geniş tencerede suyu zencefil ve yeşil soğanla kaynatın; balığı ekleyip ocağı kısarak 4-5 dakika, kapağı kapalı haşlayın.",
+      "Balığı kevgirle dikkatlice servis tabağına alın ve 1 su bardağı haşlama suyunu ayırın.",
+      "Haşlama suyunu sirke, soya sosu ve şekerle kaynatıp nişastalı suyla koyulaştırarak parlak, kahverengi bir sos yapın.",
+      "Sosu balığın üzerine dökün, jülyen zencefil serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Hangzhou'daki Batı Gölü'nün Song hanedanından kalma ünlü yemeğidir; balık kızartılmadan sadece haşlanır ve tatlı-ekşi sosla sunulur."
+  },
+  {
+    "id": "balik-100",
+    "baslik": "Otak-otak (Yaprakta Izgara Balık Ezmesi)",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "malezya",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr beyaz balık filetosu (uskumru ya da mezgit)",
+      "200 ml koyu hindistan cevizi sütü",
+      "1 adet yumurta",
+      "2 yemek kaşığı tapyoka ya da mısır nişastası",
+      "Baharat ezmesi için:",
+      "5 adet arpacık soğan ve 3 diş sarımsak",
+      "4 adet kurutulmuş kırmızı biber (ıslatılmış)",
+      "1 adet limon otu",
+      "1 çay kaşığı zerdeçal",
+      "1 parça galangal ya da zencefil",
+      "1 yemek kaşığı şeker ve tuz",
+      "4 adet misket limonu yaprağı (ince kıyılmış)",
+      "Sarmak için muz yaprağı (yumuşatılmış) ve kürdan"
+    ],
+    "yapilis": [
+      "Baharat ezmesi malzemelerini pürüzsüz bir macun haline getirip 2 yemek kaşığı yağda 3 dakika kavurun ve soğutun.",
+      "Balığı robotta ezip baharat ezmesi, hindistan cevizi sütü, yumurta, nişasta, şeker, tuz ve limon yapraklarıyla yapışkan bir hamur olana kadar karıştırın.",
+      "Muz yapraklarını 20x10 cm kesip her birinin ortasına 2 yemek kaşığı karışım yayın.",
+      "Yaprağı uzunlamasına katlayıp iki ucunu kürdanla tutturun.",
+      "Paketleri ızgarada ya da kuru tavada her yüzünü 4-5 dakika, yapraklar kararıp içi pişene kadar pişirin; yaprağı açarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Malezya, Singapur ve Endonezya'nın gece pazarlarında közde pişirilen, muz yaprağına sarılı baharatlı balık ezmesidir."
+  },
+  {
+    "id": "balik-101",
+    "baslik": "Pepes Ikan (Muz Yaprağında Baharatlı Balık)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet porsiyonluk balık (tilapia, çupra ya da levrek) ya da 600 gr fileto",
+      "1 adet limonun suyu ve tuz",
+      "Baharat ezmesi için:",
+      "6 arpacık soğan ve 4 diş sarımsak",
+      "4 adet kırmızı acı biber",
+      "1 parça zerdeçal ve 1 parça zencefil",
+      "4 adet kemiri ya da makademya cevizi",
+      "1 adet domates",
+      "1 çay kaşığı şeker ve tuz",
+      "Ayrıca:",
+      "2 adet limon otu (ikiye bölünmüş)",
+      "6 adet misket limonu yaprağı",
+      "1 avuç fesleğen yaprağı",
+      "Sarmak için muz yaprağı (ya da yağlı kâğıt ve folyo)"
+    ],
+    "yapilis": [
+      "Balıkları limon suyu ve tuzla ovup 15 dakika bekletin.",
+      "Baharat ezmesi malzemelerini robotta kaba bir macun haline getirin.",
+      "Her muz yaprağının ortasına biraz fesleğen, limon otu ve limon yaprağı koyup üzerine balığı yerleştirin; baharat ezmesini balığın her yanına bolca sürün.",
+      "Yaprakları paket gibi katlayıp uçlarını kürdanla tutturun.",
+      "Paketleri buharda 30 dakika pişirin, ardından ızgarada her yüzünü 5 dakika közleyerek isli aroma verin; paketleri açarak pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Sundaların (Batı Cava) muz yaprağında buharda pişirme yöntemidir; balık, tavuk, tofu ve mantarla da yapılır."
+  },
+  {
+    "id": "balik-102",
+    "baslik": "Asam Pedas (Ekşi Acı Balık Yahnisi)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "malezya",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr balık (uskumru, palamut ya da kırlangıç, dilimlenmiş)",
+      "3 yemek kaşığı sıvı yağ",
+      "2 yemek kaşığı demirhindi ezmesi (1 su bardağı suda açılmış)",
+      "2 adet domates (dilimlenmiş)",
+      "1 adet patlıcan ya da 8 adet bamya",
+      "1 adet limon otu (ezilmiş)",
+      "Bir avuç Vietnam nanesi ya da taze nane",
+      "Baharat ezmesi için:",
+      "8 adet kuru kırmızı biber (ıslatılmış)",
+      "6 arpacık soğan ve 3 diş sarımsak",
+      "1 parça zencefil ve 1 parça galangal",
+      "1 çay kaşığı zerdeçal",
+      "1 yemek kaşığı şeker ve tuz",
+      "Servis için beyaz pilav"
+    ],
+    "yapilis": [
+      "Baharat ezmesi malzemelerini pürüzsüz bir macun haline getirin.",
+      "Yağda ezmeyi ve limon otunu yağ ayrılana kadar 8-10 dakika kavurun.",
+      "Demirhindi suyunu ve 1 su bardağı daha su ekleyip kaynatın; şeker ve tuzla tatlandırın.",
+      "Patlıcan ya da bamyayı ekleyip 5 dakika pişirin; balık, domates ve naneyi ekleyip balık pişene kadar 8-10 dakika kaynatın.",
+      "Ekşi ve acı sosuyla birlikte beyaz pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Malayca 'ekşi-acı' demektir; Malakka'nın Minangkabau ve Malay mutfaklarının buluştuğu balık yahnisidir."
+  },
+  {
+    "id": "balik-103",
+    "baslik": "Hor Mok (Buharda Balık Körisi)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "tay",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr beyaz balık filetosu (ince dilimlenmiş)",
+      "400 ml hindistan cevizi sütü (2 yemek kaşığı koyu kısmı ayrılmış)",
+      "2 yemek kaşığı kırmızı köri ezmesi",
+      "1 adet yumurta",
+      "1 yemek kaşığı balık sosu",
+      "1 çay kaşığı şeker",
+      "4 adet misket limonu yaprağı (ince kıyılmış)",
+      "1 avuç Tay fesleğeni ya da fesleğen yaprağı",
+      "1 su bardağı ince kıyılmış Çin lahanası",
+      "Üzeri için:",
+      "1 çay kaşığı pirinç unu ya da nişasta",
+      "1 adet kırmızı biber (ince şerit)",
+      "Kişniş yaprağı",
+      "Pişirmek için muz yaprağından kâseler ya da küçük porselen kaplar"
+    ],
+    "yapilis": [
+      "Köri ezmesini hindistan cevizi sütünün yarısıyla pürüzsüz olana kadar çırpın; yumurta, balık sosu, şeker ve limon yapraklarını ekleyin.",
+      "Kalan hindistan cevizi sütünü azar azar ekleyerek karışımı tek yönde 5 dakika çırpıp kremamsı yapın; balık dilimlerini katın.",
+      "Muz yaprağı kâselerin ya da porselen kapların dibine lahana ve fesleğen yerleştirip balıklı karışımı üzerine paylaştırın.",
+      "Buharda 15-20 dakika, karışım muhallebi gibi tutana kadar pişirin.",
+      "Ayırdığınız koyu hindistan cevizi sütünü pirinç unuyla ısıtıp her kabın üzerine bir kaşık koyun; biber şeridi ve kişniş yaprağıyla süsleyip servis edin. Afiyet olsun!"
+    ],
+    "not": "Tay saray mutfağından gelen, köri aromalı balık muhallebisi gibi buharda pişen zarif bir yemektir."
+  },
+  {
+    "id": "balik-104",
+    "baslik": "Cha Ca (Zerdeçallı Dereotlu Hanoi Balığı)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "vietnam",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr beyaz etli balık filetosu (yayın, levrek ya da fener, iri parçalar)",
+      "Marinasyonu için:",
+      "1 yemek kaşığı zerdeçal",
+      "1 yemek kaşığı rendelenmiş galangal ya da zencefil",
+      "2 yemek kaşığı balık sosu",
+      "1 yemek kaşığı şeker",
+      "2 adet arpacık soğan (rendelenmiş)",
+      "Pişirmek için:",
+      "4 yemek kaşığı sıvı yağ",
+      "2 demet dereotu (dalları uzun kesilmiş)",
+      "1 demet yeşil soğan (uzun kesilmiş)",
+      "Servis için:",
+      "İnce pirinç eriştesi (haşlanmış)",
+      "Kavrulmuş yer fıstığı",
+      "Taze otlar (nane, kişniş) ve nuoc cham sosu (balık sosu, limon, şeker, sarımsak, acı biber)"
+    ],
+    "yapilis": [
+      "Balık parçalarını marinasyon malzemeleriyle karıştırıp en az 1 saat bekletin.",
+      "Balıkları ızgarada ya da tavada her yüzü hafif kızarana kadar kısaca pişirin.",
+      "Geniş bir tavada yağı ısıtıp balıkları ekleyin, her yüzünü altın rengi olana kadar kızartın.",
+      "Dereotu ve yeşil soğanı balıkların üzerine yığıp sadece solana kadar 30 saniye çevirin.",
+      "Tavayı masaya getirip balıkları erişte, fıstık, taze otlar ve nuoc cham sosuyla kâselerde birleştirerek yiyin. Afiyet olsun!"
+    ],
+    "not": "Hanoi'de 130 yılı aşkın süredir aynı sokakta yalnızca bu yemeği yapan Lã Vọng ailesinin restoranından adını alır; sokağın adı bile 'Chả Cá'dır."
+  },
+  {
+    "id": "balik-105",
+    "baslik": "Kinilaw (Filipin Usulü Sirkeli Çiğ Balık)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "filipin",
+      "balık",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr çok taze ton balığı ya da levrek filetosu (küçük küp)",
+      "3/4 su bardağı hindistan cevizi sirkesi ya da elma sirkesi",
+      "1 adet misket limonu suyu (ya da kalamansi)",
+      "1 adet kırmızı soğan (ince dilimlenmiş)",
+      "1 parça zencefil (ince jülyen)",
+      "1 adet salatalık (küçük küp)",
+      "2 adet kırmızı acı biber (ince doğranmış)",
+      "1/3 su bardağı hindistan cevizi sütü (isteğe bağlı)",
+      "Tuz ve karabiber",
+      "Servis için misket limonu dilimleri"
+    ],
+    "yapilis": [
+      "Balık küplerini yarım su bardağı sirkeyle yıkayıp süzün (bu ilk sirke atılır).",
+      "Balığı kalan sirke ve limon suyuyla karıştırıp buzdolabında 15 dakika bekletin; dışı beyazlaşmalı.",
+      "Soğan, zencefil, salatalık ve acı biberi ekleyin.",
+      "İsterseniz hindistan cevizi sütünü ekleyip tuz ve karabiberle tatlandırın.",
+      "Hemen soğuk olarak, istenirse hindistan cevizi kabuğunda ve limon dilimleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Filipinler'in bin yılı aşkın bir geçmişe sahip sirkeli balık yemeğidir; Peru'nun ceviche'sinin uzak akrabası sayılır. Çok taze balık kullanılmalıdır."
   }
 ]

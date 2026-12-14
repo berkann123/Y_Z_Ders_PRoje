@@ -108,16 +108,21 @@ with st.sidebar:
         counts = {c.name: sum(r["cat"] == c.name for r in recipes) for c in CATEGORIES}
         cat = st.selectbox("Kategori", ["Hepsi", *counts],
                            format_func=lambda c: f"Hepsi ({len(recipes)})" if c == "Hepsi" else f"{c} ({counts[c]})")
-        show = st.radio("Göster", ["Hepsi", "Fotoğraflı", "Fotoğrafsız"], horizontal=True)
+        show = st.radio("Göster", ["Hepsi", "Fotoğraflı", "Temsili", "Fotoğrafsız"], horizontal=True,
+                        help="Temsili: aynı yemeğin fotoğrafı bulunamadı, benzer bir yemeğin fotoğrafı kullanılıyor.")
         query = st.text_input("Ara (tarif adı ya da kod)")
 
 st.title("🖼️ Fotoğraf kontrolü")
 with_photo = sum(r["id"] in mapping or r["id"] in own_ids for r in recipes)
-m1, m2, m3, m4 = st.columns(4)
+# Temsili: aynı yemeğin fotoğrafı yok, benzer yemeğin fotoğrafı kullanılıyor (kendi fotoğrafın varsa o gösterilir)
+representative = {r["id"] for r in recipes
+                  if mapping.get(r["id"], {}).get("temsili") and r["id"] not in own_ids}
+m1, m2, m3, m4, m5 = st.columns(5)
 m1.metric("Tarif", len(recipes))
 m2.metric("Arşiv fotoğrafı", sum(r["id"] in mapping and r["id"] not in own_ids for r in recipes))
-m3.metric("Kendi fotoğrafın", len(own_ids))
-m4.metric("Fotoğrafsız", len(recipes) - with_photo)
+m3.metric("Temsili", len(representative))
+m4.metric("Kendi fotoğrafın", len(own_ids))
+m5.metric("Fotoğrafsız", len(recipes) - with_photo)
 
 if view != "Tarifler":
     st.caption("Wikimedia Commons'tan alınmış ücretsiz lisanslı fotoğraflar ve onları kullanan tarifler.")
@@ -135,11 +140,19 @@ if view != "Tarifler":
     st.stop()
 
 st.caption("Yanlış fotoğrafı açılır listeden değiştir ya da **— Fotoğraf yok —** seç; değişiklik anında "
-           "kaydedilir. 📤 ile tarife kendi fotoğrafını yükleyebilirsin; kendi fotoğrafın arşivden önce gelir.")
+           "kaydedilir. 📤 ile tarife kendi fotoğrafını yükleyebilirsin; kendi fotoğrafın arşivden önce gelir. "
+           "Listeden elle seçtiğin fotoğraf artık temsili sayılmaz.")
+
+
+def visible(r: dict) -> bool:
+    """Sol menüdeki "Göster" seçimine uyuyor mu?"""
+    has_photo = r["id"] in mapping or r["id"] in own_ids
+    return {"Hepsi": True, "Fotoğraflı": has_photo, "Temsili": r["id"] in representative,
+            "Fotoğrafsız": not has_photo}[show]
+
 
 shown = [r for r in recipes
-         if (cat == "Hepsi" or r["cat"] == cat)
-         and (show == "Hepsi" or (show == "Fotoğraflı") == (r["id"] in mapping or r["id"] in own_ids))
+         if (cat == "Hepsi" or r["cat"] == cat) and visible(r)
          and (not query.strip() or tr_lower(query.strip()) in tr_lower(f"{r['title']} {r['id']}"))]
 if not shown:
     st.info("Bu filtrelerle tarif yok.")
@@ -167,7 +180,8 @@ for start in range(0, len(chunk), COLS):
             else:
                 placeholder(r["emoji"])
             st.markdown(f"**{title}**")
-            st.caption(f"`{rid}` · {r['cat']}" + ("  ·  📷 kendi fotoğrafın" if own else ""))
+            st.caption(f"`{rid}` · {r['cat']}" + ("  ·  📷 kendi fotoğrafın" if own else "")
+                       + ("  ·  🔁 temsili" if rid in representative else ""))
             st.selectbox("Arşiv fotoğrafı", options, key=f"sel_{rid}",
                          index=options.index(current) if current in options else 0,
                          format_func=lambda f: f if f == NONE else Path(f).stem,

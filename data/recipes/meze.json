@@ -130,7 +130,8 @@
     "porsiyon": 6,
     "sure_dk": 30,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "6 çay bardağı köftelik bulgur",
@@ -158,7 +159,8 @@
     "porsiyon": 4,
     "sure_dk": 45,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "1 su bardağı pilavlık bulgur",
@@ -271,7 +273,8 @@
     "porsiyon": 6,
     "sure_dk": 40,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "1 su bardağı yeşil mercimek",
@@ -342,7 +345,8 @@
     "sure_dk": 50,
     "etiketler": [
       "vejetaryen",
-      "vegan"
+      "vegan",
+      "yöresel"
     ],
     "malzemeler": [
       "4 su bardağı ince bulgur (kırmızı, çiğ köftelik)",
@@ -516,7 +520,8 @@
     "sure_dk": 50,
     "etiketler": [
       "vejetaryen",
-      "vegan"
+      "vegan",
+      "yöresel"
     ],
     "malzemeler": [
       "1 kg patlıcan",
@@ -648,7 +653,8 @@
     "sure_dk": 15,
     "etiketler": [
       "vejetaryen",
-      "vegan"
+      "vegan",
+      "yöresel"
     ],
     "malzemeler": [
       "3 adet domates",
@@ -1508,7 +1514,8 @@
     "porsiyon": 4,
     "sure_dk": 45,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "yöresel"
     ],
     "malzemeler": [
       "3 adet orta boy patlıcan",
@@ -1782,5 +1789,2171 @@
       "Avokadonun kabuğunu soyup küçük küpler halinde doğrayın. Kırmızı soğanı, yeşil soğanı ve maydanozu ince ince kıyın. Közlenmiş kırmızı biberi küp küp doğrayın.",
       "Kinoayı ve doğradığınız malzemeleri bir kapta birleştirin. Tuz serpin; limon suyunu, nar ekşisini ve zeytinyağını gezdirip iyice karıştırın. Afiyet olsun!"
     ]
+  },
+  {
+    "id": "meze-062",
+    "baslik": "Antalya Usulü Tahinli Piyaz",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 su bardağı haşlanmış kuru fasulye",
+      "Sosu için:",
+      "4 yemek kaşığı tahin",
+      "1 adet limon",
+      "1 yemek kaşığı sirke",
+      "2 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "Yarım su bardağı soğuk su",
+      "Tuz",
+      "Üzeri için:",
+      "1 adet kuru soğan",
+      "Yarım demet maydanoz",
+      "2 adet haşlanmış yumurta",
+      "1 adet domates",
+      "Pul biber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Tahini limon suyu, sirke ve ezilmiş sarımsakla çırpın; koyulaşınca soğuk suyu azar azar ekleyerek akışkan bir tarator sosu elde edin. Zeytinyağı ve tuzu ekleyin.",
+      "Soğanı piyazlık doğrayıp tuzla ovun ve yıkayın; maydanozu kıyın.",
+      "Fasulyeleri servis tabağına alın, sosun büyük kısmını üzerine dökün ve hafifçe karıştırın.",
+      "Üzerine soğan, maydanoz, dilimlenmiş yumurta ve domates dizin; kalan sosu gezdirip pul biber serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Antalya yöresine aittir; sosunda tahin kullanılmasıyla diğer piyazlardan ayrılır. \"Antalya Piyazı\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "meze-063",
+    "baslik": "Humus",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı haşlanmış nohut (kabukları soyulmuş)",
+      "Yarım su bardağı tahin",
+      "1 adet limonun suyu",
+      "2 diş sarımsak",
+      "1 çay kaşığı kimyon",
+      "4 yemek kaşığı nohut haşlama suyu",
+      "3 yemek kaşığı zeytinyağı",
+      "Tuz",
+      "Üzeri için toz kırmızı biber"
+    ],
+    "yapilis": [
+      "Sıcak nohutları, sarımsağı ve limon suyunu mutfak robotunda ezin.",
+      "Tahini, kimyonu ve tuzu ekleyip çalıştırmaya devam edin.",
+      "Nohut suyunu kaşık kaşık ekleyerek pürüzsüz ve krem gibi bir kıvam elde edin.",
+      "Humusu servis tabağına alıp kaşığın arkasıyla ortasını çukurlaştırın.",
+      "Zeytinyağı gezdirip kırmızı biber serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Nohut ve tahine limon, sarımsak ve kimyon eklenerek yapılan bir Orta Doğu mezesidir; adı Arapçada nohut anlamına gelir. Türkiye'de özellikle Hatay, Adana ve Gaziantep sofralarında yaygındır."
+  },
+  {
+    "id": "meze-064",
+    "baslik": "Fava",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı kabuksuz kuru bakla",
+      "1 adet soğan",
+      "1 tatlı kaşığı toz şeker",
+      "Yarım su bardağı zeytinyağı",
+      "1 adet limonun suyu",
+      "Yarım demet dereotu",
+      "Tuz",
+      "Üzeri için kırmızı soğan"
+    ],
+    "yapilis": [
+      "Baklaları bir gece suda bekletip süzün.",
+      "Doğranmış soğanı zeytinyağının yarısıyla hafifçe kavurun, baklaları ve üzerini geçecek kadar suyu ekleyin.",
+      "Baklalar dağılana kadar kısık ateşte 40 dakika pişirin, şeker ve tuzu ekleyin.",
+      "Blenderdan geçirip kalan zeytinyağı ve limon suyuyla karıştırın, ıslatılmış kaba dökün.",
+      "Buzdolabında 3-4 saat dinlendirip ters çevirin, dereotu ve kırmızı soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuru baklanın kabukları soyulduktan sonra zeytinyağıyla ezilerek yapılan bir mezedir; bugün Türkiye'de fava denince bu bakla ezmesi anlaşılır."
+  },
+  {
+    "id": "meze-065",
+    "baslik": "Şanlıurfa Bostanası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 adet domates",
+      "2 adet salatalık",
+      "2 adet sivri biber",
+      "1 adet kuru soğan",
+      "Yarım demet maydanoz",
+      "1 avuç semizotu",
+      "3 yemek kaşığı nar ekşisi",
+      "1 adet limonun suyu",
+      "1 tatlı kaşığı isot",
+      "Tuz",
+      "1 su bardağı soğuk su"
+    ],
+    "yapilis": [
+      "Domates, salatalık, biber ve soğanı çok ince küp küp doğrayın.",
+      "Maydanozu ve semizotunu ince kıyın.",
+      "Tüm malzemeleri derin bir kaba alın.",
+      "Nar ekşisi, limon suyu, isot, tuz ve soğuk suyu ekleyip karıştırın.",
+      "Buzdolabında 15 dakika dinlendirip soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Şanlıurfa mutfağına özgü, coğrafi işaretli, sulu bir salatadır; adı Farsça bostan kelimesinden gelir. Geleneksel hâlinde yağ kullanılmaz; sıra gecelerinde çiğ köftenin yanında sunulur."
+  },
+  {
+    "id": "meze-066",
+    "baslik": "Lor Köftesi",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "300 gr lor peyniri",
+      "2 adet yumurta",
+      "Yarım demet maydanoz",
+      "4 yemek kaşığı un",
+      "Tuz",
+      "Kızartmak için 3 yemek kaşığı tereyağı"
+    ],
+    "yapilis": [
+      "Loru bir kapta çatalla ezin.",
+      "Yumurtaları, ince kıyılmış maydanozu, unu ve tuzu ekleyip yoğurun.",
+      "Harçtan ceviz büyüklüğünde parçalar alıp yassı köfteler yapın.",
+      "Tereyağını tavada eritip köftelerin her iki yüzünü kızarana kadar pişirin.",
+      "Sıcak ya da ılık olarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Lor, maydanoz, yumurta ve tereyağıyla yapılan bir köftedir; Osmanlı mutfağında yer alır ve İzmir'de yapılan köfte çeşitlerindendir."
+  },
+  {
+    "id": "meze-067",
+    "baslik": "Cacık",
+    "porsiyon": 4,
+    "sure_dk": 10,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı yoğurt",
+      "2 adet salatalık",
+      "2 diş sarımsak",
+      "1 su bardağı soğuk su",
+      "1 tatlı kaşığı kuru nane",
+      "2 yemek kaşığı zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Salatalıkları rendeleyin ya da çok küçük küpler hâlinde doğrayın.",
+      "Yoğurdu ezilmiş sarımsak ve tuzla çırpın.",
+      "Soğuk suyu ekleyerek akışkan bir kıvam verin.",
+      "Salatalıkları ekleyip karıştırın.",
+      "Kâselere paylaştırıp üzerine nane serpin, zeytinyağı gezdirerek soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Yoğurt, su, salatalık ve sarımsakla yapılan soğuk bir Türk mezesidir; nane, dereotu ya da kekikle çeşitlendirilir."
+  },
+  {
+    "id": "meze-068",
+    "baslik": "Muhammara",
+    "porsiyon": 6,
+    "sure_dk": 20,
+    "etiketler": [
+      "vegan"
+    ],
+    "malzemeler": [
+      "3 adet közlenmiş kırmızı kapya biber",
+      "1 su bardağı ceviz içi",
+      "Yarım su bardağı galeta unu",
+      "1 yemek kaşığı biber salçası",
+      "2 yemek kaşığı nar ekşisi",
+      "1 diş sarımsak",
+      "1 çay kaşığı kimyon",
+      "1 tatlı kaşığı pul biber",
+      "4 yemek kaşığı zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Közlenmiş biberlerin kabuklarını ve çekirdeklerini ayıklayın.",
+      "Cevizleri mutfak robotunda iri parçalar kalacak şekilde çekin.",
+      "Biberleri, sarımsağı, salçayı ve nar ekşisini ekleyip birkaç kez çalıştırın.",
+      "Galeta unu, kimyon, pul biber, tuz ve zeytinyağını ekleyip koyu bir ezme kıvamına getirin.",
+      "Servis tabağına yayıp zeytinyağı gezdirin, ceviz parçalarıyla süsleyin. Afiyet olsun!"
+    ],
+    "not": "Halep kökenli, biber, ceviz ve baharatlarla yapılan bir mezedir; Gaziantep ve Hatay sofralarında da çok sevilir."
+  },
+  {
+    "id": "meze-069",
+    "baslik": "Çoban Salatası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet domates",
+      "2 adet salatalık",
+      "2 adet sivri biber",
+      "1 adet kuru soğan",
+      "Yarım demet maydanoz",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet limonun suyu",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Domatesleri, salatalıkları ve biberleri küçük küpler hâlinde doğrayın.",
+      "Soğanı ince doğrayıp tuzla ovun ve yıkayın.",
+      "Maydanozu kıyın.",
+      "Tüm malzemeleri geniş bir kapta birleştirin.",
+      "Zeytinyağı, limon suyu ve tuzu ekleyip karıştırarak hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Türkiye'nin en yaygın salatalarındandır; adını bir çobanın yanında bulunan en temel malzemelerle yapılmasından alır. Genellikle domates, salatalık, yeşil biber ve soğandan oluşur."
+  },
+  {
+    "id": "meze-070",
+    "baslik": "Ahtapot Salatası",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet ahtapot (yaklaşık 1 kg, temizlenmiş)",
+      "1 adet kırmızı soğan",
+      "1 adet kapya biber",
+      "Yarım demet maydanoz",
+      "2 dal taze soğan",
+      "Yarım su bardağı zeytinyağı",
+      "1 adet limonun suyu",
+      "2 yemek kaşığı sirke",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Ahtapotu tuz eklemeden, kendi suyunu salarak kapağı kapalı kısık ateşte 45-50 dakika yumuşayana kadar pişirin.",
+      "Suyunda ılımaya bırakın, sonra dokunaçlarını ayırıp istenirse derisini soyun ve 1 cm kalınlığında dilimleyin.",
+      "Kırmızı soğan, kapya biber, taze soğan ve maydanozu ince doğrayın.",
+      "Zeytinyağı, limon suyu, sirke, tuz ve karabiberi çırpın.",
+      "Ahtapotu sebzeler ve sosla karıştırıp buzdolabında 1 saat dinlendirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Girit ve Ege mutfağı kökenli bir salatadır; haşlanıp dilimlenen ahtapot zeytinyağı-limon sosuyla sunulur."
+  },
+  {
+    "id": "meze-071",
+    "baslik": "Atom Mezesi",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 su bardağı süzme yoğurt",
+      "2 diş sarımsak",
+      "3 yemek kaşığı tereyağı",
+      "4-5 adet kuru acı biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Süzme yoğurdu ezilmiş sarımsak ve tuzla iyice çırpın.",
+      "Yoğurdu servis tabağına yayıp ortasını hafifçe çukurlaştırın.",
+      "Kuru acı biberleri iri parçalar hâlinde kırın.",
+      "Tereyağını tavada kızdırıp biberleri 30 saniye çevirin.",
+      "Kızgın tereyağlı biberleri yoğurdun üzerine dökerek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Özellikle İzmir ve Ege'de, yoğurt ve kızdırılmış kuru acı biberle yapılan bir mezedir; soğuk servis edildiği için balık restoranlarında sıkça sunulur."
+  },
+  {
+    "id": "meze-072",
+    "baslik": "Tarama",
+    "porsiyon": 6,
+    "sure_dk": 20,
+    "etiketler": [
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "100 gr tarama (tuzlanmış balık yumurtası)",
+      "2 dilim bayat ekmek içi",
+      "1 adet limonun suyu",
+      "1 su bardağı ayçiçek yağı",
+      "Yarım su bardağı zeytinyağı",
+      "1 küçük kuru soğan (rendelenmiş)"
+    ],
+    "yapilis": [
+      "Ekmek içini ıslatıp iyice sıkın.",
+      "Taramayı, ekmek içini ve soğanı blenderda ezin.",
+      "Blender çalışırken yağları ince bir akıntıyla azar azar ekleyin.",
+      "Arada limon suyunu katarak açık pembe, köpüklü bir kıvam elde edin.",
+      "Buzdolabında soğutup zeytin ve kızarmış ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Balık yumurtasından yapılan bir mezedir; en çok sazan ya da alabalık yumurtası kullanılır. Yumurtalar ezilip yağ ve limonla çırpılarak hazırlanır."
+  },
+  {
+    "id": "meze-073",
+    "baslik": "Girit Ezmesi",
+    "porsiyon": 6,
+    "sure_dk": 15,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "200 gr beyaz peynir",
+      "150 gr lor peyniri",
+      "Yarım su bardağı ceviz içi",
+      "2 yemek kaşığı Antep fıstığı",
+      "1 diş sarımsak",
+      "Yarım demet dereotu",
+      "4-5 yaprak taze nane",
+      "1 tatlı kaşığı pul biber",
+      "5 yemek kaşığı zeytinyağı"
+    ],
+    "yapilis": [
+      "Beyaz peyniri ve loru çatalla ezerek karıştırın.",
+      "Ceviz ve fıstığı iri iri kırın.",
+      "Sarımsağı ezin, dereotu ve naneyi ince kıyın.",
+      "Tüm malzemeleri peynirle karıştırıp zeytinyağının çoğunu ekleyin.",
+      "Servis tabağına alıp kalan zeytinyağını ve pul biberi gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Kökeni Girit olan, beyaz peynir temelli bir ezmedir; hazırlanışı değişse de peynir, zeytinyağı, acı biber ve otlar en yaygın malzemeleridir."
+  },
+  {
+    "id": "meze-074",
+    "baslik": "Deniz Börülcesi Salatası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "400 gr deniz börülcesi",
+      "3 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "1 adet limonun suyu"
+    ],
+    "yapilis": [
+      "Deniz börülcesini yıkayıp sert ve kararmış uçlarını ayıklayın.",
+      "Kaynar suda 5-6 dakika haşlayıp soğuk suya alın.",
+      "Sapların lifli iç kısmını parmaklarınızla sıyırarak etli kısmını ayırın.",
+      "Sarımsağı ezip zeytinyağı ve limon suyuyla çırpın.",
+      "Börülceleri sosla karıştırıp soğuk servis edin; doğal olarak tuzlu olduğu için tuz eklemeyin. Afiyet olsun!"
+    ],
+    "not": "Ege ve Marmara kıyılarındaki tuzlu bataklıklarda yetişen deniz börülcesiyle yapılan bir salatadır."
+  },
+  {
+    "id": "meze-075",
+    "baslik": "Zahter Salatası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 demet taze zahter",
+      "1 adet kuru soğan",
+      "2 diş sarımsak",
+      "2 adet domates",
+      "2 adet sivri biber",
+      "Yarım demet maydanoz",
+      "1 tatlı kaşığı pul biber",
+      "3 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı nar ekşisi",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Zahter yapraklarını saplarından ayıklayıp yıkayın ve iri kıyın.",
+      "Soğanı ince doğrayıp tuz ve pul biberle ovun.",
+      "Domates, biber ve maydanozu ince doğrayın, sarımsağı ezin.",
+      "Tüm malzemeleri geniş bir kapta birleştirin.",
+      "Zeytinyağı ve nar ekşisini ekleyip karıştırarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Hatay yöresine özgü bir salatadır; zahter, soğan, domates, biber ve nar ekşisiyle hazırlanır."
+  },
+  {
+    "id": "meze-076",
+    "baslik": "Topik",
+    "porsiyon": 8,
+    "sure_dk": 180,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Dışı için: 2 su bardağı haşlanmış nohut (kabukları soyulmuş)",
+      "2 adet orta boy haşlanmış patates",
+      "Tuz, karabiber",
+      "İçi için: 6 adet orta boy kuru soğan",
+      "3 yemek kaşığı tahin",
+      "2 yemek kaşığı kuş üzümü",
+      "2 yemek kaşığı dolmalık fıstık",
+      "1 tatlı kaşığı tarçın",
+      "1 çay kaşığı yenibahar",
+      "Servis için tarçın, limon ve zeytinyağı"
+    ],
+    "yapilis": [
+      "Soğanları piyazlık doğrayıp yağsız tencerede kısık ateşte kendi suyunda 1,5 saat, iyice yumuşayıp karamelleşene kadar pişirin.",
+      "Soğanları tahin, kuş üzümü, fıstık, tarçın ve yenibaharla karıştırıp iç harcı hazırlayın.",
+      "Nohut ve patatesi ezip tuz ve karabiberle yoğurarak pürüzsüz bir hamur yapın.",
+      "Nemli tülbentin üzerine hamurdan avuç içi kadar yayın, ortasına harç koyup tülbenti bohça gibi büzerek top şekli verin.",
+      "Bohçaları kaynar suda 15 dakika haşlayın, soğuyunca açıp üzerine tarçın, limon ve zeytinyağıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Ermeni mutfağının en bilinen mezelerinden biridir ve İstanbul mutfağında yapılır. Dışı patates ve nohut ezmesinden, içi soğan, baharat ve tahinden oluşur; eskiden tülbent bohçalarda haşlanarak hazırlanırdı."
+  },
+  {
+    "id": "meze-077",
+    "baslik": "Kırklareli Manca Salatası",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vegan",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "3 adet patlıcan",
+      "3 adet yeşil ya da kapya biber",
+      "2 adet domates",
+      "2 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı üzüm sirkesi",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcan ve biberleri ocakta ya da fırında kabukları kararana kadar közleyin.",
+      "Közlenmiş sebzeleri kapalı bir kapta 10 dakika terletip kabuklarını soyun.",
+      "Patlıcanları ve biberleri bıçakla iri iri doğrayın.",
+      "Domatesleri küçük küp doğrayıp sarımsağı ezin.",
+      "Hepsini zeytinyağı, sirke ve tuzla karıştırıp soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Kırklareli mutfağına ait bir salata ve mezedir; közlenmiş patlıcan ve biber çiğ domatesle birleştirilip zeytinyağı, sarımsak ve sirkeyle tatlandırılır."
+  },
+  {
+    "id": "meze-078",
+    "baslik": "Aydın Kırlı Kızartması",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "vejetaryen",
+      "glutensiz",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "4 adet patlıcan",
+      "Yarım su bardağı zeytinyağı",
+      "1,5 su bardağı yoğurt",
+      "3 diş sarımsak",
+      "Tuz",
+      "Üzeri için 1 tatlı kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Patlıcanları alacalı soyup halka halka doğrayın, tuzlu suda 20 dakika bekletip kurulayın.",
+      "Zeytinyağını tavada kızdırıp patlıcanları iki yüzü kızarana kadar kızartın.",
+      "Kâğıt havluya alıp fazla yağını süzdürün.",
+      "Yoğurdu ezilmiş sarımsak ve tuzla çırpın.",
+      "Patlıcanları servis tabağına dizip üzerine sarımsaklı yoğurdu dökün, pul biber serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Aydın yöresine özgü bir patlıcan yemeğidir; patlıcanlar zeytinyağında kızartılır ve sarımsaklı yoğurtla servis edilir."
+  },
+  {
+    "id": "meze-079",
+    "baslik": "Batırık",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "vegan",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 su bardağı ince bulgur",
+      "2 adet domates",
+      "1 adet salatalık",
+      "4 dal taze soğan",
+      "Yarım demet maydanoz",
+      "2 yemek kaşığı tahin",
+      "2 yemek kaşığı ceviz içi (dövülmüş)",
+      "1 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı pul biber",
+      "1 adet limonun suyu",
+      "2 su bardağı soğuk su",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Domatesleri rendeleyip suyuyla birlikte bulgurun üzerine dökün, 15 dakika şişmeye bırakın.",
+      "Salatalık, taze soğan ve maydanozu ince doğrayın.",
+      "Tahin, ceviz, salça, pul biber ve limon suyunu soğuk suyla açıp sulu bir sos hazırlayın.",
+      "Bulgura sebzeleri ve sosu ekleyip tuzunu ayarlayın.",
+      "Sulu kıvamıyla kâselerde, marul ya da ekmek batırarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Bulgurla yapılan sulu bir salatadır; kısırı andırır ama daha sulu olur ve ekmek batırılarak yenir. İç Anadolu'nun güneyi ile Toros eteklerinde, Karaman ve Bozkır gibi yörelerde yapılır."
+  },
+  {
+    "id": "meze-080",
+    "baslik": "Radika Salatası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 demet radika",
+      "3 yemek kaşığı ceviz içi",
+      "4 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı elma ya da üzüm sirkesi",
+      "2 diş sarımsak",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Radikaların köklerini ve sararmış yapraklarını ayıklayıp bol suyla yıkayın.",
+      "Kaynar tuzlu suda 5-6 dakika haşlayıp süzün ve soğumaya bırakın.",
+      "Sarımsağı ezip zeytinyağı, sirke ve tuzla çırpın.",
+      "Radikaları servis tabağına alıp iri kırılmış cevizi serpin.",
+      "Sosu üzerine gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Haşlanmış radikanın üzerine ceviz, zeytinyağı, sirke, sarımsak ve tuzla hazırlanan sosun gezdirilmesiyle yapılan bir Ege salatasıdır."
+  },
+  {
+    "id": "meze-081",
+    "baslik": "Rollmops (Ringa Sarması)",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "alman",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "6 adet ringa ya da büyük sardalya fileto (derili)",
+      "Yarım su bardağı iri tuz",
+      "1 litre su",
+      "3 adet kornişon turşu (uzunlamasına dörde bölünmüş)",
+      "1 adet soğan (ince dilimlenmiş)",
+      "2 yemek kaşığı hardal",
+      "Marine sosu için:",
+      "2 su bardağı beyaz sirke",
+      "1 su bardağı su",
+      "3 yemek kaşığı şeker",
+      "1 çay kaşığı hardal tohumu",
+      "1 çay kaşığı tane karabiber",
+      "4 adet yenibahar",
+      "2 adet defne yaprağı",
+      "2 adet karanfil"
+    ],
+    "yapilis": [
+      "Filetoları tuzlu suda buzdolabında 3 saat bekletip durulayın ve kurulayın.",
+      "Marine sosu malzemelerini kaynatıp tamamen soğutun.",
+      "Her filetonun iç yüzüne ince hardal sürün; geniş ucuna turşu ve soğan koyup sıkıca rulo yapın ve kürdanla tutturun.",
+      "Ruloları kavanoza dizip aralarına kalan soğanı koyun ve soğuk marine sosunu üzerlerini kaplayacak şekilde dökün.",
+      "Kavanozu kapatıp buzdolabında en az 4 gün bekletin; esmer ekmek ve patates salatasıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Hazırlık 30 dakikadır, marine süresi 4-5 gündür; Almanya'da özellikle yılbaşı sonrası 'kendine gelme' yemeği olarak sevilir."
+  },
+  {
+    "id": "meze-082",
+    "baslik": "Ton Balığı Salatası",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 kutu ton balığı (süzülmüş, 160 gr'lık)",
+      "4 yemek kaşığı mayonez",
+      "1 sap kereviz (çok ince doğranmış)",
+      "2 yemek kaşığı kırmızı soğan (ince kıyılmış)",
+      "2 adet kornişon turşu (ince kıyılmış)",
+      "1 çay kaşığı hardal",
+      "1 yemek kaşığı limon suyu",
+      "1 yemek kaşığı kıyılmış maydanoz ya da dereotu",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Kızarmış ekmek dilimleri, marul yaprakları"
+    ],
+    "yapilis": [
+      "Ton balığını çatalla iri parçalara ayırın.",
+      "Mayonez, hardal ve limon suyunu çırpın.",
+      "Kereviz, soğan, turşu ve yeşilliği ekleyin.",
+      "Ton balığını ekleyip parçalamadan karıştırın; tuz ve karabiberle tatlandırın.",
+      "Ekmek dilimlerinin üzerine marul yaprağı koyup salatayı yığın; kanepe ya da sandviç olarak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-083",
+    "baslik": "Karides Kokteyli",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr iri karides (haşlanmış, kuyrukları bırakılarak ayıklanmış)",
+      "1 adet göbek marul (ince kıyılmış)",
+      "1 adet limon",
+      "Marie Rose sosu için:",
+      "5 yemek kaşığı mayonez",
+      "2 yemek kaşığı ketçap",
+      "1 çay kaşığı Worcestershire sosu",
+      "1 yemek kaşığı limon suyu",
+      "Birkaç damla acı sos",
+      "Bir tutam tatlı toz biber"
+    ],
+    "yapilis": [
+      "Karidesleri kaynar tuzlu suda 2-3 dakika haşlayıp buzlu suya alın ve kurulayın.",
+      "Sos malzemelerini pürüzsüz olana kadar karıştırın.",
+      "Kıyılmış marulu kokteyl bardaklarına ya da kâselere paylaştırın.",
+      "Karideslerin çoğunu sosla harmanlayıp marulun üzerine koyun; birkaç karidesi bardağın kenarına asın.",
+      "Toz biber serpip limon dilimleriyle soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "1970'lerin İngiliz restoranlarının en ünlü başlangıç yemeğidir."
+  },
+  {
+    "id": "meze-084",
+    "baslik": "Bitterballen (Hollanda Et Kroketi)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "hollanda",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "400 gr haşlanmış dana eti (ince kıyılmış)",
+      "60 gr tereyağı",
+      "70 gr un",
+      "2 su bardağı et suyu",
+      "1 adet arpacık soğan",
+      "2 yemek kaşığı kıyılmış maydanoz",
+      "Bir tutam muskat",
+      "Tuz, karabiber",
+      "Kaplamak için:",
+      "1 su bardağı un",
+      "2 adet yumurta",
+      "2 su bardağı galeta unu",
+      "Kızartmak için sıvı yağ",
+      "Hardal (servis için)"
+    ],
+    "yapilis": [
+      "Tereyağında ince kıyılmış arpacık soğanı yumuşatın; unu ekleyip 2 dakika kavurun.",
+      "Et suyunu azar azar ekleyip çok koyu bir sos olana kadar pişirin; eti, maydanozu, muskat, tuz ve karabiberi karıştırın.",
+      "Karışımı düz bir kaba yayıp üstünü streçle kapatın ve buzdolabında en az 3 saat sertleşmeye bırakın.",
+      "Ceviz büyüklüğünde toplar yapıp sırasıyla una, yumurtaya ve galeta ununa bulayın; yumurta ve galeta ununu bir kez daha tekrarlayın.",
+      "180 °C yağda 3-4 dakika altın rengi olana kadar kızartıp hardalla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Hollanda'nın en sevilen 'borrel' (akşamüstü sohbet) mezesidir; bekleme süresi hariç hazırlık 90 dakikadır."
+  },
+  {
+    "id": "meze-085",
+    "baslik": "Coronation Tavuk (Körili Tavuk Salatası)",
+    "porsiyon": 6,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr haşlanmış tavuk göğsü (iri küp)",
+      "5 yemek kaşığı mayonez",
+      "3 yemek kaşığı süzme yoğurt",
+      "2 çay kaşığı köri tozu",
+      "2 yemek kaşığı kayısı reçeli ya da mango çatnisi",
+      "1 yemek kaşığı limon suyu",
+      "3 yemek kaşığı kuru üzüm",
+      "2 yemek kaşığı kavrulmuş badem dilimi",
+      "Kişniş",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Köri tozunu kuru tavada 30 saniye kokusu çıkana kadar ısıtın.",
+      "Mayonez, yoğurt, köri, reçel ve limon suyunu pürüzsüz olana kadar karıştırın.",
+      "Tavuk küplerini ve kuru üzümleri sosa ekleyip harmanlayın.",
+      "Tuz ve karabiberle tatlandırıp buzdolabında 30 dakika dinlendirin.",
+      "Badem ve kişniş serpip pilav yanında, sandviç içinde ya da marul yapraklarında servis edin. Afiyet olsun!"
+    ],
+    "not": "1953'te Kraliçe II. Elizabeth'in taç giyme töreni ziyafeti için yaratılmıştır."
+  },
+  {
+    "id": "meze-086",
+    "baslik": "Patatas Bravas",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg patates (iri, düzensiz küp)",
+      "Kızartmak için zeytinyağı",
+      "Deniz tuzu",
+      "Brava sosu için:",
+      "2 yemek kaşığı zeytinyağı",
+      "1 adet küçük soğan",
+      "2 diş sarımsak",
+      "1 yemek kaşığı isli tatlı toz biber",
+      "1 çay kaşığı acı toz biber",
+      "1 yemek kaşığı un",
+      "1 su bardağı sebze suyu",
+      "2 yemek kaşığı domates püresi",
+      "1 çay kaşığı sirke"
+    ],
+    "yapilis": [
+      "Patatesleri tuzlu suda 5 dakika haşlayıp süzün ve iyice kurutun.",
+      "Sos için yağda soğan ve sarımsağı yumuşatın; un ve biberleri ekleyip 1 dakika kavurun.",
+      "Sebze suyu ve domates püresini ekleyip 10 dakika koyulaşana kadar pişirin; sirke ve tuz ekleyip blenderdan geçirin.",
+      "Patatesleri 180 °C zeytinyağında altın rengi ve çıtır olana kadar kızartıp tuzlayın.",
+      "Patatesleri toprak tabağa alıp üzerine bol brava sosu dökün; sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Madrid'in en sevilen tapas yemeğidir; 'brava' acılı ve cesur anlamına gelir."
+  },
+  {
+    "id": "meze-087",
+    "baslik": "Sebze Pakora",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet soğan (ince dilim)",
+      "1 adet patates (ince jülyen)",
+      "1 su bardağı ıspanak (kıyılmış)",
+      "1 adet yeşil sivri biber",
+      "1 su bardağı nohut unu (besan)",
+      "2 yemek kaşığı pirinç unu",
+      "1 çay kaşığı kimyon tohumu",
+      "1 çay kaşığı kırmızı toz biber",
+      "Yarım çay kaşığı zerdeçal",
+      "Yarım çay kaşığı ajwain ya da kekik",
+      "Kişniş",
+      "Tuz",
+      "Kızartmak için sıvı yağ",
+      "Nane çatnisi ya da ketçap (servis için)"
+    ],
+    "yapilis": [
+      "Soğan, patates, ıspanak, sivri biber ve kişnişi tuzla karıştırıp 10 dakika bekletin; sebzeler su salacak.",
+      "Nohut unu, pirinç unu ve baharatları ekleyip karıştırın; gerekirse birkaç kaşık su ekleyerek koyu, yapışkan bir harç yapın.",
+      "Yağı 175 °C'ye ısıtın.",
+      "Harçtan elle ya da kaşıkla düzensiz küçük parçalar alıp yağa bırakın ve 4-5 dakika çıtır, altın rengi olana kadar kızartın.",
+      "Kâğıt havluya alıp nane çatnisiyle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Hindistan'da yağmurlu günlerde çayın yanında yenen çıtır sebze kızartmasıdır."
+  },
+  {
+    "id": "meze-088",
+    "baslik": "Fırında Dolgulu Mantar",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "8 adet iri portobello ya da kestane mantarı",
+      "150 gr krem peynir ya da labne",
+      "50 gr beyaz peynir (ufalanmış)",
+      "2 diş sarımsak",
+      "2 yemek kaşığı kıyılmış maydanoz ve frenk soğanı",
+      "1 adet domates (çekirdeksiz, küçük küp)",
+      "2 yemek kaşığı zeytinyağı",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Mantarların saplarını çıkarıp ince kıyın; kapaklarını nemli bezle silin.",
+      "Sapları sarımsakla zeytinyağında 3 dakika soteleyip soğutun.",
+      "Krem peynir, beyaz peynir, sotelenmiş saplar, yeşillikler, tuz ve karabiberi karıştırın.",
+      "Mantar kapaklarına zeytinyağı sürüp harçla doldurun ve tepsiye dizin.",
+      "200 °C fırında 15-18 dakika pişirin; üzerine küp domates ve yeşillik serperek servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-089",
+    "baslik": "Mirza Gasemi",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "iran",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet patlıcan",
+      "3 adet domates",
+      "5 diş sarımsak (ince kıyılmış)",
+      "3 adet yumurta",
+      "4 yemek kaşığı sıvı yağ ya da tereyağı",
+      "Yarım çay kaşığı zerdeçal",
+      "Tuz, karabiber",
+      "Lavaş ya da sangak ekmeği (servis için)"
+    ],
+    "yapilis": [
+      "Patlıcanları közleyip kabuklarını soyun ve bıçakla ince kıyın.",
+      "Domatesleri közleyip ya da kaynar suda haşlayıp kabuklarını soyun ve doğrayın.",
+      "Yağda sarımsağı ve zerdeçalı kokusu çıkana kadar kavurun; domatesleri ekleyip 5 dakika pişirin.",
+      "Patlıcanları ekleyip 10 dakika, suyunu çekene kadar pişirin; tuz ve karabiberle tatlandırın.",
+      "Ortasını açıp yumurtaları kırın, biraz bekleyip karıştırarak yumurtayı patlıcana yedirin; ekmekle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kuzey İran'ın Gilan bölgesinin közlenmiş patlıcan ve sarımsak yemeğidir; adını bir Kaçar prensinden alır."
+  },
+  {
+    "id": "meze-090",
+    "baslik": "Arancini",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 su bardağı arborio pirinci",
+      "5 su bardağı sebze suyu",
+      "Bir tutam safran",
+      "40 gr tereyağı",
+      "60 gr parmesan (rendelenmiş)",
+      "2 adet yumurta",
+      "150 gr mozzarella (küçük küp)",
+      "Yarım su bardağı bezelye",
+      "Kaplamak için:",
+      "1 su bardağı un",
+      "2 adet yumurta",
+      "2 su bardağı galeta unu",
+      "Kızartmak için sıvı yağ",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pirinci safranlı sebze suyunda risotto gibi suyu azar azar ekleyerek 18 dakika pişirin; tereyağı ve parmesanı karıştırıp tepsiye yayın ve tamamen soğutun.",
+      "Soğuk pirince 2 yumurtayı yedirin.",
+      "Avuç içine bir kaşık pirinç alıp ortasına mozzarella ve bezelye koyun; kapatıp portakal büyüklüğünde toplar yapın.",
+      "Topları sırasıyla una, çırpılmış yumurtaya ve galeta ununa bulayın.",
+      "170 °C yağda 5-6 dakika, koyu altın rengi olana kadar kızartın; sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Sicilya'nın sokak lezzetidir; adı 'küçük portakal' anlamına gelir."
+  },
+  {
+    "id": "meze-091",
+    "baslik": "Supplì (Roma Usulü Pirinç Kroketi)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "2 su bardağı arborio pirinci",
+      "200 gr dana kıyma",
+      "1 adet küçük soğan",
+      "2 yemek kaşığı zeytinyağı",
+      "1 kutu domates püresi (400 gr)",
+      "3 su bardağı sıcak et suyu",
+      "40 gr parmesan (rendelenmiş)",
+      "1 adet yumurta",
+      "150 gr mozzarella (küçük çubuklar)",
+      "Kaplamak için:",
+      "2 adet yumurta",
+      "2 su bardağı galeta unu",
+      "Kızartmak için sıvı yağ",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Zeytinyağında soğan ve kıymayı kavurup domates püresini ekleyin ve 10 dakika pişirin.",
+      "Pirinci ekleyip sıcak et suyunu azar azar katarak 18 dakika risotto gibi pişirin; parmesanı karıştırıp tepsiye yayın ve tamamen soğutun.",
+      "Soğuk pirince yumurtayı yedirin; avuç içinde oval şekil verirken ortasına bir mozzarella çubuğu yerleştirin.",
+      "Kroketleri çırpılmış yumurtaya ve galeta ununa bulayın.",
+      "175 °C yağda 4-5 dakika koyu altın rengi olana kadar kızartın; sıcakken ikiye ayırınca peynir telefon kablosu gibi uzar. Afiyet olsun!"
+    ],
+    "not": "Romalılar ona 'supplì al telefono' der; ikiye bölününce uzayan mozzarella telefon kablosuna benzetilir."
+  },
+  {
+    "id": "meze-092",
+    "baslik": "Domatesli Bruschetta",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "8 dilim ekşi mayalı ekmek ya da baget (çapraz kesilmiş)",
+      "4 adet olgun domates (küçük küp)",
+      "1 diş sarımsak (bütün) ve 1 diş sarımsak (rendelenmiş)",
+      "Yarım kırmızı soğan (ince doğranmış)",
+      "1 demet fesleğen",
+      "4 yemek kaşığı sızma zeytinyağı",
+      "1 yemek kaşığı balzamik sirke ya da balzamik krem",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Domatesleri rendelenmiş sarımsak, soğan, kıyılmış fesleğen, zeytinyağının yarısı, tuz ve karabiberle karıştırıp 10 dakika bekletin.",
+      "Ekmek dilimlerini ızgarada ya da fırında iki yüzü çıtır olana kadar kızartın.",
+      "Sıcak ekmeklerin yüzeyine bütün sarımsağı sürün ve zeytinyağı gezdirin.",
+      "Domates karışımını ekmeklerin üzerine bolca yığın.",
+      "Balzamik krem gezdirip fesleğenle süsleyerek hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-093",
+    "baslik": "Sebzeli Bahar Rulosu",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "vegan"
+    ],
+    "malzemeler": [
+      "20 adet bahar rulosu yaprağı",
+      "2 su bardağı beyaz lahana (ince kıyılmış)",
+      "1 adet havuç (jülyen)",
+      "1 su bardağı fasulye filizi",
+      "4 adet şitake mantarı (ince şerit)",
+      "50 gr cam eriştesi (ıslatılmış, kısa kesilmiş)",
+      "3 dal yeşil soğan",
+      "2 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "2 yemek kaşığı soya sosu",
+      "1 çay kaşığı susam yağı",
+      "1 yemek kaşığı un (yapıştırmak için suyla)",
+      "Kızartmak için sıvı yağ",
+      "Tatlı acı biber sosu (servis için)"
+    ],
+    "yapilis": [
+      "Wokta az yağda sarımsak ve zencefili kokutup lahana, havuç ve mantarı 3 dakika soteleyin.",
+      "Fasulye filizi, erişte, yeşil soğan, soya sosu ve susam yağını ekleyip 1 dakika çevirin ve iç harcı tamamen soğutun.",
+      "Yaprağı köşesi size bakacak şekilde koyup alt kısmına bir kaşık harç yerleştirin; alt köşeyi üzerine katlayıp yanları içe kapatın ve sıkıca rulo yapın; ucu unlu suyla yapıştırın.",
+      "175 °C yağda 3-4 dakika, altın rengi ve çıtır olana kadar kızartın.",
+      "Kâğıt havluya alıp tatlı acı biber sosuyla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Çin'de baharın gelişini kutlayan Bahar Bayramı'nda yenir."
+  },
+  {
+    "id": "meze-094",
+    "baslik": "Tavuklu Vol-au-vent",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 paket milföy hamuru",
+      "1 adet yumurta (üzeri için)",
+      "İç harcı için:",
+      "300 gr haşlanmış tavuk göğsü (küçük küp)",
+      "150 gr mantar (küçük doğranmış)",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı un",
+      "1 su bardağı tavuk suyu",
+      "Yarım su bardağı krema",
+      "1 yemek kaşığı limon suyu",
+      "Maydanoz",
+      "Tuz, beyaz biber"
+    ],
+    "yapilis": [
+      "Milföy hamurundan 8 cm'lik daireler kesin; yarısının ortasından 5 cm'lik daireleri çıkararak halka elde edin.",
+      "Tam dairelerin kenarlarını ıslatıp üzerlerine halkaları yerleştirin; yumurta sürüp 200 °C fırında 15-18 dakika kabarana kadar pişirin.",
+      "Tereyağında mantarları soteleyin; unu ekleyip tavuk suyu ve kremayla koyu bir sos yapın.",
+      "Tavuk, limon suyu, maydanoz, tuz ve biberi ekleyip 3 dakika pişirin.",
+      "Sıcak kapların ortasına harcı doldurup hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Fransızca 'rüzgârda uçan' demektir; hafif, kabarık milföy kabından gelir."
+  },
+  {
+    "id": "meze-095",
+    "baslik": "Gougère (Peynirli Profiterol)",
+    "porsiyon": 8,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "vejetaryen",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 su bardağı su",
+      "100 gr tereyağı",
+      "1 çay kaşığı tuz",
+      "1 su bardağı un",
+      "4 adet yumurta",
+      "150 gr gravyer ya da kaşar (rendelenmiş)",
+      "Bir tutam muskat ve karabiber"
+    ],
+    "yapilis": [
+      "Su, tereyağı ve tuzu kaynatıp unu bir kerede ekleyin; hamur tencerenin kenarından ayrılana kadar 2 dakika karıştırın.",
+      "Hamuru biraz ılıtıp yumurtaları birer birer, her birini tamamen yedirerek ekleyin.",
+      "Peynirin çoğunu, muskat ve karabiberi karıştırın.",
+      "Hamuru kaşıkla ya da sıkma torbasıyla ceviz büyüklüğünde tepsiye sıkıp kalan peyniri serpin.",
+      "200 °C fırında 20-25 dakika, kabarıp altın rengi olana kadar pişirin; fırın kapağını ilk 15 dakika açmayın. Afiyet olsun!"
+    ],
+    "not": "Burgonya'nın peynirli choux hamuru toplarıdır."
+  },
+  {
+    "id": "meze-096",
+    "baslik": "Kaçori Chaat",
+    "porsiyon": 8,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2 su bardağı un",
+      "4 yemek kaşığı sıvı yağ",
+      "Yarım çay kaşığı tuz",
+      "Soğuk su",
+      "İç harcı için:",
+      "1 su bardağı sarı maş mercimeği (2 saat ıslatılmış, iri çekilmiş)",
+      "2 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı rezene tohumu",
+      "1 çay kaşığı kişniş",
+      "1 çay kaşığı kırmızı toz biber",
+      "1 çay kaşığı amchur",
+      "Bir tutam asafoetida",
+      "Tuz",
+      "Kızartmak için sıvı yağ",
+      "Chaat için:",
+      "1 su bardağı çırpılmış yoğurt",
+      "Demirhindi ve nane çatnisi",
+      "Yarım su bardağı sev (çıtır nohut unu eriştesi) ya da çıtır leblebi tozu",
+      "1 adet kırmızı soğan (ince kıyılmış)",
+      "Yarım nar taneleri",
+      "Kişniş, chaat masala"
+    ],
+    "yapilis": [
+      "Un, yağ ve tuzu ufalayıp soğuk suyla sert bir hamur yoğurun; 30 dakika dinlendirin.",
+      "Yağda rezene ve asafoetidayı kavurup mercimek ve baharatları ekleyin; kuru ve ufalanır bir harç olana kadar 5-6 dakika pişirip soğutun.",
+      "Hamuru 8 bezeye bölüp ortasına bir kaşık harç koyun ve kapatarak top yapın; avuç içiyle hafifçe yassılaştırın.",
+      "Ilık yağa bırakıp kısık ateşte 12-15 dakika, kabarıp sertleşene ve altın rengi olana kadar kızartın.",
+      "Kaçorileri tabakta ortadan kırıp üzerine yoğurt, çatniler, soğan, sev, nar ve kişniş ekleyin; chaat masala serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Rajasthan'ın çıtır içli hamur kızartmasıdır; Kuzey Hindistan'da yoğurt ve çatnilerle 'chaat' olarak sokakta satılır."
+  },
+  {
+    "id": "meze-097",
+    "baslik": "Dolgulu Yumurta",
+    "porsiyon": 6,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "6 adet yumurta (katı haşlanmış)",
+      "3 yemek kaşığı mayonez",
+      "1 çay kaşığı hardal",
+      "1 çay kaşığı limon suyu ya da sirke",
+      "Tuz, beyaz biber",
+      "Süslemek için:",
+      "Toz kırmızı biber",
+      "Frenk soğanı ya da dereotu",
+      "Marul yaprakları"
+    ],
+    "yapilis": [
+      "Yumurtaları soyup boylamasına ikiye kesin ve sarılarını bir kâseye alın.",
+      "Sarıları çatalla ezip mayonez, hardal, limon suyu, tuz ve biberle pürüzsüz bir krema haline getirin.",
+      "Kremayı sıkma torbasına alıp yumurta beyazlarının boşluklarına sıkın.",
+      "Üzerlerine kırmızı biber ve kıyılmış frenk soğanı serpin.",
+      "Marul yaprakları üzerinde soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "'Şeytanlı yumurta' adı 18. yüzyılda baharatlı yemeklere 'şeytan işi' denmesinden gelir."
+  },
+  {
+    "id": "meze-098",
+    "baslik": "İskoç Yumurtası",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "5 adet yumurta (4'ü rafadan ile katı arası haşlanmış, 1'i kaplama için)",
+      "400 gr dana kıyma ya da dana sosis içi",
+      "1 çay kaşığı kekik",
+      "Yarım çay kaşığı muskat",
+      "1 çay kaşığı hardal",
+      "Tuz, karabiber",
+      "Yarım su bardağı un",
+      "1 su bardağı galeta unu",
+      "Kızartmak için sıvı yağ",
+      "Servis için çeri domates ve hardal"
+    ],
+    "yapilis": [
+      "Haşlanmış yumurtaları soğuk suda soğutup soyun.",
+      "Kıymayı kekik, muskat, hardal, tuz ve karabiberle yoğurup 4'e bölün.",
+      "Her parçayı ıslak avuçta yassı bir köfte gibi açıp yumurtayı ortasına koyun ve eşit kalınlıkta tamamen sarın.",
+      "Önce una, sonra çırpılmış yumurtaya, en son galeta ununa bulayın.",
+      "170 °C yağda 7-8 dakika, et pişip dışı koyu altın rengi olana kadar kızartın; ikiye kesip domates ve hardalla servis edin. Afiyet olsun!"
+    ],
+    "not": "Londra'daki Fortnum & Mason mağazasının 1738'de yolcular için icat ettiği söylenir; özgün tarifte domuz sosisi kullanılır."
+  },
+  {
+    "id": "meze-099",
+    "baslik": "Yumurta Salatası",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "6 adet yumurta (katı haşlanmış)",
+      "4 yemek kaşığı mayonez",
+      "1 çay kaşığı hardal",
+      "1 dal kereviz sapı (ince kıyılmış)",
+      "2 yemek kaşığı frenk soğanı ya da yeşil soğan",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Kıvırcık maydanoz ya da yeşillik",
+      "Ekmek ya da kraker"
+    ],
+    "yapilis": [
+      "Yumurtaları soyup çatalla iri parçalar halinde ezin.",
+      "Mayonez ve hardalı ekleyin.",
+      "Kereviz ve frenk soğanını katın.",
+      "Tuz ve karabiberle tatlandırıp yavaşça karıştırın ve 15 dakika buzdolabında dinlendirin.",
+      "Kâseye alıp yeşilliklerle süsleyerek ekmek ya da krakerle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-100",
+    "baslik": "Chawanmushi (Japon Yumurta Muhallebisi)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet yumurta",
+      "1,5 su bardağı dashi ya da tavuk suyu (soğuk)",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı şeker",
+      "Bir tutam tuz",
+      "4 adet karides (ayıklanmış)",
+      "4 adet şitake mantarı (dilimlenmiş)",
+      "50 gr tavuk göğsü (küçük doğranmış)",
+      "Mitsuba ya da maydanoz yaprakları"
+    ],
+    "yapilis": [
+      "Yumurtaları köpürtmeden çırpıp dashi, soya sosu, şeker ve tuzla karıştırın ve ince süzgeçten geçirin.",
+      "Karides, mantar ve tavukları 4 adet kapaklı fincana ya da küçük kâseye paylaştırın.",
+      "Yumurta karışımını fincanlara dökün ve yüzeydeki kabarcıkları kaşıkla alın.",
+      "Fincanların üzerini kapakla ya da folyoyla kapatıp kısık ateşteki buharlıkta 12-15 dakika, ortası hafif titrek olana kadar pişirin.",
+      "Üzerine yeşillik koyup sıcak ya da soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'çay fincanında buharda pişmiş' demektir; tatlı değil, tuzlu ipeksi bir yumurta muhallebisidir."
+  },
+  {
+    "id": "meze-101",
+    "baslik": "Sezar Salata",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet göbek marul (iri doğranmış)",
+      "2 su bardağı kruton (zeytinyağında kızartılmış ekmek küpleri)",
+      "50 gr parmesan (rendelenmiş ve şerit)",
+      "Sosu için:",
+      "1 adet yumurta sarısı",
+      "1 diş sarımsak (ezilmiş)",
+      "1 yemek kaşığı limon suyu",
+      "1 çay kaşığı Dijon hardalı",
+      "1 çay kaşığı Worcestershire sosu",
+      "Yarım su bardağı zeytinyağı",
+      "2 yemek kaşığı rendelenmiş parmesan",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Yumurta sarısı, sarımsak, limon suyu, hardal ve Worcestershire sosunu çırpın.",
+      "Zeytinyağını ince bir ip halinde ekleyerek mayonez kıvamında bir sos elde edin; parmesan, tuz ve karabiberle tatlandırın.",
+      "Marul yapraklarını yıkayıp iyice kurulayın ve geniş bir kâseye alın.",
+      "Sosu ekleyip yaprakların her yeri kaplanana kadar harmanlayın.",
+      "Kruton ve parmesan şeritleriyle süsleyerek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "1924'te Meksika'nın Tijuana kentinde İtalyan aşçı Caesar Cardini tarafından icat edilmiştir; isterseniz ızgara tavukla doyurucu hale getirebilirsiniz."
+  },
+  {
+    "id": "meze-102",
+    "baslik": "Yunan Salatası (Horiatiki)",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "yunan",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 adet olgun domates (iri dilimli)",
+      "2 adet salatalık (kalın yarım ay)",
+      "2 adet yeşil biber (halka)",
+      "1 adet kırmızı soğan (ince halka)",
+      "1 su bardağı siyah Kalamata zeytini",
+      "200 gr blok beyaz peynir (feta)",
+      "1 yemek kaşığı kapari (isteğe bağlı)",
+      "1 çay kaşığı kuru kekik",
+      "5 yemek kaşığı sızma zeytinyağı",
+      "1 yemek kaşığı üzüm sirkesi",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Domates, salatalık, biber ve soğanı geniş bir tabağa alın.",
+      "Zeytinleri ve kapariyi ekleyin; hafifçe tuzlayın.",
+      "Zeytinyağı ve sirkeyi gezdirip yavaşça harmanlayın.",
+      "Peyniri bölmeden blok halinde salatanın üzerine yerleştirin.",
+      "Peynirin üzerine kekik serpip biraz daha zeytinyağı gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Yunanca 'köy salatası' demektir; feta peynirinin dilimlenmeden bütün olarak konması gelenektir."
+  },
+  {
+    "id": "meze-103",
+    "baslik": "Caprese Salata",
+    "porsiyon": 4,
+    "sure_dk": 10,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 adet olgun domates (kalın dilimli)",
+      "250 gr taze mozzarella (dilimlenmiş)",
+      "1 demet taze fesleğen",
+      "4 yemek kaşığı sızma zeytinyağı",
+      "İri deniz tuzu, karabiber",
+      "Balzamik krem (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Domatesleri ve mozzarellayı yaklaşık 1 cm kalınlığında dilimleyin.",
+      "Servis tabağına domates ve mozzarella dilimlerini sırayla, birbirinin üzerine hafifçe binecek şekilde daire halinde dizin.",
+      "Aralarına fesleğen yapraklarını yerleştirin.",
+      "Üzerine zeytinyağı gezdirip iri tuz ve karabiber serpin.",
+      "Oda sıcaklığında, ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Capri adasının salatasıdır; kırmızı, beyaz ve yeşil renkleriyle İtalyan bayrağını andırır."
+  },
+  {
+    "id": "meze-104",
+    "baslik": "Niçoise Salata",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet göbek marul ya da karışık yeşillik",
+      "4 adet domates (dilimli)",
+      "4 adet yumurta (katı haşlanmış, dörde bölünmüş)",
+      "2 kutu ton balığı (süzülmüş)",
+      "8 adet ançüez fileto",
+      "200 gr taze fasulye (haşlanmış)",
+      "Yarım su bardağı siyah Nis zeytini",
+      "1 adet kırmızı soğan (ince halka)",
+      "Sosu için:",
+      "5 yemek kaşığı zeytinyağı",
+      "1,5 yemek kaşığı üzüm sirkesi",
+      "1 çay kaşığı Dijon hardalı",
+      "1 diş sarımsak (ezilmiş)",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Sos malzemelerini bir kavanozda çalkalayarak emülsiyon haline getirin.",
+      "Geniş bir tabağın tabanına yeşillikleri yayın.",
+      "Domates, fasulye ve soğanı üzerine dağıtın.",
+      "Ton balığını iri parçalar halinde ortaya koyup yumurtaları, zeytinleri ve ançüezleri yerleştirin.",
+      "Sosu üzerine gezdirerek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Nis'in güneşli salatasıdır; geleneksel olarak haşlanmış patates konmaz, çiğ sebzeler kullanılır."
+  },
+  {
+    "id": "meze-105",
+    "baslik": "Waldorf Salata",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 adet ekşi yeşil elma (küp doğranmış)",
+      "3 dal kereviz sapı (dilimlenmiş)",
+      "1 su bardağı çekirdeksiz yeşil üzüm (ikiye bölünmüş)",
+      "1 su bardağı ceviz içi (iri kırılmış)",
+      "Sosu için:",
+      "4 yemek kaşığı mayonez",
+      "3 yemek kaşığı yoğurt",
+      "1 yemek kaşığı limon suyu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Elmaları doğrayıp kararmaması için limon suyuyla harmanlayın.",
+      "Mayonez, yoğurt, tuz ve karabiberi çırparak sosu hazırlayın.",
+      "Elma, kereviz ve üzümü sosla karıştırın.",
+      "Cevizlerin yarısını ekleyip yavaşça harmanlayın.",
+      "Cam kâseye alıp kalan cevizler ve üzümlerle süsleyerek soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "1893'te New York'taki Waldorf Oteli'nde icat edilmiştir."
+  },
+  {
+    "id": "meze-106",
+    "baslik": "Cobb Salata",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet göbek marul (ince doğranmış)",
+      "300 gr ızgara tavuk göğsü (küp)",
+      "100 gr dana pastırma ya da hindi füme (kızartılıp ufalanmış)",
+      "3 adet yumurta (katı haşlanmış, rendelenmiş)",
+      "1 adet avokado (küp)",
+      "2 adet domates (küp)",
+      "80 gr rokfor ya da küflü peynir (ufalanmış)",
+      "Frenk soğanı",
+      "Sosu için:",
+      "5 yemek kaşığı zeytinyağı",
+      "2 yemek kaşığı üzüm sirkesi",
+      "1 çay kaşığı Dijon hardalı",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Marulu geniş bir tabağın tabanına yayın.",
+      "Tavuk, pastırma, yumurta, avokado, domates ve peyniri marulun üzerine yan yana şeritler halinde dizin.",
+      "Frenk soğanı serpin.",
+      "Sos malzemelerini çırpın.",
+      "Salatayı masaya şeritli haliyle getirin, sosu gezdirip servis ederken karıştırın. Afiyet olsun!"
+    ],
+    "not": "1937'de Hollywood'daki Brown Derby restoranının sahibi Bob Cobb tarafından gece yarısı atıştırmalığı olarak yapılmıştır; özgün tarifteki domuz pastırması yerine dana pastırma kullanılmıştır."
+  },
+  {
+    "id": "meze-107",
+    "baslik": "Fattuş",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "vegan",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 adet pide ya da lavaş (küçük kare, kızartılmış)",
+      "1 adet göbek marul (iri doğranmış)",
+      "3 adet domates (küp)",
+      "2 adet salatalık (küp)",
+      "1 adet yeşil biber",
+      "6 adet turp (ince dilim)",
+      "4 dal yeşil soğan",
+      "1 demet maydanoz",
+      "Yarım demet taze nane",
+      "Sosu için:",
+      "5 yemek kaşığı zeytinyağı",
+      "1 adet limonun suyu",
+      "1 yemek kaşığı nar ekşisi",
+      "1 yemek kaşığı sumak",
+      "1 diş sarımsak (ezilmiş)",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Pide parçalarını fırında ya da az yağda çıtır olana kadar kızartın.",
+      "Tüm sebzeleri ve yeşillikleri iri doğrayıp geniş bir kâseye alın.",
+      "Sos malzemelerini çırpın.",
+      "Sosu salataya döküp harmanlayın.",
+      "Çıtır ekmekleri servis etmeden hemen önce ekleyip üzerine bir tutam sumak serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Lübnan ve Suriye'nin bayat ekmeği değerlendiren köy salatasıdır; adı Arapça 'kırıntı' anlamına gelen kelimeden türemiştir."
+  },
+  {
+    "id": "meze-108",
+    "baslik": "Panzanella (Toskana Ekmek Salatası)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan"
+    ],
+    "malzemeler": [
+      "4 dilim bayat köy ekmeği (küp)",
+      "4 adet olgun domates (iri küp)",
+      "2 adet salatalık (yarım ay)",
+      "1 adet kırmızı soğan (ince dilim)",
+      "1 adet kırmızı biber (isteğe bağlı)",
+      "1 demet fesleğen",
+      "Sosu için:",
+      "6 yemek kaşığı sızma zeytinyağı",
+      "2 yemek kaşığı üzüm sirkesi",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Ekmek küplerini zeytinyağıyla harmanlayıp fırında 8-10 dakika, dışı çıtırlaşana kadar kızartın.",
+      "Domatesleri tuzlayıp 10 dakika suyunu salması için bekletin.",
+      "Soğanı sirkede 5 dakika bekleterek acılığını alın.",
+      "Domates, salatalık, soğan, ekmek ve fesleğeni geniş bir kâsede birleştirin; domates suyu, zeytinyağı, sirke ve karabiberle harmanlayın.",
+      "Ekmeğin sosu çekmesi için 15 dakika dinlendirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Toskana'da bayat ekmek asla atılmaz; yazın bu salataya, kışın ribollita çorbasına dönüşür."
+  },
+  {
+    "id": "meze-109",
+    "baslik": "Gado-gado (Fıstık Soslu Endonezya Salatası)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet patates (haşlanmış, küp)",
+      "200 gr tofu (küp, kızartılmış)",
+      "2 adet yumurta (katı haşlanmış)",
+      "1 adet havuç (jülyen, hafif haşlanmış)",
+      "1 su bardağı fasulye filizi",
+      "100 gr taze fasulye (haşlanmış)",
+      "1 adet salatalık",
+      "Marul yaprakları",
+      "Karides krakeri (servis için, isteğe bağlı)",
+      "Fıstık sosu için:",
+      "1 su bardağı kavrulmuş yer fıstığı",
+      "2 diş sarımsak",
+      "1 adet kırmızı acı biber",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı esmer şeker",
+      "1 yemek kaşığı limon suyu",
+      "1 su bardağı sıcak su"
+    ],
+    "yapilis": [
+      "Fıstık, sarımsak, biber, soya sosu, şeker ve limon suyunu blenderdan geçirin; sıcak suyu azar azar ekleyerek akışkan, koyu bir sos elde edin.",
+      "Sebzeleri ayrı ayrı haşlayıp soğutun.",
+      "Geniş bir tabağa marul yapraklarını serin.",
+      "Patates, tofu, havuç, fasulye, filiz, salatalık ve yumurtaları renk renk dizin.",
+      "Fıstık sosunu üzerine bolca dökerek, yanında kraker ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı Endonezyaca 'karışık' demektir; Cakarta sokaklarının en sevilen salatasıdır."
+  },
+  {
+    "id": "meze-110",
+    "baslik": "Guakamole",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "vegan",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "3 adet olgun avokado",
+      "1 adet misket limonu ya da yarım limon",
+      "Yarım kırmızı soğan (çok ince kıyılmış)",
+      "1 adet jalapeno ya da yeşil acı biber (ince kıyılmış)",
+      "1 adet küçük domates (çekirdeksiz, küp)",
+      "Yarım demet kişniş",
+      "1 çay kaşığı tuz",
+      "Tortilla cipsi (servis için)"
+    ],
+    "yapilis": [
+      "Avokadoları ikiye bölüp çekirdeklerini çıkarın ve içlerini bir kâseye alın.",
+      "Limon suyu ve tuzu ekleyip çatalla hafif iri parçalı kalacak şekilde ezin.",
+      "Soğan, biber ve domatesi katın.",
+      "Kıyılmış kişnişi ekleyip karıştırın; tuz ve limonu damak tadınıza göre ayarlayın.",
+      "Hemen, tortilla cipsiyle servis edin (bekleyecekse yüzeyini streç filmle temas ettirerek kapatın). Afiyet olsun!"
+    ],
+    "not": "Aztek'lerin 'ahuacamolli' dediği, avokado ezmesinden gelen binlerce yıllık bir sostur."
+  },
+  {
+    "id": "meze-111",
+    "baslik": "Rus Salatası (Olivier)",
+    "porsiyon": 6,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet patates (haşlanmış, küçük küp)",
+      "2 adet havuç (haşlanmış, küçük küp)",
+      "1 su bardağı konserve bezelye",
+      "4 adet yumurta (katı haşlanmış, küp)",
+      "200 gr dana salam ya da hindi füme (küçük küp)",
+      "4 adet kornişon turşusu (küçük küp)",
+      "1 su bardağı mayonez",
+      "2 yemek kaşığı yoğurt",
+      "Yarım demet dereotu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Patates ve havuçları kabuklarıyla haşlayıp soğutun, soyup bezelye büyüklüğünde küp doğrayın.",
+      "Yumurta, salam ve turşuyu da aynı boyutta doğrayın.",
+      "Tüm malzemeleri bezelye ve kıyılmış dereotuyla birlikte geniş bir kâseye alın.",
+      "Mayonez ve yoğurdu ekleyip tuz ve karabiberle tatlandırarak yavaşça karıştırın.",
+      "En az 1 saat buzdolabında dinlendirip soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "1860'larda Moskova'da Belçikalı aşçı Lucien Olivier'in restoranında doğmuştur; Rusya'da yılbaşı sofralarının yıldızıdır."
+  },
+  {
+    "id": "meze-112",
+    "baslik": "Pancarlı Vinegret Salatası",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet kırmızı pancar (haşlanmış ya da fırınlanmış)",
+      "3 adet patates (haşlanmış)",
+      "2 adet havuç (haşlanmış)",
+      "4 adet kornişon turşusu",
+      "1 su bardağı lahana turşusu (isteğe bağlı)",
+      "1 adet küçük soğan (ince kıyılmış)",
+      "4 yemek kaşığı ayçiçek yağı",
+      "1 yemek kaşığı elma sirkesi",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Haşlanmış sebzeleri soğutup soyun ve hepsini 1 cm'lik küpler halinde doğrayın.",
+      "Pancar küplerini önce yağın yarısıyla ayrı harmanlayın; böylece diğer sebzeleri fazla boyamaz.",
+      "Patates, havuç, turşu, lahana turşusu ve soğanı geniş bir kâsede birleştirin.",
+      "Pancarları ekleyip kalan yağ, sirke ve tuzla karıştırın.",
+      "30 dakika buzdolabında dinlendirip servis edin. Afiyet olsun!"
+    ],
+    "not": "Adını Fransızca 'vinaigrette' sosundan alan bu salata, Rus mutfağının kış klasiklerindendir."
+  },
+  {
+    "id": "meze-113",
+    "baslik": "Kürk Altında Ringa (Şuba)",
+    "porsiyon": 8,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "300 gr tuzlu ya da marine ringa fileto (küçük küp) — bulunamazsa marine hamsi",
+      "3 adet patates (haşlanmış)",
+      "2 adet havuç (haşlanmış)",
+      "3 adet kırmızı pancar (haşlanmış)",
+      "4 adet yumurta (katı haşlanmış)",
+      "1 adet kırmızı soğan (çok ince kıyılmış)",
+      "1,5 su bardağı mayonez",
+      "Dereotu (süslemek için)"
+    ],
+    "yapilis": [
+      "Patates, havuç, pancarı ayrı ayrı rendeleyin; yumurtaların beyazını ve sarısını ayrı rendeleyin.",
+      "Servis tabağının tabanına patatesin yarısını yayın, üzerine ringa küplerini ve soğanı dağıtıp ince bir kat mayonez sürün.",
+      "Kalan patatesi, ardından havucu ve yumurta beyazını her katın arasına mayonez sürerek kat kat yayın.",
+      "En üste pancarı kalın bir 'kürk' gibi yayıp mayonezle kaplayın ve yumurta sarısını serpin.",
+      "En az 4 saat ya da bir gece buzdolabında dinlendirip dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Rusçada 'şuba' denir; pancar katmanı ringayı örten bir kürk mantoya benzetilir. Yılbaşı sofralarının vazgeçilmezidir."
+  },
+  {
+    "id": "meze-114",
+    "baslik": "Taco Salata",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "kırmızı et"
+    ],
+    "malzemeler": [
+      "4 adet büyük un tortilla",
+      "400 gr dana kıyma",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı toz biber",
+      "1 çay kaşığı kekik",
+      "1 adet göbek marul (ince kıyılmış)",
+      "2 adet domates (küp)",
+      "1 su bardağı haşlanmış kırmızı ya da siyah fasulye",
+      "100 gr cheddar (rendelenmiş)",
+      "4 yemek kaşığı ekşi krema",
+      "Yarım su bardağı domates salsası",
+      "Sıvı yağ"
+    ],
+    "yapilis": [
+      "Tortillaları yağlayıp ters çevrilmiş fırına dayanıklı kâselerin üzerine yerleştirin ya da kâselerin içine bastırın; 200 °C fırında 8-10 dakika kızartarak çanak şekli verin.",
+      "Kıymayı yağda kavurup kimyon, toz biber, kekik ve tuzla tatlandırın; fasulyeyi ekleyip 3 dakika pişirin.",
+      "Tortilla çanaklarının tabanına marul yerleştirin.",
+      "Üzerine kıymalı fasulye, domates ve cheddar koyun.",
+      "En üste ekşi krema ve salsa ekleyerek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Tex-Mex mutfağının 1960'larda Amerika'da yaygınlaşan yenebilen kâsedeki salatasıdır."
+  },
+  {
+    "id": "meze-115",
+    "baslik": "Tapenade (Provence Zeytin Ezmesi)",
+    "porsiyon": 6,
+    "sure_dk": 10,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "deniz ürünü",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 su bardağı çekirdeksiz siyah zeytin",
+      "2 yemek kaşığı kapari",
+      "3 adet ançüez fileto",
+      "1 diş sarımsak",
+      "1 yemek kaşığı limon suyu",
+      "1 çay kaşığı kekik",
+      "5 yemek kaşığı sızma zeytinyağı",
+      "Karabiber",
+      "Kızarmış ekmek (servis için)"
+    ],
+    "yapilis": [
+      "Zeytin, kapari, ançüez ve sarımsağı mutfak robotuna alın.",
+      "Limon suyu, kekik ve karabiberi ekleyin.",
+      "Kesik kesik çalıştırarak iri taneli bir ezme elde edin.",
+      "Robot çalışırken zeytinyağını ince bir ip halinde ekleyin.",
+      "Kâseye alıp üzerine zeytinyağı gezdirerek kızarmış ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Adını Provence dilinde kapari anlamına gelen 'tapeno' kelimesinden alır."
+  },
+  {
+    "id": "meze-116",
+    "baslik": "Romesco Sos",
+    "porsiyon": 6,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "vegan"
+    ],
+    "malzemeler": [
+      "2 adet kırmızı kapya biber",
+      "2 adet olgun domates",
+      "1 baş sarımsak",
+      "Yarım su bardağı kavrulmuş badem",
+      "1 dilim bayat ekmek (zeytinyağında kızartılmış)",
+      "1 çay kaşığı tatlı toz biber (füme)",
+      "2 yemek kaşığı üzüm sirkesi",
+      "Yarım su bardağı sızma zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Biberleri, domatesleri ve sarımsağı 220 °C fırında 25-30 dakika közleyin.",
+      "Biberlerin ve domateslerin kabuklarını soyun, sarımsakları kabuğundan sıkıp çıkarın.",
+      "Badem ve kızarmış ekmeği mutfak robotunda un gibi çekin.",
+      "Közlenmiş sebzeleri, toz biberi, sirkeyi ve tuzu ekleyip çekin; zeytinyağını azar azar ekleyerek koyu, hafif taneli bir sos elde edin.",
+      "Izgara sebze, balık ya da etle servis edin. Afiyet olsun!"
+    ],
+    "not": "Katalonya'nın Tarragona bölgesinde balıkçıların yaptığı bir sostur; bizim muhammaraya çok yakındır."
+  },
+  {
+    "id": "meze-117",
+    "baslik": "Chimichurri",
+    "porsiyon": 6,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "arjantin",
+      "vegan",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "1 demet maydanoz (çok ince kıyılmış)",
+      "4 diş sarımsak (çok ince kıyılmış)",
+      "1 yemek kaşığı kuru kekik ya da taze mercanköşk",
+      "1 çay kaşığı pul biber",
+      "Yarım su bardağı sızma zeytinyağı",
+      "3 yemek kaşığı üzüm sirkesi",
+      "1 çay kaşığı tuz",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Maydanoz ve sarımsağı bıçakla çok ince kıyın (blender kullanmayın).",
+      "Kekik, pul biber, tuz ve karabiberi ekleyin.",
+      "Sirkeyi ilave edip karıştırın.",
+      "Zeytinyağını ekleyip iyice harmanlayın.",
+      "En az 30 dakika dinlendirip ızgara etlerin üzerine kaşıkla gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Arjantin ve Uruguay'da 'asado' denen ızgara etlerin vazgeçilmez yeşil sosudur."
+  },
+  {
+    "id": "meze-118",
+    "baslik": "Dana Etli Larb (Laab)",
+    "porsiyon": 4,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "tayland",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr dana kıyma",
+      "2 yemek kaşığı pirinç (kuru tavada kavrulup havanda dövülmüş)",
+      "3 yemek kaşığı limon suyu",
+      "2 yemek kaşığı balık sosu",
+      "1 çay kaşığı pul biber",
+      "3 adet arpacık soğan (ince dilim)",
+      "3 dal yeşil soğan",
+      "1 demet taze nane",
+      "Yarım demet kişniş",
+      "Servis için:",
+      "Marul yaprakları, uzun fasulye, salatalık, taze acı biber"
+    ],
+    "yapilis": [
+      "Pirinci kuru tavada altın rengi olana kadar kavurup havanda toz haline getirin.",
+      "Kıymayı yarım su bardağı suyla tavada, ufalayarak suyunu çekene kadar pişirin.",
+      "Ocaktan alıp limon suyu, balık sosu ve pul biberle harmanlayın.",
+      "Arpacık soğan, yeşil soğan, nane, kişniş ve kavrulmuş pirinç tozunu ekleyip karıştırın.",
+      "Ilık olarak marul, uzun fasulye ve salatalıkla servis edin. Afiyet olsun!"
+    ],
+    "not": "Laos'un ulusal yemeğidir; Kuzeydoğu Tayland'da da çok sevilir. Kavrulmuş pirinç tozu ona kendine özgü çıtırlığını verir."
+  },
+  {
+    "id": "meze-119",
+    "baslik": "Vietnam Yaz Rulosu (Gỏi Cuốn)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "vietnam",
+      "deniz ürünü",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "12 adet pirinç kâğıdı",
+      "12 adet iri karides (haşlanmış, boylamasına ikiye kesilmiş)",
+      "100 gr ince pirinç eriştesi (haşlanmış)",
+      "6 yaprak marul",
+      "1 demet taze nane",
+      "1 demet kişniş ya da Tay fesleğeni",
+      "1 adet salatalık (ince uzun)",
+      "Sosu için:",
+      "3 yemek kaşığı hoisin sosu",
+      "1 yemek kaşığı fıstık ezmesi",
+      "3 yemek kaşığı ılık su",
+      "Dövülmüş yer fıstığı"
+    ],
+    "yapilis": [
+      "Bir pirinç kâğıdını ılık suya 3-4 saniye batırıp ıslak bir bezin üzerine yayın.",
+      "Kâğıdın ortasına karides yarımlarını kesik yüzü alta gelecek şekilde dizin (dışarıdan görünsün).",
+      "Üzerine marul, erişte, salatalık, nane ve kişniş koyun.",
+      "Önce alt kenarı katlayın, yanları içe kıvırın ve sıkıca rulo yapın.",
+      "Hoisin, fıstık ezmesi ve suyu karıştırıp fıstık serpin; rulolarla taze olarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kızartılmayan, taze ve hafif Vietnam rulolarıdır; özgün tarifte domuz eti de konur, burada yalnız karides kullanılmıştır."
+  },
+  {
+    "id": "meze-120",
+    "baslik": "Burrata ve Çeri Domates",
+    "porsiyon": 4,
+    "sure_dk": 10,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "glutensiz",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 adet burrata peyniri (oda sıcaklığında)",
+      "300 gr dalında çeri domates",
+      "1 demet fesleğen",
+      "4 yemek kaşığı sızma zeytinyağı",
+      "1 yemek kaşığı balzamik krem (isteğe bağlı)",
+      "İri deniz tuzu, karabiber",
+      "Kızarmış köy ekmeği (servis için)"
+    ],
+    "yapilis": [
+      "Burrataları servis tabağının ortasına bütün olarak yerleştirin.",
+      "Çeri domatesleri dalında bırakın ya da bir kısmını ikiye bölüp tuzlayın.",
+      "Domatesleri ve fesleğen yapraklarını peynirin etrafına dağıtın.",
+      "Üzerine zeytinyağı ve isterseniz balzamik krem gezdirip karabiber serpin.",
+      "Masada burratayı bıçakla açıp kremalı içini domates ve ekmekle paylaştırarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Puglia'nın içi krema ve mozzarella lifleriyle dolu peyniridir; adı İtalyanca 'tereyağlı' demektir."
+  },
+  {
+    "id": "meze-121",
+    "baslik": "Dana Carpaccio",
+    "porsiyon": 4,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "kırmızı et",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "300 gr dana bonfile (çok taze)",
+      "2 avuç roka",
+      "50 gr parmesan (ince şerit)",
+      "2 yemek kaşığı kapari",
+      "8-10 adet yeşil zeytin",
+      "1 adet limon",
+      "4 yemek kaşığı sızma zeytinyağı",
+      "İri deniz tuzu, karabiber",
+      "Kızarmış ekmek (servis için)"
+    ],
+    "yapilis": [
+      "Bonfileyi streç filme sarıp derin dondurucuda 1 saat, kesmesi kolay olacak kadar sertleştirin.",
+      "Çok keskin bir bıçakla kâğıt inceliğinde dilimleyin; dilimleri iki streç film arasında bastırarak daha da inceltebilirsiniz.",
+      "Dilimleri soğuk servis tabağına birbirine değecek şekilde yayın.",
+      "Ortasına roka koyup kapari, zeytin ve parmesan şeritlerini dağıtın.",
+      "Zeytinyağı ve limon suyu gezdirip tuz ve karabiber serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "1950'de Venedik'teki Harry's Bar'da icat edilmiş, adını kırmızı tonlarıyla tanınan ressam Vittore Carpaccio'dan almıştır. Mutlaka güvenilir kasaptan çok taze et kullanın."
+  },
+  {
+    "id": "meze-122",
+    "baslik": "Otlu Peynirli Crostini",
+    "porsiyon": 6,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vejetaryen",
+      "pratik"
+    ],
+    "malzemeler": [
+      "1 adet baget (1 cm dilimlenmiş)",
+      "3 yemek kaşığı zeytinyağı",
+      "Üzeri için:",
+      "200 gr ricotta ya da lor",
+      "1 su bardağı ıspanak yaprağı (haşlanmış, suyu sıkılmış)",
+      "Yarım demet fesleğen",
+      "Yarım demet maydanoz",
+      "1 diş sarımsak",
+      "1 yemek kaşığı limon suyu",
+      "Tuz, karabiber",
+      "Süslemek için:",
+      "1 adet kırmızı biber (çok ince şerit) ya da pul biber"
+    ],
+    "yapilis": [
+      "Baget dilimlerine zeytinyağı sürüp 200 °C fırında 6-8 dakika çıtır olana kadar kızartın.",
+      "Ispanak, fesleğen, maydanoz, sarımsak ve limon suyunu robotta ince çekin.",
+      "Yeşil karışımı ricotta ile tuz ve karabiber ekleyerek iyice harmanlayın.",
+      "Ekmeklerin üzerine bolca yayın.",
+      "Üzerlerine ince kırmızı biber şeritleri koyup zeytinyağı gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "İtalyanca 'küçük kabuklar' demektir; bruschettanın daha küçük ve ince dilimli kardeşidir."
+  },
+  {
+    "id": "meze-123",
+    "baslik": "Mozzarella Çubukları",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "400 gr blok mozzarella ya da kaşar (parmak kalınlığında çubuklar)",
+      "Yarım su bardağı un",
+      "2 adet yumurta",
+      "1,5 su bardağı galeta unu",
+      "1 çay kaşığı kekik",
+      "Yarım çay kaşığı sarımsak tozu",
+      "Kızartmak için sıvı yağ",
+      "Domates sosu (marinara) servis için"
+    ],
+    "yapilis": [
+      "Peynir çubuklarını una, çırpılmış yumurtaya ve kekik ile sarımsak tozu karıştırılmış galeta ununa bulayın.",
+      "Yumurta ve galeta ununa bir kez daha bulayarak çift kat kaplama yapın.",
+      "Çubukları en az 30 dakika dondurucuda bekletin (peynirin akmasını önler).",
+      "180 °C yağda 1-2 dakika, altın rengi olana kadar kızartın.",
+      "Kâğıt havluya alıp sıcak domates sosuyla hemen servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-124",
+    "baslik": "Soğan Halkası",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "2 adet iri kuru soğan (1 cm halkalar)",
+      "1 su bardağı un",
+      "1 çay kaşığı kabartma tozu",
+      "1 çay kaşığı tatlı toz biber",
+      "1 çay kaşığı tuz",
+      "1 adet yumurta",
+      "1 su bardağı soğuk maden suyu ya da süt",
+      "1 su bardağı galeta unu (isteğe bağlı)",
+      "Kızartmak için sıvı yağ",
+      "Ketçap ya da ranch sos (servis için)"
+    ],
+    "yapilis": [
+      "Soğan halkalarını birbirinden ayırıp ince zarlarını çıkarın.",
+      "Un, kabartma tozu, toz biber ve tuzu karıştırın; halkaları önce bu kuru karışıma bulayın.",
+      "Kalan una yumurta ve soğuk maden suyunu ekleyerek akışkan bir hamur çırpın.",
+      "Halkaları hamura batırıp (isterseniz galeta ununa da bulayıp) 180 °C yağda 2-3 dakika altın rengi olana kadar kızartın.",
+      "Kâğıt havluya alıp tuz serperek sosla sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "meze-125",
+    "baslik": "Dolgulu Jalapeno",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "vejetaryen"
+    ],
+    "malzemeler": [
+      "12 adet jalapeno ya da çarliston biber",
+      "150 gr krem peynir",
+      "100 gr cheddar (rendelenmiş)",
+      "1 adet yeşil soğan (ince kıyılmış)",
+      "Yarım su bardağı un",
+      "2 adet yumurta",
+      "1,5 su bardağı galeta unu",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Biberleri sapını bırakarak boylamasına yarın, çekirdeklerini ve zarlarını temizleyin.",
+      "Krem peynir, cheddar ve yeşil soğanı karıştırıp biberlerin içine doldurun.",
+      "Biberleri una, çırpılmış yumurtaya ve galeta ununa bulayın; daha çıtır olması için yumurta ve galeta ununa bir kez daha bulayın.",
+      "175 °C yağda 3-4 dakika koyu altın rengi olana kadar kızartın (ya da yağlayıp 200 °C fırında 20 dakika pişirin).",
+      "Kâğıt havluya alıp sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Teksas'ın sevilen bar atıştırmalığıdır; içindeki peynir biberin acısını yumuşatır."
+  },
+  {
+    "id": "meze-126",
+    "baslik": "Dakos (Girit Arpa Peksimeti Salatası)",
+    "porsiyon": 4,
+    "sure_dk": 15,
+    "etiketler": [
+      "dünya mutfağı",
+      "yunan",
+      "vejetaryen",
+      "pratik"
+    ],
+    "malzemeler": [
+      "4 adet yuvarlak arpa peksimeti (dakos ya da halka peksimet)",
+      "3 adet olgun domates (rendelenmiş)",
+      "150 gr beyaz peynir ya da mizithra (ufalanmış)",
+      "8 adet siyah zeytin",
+      "1 çay kaşığı kuru kekik",
+      "1 yemek kaşığı kapari (isteğe bağlı)",
+      "Yarım demet maydanoz",
+      "6 yemek kaşığı sızma zeytinyağı",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Peksimetleri birkaç saniye suya batırıp hemen çıkarın ve tabaklara dizin.",
+      "Üzerlerine zeytinyağının yarısını gezdirin.",
+      "Rendelenmiş domatesi tuzlayıp peksimetlerin üzerine yayın.",
+      "Ufalanmış peyniri, zeytinleri ve kapariyi üzerine dağıtın.",
+      "Kekik ve maydanoz serpip kalan zeytinyağını gezdirerek 10 dakika dinlendirin ve servis edin. Afiyet olsun!"
+    ],
+    "not": "Girit adasının arpa peksimetiyle yapılan meze salatasıdır; peksimet domates suyunu çekerek yumuşar."
+  },
+  {
+    "id": "meze-127",
+    "baslik": "Amerikan Tavuk Salatası (Kereviz ve Cevizli)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr tavuk göğsü (haşlanıp küçük küp doğranmış ya da didiklenmiş)",
+      "2 sap kereviz sapı (ince doğranmış)",
+      "1/4 su bardağı kırmızı soğan (ince doğranmış)",
+      "1/3 su bardağı ceviz ya da pekan (kavrulup kıyılmış)",
+      "1 su bardağı çekirdeksiz üzüm (ikiye kesilmiş, isteğe bağlı)",
+      "1/2 su bardağı mayonez",
+      "2 yemek kaşığı süzme yoğurt",
+      "1 çay kaşığı Dijon hardalı",
+      "1 yemek kaşığı limon suyu",
+      "1 yemek kaşığı kıyılmış dereotu ya da maydanoz",
+      "Tuz, karabiber",
+      "Servis için marul yaprakları ya da kruvasan"
+    ],
+    "yapilis": [
+      "Tavuk göğsünü tuzlu suda 15 dakika haşlayıp suyunda soğutun ve küçük küp doğrayın.",
+      "Mayonez, yoğurt, hardal, limon suyu, tuz ve karabiberi çırpın.",
+      "Tavuk, kereviz, soğan, ceviz, üzüm ve dereotunu geniş bir kapta karıştırın.",
+      "Sosu ekleyip tüm malzemeler kaplanana kadar karıştırın; en az 30 dakika buzdolabında soğutun.",
+      "Marul yaprağı üzerinde dondurma kaşığıyla top halinde ya da kruvasan arasında servis edin. Afiyet olsun!"
+    ],
+    "not": "19. yüzyılda Rhode Island'da bir şarküteri sahibinin artan tavukları değerlendirmesiyle yaygınlaşan Amerikan öğle yemeği klasiğidir."
+  },
+  {
+    "id": "meze-128",
+    "baslik": "Karidesli Kızarmış Ekmek (Shrimp Toast)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "300 gr karides (ayıklanmış)",
+      "1 adet yumurta akı",
+      "1 yemek kaşığı mısır nişastası",
+      "1 dal yeşil soğan (ince kıyılmış)",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "1 çay kaşığı soya sosu ve 1 çay kaşığı susam yağı",
+      "Tuz, beyaz karabiber",
+      "6 dilim bayat beyaz tost ekmeği (kenarları kesilmiş)",
+      "3 yemek kaşığı susam",
+      "Kızartmak için sıvı yağ",
+      "Servis için tatlı acı sos"
+    ],
+    "yapilis": [
+      "Karides, yumurta akı, nişasta, yeşil soğan, zencefil, soya sosu, susam yağı, tuz ve karabiberi robotta pürüzsüz bir ezme haline getirin.",
+      "Ezmeyi ekmek dilimlerinin bir yüzüne kalın bir tabaka halinde sürün.",
+      "Ezmeli yüzü susama bastırın ve her dilimi dört üçgene kesin.",
+      "175 °C'deki yağda önce ezmeli yüzü alta gelecek şekilde 1-2 dakika, sonra çevirip ekmek tarafını 1 dakika altın rengi olana kadar kızartın.",
+      "Kâğıt havluya alıp tatlı acı sosla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kanton mutfağından çıkıp İngiltere'deki Çin restoranlarında 'sesame prawn toast' adıyla ünlenen atıştırmalıktır."
+  },
+  {
+    "id": "meze-129",
+    "baslik": "Crab Rangoon (Yengeçli Peynirli Çıtır Mantı)",
+    "porsiyon": 6,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "deniz ürünü"
+    ],
+    "malzemeler": [
+      "200 gr krem peynir (oda sıcaklığında)",
+      "150 gr yengeç eti ya da surimi (ince kıyılmış)",
+      "2 dal yeşil soğan (ince kıyılmış)",
+      "1 diş sarımsak (rendelenmiş)",
+      "1 çay kaşığı Worcestershire sosu",
+      "1 çay kaşığı pudra şekeri",
+      "24 adet wonton yaprağı",
+      "1 adet yumurta (çırpılmış, yapıştırmak için)",
+      "Kızartmak için sıvı yağ",
+      "Servis için tatlı-ekşi sos"
+    ],
+    "yapilis": [
+      "Krem peynir, yengeç eti, yeşil soğan, sarımsak, Worcestershire ve şekeri karıştırın.",
+      "Her wonton yaprağının ortasına bir çay kaşığı harç koyun.",
+      "Kenarlarını yumurtayla ıslatıp dört köşeyi ortada birleştirerek yıldız şeklinde kapatın; hava kalmamasına dikkat edin.",
+      "175 °C'deki yağda 2-3 dakika, altın rengi ve çıtır olana kadar kızartın.",
+      "Kâğıt havluya alıp tatlı-ekşi sosla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "1950'lerde San Francisco'daki Trader Vic's restoranında Polinezya temalı menü için icat edilmiş, Amerikan-Çin mutfağına ait bir lezzettir."
+  },
+  {
+    "id": "meze-130",
+    "baslik": "Forşmak (Elmalı Ringa Ezmesi)",
+    "porsiyon": 6,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "yahudi mutfağı",
+      "balık",
+      "pratik"
+    ],
+    "malzemeler": [
+      "2 adet tuzlanmış ringa filetosu (ya da 250 gr marine ringa)",
+      "1 adet ekşi yeşil elma (soyulmuş)",
+      "1 adet küçük soğan",
+      "2 adet haşlanmış yumurta",
+      "1 dilim bayat beyaz ekmek (sütte ıslatılıp sıkılmış)",
+      "50 gr tereyağı (yumuşak)",
+      "1 yemek kaşığı elma sirkesi ya da limon suyu",
+      "Karabiber",
+      "Servis için siyah ekmek ve yeşil soğan"
+    ],
+    "yapilis": [
+      "Ringa filetolarının kılçıklarını ayıklayın; çok tuzluysa 30 dakika sütte bekletin.",
+      "Ringa, elma, soğan, yumurtalar ve ekmeği kıyma makinesinden geçirin ya da robotta pütürlü bir ezme olacak şekilde çekin.",
+      "Yumuşak tereyağı, sirke ve karabiberi ekleyip pürüzsüz olana kadar karıştırın.",
+      "Ezmeyi servis kabına alıp buzdolabında 1 saat soğutun.",
+      "Siyah ekmek dilimlerine sürüp üzerine yeşil soğan serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Doğu Avrupa Aşkenaz Yahudilerinin ve Odessa mutfağının ringa ezmesidir; adı Almanca 'ön tat' (Vorschmack) sözcüğünden gelir."
   }
 ]

@@ -1048,6 +1048,9 @@
     "baslik": "Tavuk Tantuni",
     "porsiyon": 4,
     "sure_dk": 40,
+    "etiketler": [
+      "yöresel"
+    ],
     "malzemeler": [
       "3 parça tavuk göğsü",
       "Haşlamak için su",
@@ -1112,6 +1115,9 @@
     "baslik": "Tavuk Butlu Topalak",
     "porsiyon": 4,
     "sure_dk": 60,
+    "etiketler": [
+      "yöresel"
+    ],
     "malzemeler": [
       "Topalak için:",
       "1 su bardağı ince bulgur",
@@ -1423,7 +1429,8 @@
     "porsiyon": 6,
     "sure_dk": 75,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "yöresel"
     ],
     "malzemeler": [
       "1,5 su bardağı aşurelik buğday (yarma)",
@@ -1586,7 +1593,8 @@
     "porsiyon": 4,
     "sure_dk": 50,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "yöresel"
     ],
     "malzemeler": [
       "1 adet tavuk göğsü (kuşbaşı, 250-300 gr)",
@@ -1707,5 +1715,3650 @@
       "Beşamel için tereyağında unu kavurun. Sütü, tuzu ve karabiberi ekleyip karıştırarak 3 dakika pişirin. Sosu tavuklu harçla birleştirin.",
       "Kabakları fırın tepsisine dizip içlerini harçla doldurun, üzerlerine kaşar serpin. Salçayı suyla karıştırıp üzerlerine gezdirin. Önceden ısıtılmış 180 °C fırında üzeri kızarana kadar pişirin. Afiyet olsun."
     ]
+  },
+  {
+    "id": "tavuk-053",
+    "baslik": "Ardahan Kaz Eti ve Bulgur Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 200,
+    "etiketler": [
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1 adet yarım kaz (yaklaşık 2,5 kg)",
+      "1 yemek kaşığı tuz",
+      "3 litre su",
+      "Pilavı için:",
+      "2 su bardağı pilavlık bulgur",
+      "1 adet kuru soğan",
+      "2 yemek kaşığı tereyağı",
+      "4 su bardağı kaz suyu (kazın haşlama suyu)",
+      "Karabiber"
+    ],
+    "yapilis": [
+      "Kazı parçalara ayırıp tuzlu suda kaynatın; köpüğünü alarak kısık ateşte 2 saat, etler yumuşayana kadar haşlayın.",
+      "Kaz parçalarını fırın tepsisine alın. Haşlama suyunun yüzeyindeki yağdan birkaç kaşık alıp etlerin üzerine sürün.",
+      "220 derece fırında derisi kızarıp çıtırlaşana kadar 25-30 dakika pişirin.",
+      "Pilav için soğanı tereyağında kavurun, bulguru ekleyip 2 dakika çevirin. 4 su bardağı sıcak kaz suyu ve karabiber ekleyip bulgur suyunu çekene kadar kısık ateşte pişirin; 10 dakika demlendirin.",
+      "Kaz etini bulgur pilavının üzerinde sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Ardahan yöresine aittir; kaz kışa doğru kesilip tuzlanır ve dondurularak saklanır. \"Ardahan Kaz Eti\" adıyla coğrafi işaret tescillidir (Türk Patent, 2021)."
+  },
+  {
+    "id": "tavuk-054",
+    "baslik": "Devrekani Hindi Banduması",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "fırın",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "1,5 kg kemikli hindi eti (but)",
+      "2 litre su",
+      "1 tatlı kaşığı tuz",
+      "4 adet sac yufkası",
+      "100 gr tereyağı",
+      "2 su bardağı hindi suyu (hindinin haşlama suyu)",
+      "Karabiber (isteğe bağlı)"
+    ],
+    "yapilis": [
+      "Hindi etini tuzlu suda köpüğünü alarak kısık ateşte 1,5 saat haşlayın. Etleri kemiklerinden ayırıp iri didikleyin.",
+      "Yufkaları elinizle iri parçalara bölün.",
+      "Yağlanmış bir tepsiye yufkaların yarısını serin, sıcak hindi suyunun yarısını gezdirin. Üzerine didiklenmiş etlerin yarısını yayın.",
+      "Kalan yufka, hindi suyu ve etle bir kat daha yapın. Tereyağını kızdırıp en üste gezdirin.",
+      "200 derece fırında üzeri kızarana kadar 20 dakika pişirip sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kastamonu'nun Devrekani ilçesine aittir; ramazanda sahur yemeği olarak pişirilir. \"Devrekani Hindi Banduması\" adıyla coğrafi işaret tescillidir."
+  },
+  {
+    "id": "tavuk-055",
+    "baslik": "Siirt Perde Pilavı",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "tavuk",
+      "fırın",
+      "misafir sofrası",
+      "yöresel"
+    ],
+    "malzemeler": [
+      "Hamuru için:",
+      "2,5 su bardağı un",
+      "1 adet yumurta",
+      "Yarım su bardağı yoğurt",
+      "100 gr tereyağı",
+      "1 çay kaşığı karbonat",
+      "1 tatlı kaşığı tuz",
+      "İçi için:",
+      "2 adet tavuk but",
+      "2 su bardağı baldo pirinç",
+      "3 su bardağı tavuk suyu",
+      "2 yemek kaşığı tereyağı",
+      "Yarım su bardağı çiğ badem",
+      "2 yemek kaşığı kuş üzümü",
+      "1 tatlı kaşığı karabiber",
+      "1 çay kaşığı tarçın",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavuk butlarını tuzlu suda 40 dakika haşlayın; suyunu ayırın, etini didikleyin.",
+      "Tereyağında pirinci 3 dakika kavurun. Tavuk suyunu, tuzu ve karabiberi ekleyip suyunu çekene kadar pişirin. Didiklenmiş tavuk, kuş üzümü ve tarçını karıştırın.",
+      "Hamur malzemelerini yoğurup yumuşak bir hamur elde edin ve 15 dakika dinlendirin.",
+      "Derin, yuvarlak bir kalıbı tereyağıyla yağlayın. Tabanına bademleri dizin.",
+      "Hamurun üçte ikisini kalıptan taşacak büyüklükte açıp kalıbı kaplayın. Pilavı bastırarak doldurun; kalan hamurla üstünü kapatıp kenarları birleştirin.",
+      "Önceden 180 dereceye ısıtılmış fırında hamur iyice kızarana kadar 40-45 dakika pişirin.",
+      "10 dakika dinlendirip servis tabağına ters çevirin; bademli yüzü üste gelir. Dilimleyerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Siirt'e aittir; \"Siirt Perde Pilavı\" adıyla coğrafi işaret tescillidir. Siirt'te düğün ve misafir sofralarının pilavıdır; hamur kabuk, pilavı bir perde gibi sardığı için bu adı alır."
+  },
+  {
+    "id": "tavuk-056",
+    "baslik": "Ev Usulü Tavuk Döner",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "tavuk"
+    ],
+    "malzemeler": [
+      "800 gr kemiksiz tavuk but",
+      "1 su bardağı yoğurt",
+      "2 yemek kaşığı domates salçası",
+      "1 yemek kaşığı biber salçası",
+      "4 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet limonun suyu",
+      "1 tatlı kaşığı kimyon",
+      "1 tatlı kaşığı kekik",
+      "1 tatlı kaşığı pul biber",
+      "1 çay kaşığı karabiber",
+      "Tuz",
+      "Servis için lavaş, domates, turşu"
+    ],
+    "yapilis": [
+      "Yoğurt, salçalar, ezilmiş sarımsak, zeytinyağı, limon suyu ve baharatları karıştırıp sos hazırlayın.",
+      "Tavuk butları bu sosa bulayıp buzdolabında en az 4 saat, tercihen bir gece bekletin.",
+      "Butları ince uzun bir fırın kabına sıkıca üst üste dizin ya da şişe geçirin.",
+      "200 derecede 40-45 dakika, kenarları kızarana kadar pişirin.",
+      "10 dakika dinlendirip keskin bıçakla ince ince kesin, lavaşa sarıp domates ve turşuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Tavuk döner, dönerin tavuk etiyle yapılan hâlidir ve Türkiye'de en sık tüketilen ayaküstü yiyeceklerin başında gelir. Bu tarif evde fırında, dikey ocak olmadan yapılan bir uyarlamadır."
+  },
+  {
+    "id": "tavuk-057",
+    "baslik": "Tavuk Külbastı",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "tavuk",
+      "ızgara",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet tavuk göğsü fileto",
+      "3 yemek kaşığı zeytinyağı",
+      "1 adet soğan (suyu)",
+      "2 diş sarımsak",
+      "1 tatlı kaşığı kekik",
+      "1 çay kaşığı karabiber",
+      "Tuz",
+      "Servis için közlenmiş biber ve domates"
+    ],
+    "yapilis": [
+      "Tavuk göğüslerini iki streç film arasında et tokmağıyla 1 cm kalınlığa kadar inceltin.",
+      "Zeytinyağı, rendelenmiş soğanın suyu, ezilmiş sarımsak, kekik ve karabiberi karıştırın.",
+      "Tavukları bu karışımda 30 dakika bekletin.",
+      "Kızgın ızgara tavada ya da mangalda her yüzünü 3-4 dakika pişirin, tuzunu pişince serpin.",
+      "Közlenmiş biber ve domatesle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Külbastı, inceltilen etin közde ya da ızgarada hızlıca pişirilmesidir; tavuk külbastısı aynı yöntemin tavuk etiyle yapılan hâlidir."
+  },
+  {
+    "id": "tavuk-058",
+    "baslik": "Mahmudiye (Ballı Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "tavuk",
+      "glutensiz",
+      "misafir sofrası"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (parçalanmış)",
+      "2 adet soğan",
+      "3 yemek kaşığı tereyağı",
+      "2 yemek kaşığı bal",
+      "10 adet kuru kayısı",
+      "Yarım su bardağı çiğ badem içi",
+      "Yarım su bardağı rezaki (kuru üzüm)",
+      "1 adet limonun suyu",
+      "1 tatlı kaşığı tarçın",
+      "2 su bardağı sıcak su",
+      "Tuz",
+      "Yarım demet dereotu"
+    ],
+    "yapilis": [
+      "Kayısı ve üzümleri ılık suda 15 dakika bekletin, bademleri kaynar suda bekletip kabuklarını soyun.",
+      "Tavuk parçalarını tereyağında her yüzü kızarana kadar çevirin, piyazlık doğranmış soğanı ekleyip pembeleştirin.",
+      "Sıcak suyu ve tuzu ekleyin, kapağı kapalı orta ateşte 30 dakika pişirin.",
+      "Kayısı, üzüm, badem, bal, limon suyu ve tarçını katıp 15 dakika daha, sos koyulaşana kadar pişirin.",
+      "Üzerine kıyılmış dereotu serperek pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Ballı tavuk olarak da bilinir; Osmanlı saray düğünlerinde yapılan, tavuğun bal, kuru kayısı, badem ve üzümle pişirildiği tatlı-ekşi bir yemektir."
+  },
+  {
+    "id": "tavuk-059",
+    "baslik": "Tavuk Korma",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk baget ve but (derisiz)",
+      "1 su bardağı yoğurt",
+      "Yarım su bardağı çiğ kaju ya da badem",
+      "2 adet soğan",
+      "4 yemek kaşığı sade yağ ya da sıvı yağ",
+      "4 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "6 adet kakule",
+      "4 adet karanfil",
+      "1 adet tarçın çubuğu",
+      "1 çay kaşığı kişniş tozu",
+      "1 çay kaşığı kimyon",
+      "Yarım çay kaşığı zerdeçal",
+      "100 ml krema",
+      "Bir tutam safran",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Kajuları sıcak suda 15 dakika bekletip az suyla pürüzsüz bir ezme haline getirin.",
+      "Soğanları ince doğrayıp yağda altın rengi olana kadar kavurun ve yarısını çıkarıp yoğurtla blenderdan geçirin.",
+      "Tencerede kalan yağda bütün baharatları çevirip sarımsak ve zencefili ekleyin; tavukları ekleyip her yüzü renk alana kadar kavurun.",
+      "Toz baharatları, soğanlı yoğurdu ve tuzu ekleyip kapağı kapalı, kısık ateşte 30 dakika pişirin.",
+      "Kaju ezmesini, kremayı ve sütte bekletilmiş safranı ekleyip 10 dakika daha pişirin; pilavla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-060",
+    "baslik": "Tavuklu Burrito",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "4 adet büyük un tortilla",
+      "500 gr tavuk göğsü (şerit doğranmış)",
+      "1 adet kırmızı biber",
+      "1 adet yeşil biber",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı toz biber",
+      "1 adet misket limonunun suyu",
+      "1,5 su bardağı pişmiş pirinç",
+      "1 su bardağı haşlanmış siyah fasulye",
+      "100 gr cheddar (rendelenmiş)",
+      "Servis için:",
+      "Domates salsası, ekşi krema ya da yoğurt, marul, limon"
+    ],
+    "yapilis": [
+      "Tavuğu kimyon, toz biber, limon suyu ve tuzla karıştırıp 15 dakika bekletin.",
+      "Kızgın tavada yağla tavuğu 5-6 dakika soteleyip çıkarın; aynı tavada şerit doğranmış biberleri, soğanı ve sarımsağı 4 dakika çevirin.",
+      "Tortillaları kuru tavada yumuşayana kadar ısıtın.",
+      "Her tortillanın ortasına pirinç, fasulye, tavuk, sebzeler, cheddar, marul ve salsa koyun.",
+      "Kenarlarını içe katlayıp sıkıca sarın; çapraz kesip limon dilimleriyle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-061",
+    "baslik": "Limonlu Zeytinli Tavuk Tajin",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "kuzey afrika",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet tavuk (8 parçaya bölünmüş) ya da 1 kg tavuk but",
+      "2 adet soğan",
+      "3 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı zencefil tozu",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı kimyon",
+      "Bir tutam safran",
+      "1 adet limon (ince dilimlenmiş) ya da 1 adet tuzlu limon",
+      "1 su bardağı yeşil zeytin",
+      "1 su bardağı sıcak su",
+      "Yarım demet kişniş",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları sarımsak, zencefil, zerdeçal, kimyon, tuz, karabiber ve zeytinyağıyla ovup 30 dakika bekletin.",
+      "Tajin ya da geniş tencerenin tabanına ince doğranmış soğanları yayın, tavukları üzerine dizin.",
+      "Safranlı sıcak suyu ekleyip kapağı kapalı, kısık ateşte 40 dakika pişirin.",
+      "Limon dilimlerini ve zeytinleri tavukların aralarına yerleştirip 15 dakika daha pişirin.",
+      "Kıyılmış kişniş ve maydanoz serpip ekmek ya da kuskusla servis edin. Afiyet olsun!"
+    ],
+    "not": "Fas mutfağının klasiği; tuzlu limon kullanılırsa sos daha yoğun aromalı olur."
+  },
+  {
+    "id": "tavuk-062",
+    "baslik": "Tavuklu Massaman Köri",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "tayland",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "800 gr tavuk but (iri parçalar)",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "3 yemek kaşığı massaman köri ezmesi",
+      "1 yemek kaşığı sıvı yağ",
+      "3 adet patates (iri küp)",
+      "1 adet soğan (iri doğranmış)",
+      "Yarım su bardağı kavrulmuş yer fıstığı",
+      "2 yemek kaşığı balık sosu ya da soya sosu",
+      "1 yemek kaşığı esmer şeker",
+      "2 yemek kaşığı demirhindi suyu ya da limon suyu",
+      "1 adet tarçın çubuğu",
+      "3 adet kakule",
+      "1 su bardağı su"
+    ],
+    "yapilis": [
+      "Hindistan cevizi sütünün koyu kısmını tencereye alıp yağıyla birlikte yağı ayrılana kadar kaynatın; köri ezmesini ekleyip 2 dakika kavurun.",
+      "Tavukları ekleyip ezmeyle kaplanana kadar çevirin.",
+      "Kalan hindistan cevizi sütünü, suyu, tarçın ve kakuleyi ekleyip kapağı kapalı, kısık ateşte 15 dakika pişirin.",
+      "Patates, soğan ve yer fıstığını ekleyip 25 dakika daha patatesler yumuşayana kadar pişirin.",
+      "Balık sosu, şeker ve demirhindiyle tatlı-ekşi-tuzlu dengeyi ayarlayıp yasemin pilavıyla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-063",
+    "baslik": "Tavuk Tikka Masala",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "700 gr tavuk göğsü ya da but (kuşbaşı)",
+      "Marine için:",
+      "1 su bardağı yoğurt",
+      "1 yemek kaşığı limon suyu",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 çay kaşığı garam masala",
+      "1 çay kaşığı kırmızı toz biber",
+      "Tuz",
+      "Masala sosu için:",
+      "2 yemek kaşığı tereyağı",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "2 çay kaşığı garam masala",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı tatlı toz biber",
+      "1 kutu domates püresi (400 gr)",
+      "200 ml krema",
+      "Taze kişniş"
+    ],
+    "yapilis": [
+      "Tavukları marine malzemeleriyle karıştırıp en az 1 saat buzdolabında bekletin.",
+      "Tavukları şişlere dizip ya da tepsiye yayıp 240 °C fırının üst rafında ya da ızgarada kenarları kararana kadar 12-15 dakika pişirin.",
+      "Tereyağında ince doğranmış soğanı altın rengi olana kadar kavurun; sarımsak, zencefil ve baharatları ekleyip 1 dakika çevirin.",
+      "Domates püresini ekleyip 15 dakika pişirin, ardından kremayı ekleyip sosu pürüzsüz olana kadar blenderdan geçirin.",
+      "Tavukları sosa ekleyip 5 dakika pişirin; kişniş serperek pilav ya da naan ile servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-064",
+    "baslik": "Tereyağlı Tavuk (Butter Chicken)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "700 gr tavuk but (kemiksiz, kuşbaşı)",
+      "Yarım su bardağı yoğurt",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 çay kaşığı kırmızı toz biber",
+      "Tuz",
+      "Sosu için:",
+      "60 gr tereyağı",
+      "1 adet soğan",
+      "1 kutu domates püresi (400 gr)",
+      "Yarım su bardağı kaju (ıslatılmış)",
+      "1 çay kaşığı garam masala",
+      "1 çay kaşığı Kashmir biberi ya da tatlı toz biber",
+      "1 yemek kaşığı bal",
+      "1 yemek kaşığı kuru çemen otu yaprağı (kasuri methi)",
+      "150 ml krema"
+    ],
+    "yapilis": [
+      "Tavukları yoğurt, zencefil-sarımsak ezmesi, toz biber ve tuzla 30 dakika marine edip kızgın tavada ya da fırında pişirin.",
+      "Tereyağının yarısında doğranmış soğanı yumuşatın; domates püresi ve kajuyu ekleyip 10 dakika pişirin ve blenderdan geçirerek pürüzsüz bir sos yapın.",
+      "Sosu tencereye geri alıp kalan tereyağı, garam masala, toz biber ve balla 5 dakika kaynatın.",
+      "Çemen otunu avuçlarınızda ezerek ekleyin, kremayı karıştırın.",
+      "Tavukları sosa ekleyip 5 dakika pişirin; üzerine bir parça tereyağı ve krema gezdirip naan ya da pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Delhi'de 1950'lerde tandır tavuğunun artanlarını değerlendirmek için ortaya çıktığı anlatılır; Hindistan'da adı 'murgh makhani'dir."
+  },
+  {
+    "id": "tavuk-065",
+    "baslik": "Tandır Usulü Tavuk (Tandoori)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk baget ve but (derisiz)",
+      "Birinci marine için:",
+      "1 adet limonun suyu",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı kırmızı toz biber",
+      "İkinci marine için:",
+      "1 su bardağı süzme yoğurt",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "2 çay kaşığı Kashmir biberi ya da tatlı toz biber",
+      "1 çay kaşığı garam masala",
+      "1 çay kaşığı kimyon",
+      "Yarım çay kaşığı zerdeçal",
+      "2 yemek kaşığı sıvı yağ",
+      "Servis için:",
+      "Halka soğan, limon, nane sosu"
+    ],
+    "yapilis": [
+      "Tavukların etli kısımlarına bıçakla derin çentikler açın; limon suyu, tuz ve toz biberle ovup 20 dakika bekletin.",
+      "İkinci marine malzemelerini karıştırıp tavuklara iyice sürün; buzdolabında en az 4 saat, mümkünse bir gece bekletin.",
+      "Tavukları tel ızgaranın üzerine dizip 230 °C fırında 25-30 dakika pişirin, yarısında çevirin.",
+      "Son 3-4 dakikada fırının ızgara ayarıyla kenarlarını hafifçe karartın; mangalda pişirmek de çok iyi olur.",
+      "Halka soğan, limon dilimleri ve nane sosuyla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-066",
+    "baslik": "Tavuk Tikka",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "ızgara",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "700 gr tavuk göğsü (iri küp)",
+      "1 su bardağı süzme yoğurt",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 yemek kaşığı limon suyu",
+      "2 çay kaşığı Kashmir biberi ya da tatlı toz biber",
+      "1 çay kaşığı garam masala",
+      "1 çay kaşığı kimyon",
+      "Yarım çay kaşığı zerdeçal",
+      "2 yemek kaşığı hardal yağı ya da sıvı yağ",
+      "Tuz",
+      "1 adet soğan ve 1 adet yeşil biber (iri doğranmış)"
+    ],
+    "yapilis": [
+      "Yoğurt, zencefil-sarımsak ezmesi, limon suyu, baharatlar, yağ ve tuzu karıştırın.",
+      "Tavukları marineye ekleyip en az 2 saat buzdolabında bekletin.",
+      "Tavukları soğan ve biber parçalarıyla aralayarak şişlere geçirin.",
+      "Kızgın mangalda ya da 240 °C fırında çevirerek 12-15 dakika, kenarları kararana kadar pişirin; pişerken biraz tereyağı sürün.",
+      "Limon, halka soğan ve nane-yoğurt sosuyla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-067",
+    "baslik": "Kung Pao Tavuk",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr tavuk but ya da göğüs (küçük küp)",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı nişasta",
+      "8-10 adet kuru kırmızı acı biber",
+      "1 çay kaşığı Sichuan biberi",
+      "Yarım su bardağı kavrulmuş yer fıstığı",
+      "4 dal yeşil soğan",
+      "3 diş sarımsak",
+      "1 parça zencefil (2 cm)",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı pirinç sirkesi ya da üzüm sirkesi",
+      "1 yemek kaşığı şeker",
+      "1 çay kaşığı nişasta",
+      "3 yemek kaşığı su"
+    ],
+    "yapilis": [
+      "Tavukları soya sosu ve nişastayla karıştırıp 15 dakika bekletin. Sos malzemelerini çırpın.",
+      "Wokta yağı ısıtıp kuru biberleri ve Sichuan biberini kokusu çıkana kadar 30 saniye kavurun; yakmayın.",
+      "Tavukları ekleyip yüksek ateşte 4-5 dakika pişirin.",
+      "Sarımsak, zencefil ve yeşil soğanın beyaz kısmını ekleyip 1 dakika çevirin.",
+      "Sosu ve yer fıstığını ekleyip sos parlayıp koyulaşana kadar karıştırın; yeşil soğanla pilavın yanında servis edin. Afiyet olsun!"
+    ],
+    "not": "Sichuan eyaletinin klasiğidir; Sichuan biberi dilde hafif bir uyuşma hissi bırakır."
+  },
+  {
+    "id": "tavuk-068",
+    "baslik": "General Tso Tavuk",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk but (kemiksiz, iri küp)",
+      "1 adet yumurta",
+      "1 yemek kaşığı soya sosu",
+      "Yarım su bardağı nişasta",
+      "Kızartmak için sıvı yağ",
+      "6 adet kuru kırmızı acı biber",
+      "3 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "Sosu için:",
+      "3 yemek kaşığı soya sosu",
+      "2 yemek kaşığı pirinç sirkesi",
+      "3 yemek kaşığı şeker",
+      "1 yemek kaşığı hoisin sosu",
+      "1 çay kaşığı nişasta",
+      "Yarım su bardağı tavuk suyu",
+      "Servis için:",
+      "Susam, yeşil soğan, buharda brokoli"
+    ],
+    "yapilis": [
+      "Tavukları yumurta ve soya sosuyla karıştırıp nişastaya bulayın.",
+      "175 °C yağda parti parti 5-6 dakika çıtır olana kadar kızartıp kâğıt havluya alın.",
+      "Sos malzemelerini çırpın.",
+      "Wokta bir kaşık yağda kuru biber, sarımsak ve zencefili 30 saniye kavurun; sosu ekleyip parlak ve koyu olana kadar kaynatın.",
+      "Tavukları sosa ekleyip hızla harmanlayın; susam ve yeşil soğan serpip brokoli ve pilavla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-069",
+    "baslik": "Portakal Soslu Tavuk",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk but ya da göğüs (iri küp)",
+      "1 adet yumurta",
+      "Yarım su bardağı nişasta",
+      "3 yemek kaşığı un",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "1 su bardağı taze portakal suyu",
+      "1 adet portakalın kabuğu (rendelenmiş)",
+      "3 yemek kaşığı şeker",
+      "2 yemek kaşığı soya sosu",
+      "2 yemek kaşığı pirinç ya da elma sirkesi",
+      "2 diş sarımsak",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "Yarım çay kaşığı pul biber",
+      "1 yemek kaşığı nişasta (2 kaşık suyla açılmış)"
+    ],
+    "yapilis": [
+      "Tavukları çırpılmış yumurtaya, ardından nişasta-un karışımına bulayın.",
+      "175 °C yağda parti parti çıtır olana kadar kızartıp kâğıt havluya alın.",
+      "Sos malzemelerini (nişasta hariç) tencerede kaynatın; nişastalı suyu ekleyip parlak bir kıvam alana kadar karıştırın.",
+      "Kızarmış tavukları sosa ekleyip hızla harmanlayın.",
+      "Susam ve yeşil soğan serpip beyaz pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerika'daki Çin restoranlarının en sevilen yemeklerindendir."
+  },
+  {
+    "id": "tavuk-070",
+    "baslik": "Limon Soslu Çıtır Tavuk",
+    "porsiyon": 3,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet tavuk göğsü (bütün, inceltilmiş)",
+      "1 adet yumurta",
+      "1 yemek kaşığı soya sosu",
+      "Yarım su bardağı nişasta",
+      "Kızartmak için sıvı yağ",
+      "Limon sosu için:",
+      "2 adet limonun suyu",
+      "1 adet limonun kabuğu (rendelenmiş)",
+      "3 yemek kaşığı şeker",
+      "Yarım su bardağı tavuk suyu",
+      "1 yemek kaşığı bal",
+      "1 yemek kaşığı nişasta (2 kaşık suyla açılmış)",
+      "Servis için:",
+      "Limon dilimleri, susam, yeşil soğan"
+    ],
+    "yapilis": [
+      "Tavuk göğüslerini yumurta ve soya sosuyla marine edip nişastaya iyice bulayın.",
+      "175 °C yağda 6-7 dakika, altın rengi ve çıtır olana kadar kızartın.",
+      "Limon suyu, kabuğu, şeker, tavuk suyu ve balı kaynatıp nişastalı suyla koyulaştırın.",
+      "Tavukları 2 cm şeritler halinde dilimleyip servis tabağına dizin.",
+      "Limon sosunu üzerine dökün; limon dilimleri, susam ve yeşil soğanla süsleyip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-071",
+    "baslik": "Kajulu Tavuk",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr tavuk göğsü (küp)",
+      "1 yemek kaşığı nişasta",
+      "1 yemek kaşığı soya sosu",
+      "1 su bardağı çiğ kaju",
+      "1 adet kırmızı biber",
+      "1 adet yeşil biber",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı soya sosu",
+      "2 yemek kaşığı istiridye sosu",
+      "1 yemek kaşığı bal",
+      "1 çay kaşığı susam yağı",
+      "3 yemek kaşığı su"
+    ],
+    "yapilis": [
+      "Tavukları nişasta ve soya sosuyla karıştırıp 10 dakika bekletin.",
+      "Kajuları kuru wokta altın rengi alana kadar kavurup çıkarın.",
+      "Yağı kızdırıp tavukları 4-5 dakika soteleyin.",
+      "Küp doğranmış biberleri, soğanı ve sarımsağı ekleyip 2-3 dakika diri kalacak şekilde çevirin.",
+      "Sos malzemelerini ve kajuyu ekleyip 1 dakika karıştırın; pilavla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-072",
+    "baslik": "Tavuk Teriyaki",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet derili tavuk but (kemiksiz)",
+      "1 yemek kaşığı sıvı yağ",
+      "Tuz",
+      "Teriyaki sosu için:",
+      "4 yemek kaşığı soya sosu",
+      "2 yemek kaşığı bal",
+      "1 yemek kaşığı şeker",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "Servis için:",
+      "Susam, yeşil soğan, pilav"
+    ],
+    "yapilis": [
+      "Tavuk butlarının kalın yerlerini bıçakla inceltip derisine çatalla delikler açın; hafifçe tuzlayın.",
+      "Tavada yağı kızdırıp tavukları derili yüzü altta 6-7 dakika, deri çıtırlaşana kadar pişirin.",
+      "Çevirip 4-5 dakika daha pişirin; tavadaki fazla yağı kâğıt havluyla alın.",
+      "Sos malzemelerini tavaya ekleyip kaynatın; tavukları sosla kaşıklayarak sos koyu ve parlak olana kadar 2 dakika çevirin.",
+      "Tavukları dilimleyip sosunu üzerine gezdirin; susam ve yeşil soğanla pilavın yanında servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-073",
+    "baslik": "Tavuk Katsu",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet tavuk göğsü",
+      "3 yemek kaşığı un",
+      "1 adet yumurta",
+      "1,5 su bardağı panko",
+      "Kızartmak için sıvı yağ",
+      "Tuz, karabiber",
+      "Katsu sosu için:",
+      "3 yemek kaşığı ketçap",
+      "2 yemek kaşığı Worcestershire sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı şeker",
+      "Servis için:",
+      "İnce doğranmış lahana, limon, pilav"
+    ],
+    "yapilis": [
+      "Tavuk göğüslerini yatay olarak ikiye açıp 1 cm kalınlığa kadar tokmakla inceltin; tuz ve karabiber serpin.",
+      "Sırasıyla una, çırpılmış yumurtaya ve pankoya bastırarak bulayın.",
+      "170 °C yağda her yüzünü 3'er dakika altın rengi olana kadar kızartıp tel ızgaraya alın.",
+      "Sos malzemelerini karıştırın.",
+      "Katsuyu şeritler halinde kesip lahana, limon ve pilavla, sos eşliğinde servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-074",
+    "baslik": "Karaage (Japon Usulü Çıtır Tavuk)",
+    "porsiyon": 3,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr derili tavuk but (kemiksiz, iri lokma)",
+      "3 yemek kaşığı soya sosu",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "2 diş sarımsak (rendelenmiş)",
+      "1 yemek kaşığı susam yağı",
+      "Yarım su bardağı patates nişastası ya da mısır nişastası",
+      "2 yemek kaşığı un",
+      "Kızartmak için sıvı yağ",
+      "Servis için:",
+      "Limon dilimleri, Japon mayonezi"
+    ],
+    "yapilis": [
+      "Tavukları soya sosu, zencefil, sarımsak ve susam yağıyla karıştırıp 30 dakika marine edin.",
+      "Nişasta ve unu karıştırıp tavukları bu karışıma iyice bulayın.",
+      "165 °C yağda 3-4 dakika kızartıp çıkarın ve 4 dakika dinlendirin.",
+      "Yağı 185 °C'ye çıkarıp tavukları ikinci kez 1-2 dakika, kabuğu çok çıtır olana kadar kızartın.",
+      "Limon dilimleri ve mayonezle sıcak servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-075",
+    "baslik": "Oyakodon",
+    "porsiyon": 2,
+    "sure_dk": 25,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "250 gr tavuk but (küçük lokmalar)",
+      "1 adet soğan (ince dilimlenmiş)",
+      "3 adet yumurta",
+      "2 su bardağı sıcak Japon pirinci",
+      "Sosu için:",
+      "1 su bardağı dashi ya da tavuk suyu",
+      "2 yemek kaşığı soya sosu",
+      "1 çay kaşığı bal",
+      "1 yemek kaşığı şeker",
+      "Servis için:",
+      "Yeşil soğan ya da mitsuba"
+    ],
+    "yapilis": [
+      "Sos malzemelerini küçük bir tavada kaynatın.",
+      "Soğanı ekleyip 3 dakika pişirin; tavukları ekleyip kapağı kapalı 5-6 dakika pişirin.",
+      "Yumurtaları hafifçe, akı ve sarısı tam karışmayacak şekilde çırpın.",
+      "Yumurtanın üçte ikisini tavuğun üzerine gezdirip kapağı 1 dakika kapatın; kalan yumurtayı ekleyip 30 saniye daha pişirin. Yumurta yarı akışkan kalmalı.",
+      "Sıcak pilavı kâselere alıp tavuklu yumurtayı sosuyla birlikte üzerine kaydırın; yeşil soğanla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'ebeveyn ve çocuk kâsesi' anlamına gelir; tavuk ve yumurta birlikte pişirildiği için."
+  },
+  {
+    "id": "tavuk-076",
+    "baslik": "Yakitori",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk",
+      "ızgara"
+    ],
+    "malzemeler": [
+      "600 gr tavuk but (kemiksiz, 3 cm küp)",
+      "6 dal pırasa ya da kalın yeşil soğan (3 cm parçalar)",
+      "Tare sosu için:",
+      "Yarım su bardağı soya sosu",
+      "3 yemek kaşığı bal ve 3 yemek kaşığı elma suyu",
+      "2 yemek kaşığı şeker",
+      "1 dilim zencefil",
+      "Bambu şişler (suda bekletilmiş)"
+    ],
+    "yapilis": [
+      "Tare sosu malzemelerini kaynatıp kısık ateşte 10 dakika, yarıya inene kadar pişirin.",
+      "Tavukları ve pırasa parçalarını sırayla bambu şişlere geçirin.",
+      "Kızgın mangalda ya da ızgarada şişleri her yüzünü 2-3 dakika pişirin.",
+      "Şişleri tare sosuna batırıp ya da fırçayla sürüp tekrar ızgaraya koyun; bu işlemi 2-3 kez tekrarlayın.",
+      "Son kat sosu sürüp isteğe göre shichimi baharatıyla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-077",
+    "baslik": "Yeşil Köri (Tavuklu)",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "tayland",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr tavuk göğsü ya da but (ince dilim)",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "3 yemek kaşığı yeşil köri ezmesi",
+      "1 yemek kaşığı sıvı yağ",
+      "1 adet patlıcan (küp) ya da 6 adet Tay patlıcanı",
+      "1 su bardağı bambu filizi (isteğe bağlı)",
+      "4 adet kafir limon yaprağı",
+      "1 yemek kaşığı balık sosu ya da soya sosu",
+      "1 çay kaşığı esmer şeker",
+      "1 adet kırmızı acı biber",
+      "Bir avuç Tay fesleğeni ya da fesleğen"
+    ],
+    "yapilis": [
+      "Hindistan cevizi sütünün koyu kısmını yağla birlikte yağı ayrılana kadar kaynatın.",
+      "Yeşil köri ezmesini ekleyip 2 dakika kokusu çıkana kadar kavurun.",
+      "Tavukları ekleyip ezmeyle kaplanana kadar çevirin.",
+      "Kalan hindistan cevizi sütünü, patlıcanı, bambu filizini ve limon yapraklarını ekleyip 10-12 dakika pişirin.",
+      "Balık sosu ve şekerle tatlandırın; dilimlenmiş acı biber ve fesleğeni ekleyip yasemin pilavıyla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-078",
+    "baslik": "Kırmızı Köri (Tavuklu)",
+    "porsiyon": 3,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "tayland",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "500 gr tavuk göğsü (ince dilim)",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "3 yemek kaşığı kırmızı köri ezmesi",
+      "1 yemek kaşığı sıvı yağ",
+      "1 adet kırmızı biber",
+      "1 su bardağı bambu filizi",
+      "1 adet küçük kabak",
+      "3 adet kafir limon yaprağı",
+      "1 yemek kaşığı balık sosu ya da soya sosu",
+      "1 çay kaşığı esmer şeker",
+      "Bir avuç fesleğen"
+    ],
+    "yapilis": [
+      "Hindistan cevizi sütünün koyu kısmını yağla birlikte kaynatıp köri ezmesini ekleyin ve 2 dakika kavurun.",
+      "Tavukları ekleyip 3 dakika pişirin.",
+      "Kalan hindistan cevizi sütünü, limon yapraklarını, bambu filizini ve doğranmış kabağı ekleyip 8 dakika pişirin.",
+      "Şerit doğranmış kırmızı biberi ekleyip 2 dakika daha pişirin.",
+      "Balık sosu ve şekerle tatlandırıp fesleğen ekleyin; yasemin pilavıyla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-079",
+    "baslik": "Fesleğenli Tavuk (Pad Kra Pao)",
+    "porsiyon": 2,
+    "sure_dk": 20,
+    "etiketler": [
+      "dünya mutfağı",
+      "tayland",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "400 gr tavuk but (küçük kuşbaşı)",
+      "4 diş sarımsak",
+      "3 adet kırmızı acı biber",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı istiridye sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı koyu soya sosu",
+      "1 çay kaşığı şeker",
+      "2 avuç Tay kutsal fesleğeni ya da fesleğen",
+      "Servis için:",
+      "2 adet yumurta (kızgın yağda kenarları çıtır pişirilmiş, isteğe bağlı)",
+      "Yasemin pilavı"
+    ],
+    "yapilis": [
+      "Sarımsak ve acı biberi havanda kabaca ezin.",
+      "Wokta yağı kızdırıp sarımsak-biber ezmesini 30 saniye kavurun.",
+      "Tavukları ekleyip yüksek ateşte 5-6 dakika, kenarları kızarana ve suyunu çekene kadar pişirin.",
+      "Sosları ve şekeri ekleyip 1 dakika çevirin; ocağı kapatıp fesleğeni karıştırın.",
+      "Pilavın yanında servis edin; isterseniz üzerine çıtır kızarmış bir yumurta koyun. Afiyet olsun!"
+    ],
+    "not": "Tayland'ın en yaygın sokak yemeklerindendir."
+  },
+  {
+    "id": "tavuk-080",
+    "baslik": "Hainan Usulü Tavuklu Pilav",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "asya",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (1,5 kg)",
+      "1 parça zencefil (5 cm, dilimlenmiş)",
+      "4 dal yeşil soğan",
+      "Tuz",
+      "Pilavı için:",
+      "2 su bardağı yasemin pirinci",
+      "1 yemek kaşığı tavuk yağı ya da sıvı yağ",
+      "3 diş sarımsak",
+      "1 dilim zencefil",
+      "2,5 su bardağı tavuk haşlama suyu",
+      "Sosları için:",
+      "Acı biber sosu: 4 kırmızı biber, 2 diş sarımsak, 1 parça zencefil, 2 yemek kaşığı limon suyu",
+      "Zencefil sosu: 3 yemek kaşığı rendelenmiş zencefil, 1 dal yeşil soğan, 3 yemek kaşığı sıcak yağ",
+      "Koyu soya sosu, salatalık dilimleri"
+    ],
+    "yapilis": [
+      "Tavuğu tuzla ovup içine zencefil ve yeşil soğan doldurun; kaynayan suya batırıp ocağı en kısığa alın ve kaynatmadan 40 dakika pişirin.",
+      "Tavuğu buzlu suya alıp 10 dakika bekletin; deri sıkılaşır ve et sulu kalır.",
+      "Yıkanmış pirinci yağda sarımsak ve zencefille kavurup 2,5 su bardağı haşlama suyuyla demlenene kadar pişirin.",
+      "Acı biber malzemelerini ezip sos yapın; zencefil ve yeşil soğanın üzerine sıcak yağ dökerek ikinci sosu hazırlayın.",
+      "Tavuğu kemikli olarak dilimleyip pilav, salatalık, soslar ve bir kâse sıcak haşlama suyuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Singapur ve Malezya'nın ulusal yemeklerinden sayılır; Çin'in Hainan adasından gelen göçmenlerle yayılmıştır."
+  },
+  {
+    "id": "tavuk-081",
+    "baslik": "Üzüm Sulu Coq au Vin",
+    "porsiyon": 4,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,5 kg tavuk but ve baget",
+      "100 gr dana pastırma (şerit)",
+      "2 yemek kaşığı tereyağı",
+      "2 yemek kaşığı zeytinyağı",
+      "12 adet arpacık soğan",
+      "250 gr kültür mantarı",
+      "2 adet havuç",
+      "3 diş sarımsak",
+      "2 yemek kaşığı un",
+      "1 yemek kaşığı domates salçası",
+      "2 su bardağı şekersiz kırmızı üzüm suyu",
+      "2 yemek kaşığı üzüm sirkesi",
+      "1 su bardağı tavuk suyu",
+      "2 dal kekik, 2 defne yaprağı",
+      "Tuz, karabiber",
+      "Maydanoz"
+    ],
+    "yapilis": [
+      "Tavukları tuz ve karabiberle tatlandırıp zeytinyağında derileri kızarana kadar kızartıp çıkarın.",
+      "Aynı tencerede pastırma, arpacık soğan, doğranmış havuç ve sarımsağı kavurun; unu ve salçayı ekleyip 1 dakika çevirin.",
+      "Üzüm suyu, sirke ve tavuk suyunu ekleyip tavukları, kekik ve defneyi tencereye koyun; kapağı kapalı, kısık ateşte 1 saat pişirin.",
+      "Mantarları tereyağında kızartıp son 15 dakikada yemeğe ekleyin.",
+      "Sos koyulaşınca maydanozla, patates püresi ya da ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Burgonya'nın klasiğidir; özgün tarifteki kırmızı şarap yerine üzüm suyu ve sirke kullanılmıştır."
+  },
+  {
+    "id": "tavuk-082",
+    "baslik": "Tavuk Marengo",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk but",
+      "2 yemek kaşığı un",
+      "4 yemek kaşığı zeytinyağı",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "250 gr mantar",
+      "1 kutu küp doğranmış domates (400 gr)",
+      "1 su bardağı tavuk suyu",
+      "1 yemek kaşığı domates salçası",
+      "1 çay kaşığı kekik",
+      "12 adet karides (isteğe bağlı)",
+      "4 adet yumurta (servis için, tavada pişirilmiş)",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları tuz ve karabiberle tatlandırıp una bulayın; zeytinyağında her yüzünü kızartıp çıkarın.",
+      "Aynı tavada soğan, sarımsak ve mantarları 5 dakika soteleyin.",
+      "Salça, domates, tavuk suyu ve kekiği ekleyip tavukları geri koyun; kapağı kapalı 35 dakika pişirin.",
+      "İsterseniz karidesleri son 5 dakikada ekleyin.",
+      "Maydanoz serpip tavada pişirilmiş yumurtalarla ve kızarmış ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Napolyon'un 1800'deki Marengo savaşından sonra aşçısının eldeki malzemelerle yaptığı yemek olarak anlatılır. Geleneksel olarak üzerine kızarmış yumurta ve kerevit konarak sunulur."
+  },
+  {
+    "id": "tavuk-083",
+    "baslik": "Kiev Usulü Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "ukrayna",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "4 adet tavuk göğsü",
+      "100 gr yumuşak tereyağı",
+      "2 diş sarımsak (ezilmiş)",
+      "2 yemek kaşığı kıyılmış dereotu ya da maydanoz",
+      "Yarım çay kaşığı limon kabuğu rendesi",
+      "Yarım su bardağı un",
+      "2 adet yumurta",
+      "1,5 su bardağı galeta unu",
+      "Kızartmak için sıvı yağ",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tereyağını sarımsak, yeşillik ve limon kabuğuyla karıştırıp 4 küçük çubuk şeklinde streç filme sarın ve dondurun.",
+      "Tavuk göğüslerini streç film arasında 5 mm inceliğe kadar dövün; tuz ve karabiber serpin.",
+      "Her göğsün ortasına bir tereyağı çubuğu koyup kenarları içe katlayarak sıkıca sarın; filme sarıp 30 dakika buzdolabında bekletin.",
+      "Ruloları una, yumurtaya, galeta ununa, tekrar yumurtaya ve galeta ununa bulayın.",
+      "170 °C yağda 8-10 dakika altın rengi olana kadar kızartın (ya da kızartıp 180 °C fırında 10 dakika pişirin); kesince içinden eriyen tereyağı akar. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-084",
+    "baslik": "Tavuk Parmigiana",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "2 adet tavuk göğsü (yatay ikiye açılmış)",
+      "Yarım su bardağı un",
+      "2 adet yumurta",
+      "1 su bardağı galeta unu",
+      "30 gr parmesan (rendelenmiş)",
+      "Kızartmak için sıvı yağ",
+      "1,5 su bardağı domates sosu (marinara)",
+      "200 gr mozzarella (dilimlenmiş)",
+      "Taze fesleğen",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları dövüp inceltin, tuz ve karabiber serpin.",
+      "Galeta ununu parmesanla karıştırın; tavukları sırasıyla una, yumurtaya ve galeta ununa bulayın.",
+      "Tavada yağda her yüzünü 3'er dakika altın rengi olana kadar kızartın.",
+      "Tavukları fırın kabına dizip üzerlerine domates sosu ve mozzarella dilimleri koyun.",
+      "220 °C fırında peynir eriyip kızarana kadar 10-12 dakika pişirin; fesleğenle, spagetti ya da salatayla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-085",
+    "baslik": "Avcı Usulü Tavuk (Cacciatore)",
+    "porsiyon": 4,
+    "sure_dk": 70,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk but ve baget",
+      "4 yemek kaşığı zeytinyağı",
+      "1 adet soğan",
+      "1 adet kırmızı biber",
+      "1 adet yeşil biber",
+      "200 gr mantar",
+      "3 diş sarımsak",
+      "1 kutu küp doğranmış domates (400 gr)",
+      "Yarım su bardağı tavuk suyu",
+      "1 dal biberiye",
+      "1 çay kaşığı kekik",
+      "Yarım su bardağı siyah zeytin",
+      "1 yemek kaşığı kapari",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları tuz ve karabiberle tatlandırıp zeytinyağında derileri kızarana kadar kızartıp çıkarın.",
+      "Aynı tencerede şerit doğranmış soğan, biberler ve mantarı 6-7 dakika soteleyin, sarımsağı ekleyin.",
+      "Domates, tavuk suyu, biberiye ve kekiği ekleyip tavukları geri koyun.",
+      "Kapağı kapalı, kısık ateşte 40 dakika pişirin.",
+      "Zeytin ve kapariyi ekleyip 5 dakika daha pişirin; polenta, makarna ya da ekmekle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-086",
+    "baslik": "Limonlu Tavuk Piccata",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet tavuk göğsü (yatay ikiye açılıp inceltilmiş)",
+      "Yarım su bardağı un",
+      "3 yemek kaşığı zeytinyağı",
+      "3 yemek kaşığı tereyağı",
+      "2 diş sarımsak",
+      "1 su bardağı tavuk suyu",
+      "1 adet limonun suyu",
+      "2 yemek kaşığı kapari",
+      "Yarım demet maydanoz",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları tuz ve karabiberle tatlandırıp una bulayın, fazlasını silkeleyin.",
+      "Zeytinyağı ve bir kaşık tereyağında her yüzünü 3'er dakika altın rengi olana kadar pişirip çıkarın.",
+      "Aynı tavada sarımsağı 30 saniye çevirin; tavuk suyu ve limon suyunu ekleyip dibini kazıyarak yarıya indirin.",
+      "Kapariyi ve kalan tereyağını ekleyip sos parlayana kadar karıştırın; tavukları sosa geri koyup 1-2 dakika ısıtın.",
+      "Maydanoz serpip limon dilimleriyle, makarna ya da püreyle servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-087",
+    "baslik": "Çıtır Kızarmış Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,5 kg tavuk but, baget ve kanat",
+      "2 su bardağı ayran ya da sulandırılmış yoğurt",
+      "1 yemek kaşığı tuz",
+      "Kaplaması için:",
+      "2 su bardağı un",
+      "2 yemek kaşığı nişasta",
+      "1 yemek kaşığı tatlı toz biber",
+      "1 çay kaşığı sarımsak tozu",
+      "1 çay kaşığı soğan tozu",
+      "1 çay kaşığı karabiber",
+      "Yarım çay kaşığı acı toz biber",
+      "1 çay kaşığı tuz",
+      "Kızartmak için sıvı yağ"
+    ],
+    "yapilis": [
+      "Tavukları tuzlu ayrana batırıp buzdolabında en az 4 saat, mümkünse bir gece bekletin.",
+      "Kaplama malzemelerini geniş bir kapta karıştırın; 3 yemek kaşığı ayranı una ekleyip parmaklarınızla küçük topaklar oluşturun.",
+      "Tavukları ayrandan alıp unlu karışıma bastırarak iyice bulayın ve 10 dakika bekletin.",
+      "Derin tencerede yağı 165 °C'ye ısıtıp tavukları parti parti 12-15 dakika, iç sıcaklık 75 °C olana ve kabuk koyu altın rengi alana kadar kızartın.",
+      "Tel ızgarada süzdürüp coleslaw ve mısır ekmeğiyle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerika'nın güney eyaletlerinin klasiğidir; ayranlı marine eti yumuşatır."
+  },
+  {
+    "id": "tavuk-088",
+    "baslik": "Buffalo Kanat",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk kanat (eklemlerinden ayrılmış)",
+      "1 yemek kaşığı kabartma tozu",
+      "1 çay kaşığı tuz",
+      "Buffalo sosu için:",
+      "Yarım su bardağı acı biber sosu (Louisiana tipi)",
+      "60 gr tereyağı",
+      "1 yemek kaşığı bal",
+      "1 çay kaşığı sarımsak tozu",
+      "Mavi peynir sosu için:",
+      "Yarım su bardağı yoğurt",
+      "3 yemek kaşığı mayonez",
+      "50 gr rokfor peyniri",
+      "1 çay kaşığı limon suyu",
+      "Servis için:",
+      "Kereviz sapı ve havuç çubukları"
+    ],
+    "yapilis": [
+      "Kanatları kurulayıp kabartma tozu ve tuzla karıştırın; tel ızgara üzerinde buzdolabında 1 saat açıkta bekletin.",
+      "Kanatları 220 °C fırında 40-45 dakika, yarısında çevirerek derileri çıtırlaşana kadar pişirin.",
+      "Tereyağını eritip acı sos, bal ve sarımsak tozuyla çırpın.",
+      "Rokforu ezip yoğurt, mayonez ve limon suyuyla karıştırın.",
+      "Sıcak kanatları buffalo sosuyla harmanlayıp mavi peynir sosu, kereviz ve havuç çubuklarıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adını 1964'te ilk yapıldığı New York'un Buffalo şehrinden alır; geleneksel olarak kızartılır, burada fırında pişirilmiştir."
+  },
+  {
+    "id": "tavuk-089",
+    "baslik": "Tavuklu Turta (Pot Pie)",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "500 gr haşlanmış tavuk göğsü (didiklenmiş)",
+      "1 adet soğan",
+      "2 adet havuç",
+      "1 sap kereviz",
+      "1 su bardağı bezelye",
+      "60 gr tereyağı",
+      "Yarım su bardağı un",
+      "2 su bardağı tavuk suyu",
+      "1 su bardağı süt",
+      "1 çay kaşığı kekik",
+      "Tuz, karabiber",
+      "1 paket milföy hamuru ya da turta hamuru",
+      "1 adet yumurta sarısı"
+    ],
+    "yapilis": [
+      "Tereyağında doğranmış soğan, havuç ve kerevizi 8 dakika yumuşatın.",
+      "Unu ekleyip 1 dakika kavurun; tavuk suyu ve sütü azar azar ekleyerek koyu bir sos olana kadar karıştırın.",
+      "Tavuğu, bezelyeyi, kekiği, tuz ve karabiberi ekleyip ocaktan alın.",
+      "Harcı fırın kabına ya da tek kişilik kâselere paylaştırın; üzerini hamurla kapatıp kenarlarını bastırın, ortasına buhar deliği açın ve yumurta sarısı sürün.",
+      "200 °C fırında 25-30 dakika hamur kızarana kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-090",
+    "baslik": "Hamur Köfteli Tavuk",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but ve göğüs",
+      "1 adet soğan",
+      "2 adet havuç",
+      "2 sap kereviz",
+      "2 yemek kaşığı tereyağı",
+      "3 yemek kaşığı un",
+      "6 su bardağı tavuk suyu",
+      "Yarım su bardağı krema",
+      "1 çay kaşığı kekik",
+      "Tuz, karabiber",
+      "Hamur köfteleri için:",
+      "2 su bardağı un",
+      "2 çay kaşığı kabartma tozu",
+      "1 çay kaşığı tuz",
+      "50 gr soğuk tereyağı",
+      "3/4 su bardağı süt",
+      "2 yemek kaşığı kıyılmış maydanoz"
+    ],
+    "yapilis": [
+      "Tavukları tavuk suyunda 30 dakika haşlayıp çıkarın ve didikleyin; suyu ayırın.",
+      "Tereyağında doğranmış soğan, havuç ve kerevizi yumuşatın; unu ekleyip 1 dakika kavurun, tavuk suyunu azar azar ekleyin.",
+      "Krema, kekik, tavuk, tuz ve karabiberi ekleyip hafifçe kaynatın.",
+      "Un, kabartma tozu ve tuza soğuk tereyağını ufalayın; süt ve maydanozu ekleyip yumuşak bir hamur yapın.",
+      "Hamurdan kaşıkla parçalar alıp kaynayan yemeğin üzerine bırakın; kapağı kapalı 15 dakika köfteler kabarıp pişene kadar pişirin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-091",
+    "baslik": "Peru Usulü Kömürde Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "latin amerika",
+      "tavuk",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (1,5 kg)",
+      "Marine için:",
+      "4 yemek kaşığı soya sosu",
+      "2 adet misket limonunun suyu",
+      "4 diş sarımsak",
+      "1 yemek kaşığı kimyon",
+      "1 yemek kaşığı tatlı toz biber",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı karabiber",
+      "1 yemek kaşığı sarı acı biber ezmesi ya da 1 çay kaşığı pul biber",
+      "2 yemek kaşığı sıvı yağ",
+      "Yeşil sos için:",
+      "1 demet kişniş",
+      "1 adet jalapeno",
+      "3 yemek kaşığı mayonez",
+      "1 yemek kaşığı limon suyu",
+      "50 gr beyaz peynir",
+      "Servis için:",
+      "Patates kızartması, salata"
+    ],
+    "yapilis": [
+      "Marine malzemelerini blenderdan geçirip tavuğun derisinin altına ve her yerine sürün; en az 4 saat bekletin.",
+      "Tavuğu çevirme makinesinde, kömür ateşinde ya da tel ızgara üzerinde 200 °C fırında 1 saat-1 saat 15 dakika pişirin.",
+      "Pişerken iki kez kendi suyuyla yağlayın; derisi koyu ve çıtır olmalı.",
+      "Yeşil sos malzemelerini blenderdan geçirin.",
+      "Tavuğu dörde bölüp patates kızartması, salata ve yeşil sosla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-092",
+    "baslik": "Doro Wat",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "afrika",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk but ve baget (derisiz)",
+      "1 adet limonun suyu",
+      "4 adet soğan (çok ince doğranmış)",
+      "Yarım su bardağı baharatlı tereyağı (niter kibbeh) ya da sade yağ",
+      "3 yemek kaşığı berbere baharatı (ya da toz biber, kimyon, kişniş, zencefil, tarçın karışımı)",
+      "4 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "1 yemek kaşığı domates salçası",
+      "2 su bardağı tavuk suyu",
+      "6 adet haşlanmış yumurta",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavukları limon suyu ve tuzla ovup 20 dakika bekletin.",
+      "Soğanları yağsız tencerede kısık ateşte 20-25 dakika, karıştırarak koyulaşıp kahverengileşene kadar kavurun.",
+      "Baharatlı tereyağını, berbere, sarımsak, zencefil ve salçayı ekleyip 5 dakika kavurun.",
+      "Tavukları ve tavuk suyunu ekleyip kapağı kapalı, kısık ateşte 45 dakika pişirin.",
+      "Haşlanmış yumurtaların üzerine çentikler açıp yemeğe ekleyin ve 10 dakika daha pişirin; injera ya da pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Etiyopya'nın en bilinen yemeğidir; geleneksel olarak ekşi mayalı injera ekmeğiyle elle yenir."
+  },
+  {
+    "id": "tavuk-093",
+    "baslik": "Musahan",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "ortadoğu",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet tavuk (4'e bölünmüş) ya da 1 kg tavuk but",
+      "1 su bardağı zeytinyağı",
+      "1 kg soğan (ince dilimlenmiş)",
+      "4 yemek kaşığı sumak",
+      "1 çay kaşığı yedi baharat",
+      "1 çay kaşığı kimyon",
+      "Yarım çay kaşığı tarçın",
+      "4 adet taboon ekmeği ya da lavaş/pide",
+      "Yarım su bardağı çam fıstığı ya da badem",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları yedi baharat, kimyon, tarçın, tuz, karabiber ve biraz zeytinyağıyla ovup 200 °C fırında 45 dakika pişirin.",
+      "Soğanları zeytinyağının çoğuyla kısık ateşte 25-30 dakika, yumuşayıp tatlılaşana kadar kavurun; sumak ve tuzu karıştırın.",
+      "Çam fıstığını kalan yağda kızartın.",
+      "Ekmekleri tepsiye yayıp üzerine soğanlı karışımı kalınca yayın, tavukları yerleştirin ve tavuğun suyunu gezdirin.",
+      "200 °C fırında 10 dakika ekmeklerin kenarları çıtırlaşana kadar pişirin; çam fıstığı ve sumak serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Filistin'in ulusal yemeği sayılır; zeytin hasadı mevsiminde yeni sıkılmış zeytinyağıyla yapılır."
+  },
+  {
+    "id": "tavuk-094",
+    "baslik": "Paprikalı Tavuk (Paprikash)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "macar",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk but ve baget",
+      "2 adet soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı tereyağı",
+      "2 yemek kaşığı tatlı Macar kırmızı biberi (toz)",
+      "1 adet kırmızı biber",
+      "1 adet domates",
+      "1,5 su bardağı tavuk suyu",
+      "1 su bardağı ekşi krema ya da süzme yoğurt",
+      "1 yemek kaşığı un",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları tuzlayıp yağda her yüzü kızarana kadar mühürleyip çıkarın.",
+      "Aynı tencerede tereyağında ince doğranmış soğanı 8 dakika yumuşatın.",
+      "Tencereyi ocaktan alıp toz biberi karıştırın; doğranmış biber, domates ve tavuk suyunu ekleyip tavukları geri koyun.",
+      "Kapağı kapalı, kısık ateşte 35 dakika pişirin.",
+      "Ekşi kremayı unla çırpıp birkaç kaşık sıcak sosla ılıtın ve tencereye ekleyin; kaynatmadan 5 dakika ısıtıp nokedli (spätzle) ya da makarnayla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-095",
+    "baslik": "Tavuk 65",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk but (kemiksiz, lokma)",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "2 çay kaşığı Kashmir biberi ya da toz biber",
+      "1 çay kaşığı garam masala",
+      "Yarım çay kaşığı zerdeçal",
+      "1 yemek kaşığı limon suyu",
+      "2 yemek kaşığı yoğurt",
+      "3 yemek kaşığı mısır nişastası",
+      "1 yemek kaşığı pirinç unu ya da un",
+      "1 adet yumurta",
+      "Kızartmak için sıvı yağ",
+      "Tavlamak için:",
+      "1 yemek kaşığı sıvı yağ",
+      "10 yaprak köri yaprağı",
+      "2 adet yeşil sivri biber",
+      "3 diş sarımsak",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavukları zencefil-sarımsak ezmesi, baharatlar, limon suyu, yoğurt ve tuzla karıştırıp 1 saat marine edin.",
+      "Nişasta, pirinç unu ve yumurtayı ekleyip iyice karıştırın.",
+      "175 °C yağda tavukları parti parti 5-6 dakika, koyu kırmızı ve çıtır olana kadar kızartın.",
+      "Wokta bir kaşık yağda köri yaprakları, yarılmış sivri biber ve kıyılmış sarımsağı 30 saniye kavurun.",
+      "Kızarmış tavukları ekleyip hızla harmanlayın; soğan halkaları ve limonla servis edin. Afiyet olsun!"
+    ],
+    "not": "Chennai'den yayılan bu meze; adının kökeni hakkında 1965'te ortaya çıkmasından menüdeki sırasına kadar birçok hikâye anlatılır."
+  },
+  {
+    "id": "tavuk-096",
+    "baslik": "Çettinad Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but ve baget (parçalanmış)",
+      "2 adet soğan",
+      "2 adet domates",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "10 yaprak köri yaprağı",
+      "4 yemek kaşığı sıvı yağ",
+      "Yarım çay kaşığı zerdeçal",
+      "Tuz",
+      "Çettinad baharat karışımı için:",
+      "4 yemek kaşığı rendelenmiş hindistan cevizi",
+      "1 yemek kaşığı kişniş tohumu",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı rezene tohumu",
+      "1 çay kaşığı tane karabiber",
+      "4 adet kuru kırmızı biber",
+      "1 adet tarçın çubuğu",
+      "4 adet karanfil",
+      "3 adet kakule"
+    ],
+    "yapilis": [
+      "Baharat karışımı malzemelerini kuru tavada kokusu çıkana kadar kavurup soğutun ve birkaç kaşık suyla macun haline getirin.",
+      "Yağda köri yapraklarını çıtırdatın; ince doğranmış soğanı altın rengi olana kadar kavurun.",
+      "Zencefil-sarımsak ezmesini, doğranmış domatesi ve zerdeçalı ekleyip domatesler dağılana kadar pişirin.",
+      "Tavukları ekleyip 5 dakika çevirin; baharat macununu, tuzu ve 1 su bardağı suyu ekleyin.",
+      "Kapağı kapalı, kısık ateşte 30 dakika sos koyulaşana kadar pişirin; pilav ya da parotta ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Hindistan'ın Tamil Nadu eyaletindeki Çettinad bölgesinin karabiberli, kavrulmuş baharatlı mutfağıdır."
+  },
+  {
+    "id": "tavuk-097",
+    "baslik": "Kadai Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "800 gr tavuk but (parçalanmış)",
+      "2 adet soğan",
+      "3 adet domates",
+      "1 adet yeşil biber (iri küp)",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı zerdeçal",
+      "1 yemek kaşığı kuru çemen otu yaprağı",
+      "Tuz",
+      "Kadai baharatı için:",
+      "2 yemek kaşığı kişniş tohumu",
+      "1 çay kaşığı kimyon",
+      "4 adet kuru kırmızı biber",
+      "1 çay kaşığı tane karabiber",
+      "Taze kişniş ve jülyen zencefil (servis için)"
+    ],
+    "yapilis": [
+      "Kadai baharatı malzemelerini kuru tavada kavurup kabaca dövün.",
+      "Kadai ya da wokta yağda ince doğranmış soğanı altın rengi olana kadar kavurun; zencefil-sarımsak ezmesini ekleyin.",
+      "Doğranmış domatesi, zerdeçalı ve dövülmüş baharatın çoğunu ekleyip yağı ayrılana kadar pişirin.",
+      "Tavukları ekleyip yüksek ateşte 5 dakika çevirin, ardından kapağı kapalı 20 dakika pişirin.",
+      "Yeşil biberi, çemen otunu ve kalan baharatı ekleyip 5 dakika daha pişirin; kişniş ve zencefille servis edin. Afiyet olsun!"
+    ],
+    "not": "Adını pişirildiği derin, iki kulplu Hint tavası 'kadai'den alır."
+  },
+  {
+    "id": "tavuk-098",
+    "baslik": "Mançuryan Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr tavuk göğsü (küp)",
+      "1 adet yumurta",
+      "3 yemek kaşığı mısır nişastası",
+      "2 yemek kaşığı un",
+      "1 yemek kaşığı soya sosu",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı sıvı yağ",
+      "4 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "2 adet yeşil sivri biber",
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "2 yemek kaşığı soya sosu",
+      "2 yemek kaşığı acı biber sosu",
+      "1 yemek kaşığı ketçap",
+      "1 yemek kaşığı sirke",
+      "1 su bardağı su",
+      "1 yemek kaşığı nişasta",
+      "4 dal yeşil soğan"
+    ],
+    "yapilis": [
+      "Tavukları yumurta, nişasta, un, soya sosu ve tuzla kaplayın; 175 °C yağda çıtır olana kadar kızartın.",
+      "Wokta yağı kızdırıp sarımsak, zencefil ve sivri biberi 30 saniye kavurun.",
+      "Küp doğranmış soğan ve biberi ekleyip 2 dakika yüksek ateşte çevirin.",
+      "Soya sosu, acı sos, ketçap, sirke ve suyla açılmış nişastayı ekleyip sos parlayıp koyulaşana kadar kaynatın.",
+      "Tavukları sosa ekleyip harmanlayın; yeşil soğan serpip kızarmış pilav ya da erişteyle servis edin. Afiyet olsun!"
+    ],
+    "not": "Kalküta'daki Çin topluluğunun Hint damak zevkine göre yarattığı 'Hint-Çin' mutfağının en ünlü yemeğidir."
+  },
+  {
+    "id": "tavuk-099",
+    "baslik": "Zencefilli Haşlanmış Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (1,4 kg)",
+      "1 parça zencefil (5 cm, dilimlenmiş)",
+      "4 dal yeşil soğan",
+      "1 yemek kaşığı tuz",
+      "Zencefil-yeşil soğan sosu için:",
+      "4 yemek kaşığı rendelenmiş zencefil",
+      "4 dal yeşil soğan (ince kıyılmış)",
+      "1 çay kaşığı tuz",
+      "5 yemek kaşığı sıvı yağ",
+      "Servis için:",
+      "Soya sosu, beyaz pilav"
+    ],
+    "yapilis": [
+      "Büyük tencerede tavuğu tamamen örtecek kadar suyu zencefil, yeşil soğan ve tuzla kaynatın.",
+      "Tavuğu suya koyup tekrar kaynayınca ocağı kapatın; kapağı kapalı olarak 45 dakika sıcak suda bekletin.",
+      "Tavuğu çıkarıp buzlu suya batırın ve 15 dakika bekletin; deri jöle gibi sıkılaşır.",
+      "Rendelenmiş zencefil, yeşil soğan ve tuzu bir kâseye koyun; dumanı tütecek kadar ısıttığınız yağı üzerine dökün.",
+      "Tavuğu kemikli olarak parçalara bölüp zencefil sosu, soya sosu ve pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kanton mutfağının sade ama inceliği yüksek yemeğidir; tavuğun kaynatılmadan sıcak suda pişmesi eti çok yumuşak tutar."
+  },
+  {
+    "id": "tavuk-100",
+    "baslik": "Üç Bardak Tavuk",
+    "porsiyon": 3,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "800 gr tavuk but (kemikli ya da kemiksiz, lokma)",
+      "1 parça zencefil (5 cm, ince dilimlenmiş)",
+      "1 baş sarımsak (dişleri soyulmuş)",
+      "3 adet kuru kırmızı biber",
+      "3 yemek kaşığı susam yağı",
+      "3 yemek kaşığı soya sosu",
+      "3 yemek kaşığı pirinç sirkesi ile karıştırılmış tavuk suyu",
+      "1 yemek kaşığı esmer şeker",
+      "2 avuç Tay fesleğeni ya da fesleğen"
+    ],
+    "yapilis": [
+      "Döküm tencere ya da wokta susam yağını ısıtıp zencefil dilimlerini kenarları kıvrılana kadar kavurun.",
+      "Bütün sarımsak dişlerini ve kuru biberi ekleyip altın rengi alana kadar çevirin.",
+      "Tavukları ekleyip her yüzü kızarana kadar 5-6 dakika pişirin.",
+      "Soya sosu, sirkeli tavuk suyu ve şekeri ekleyip kapağı kapalı 15 dakika, ardından kapağı açık sos koyulaşıp tavukları sarana kadar pişirin.",
+      "Fesleğeni ekleyip karıştırın ve kapağı 1 dakika kapatın; tencerede pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Tayvan'ın klasiğidir; adını birer bardak susam yağı, soya sosu ve pirinç şarabından alır. Burada pirinç şarabı yerine sirkeli tavuk suyu kullanılmıştır."
+  },
+  {
+    "id": "tavuk-101",
+    "baslik": "Dak-galbi",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "700 gr tavuk but (kemiksiz, lokma)",
+      "2 su bardağı beyaz lahana (iri doğranmış)",
+      "1 adet tatlı patates (yarım ay dilimlenmiş)",
+      "1 adet soğan",
+      "4 dal yeşil soğan",
+      "200 gr pirinç keki (tteok, isteğe bağlı)",
+      "10 yaprak taze susam yaprağı ya da fesleğen",
+      "1 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "3 yemek kaşığı gochujang (Kore biber ezmesi)",
+      "1 yemek kaşığı pul biber (gochugaru)",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı şeker",
+      "3 diş sarımsak",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "1 yemek kaşığı susam yağı"
+    ],
+    "yapilis": [
+      "Sos malzemelerini karıştırıp tavuklara sürün; en az 30 dakika marine edin.",
+      "Geniş döküm tava ya da sığ tencerede yağı ısıtıp lahana, tatlı patates ve soğanı yayın.",
+      "Tavukları ve pirinç keklerini sebzelerin üzerine koyun.",
+      "Orta ateşte arada karıştırarak 15-20 dakika, tavuk ve patates pişene kadar pişirin; gerekirse birkaç kaşık su ekleyin.",
+      "Yeşil soğan ve susam yapraklarını ekleyip masada tavasıyla servis edin; sonunda kalan sosa pilav ve peynir ekleyip kızartmak gelenektir. Afiyet olsun!"
+    ],
+    "not": "Kore'nin Chuncheon şehrinin ünlü yemeğidir."
+  },
+  {
+    "id": "tavuk-102",
+    "baslik": "Jerk Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "karayip",
+      "tavuk",
+      "ızgara",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk but ve baget",
+      "Jerk marinesi için:",
+      "6 dal yeşil soğan",
+      "1 adet soğan",
+      "2 adet acı biber (scotch bonnet ya da habanero, isteğe göre az)",
+      "4 diş sarımsak",
+      "1 yemek kaşığı rendelenmiş zencefil",
+      "1 yemek kaşığı yenibahar",
+      "1 çay kaşığı kekik",
+      "1 çay kaşığı tarçın",
+      "Yarım çay kaşığı muskat",
+      "3 yemek kaşığı soya sosu",
+      "2 adet misket limonunun suyu",
+      "2 yemek kaşığı esmer şeker",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı tuz"
+    ],
+    "yapilis": [
+      "Marine malzemelerini blenderdan geçirip koyu bir sos elde edin.",
+      "Tavuklara derin çentikler açıp marineyi iyice sürün; buzdolabında en az 4 saat, mümkünse bir gece bekletin.",
+      "Mangalı orta ateşe getirin; tavukları dolaylı ateşte kapağı kapalı 30 dakika pişirin.",
+      "Doğrudan ateşe alıp her yüzünü 5'er dakika, kenarları kararıp karamelize olana kadar pişirin (fırında 200 °C'de 40 dakika da pişirilebilir).",
+      "Fasulyeli Hindistan cevizli pilav ve kızarmış muzla servis edin. Afiyet olsun!"
+    ],
+    "not": "Jamaika'nın simgesidir; geleneksel olarak yenibahar ağacının odunuyla tütsülenerek pişirilir."
+  },
+  {
+    "id": "tavuk-103",
+    "baslik": "Kremalı Tavuk (à la King)",
+    "porsiyon": 4,
+    "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr haşlanmış tavuk göğsü (küp)",
+      "200 gr mantar",
+      "1 adet kırmızı biber (közlenmiş ya da taze)",
+      "1 adet yeşil biber",
+      "50 gr tereyağı",
+      "3 yemek kaşığı un",
+      "1,5 su bardağı tavuk suyu",
+      "1 su bardağı süt",
+      "100 ml krema",
+      "1 adet yumurta sarısı",
+      "1 su bardağı bezelye",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Yumurtalı erişte ya da pilav"
+    ],
+    "yapilis": [
+      "Tereyağında dilimlenmiş mantar ve doğranmış biberleri 5 dakika soteleyin.",
+      "Unu ekleyip 1 dakika kavurun; tavuk suyu ve sütü azar azar ekleyip koyu bir sos yapın.",
+      "Tavuk ve bezelyeyi ekleyip 5 dakika pişirin.",
+      "Kremayı yumurta sarısıyla çırpıp birkaç kaşık sıcak sosla ılıtın ve yemeğe ekleyin; kaynatmadan 2 dakika ısıtın.",
+      "Tuz ve karabiberle tatlandırıp haşlanmış yumurtalı erişte ya da pilav üzerine alın, yeşil soğan serpip servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-104",
+    "baslik": "Brokolili Fırın Tavuk (Divan)",
+    "porsiyon": 6,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "600 gr haşlanmış tavuk göğsü (dilimlenmiş)",
+      "1 adet büyük brokoli",
+      "50 gr tereyağı",
+      "3 yemek kaşığı un",
+      "1,5 su bardağı tavuk suyu",
+      "1 su bardağı süt",
+      "100 gr cheddar (rendelenmiş)",
+      "40 gr parmesan (rendelenmiş)",
+      "1 çay kaşığı hardal",
+      "1 çay kaşığı köri tozu (isteğe bağlı)",
+      "Yarım su bardağı galeta unu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Brokoliyi çiçeklere ayırıp 3 dakika haşlayın ve fırın kabının tabanına dizin.",
+      "Tavuk dilimlerini brokolinin üzerine yerleştirin.",
+      "Tereyağında unu kavurup tavuk suyu ve sütü ekleyerek koyu bir sos yapın; cheddar, hardal, köri, tuz ve karabiberi karıştırın.",
+      "Sosu tavukların üzerine döküp parmesan ve galeta ununu serpin.",
+      "190 °C fırında 25 dakika üstü kızarana kadar pişirin. Afiyet olsun!"
+    ],
+    "not": "Adını 1950'lerde New York'taki Divan Parisien restoranından alır."
+  },
+  {
+    "id": "tavuk-105",
+    "baslik": "Ayam Goreng",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk but ve baget",
+      "2 sap limon otu (ezilmiş)",
+      "3 adet kafir limon yaprağı",
+      "2 adet defne yaprağı",
+      "2 su bardağı su",
+      "Kızartmak için sıvı yağ",
+      "Baharat ezmesi için:",
+      "6 adet arpacık soğan",
+      "4 diş sarımsak",
+      "1 parça zencefil (3 cm)",
+      "1 parça zerdeçal kökü ya da 1 çay kaşığı toz zerdeçal",
+      "1 yemek kaşığı kişniş tohumu",
+      "4 adet şam fıstığı ya da badem (kemiri yerine)",
+      "1 çay kaşığı tuz",
+      "Servis için:",
+      "Sambal, salatalık, pilav"
+    ],
+    "yapilis": [
+      "Baharat ezmesi malzemelerini robotta pürüzsüz hale getirin.",
+      "Tavukları ezme, limon otu, limon yaprağı, defne ve suyla birlikte tencereye alıp kapağı açık 30-35 dakika, su tamamen çekilene kadar pişirin.",
+      "Tavukları soğumaya bırakın; tencerede kalan baharat kırıntılarını ayırın.",
+      "Derin yağda tavukları 4-5 dakika, derileri koyu altın rengi ve çıtır olana kadar kızartın; baharat kırıntılarını da kısa süre kızartın.",
+      "Tavukların üzerine çıtır baharat kırıntılarını serpip sambal, salatalık ve pilavla servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "tavuk-106",
+    "baslik": "Opor Ayam",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but ve baget",
+      "1 kutu hindistan cevizi sütü (400 ml)",
+      "1,5 su bardağı su",
+      "2 sap limon otu",
+      "3 adet kafir limon yaprağı",
+      "2 adet defne yaprağı",
+      "1 parça galangal ya da zencefil (3 cm)",
+      "2 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı esmer şeker",
+      "Tuz",
+      "Baharat ezmesi için:",
+      "6 adet arpacık soğan",
+      "4 diş sarımsak",
+      "4 adet şam fıstığı ya da badem",
+      "1 yemek kaşığı kişniş tohumu",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı zerdeçal",
+      "Yarım çay kaşığı karabiber",
+      "Servis için:",
+      "Kızarmış soğan, haşlanmış yumurta, pirinç keki (ketupat)"
+    ],
+    "yapilis": [
+      "Baharat ezmesi malzemelerini robotta pürüzsüz hale getirin.",
+      "Yağda ezmeyi, limon otu, limon yaprakları, defne ve galangalı 3-4 dakika kokusu çıkana kadar kavurun.",
+      "Tavukları ekleyip ezmeyle kaplanana kadar çevirin.",
+      "Su ve hindistan cevizi sütünü ekleyip kapağı aralık, kısık ateşte arada karıştırarak 40 dakika pişirin; sütün kesilmemesi için kaynatmayın.",
+      "Şeker ve tuzla tatlandırıp kızarmış soğan serpin; ketupat ya da pilav ve haşlanmış yumurtayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Endonezya'da Ramazan Bayramı (Lebaran) sofralarının vazgeçilmezidir."
+  },
+  {
+    "id": "tavuk-107",
+    "baslik": "Tavuk Tinga",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "700 gr tavuk göğsü ya da but",
+      "1 adet soğan (yarısı haşlama için)",
+      "3 diş sarımsak",
+      "2 yemek kaşığı sıvı yağ",
+      "4 adet domates",
+      "2 adet chipotle biber (konserve, adobo soslu) ya da 1 yemek kaşığı isli toz biber",
+      "1 çay kaşığı kekik",
+      "1 adet defne yaprağı",
+      "Tuz",
+      "Servis için:",
+      "Tostada ya da mısır tortilla, ekşi krema, avokado, beyaz peynir, marul"
+    ],
+    "yapilis": [
+      "Tavuğu yarım soğan, bir diş sarımsak ve tuzla 25 dakika haşlayıp didikleyin; 1 su bardağı suyunu ayırın.",
+      "Domatesleri, chipotle biberi, sarımsağı ve haşlama suyunu blenderdan geçirin.",
+      "Kalan soğanı ince dilimleyip yağda yumuşayana kadar kavurun.",
+      "Domates sosunu, kekik ve defneyi ekleyip 5 dakika kaynatın; didiklenmiş tavuğu ekleyip 10 dakika sos çekilene kadar pişirin.",
+      "Çıtır tostadaların ya da tortillaların üzerine ekşi krema, tavuk, marul, avokado ve peynirle servis edin. Afiyet olsun!"
+    ],
+    "not": "Meksika'nın Puebla eyaletinin isli ve hafif acılı tavuk yemeğidir."
+  },
+  {
+    "id": "tavuk-108",
+    "baslik": "Mole Soslu Tavuk",
+    "porsiyon": 6,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,5 kg tavuk but ve baget",
+      "Mole sosu için:",
+      "4 adet kuru ancho biberi",
+      "2 adet kuru mulato ya da pasilla biberi (ya da 2 yemek kaşığı isli toz biber)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan",
+      "3 diş sarımsak",
+      "2 adet domates",
+      "3 yemek kaşığı susam",
+      "3 yemek kaşığı badem",
+      "2 yemek kaşığı kuru üzüm",
+      "1 dilim kızarmış ekmek ya da 1 mısır tortilla",
+      "1 çay kaşığı tarçın",
+      "Yarım çay kaşığı karanfil",
+      "1 çay kaşığı kimyon",
+      "50 gr bitter çikolata",
+      "3 su bardağı tavuk suyu",
+      "1 yemek kaşığı şeker",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavukları tuzlu suda 35 dakika haşlayıp çıkarın; suyunu saklayın.",
+      "Kuru biberlerin çekirdeğini çıkarıp kuru tavada kısa süre kavurun ve sıcak suda 20 dakika bekletin.",
+      "Yağda soğan, sarımsak, domates, susamın çoğu, badem, kuru üzüm ve ekmeği sırayla kavurun.",
+      "Kavrulanları biberler, baharatlar ve 2 su bardağı tavuk suyuyla blenderdan geçirip tencereye alın; çikolata, şeker ve tuzu ekleyip kısık ateşte 30 dakika koyulaşana kadar pişirin.",
+      "Tavukları sosa ekleyip 10 dakika ısıtın; kalan susamı serpip pilav ve tortillayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Puebla'nın bayram yemeğidir; çikolata sosa tatlılık değil derinlik verir."
+  },
+  {
+    "id": "tavuk-109",
+    "baslik": "Kremalı Tavuk Güveci",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (1,5 kg)",
+      "1 adet soğan",
+      "4 su bardağı süt",
+      "60 gr tereyağı",
+      "1,5 su bardağı ufalanmış tuzlu kraker",
+      "1 çay kaşığı karabiber",
+      "Yarım çay kaşığı pul biber",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavuğu soğanla birlikte suyla kaplayıp 1 saat haşlayın; kemiklerinden ayırıp ince didikleyin.",
+      "Haşlama suyundan 2 su bardağını tencerede tavukla birlikte ısıtın.",
+      "Sütü ve tereyağını ekleyip kaynatmadan ısıtın.",
+      "Ufalanmış krakeri azar azar ekleyerek yemeği koyu bir çorba kıvamına getirin.",
+      "Karabiber, pul biber ve tuzla tatlandırıp ek kraker ve turşuyla sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerika'nın Georgia ve Kuzey Carolina eyaletlerinde kalabalık toplantılarda kazanlarda pişirilen geleneksel bir yemektir."
+  },
+  {
+    "id": "tavuk-110",
+    "baslik": "Çahohbili",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "kafkas",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk but ve baget",
+      "3 adet soğan",
+      "5 adet domates",
+      "4 diş sarımsak",
+      "2 yemek kaşığı tereyağı",
+      "1 adet sivri biber",
+      "1 çay kaşığı çemen ve kişniş karışımı (ya da hmeli suneli)",
+      "1 çay kaşığı tatlı toz biber",
+      "1 demet kişniş",
+      "Yarım demet fesleğen",
+      "Yarım demet dereotu",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tavukları yağsız tencerede kendi yağında her yüzü kızarana kadar çevirin.",
+      "Tereyağını ve ince doğranmış soğanları ekleyip 10 dakika yumuşatın.",
+      "Kabuğu soyulmuş ve doğranmış domatesleri ekleyip kapağı kapalı 25 dakika pişirin.",
+      "Ezilmiş sarımsak, kıyılmış sivri biber, baharatlar, tuz ve karabiberi ekleyip 10 dakika daha pişirin.",
+      "Ocağı kapatıp bolca kıyılmış kişniş, fesleğen ve dereotunu karıştırın; 10 dakika demlendirip ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Gürcü mutfağının domatesli, bol yeşillikli tavuk yahnisidir; adı eskiden sülünle yapılmasından gelir."
+  },
+  {
+    "id": "tavuk-111",
+    "baslik": "Kapsalon (Fırında Peynirli Döner Kutusu)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "hollanda",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "400 gr tavuk döner ya da ince dilimlenip baharatla sotelenmiş tavuk but",
+      "500 gr patates kızartması",
+      "150 gr rendelenmiş gouda ya da kaşar",
+      "1 su bardağı ince doğranmış marul",
+      "1 adet domates ve yarım salatalık (doğranmış)",
+      "1 adet kırmızı soğan (ince dilimlenmiş)",
+      "Sosları için:",
+      "Sarımsaklı yoğurt sosu",
+      "Acı biber sosu (sambal)"
+    ],
+    "yapilis": [
+      "Patatesleri fırında ya da yağda kızartın.",
+      "Fırına dayanıklı alüminyum kaba ya da tepsiye patatesleri yayın.",
+      "Üzerine sıcak döner etini dağıtın ve peyniri bolca serpin.",
+      "250 °C fırının üst ızgarasında 4-5 dakika, peynir eriyip hafif kızarana kadar tutun.",
+      "Üzerine marul, domates, salatalık ve soğanı yığın; sarımsaklı sos ve acı sosu gezdirerek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "2003'te Rotterdam'da bir berberin (kapsalon) döner dükkânından her şeyi tek kapta istemesiyle doğmuştur; adı 'kuaför salonu' demektir."
+  },
+  {
+    "id": "tavuk-112",
+    "baslik": "Tavuk Gulai (Endonezya Usulü Hindistan Cevizli Köri)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but ve kanat (parçalanmış)",
+      "400 ml hindistan cevizi sütü",
+      "1 su bardağı su",
+      "2 adet limon otu sapı (ezilmiş)",
+      "3 adet misket limonu yaprağı",
+      "1 çubuk tarçın, 2 adet yıldız anason",
+      "Tuz ve 1 çay kaşığı şeker",
+      "Baharat ezmesi için:",
+      "6 adet arpacık soğan",
+      "4 diş sarımsak",
+      "3 adet kırmızı acı biber",
+      "1 parça zencefil ve 1 parça galangal (ya da ilave zencefil)",
+      "2 çay kaşığı zerdeçal",
+      "1 çay kaşığı kişniş tohumu ve yarım çay kaşığı kimyon",
+      "4 adet kemiri ya da makademya cevizi"
+    ],
+    "yapilis": [
+      "Baharat ezmesi malzemelerini robotta pürüzsüz bir macun haline getirin.",
+      "3 yemek kaşığı yağda ezmeyi, limon otu, limon yaprağı ve bütün baharatlarla kokusu çıkana kadar 5-6 dakika kavurun.",
+      "Tavukları ekleyip ezmeyle kaplanana kadar çevirin.",
+      "Hindistan cevizi sütü, su, tuz ve şekeri ekleyip ara ara karıştırarak kapağı açık 35-40 dakika, sos koyulaşıp sarı bir yağ ayrılana kadar pişirin.",
+      "Beyaz pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Sumatra'nın Minangkabau (Padang) mutfağının sarı köri yemeğidir; Hint ve Arap tüccarların baharatlarıyla şekillenmiştir."
+  },
+  {
+    "id": "tavuk-113",
+    "baslik": "Tavuk Jalfrezi (Biberli Soteli Hint Körisi)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr tavuk göğsü ya da but (kuşbaşı)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon tanesi",
+      "2 adet soğan (1'i doğranmış, 1'i iri parçalar)",
+      "1 adet yeşil ve 1 adet kırmızı kapya biber (iri doğranmış)",
+      "2 adet yeşil acı biber (dilimlenmiş)",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "3 adet domates (doğranmış)",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı kırmızı toz biber",
+      "1 yemek kaşığı kişniş tozu",
+      "1 çay kaşığı garam masala",
+      "Tuz",
+      "Servis için kişniş ve basmati pilav"
+    ],
+    "yapilis": [
+      "Yağda kimyon tanelerini çıtlatıp doğranmış soğanı altın rengi olana kadar kavurun.",
+      "Zencefil-sarımsak ezmesi ve toz baharatları ekleyip 1 dakika çevirin; domatesi ekleyip yağı ayrılana kadar 8 dakika pişirin.",
+      "Tavukları ekleyip baharatla kaplanana ve pişene kadar yüksek ateşte 10 dakika soteleyin.",
+      "İri soğan parçaları ile biberleri ekleyip çıtırlığını koruyacak şekilde 4-5 dakika daha yüksek ateşte çevirin.",
+      "Garam masala ve tuzu ayarlayıp kişniş serperek pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'sıcak kavurma' anlamına gelir; İngiliz Raj döneminde artan etleri biberle hızla soteleyerek değerlendirmek için ortaya çıkmıştır."
+  },
+  {
+    "id": "tavuk-114",
+    "baslik": "Tavuk Do Pyaza (Bol Soğanlı Hint Körisi)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "700 gr tavuk but (kemiksiz, iri doğranmış)",
+      "4 adet soğan (2'si ince dilimlenmiş, 2'si iri doğranmış)",
+      "4 yemek kaşığı sade yağ",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "Yarım su bardağı yoğurt",
+      "2 adet domates (rendelenmiş)",
+      "1 çay kaşığı zerdeçal",
+      "1 yemek kaşığı kişniş tozu",
+      "1 çay kaşığı kırmızı toz biber",
+      "4 adet kakule, 4 adet karanfil, 1 parça tarçın, 1 defne yaprağı",
+      "1 çay kaşığı garam masala",
+      "Tuz",
+      "Servis için naan"
+    ],
+    "yapilis": [
+      "İri doğranmış soğanları yarım kaşık yağda yüksek ateşte kenarları kararana kadar soteleyip ayırın.",
+      "Kalan yağda bütün baharatları kavurup ince dilimlenmiş soğanları koyu altın rengi olana kadar pişirin.",
+      "Zencefil-sarımsak ezmesi ve toz baharatları ekleyin; domatesi ekleyip yağı ayrılana kadar pişirin.",
+      "Tavukları ve yoğurdu ekleyip karıştırın; kapağı kapalı kısık ateşte 25 dakika pişirin.",
+      "Ayırdığınız soteli soğanları ve garam masalayı katıp 5 dakika daha pişirin; naan ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'iki kez soğan' demektir; soğan hem sosun içinde eritilir hem de sonradan iri parçalar halinde eklenir. Babür saray mutfağından gelir."
+  },
+  {
+    "id": "tavuk-115",
+    "baslik": "Madras Usulü Acı Tavuk Köri",
+    "porsiyon": 4,
+    "sure_dk": 55,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "700 gr tavuk but (kemiksiz, doğranmış)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı hardal tanesi",
+      "10 adet köri yaprağı (isteğe bağlı)",
+      "2 adet soğan (ince doğranmış)",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "Madras baharatı için:",
+      "2 yemek kaşığı kişniş tozu",
+      "1 yemek kaşığı acı kırmızı toz biber",
+      "1 çay kaşığı kimyon",
+      "1 çay kaşığı zerdeçal",
+      "Yarım çay kaşığı karabiber",
+      "Yarım çay kaşığı çemen",
+      "2 adet domates (rendelenmiş)",
+      "1 yemek kaşığı demirhindi ezmesi ya da limon suyu",
+      "200 ml hindistan cevizi sütü",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Madras baharatlarını kuru tavada 1 dakika kokusu çıkana kadar kavurun.",
+      "Yağda hardal tanelerini çıtlatıp köri yapraklarını ve soğanı ekleyin, koyu altın rengi olana kadar kavurun.",
+      "Zencefil-sarımsak ezmesi ve baharat karışımını ekleyip 1 dakika çevirin; domatesi ekleyip koyu bir sos olana kadar pişirin.",
+      "Tavukları ekleyip 5 dakika soteleyin; hindistan cevizi sütü, demirhindi ve tuzu ekleyip kapağı kapalı 25 dakika pişirin.",
+      "Sos koyu kırmızı ve kıvamlı olunca pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Hindistan'ın Chennai (eski adıyla Madras) kentinin adını taşıyan, İngiliz Hint restoranlarında yaygınlaşmış acı köridir."
+  },
+  {
+    "id": "tavuk-116",
+    "baslik": "Murgh Musallam (Fırında Bütün Tavuk Köri)",
+    "porsiyon": 4,
+    "sure_dk": 120,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (derisi alınmış, bıçakla çizilmiş)",
+      "Marinasyonu için:",
+      "1 su bardağı yoğurt",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 çay kaşığı kırmızı toz biber, 1 çay kaşığı garam masala",
+      "Limon suyu ve tuz",
+      "Sosu için:",
+      "3 adet soğan (ince dilimlenip kızartılmış)",
+      "1/4 su bardağı kaju ve badem (ıslatılmış)",
+      "4 yemek kaşığı sade yağ",
+      "4 adet kakule, 4 karanfil, 1 tarçın",
+      "1 çay kaşığı kişniş tozu",
+      "Bir tutam safran (sütte bekletilmiş)",
+      "Yarım su bardağı krema",
+      "İçi için 2 adet haşlanmış yumurta",
+      "Üzeri için kızartılmış badem"
+    ],
+    "yapilis": [
+      "Tavuğu marinasyonla içli dışlı ovup buzdolabında en az 4 saat bekletin.",
+      "Kızarmış soğanı, kaju ve bademle birlikte az suyla pürüzsüz bir ezme haline getirin.",
+      "Sade yağda bütün baharatları kavurup ezmeyi ve kişnişi ekleyerek 5 dakika pişirin; kremayı ve safranı katın.",
+      "Haşlanmış yumurtaları tavuğun içine yerleştirip bacakları iple bağlayın; tavuğu derin bir kaba koyup sosu üzerine dökün ve folyoyla kapatın.",
+      "180 °C fırında 1 saat, folyoyu alıp sosla yağlayarak 20 dakika daha pişirin; badem serpip bütün olarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Babür ve Avadh sarayları ile Lucknow nevvablarının bayram sofralarına konan, adı 'bütün tavuk' anlamına gelen gösterişli yemektir."
+  },
+  {
+    "id": "tavuk-117",
+    "baslik": "Reşmi Kebap (Kremalı Tavuk Şiş)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "700 gr tavuk göğsü (iri kuşbaşı)",
+      "Marinasyonu için:",
+      "1/3 su bardağı krema",
+      "1/4 su bardağı süzme yoğurt",
+      "3 yemek kaşığı kaju ezmesi (ıslatılıp çekilmiş)",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "2 adet yeşil acı biber (ince kıyılmış)",
+      "1 çay kaşığı garam masala",
+      "Yarım çay kaşığı beyaz karabiber",
+      "Yarım çay kaşığı kakule",
+      "1 yemek kaşığı limon suyu",
+      "50 gr rendelenmiş kaşar",
+      "Tuz",
+      "Fırçalamak için tereyağı",
+      "Servis için halka soğan, limon ve nane sosu"
+    ],
+    "yapilis": [
+      "Tavukları limon suyu, zencefil-sarımsak ezmesi ve tuzla 30 dakika marine edin.",
+      "Krema, yoğurt, kaju ezmesi, biber, baharatlar ve kaşarı karıştırıp tavukların üzerine dökün; buzdolabında en az 2 saat bekletin.",
+      "Tavukları şişlere dizin.",
+      "Izgarada ya da 220 °C fırında, arada tereyağıyla fırçalayarak 15-18 dakika, renk vermeden pişirin.",
+      "Soğan, limon ve nane sosuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı 'ipeksi' demektir; kremalı marinasyonu sayesinde ipek gibi yumuşak olan bu kebap Babür mutfağına aittir."
+  },
+  {
+    "id": "tavuk-118",
+    "baslik": "Tavuk Lolipop (Hint-Çin Usulü Kanat)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "12 adet tavuk kanadı (baget kısmı)",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "1 yemek kaşığı soya sosu",
+      "1 yemek kaşığı acı biber sosu",
+      "1 çay kaşığı kırmızı toz biber",
+      "1 adet yumurta",
+      "3 yemek kaşığı mısır nişastası",
+      "2 yemek kaşığı un",
+      "Tuz, karabiber",
+      "Kızartmak için sıvı yağ",
+      "Servis için Szechuan sosu ya da acı biber sosu"
+    ],
+    "yapilis": [
+      "Kanat bagetlerinin ince ucundaki eti bıçakla kazıyıp kalın uca doğru iterek lolipop şekli verin; ince ucu çıplak kemik olarak kalsın.",
+      "Tavukları zencefil-sarımsak ezmesi, soya sosu, acı sos, toz biber, tuz ve karabiberle 30 dakika marine edin.",
+      "Yumurta, nişasta ve unu ekleyip tavukları bu kalın kaplamayla iyice bulayın.",
+      "175 °C'deki yağda 7-8 dakika, kırmızımsı altın rengi olup içi pişene kadar kızartın.",
+      "Kemik uçlarını folyoyla sarıp acı sosla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kalküta'nın Çin mahallesinde doğan Hint-Çin (Indo-Chinese) mutfağının en sevilen başlangıçlarındandır."
+  },
+  {
+    "id": "tavuk-119",
+    "baslik": "Acılı Tavuk (Hint-Çin Usulü)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "hint",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk göğsü (kuşbaşı)",
+      "Kaplaması için:",
+      "1 adet yumurta",
+      "3 yemek kaşığı mısır nişastası",
+      "2 yemek kaşığı un",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı zencefil-sarımsak ezmesi",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "2 yemek kaşığı sıvı yağ",
+      "4 diş sarımsak (ince kıyılmış)",
+      "1 adet soğan (iri küp)",
+      "1 adet yeşil kapya biber (iri küp)",
+      "3 adet yeşil acı biber (yarılmış)",
+      "2 yemek kaşığı soya sosu",
+      "2 yemek kaşığı acı biber sosu",
+      "1 yemek kaşığı sirke",
+      "1 çay kaşığı mısır nişastası (yarım su bardağı suyla açılmış)",
+      "Yeşil soğan"
+    ],
+    "yapilis": [
+      "Tavukları kaplama malzemeleriyle karıştırıp 15 dakika bekletin.",
+      "Kızgın yağda tavukları çıtır ve altın rengi olana kadar kızartıp süzün.",
+      "Wok'ta yağı ısıtıp sarımsak ve acı biberleri kavurun; soğan ve kapya biberi ekleyip yüksek ateşte 2 dakika çevirin.",
+      "Soya sosu, acı sos ve sirkeyi ekleyin; nişastalı suyu dökerek sosu koyulaştırın.",
+      "Kızarmış tavukları sosa ekleyip hızla karıştırın, yeşil soğan serperek hemen servis edin. Afiyet olsun!"
+    ],
+    "not": "Hindistan'daki Çin restoranlarının en çok sipariş edilen yemeğidir; kuru hali başlangıç, soslu hali pilavla ana yemek olarak sunulur."
+  },
+  {
+    "id": "tavuk-120",
+    "baslik": "Tavuk Balti (Birmingham Usulü Tavada Köri)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "pakistan",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "600 gr tavuk göğsü ya da but (kuşbaşı)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 çay kaşığı kimyon tanesi",
+      "2 adet soğan (ince doğranmış)",
+      "1 yemek kaşığı zencefil-sarımsak ezmesi",
+      "3 adet domates (rendelenmiş)",
+      "1 yemek kaşığı kişniş tozu",
+      "1 çay kaşığı kırmızı toz biber",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı garam masala",
+      "1 adet yeşil kapya biber (şerit)",
+      "2 adet yeşil acı biber",
+      "1 parça zencefil (jülyen)",
+      "Bol kişniş",
+      "Tuz",
+      "Servis için naan"
+    ],
+    "yapilis": [
+      "Geniş, sığ bir tavada (balti tavası ya da wok) yağı kızdırıp kimyon tanelerini çıtlatın.",
+      "Soğanı ekleyip yumuşayana kadar kavurun; zencefil-sarımsak ezmesi ve toz baharatları ekleyip 1 dakika çevirin.",
+      "Domatesleri ekleyip yağı ayrılana kadar 8 dakika pişirin.",
+      "Tavukları ekleyip yüksek ateşte 10-12 dakika pişirin; kapya ve acı biberleri ekleyip 3 dakika daha çevirin.",
+      "Jülyen zencefil, garam masala ve bol kişniş serpip tavanın içinde naan ile servis edin. Afiyet olsun!"
+    ],
+    "not": "1970'lerde Birmingham'ın Pakistanlı ve Keşmirli göçmenlerinin restoranlarında ortaya çıkmıştır; adı pişirilip servis edildiği çelik tavadan gelir."
+  },
+  {
+    "id": "tavuk-121",
+    "baslik": "Tsukune (Teriyaki Soslu Tavuk Köfte Şiş)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr tavuk kıyma (but etinden)",
+      "2 dal yeşil soğan (ince kıyılmış)",
+      "1 tatlı kaşığı rendelenmiş zencefil",
+      "1 adet yumurta sarısı (ve servis için 4 adet ilave, isteğe bağlı)",
+      "2 yemek kaşığı mısır nişastası",
+      "1 yemek kaşığı soya sosu",
+      "Bir tutam tuz",
+      "Tare sosu için:",
+      "4 yemek kaşığı soya sosu",
+      "3 yemek kaşığı üzüm suyu (mirin yerine)",
+      "2 yemek kaşığı şeker",
+      "Bambu şişler (ıslatılmış)"
+    ],
+    "yapilis": [
+      "Tavuk kıyma, yeşil soğan, zencefil, sarı, nişasta, soya sosu ve tuzu yapışkan bir kıvam alana kadar 3-4 dakika yoğurun.",
+      "Islak ellerle karışımı 8 parçaya bölüp oval köfteler yapın ve şişlere geçirin.",
+      "Tare sosu malzemelerini koyulaşana kadar 5 dakika kaynatın.",
+      "Şişleri ızgarada ya da tavada her yüzünü 3-4 dakika pişirin; son dakikalarda sosla birkaç kez fırçalayıp parlatın.",
+      "İsteğe bağlı olarak çiğ yumurta sarısına batırarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Japon yakitori barlarının köfte şişidir; özgün tarifteki mirin yerine üzüm suyu kullanılmıştır."
+  },
+  {
+    "id": "tavuk-122",
+    "baslik": "Susamlı Tavuk (Bal Soslu Çıtır Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk but (kemiksiz, kuşbaşı)",
+      "1 adet yumurta",
+      "4 yemek kaşığı mısır nişastası",
+      "Tuz, beyaz karabiber",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "3 yemek kaşığı soya sosu",
+      "3 yemek kaşığı bal",
+      "2 yemek kaşığı esmer şeker",
+      "1 yemek kaşığı pirinç sirkesi ya da elma sirkesi",
+      "1 yemek kaşığı susam yağı",
+      "2 diş sarımsak (rendelenmiş)",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "1 çay kaşığı mısır nişastası (yarım su bardağı suyla açılmış)",
+      "Üzeri için 2 yemek kaşığı kavrulmuş susam ve yeşil soğan"
+    ],
+    "yapilis": [
+      "Tavukları tuz, karabiber ve yumurtayla karıştırıp nişastaya bulayın.",
+      "175 °C'deki yağda tavukları iki aşamada, çıtır ve altın rengi olana kadar kızartıp süzün.",
+      "Sos malzemelerini tavada kaynatıp koyulaşana ve parlayana kadar 2 dakika pişirin.",
+      "Kızarmış tavukları sosa ekleyip her yanı kaplanana kadar çevirin.",
+      "Bolca susam ve yeşil soğan serperek pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Amerika ve Kanada'daki Çin restoranlarının, General Tso tavuğunun tatlı kuzeni sayılan klasik yemeğidir."
+  },
+  {
+    "id": "tavuk-123",
+    "baslik": "Moo Goo Gai Pan (Mantarlı Tavuk Sote)",
+    "porsiyon": 4,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "500 gr tavuk göğsü (ince dilimlenmiş)",
+      "1 yemek kaşığı mısır nişastası ve 1 yumurta akı (marinasyon için)",
+      "250 gr mantar (dilimlenmiş)",
+      "1 su bardağı bezelye kabuğu ya da taze bezelye",
+      "1 adet havuç (ince dilimlenmiş)",
+      "1 kutu bambu filizi ya da su kestanesi (dilimlenmiş, isteğe bağlı)",
+      "2 diş sarımsak ve 1 tatlı kaşığı zencefil",
+      "3 yemek kaşığı sıvı yağ",
+      "Sosu için:",
+      "3/4 su bardağı tavuk suyu",
+      "1 yemek kaşığı istiridye sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı şeker",
+      "1 yemek kaşığı mısır nişastası"
+    ],
+    "yapilis": [
+      "Tavukları nişasta, yumurta akı ve bir tutam tuzla 15 dakika marine edin; sos malzemelerini karıştırın.",
+      "Wok'ta yağın yarısını ısıtıp tavukları beyazlaşana kadar 2-3 dakika pişirip alın.",
+      "Kalan yağda sarımsak ve zencefili kavurup mantarları ekleyin ve suyunu salana kadar soteleyin.",
+      "Havuç, bezelye ve bambu filizini ekleyip 2 dakika çevirin; tavukları geri koyun.",
+      "Sosu ekleyip koyulaşıp parlayana kadar karıştırın ve pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kanton dilinde 'mantar ve tavuk dilimleri' demektir; Amerikan-Çin mutfağının hafif ve beyaz soslu klasiğidir."
+  },
+  {
+    "id": "tavuk-124",
+    "baslik": "Dapanji (Büyük Tabak Tavuk)",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk (but ve kanat, parçalanmış)",
+      "4 adet patates (iri doğranmış)",
+      "1 adet yeşil ve 1 adet kırmızı kapya biber",
+      "1 adet soğan",
+      "6 adet kuru kırmızı biber",
+      "1 yemek kaşığı Sichuan biberi",
+      "2 yıldız anason, 1 tarçın, 2 defne yaprağı",
+      "5 diş sarımsak ve 1 parça zencefil (dilimlenmiş)",
+      "2 yemek kaşığı acı fasulye ezmesi (doubanjiang)",
+      "2 yemek kaşığı soya sosu ve 1 yemek kaşığı koyu soya sosu",
+      "1 yemek kaşığı şeker",
+      "4 yemek kaşığı sıvı yağ",
+      "Servis için:",
+      "300 gr kalın el yapımı geniş erişte (haşlanmış)"
+    ],
+    "yapilis": [
+      "Yağda şekeri karamelize edip tavukları ekleyin ve renk alana kadar kavurun.",
+      "Kuru biber, Sichuan biberi, bütün baharatlar, sarımsak, zencefil ve doubanjiang'ı ekleyip 2 dakika çevirin.",
+      "Soya sosları ve 3 su bardağı suyu ekleyip kapağı kapalı 20 dakika pişirin.",
+      "Patatesleri ekleyip 15 dakika, soğan ve biberleri ekleyip 5 dakika daha pişirin; sos koyulaşmalı.",
+      "Büyük bir tabağa önce haşlanmış eriştenin bir kısmını yayıp tavuğu sosuyla üzerine dökün; kalan erişteyi tabağa ekleyerek sosla karıştırıp servis edin. Afiyet olsun!"
+    ],
+    "not": "Sincan'ın kalabalık sofralar için büyük tabakta sunulan acılı tavuğudur; Uygur ve Han mutfaklarının buluşmasıdır."
+  },
+  {
+    "id": "tavuk-125",
+    "baslik": "Laziji (Kuru Biberli Çıtır Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk but (kemiksiz, küçük küp)",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "2 yemek kaşığı mısır nişastası",
+      "Kızartmak için sıvı yağ",
+      "Sotelemek için:",
+      "2 su bardağı kuru kırmızı biber (ikiye kesilmiş, çekirdekleri silkelenmiş)",
+      "1 yemek kaşığı Sichuan biberi",
+      "4 diş sarımsak (dilimlenmiş)",
+      "1 parça zencefil (dilimlenmiş)",
+      "2 dal yeşil soğan",
+      "1 çay kaşığı şeker",
+      "1 yemek kaşığı kavrulmuş susam",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Tavukları soya sosu, zencefil ve tuzla 20 dakika marine edin; nişastaya bulayın.",
+      "Kızgın yağda tavukları gruplar halinde koyu altın rengi ve çok çıtır olana kadar kızartıp süzün; daha çıtır olması için ikinci kez kısa süre kızartın.",
+      "Wok'ta 2 yemek kaşığı yağda sarımsak, zencefil ve Sichuan biberini kısık ateşte kavurun.",
+      "Kuru biberleri ekleyip yanmadan kokusu çıkana kadar 30 saniye çevirin; tavukları, şekeri ve yeşil soğanı ekleyip hızla karıştırın.",
+      "Susam serpip tabağa alın; yerken tavuk parçalarını biberlerin arasından seçin. Afiyet olsun!"
+    ],
+    "not": "Chongqing'in 'biber dağında tavuk avı' diye anılan yemeğidir; tabaktaki biberler yenmek için değil, aroma vermek içindir."
+  },
+  {
+    "id": "tavuk-126",
+    "baslik": "Dilenci Tavuğu (Kilde Pişmiş Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 240,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (1,5 kg)",
+      "Marinasyonu için:",
+      "3 yemek kaşığı soya sosu",
+      "1 yemek kaşığı koyu soya sosu",
+      "1 çay kaşığı beş baharat",
+      "1 yemek kaşığı şeker",
+      "İçi için:",
+      "100 gr shiitake mantarı (doğranmış)",
+      "1 adet soğan (doğranmış)",
+      "1 parça zencefil ve 2 dal yeşil soğan",
+      "Sarmak için:",
+      "2-3 adet kurutulmuş lotus yaprağı (ıslatılmış) ya da muz yaprağı / yağlı kâğıt",
+      "Alüminyum folyo",
+      "Kaplamak için 1,5 kg un + 1 su bardağı tuz + su ile yapılmış sert hamur"
+    ],
+    "yapilis": [
+      "Tavuğu marinasyon malzemeleriyle içli dışlı ovup 2 saat bekletin.",
+      "Mantar ve soğanı soteleyip zencefil ve yeşil soğanla tavuğun içine doldurun.",
+      "Tavuğu lotus yapraklarıyla sıkıca sarıp folyoyla kapatın; un-tuz hamurunu açıp paketin her yanını kaplayın (geleneksel tarifte kil kullanılır).",
+      "Kaplanmış tavuğu 200 °C fırında 1 saat, sonra 160 °C'de 2 saat pişirin.",
+      "Masada hamur kabuğu çekiçle kırarak açın, yaprakları ayırıp buhar içindeki yumuşacık tavuğu servis edin. Afiyet olsun!"
+    ],
+    "not": "Hangzhou efsanesine göre ateşi ve fırını olmayan bir dilenci, çaldığı tavuğu çamura sarıp toprağa gömerek pişirmiştir. Özgün tarifteki pirinç şarabı kullanılmamıştır."
+  },
+  {
+    "id": "tavuk-127",
+    "baslik": "Soya Soslu Tavuk (Kanton Usulü)",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (1,5 kg)",
+      "Pişirme sosu için:",
+      "1 su bardağı soya sosu",
+      "1/3 su bardağı koyu soya sosu",
+      "100 gr kaya şekeri ya da esmer şeker",
+      "4 su bardağı su",
+      "1 parça zencefil (dilimlenmiş)",
+      "4 dal yeşil soğan",
+      "2 adet yıldız anason",
+      "1 çubuk tarçın",
+      "1 parça kuru mandalina kabuğu",
+      "Servis için yeşil soğan ve pilav"
+    ],
+    "yapilis": [
+      "Tüm sos malzemelerini tavuğun sığacağı derin bir tencerede kaynatıp 10 dakika pişirin.",
+      "Tavuğu sosa koyup birkaç kez kaldırıp indirerek içinin de ısınmasını sağlayın; göğüs aşağı gelecek şekilde yerleştirin.",
+      "Ateşi kısıp hafif kaynar halde 20 dakika pişirin, tavuğu çevirip 10 dakika daha pişirin.",
+      "Ocağı kapatıp tavuğu kapağı kapalı sosun içinde 30 dakika bekletin; parlak koyu kahverengi bir renk alacaktır.",
+      "Tavuğu parçalara ayırıp üzerine birkaç kaşık sos gezdirin ve pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Hong Kong'un ızgaralık dükkânlarının vitrinlerinde asılı duran klasik tavuğudur; pişirme sosu 'usta sosu' olarak yıllarca saklanıp tekrar kullanılır. Özgün tarifteki pirinç şarabı kullanılmamıştır."
+  },
+  {
+    "id": "tavuk-128",
+    "baslik": "Tayvan Usulü Çıtır Tavuk (Yan Su Ji)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "tayvan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk but (kemiksiz, lokma büyüklüğünde)",
+      "Marinasyonu için:",
+      "2 yemek kaşığı soya sosu",
+      "2 diş sarımsak (rendelenmiş)",
+      "1 çay kaşığı beş baharat",
+      "1 çay kaşığı şeker",
+      "Yarım çay kaşığı beyaz karabiber",
+      "Kaplaması için:",
+      "1 su bardağı tatlı patates nişastası ya da mısır nişastası",
+      "Kızartmak için sıvı yağ",
+      "Bir avuç taze fesleğen yaprağı",
+      "Serpmek için:",
+      "1 çay kaşığı tuz, 1 çay kaşığı beyaz karabiber, yarım çay kaşığı beş baharat, yarım çay kaşığı pul biber"
+    ],
+    "yapilis": [
+      "Tavukları marinasyon malzemeleriyle karıştırıp en az 30 dakika bekletin.",
+      "Her parçayı nişastaya bastırarak bulayın ve kaplamanın nemlenmesi için 5 dakika bekletin.",
+      "170 °C'deki yağda tavukları 4-5 dakika kızartıp alın; yağı 190 °C'ye çıkarıp 1 dakika daha kızartarak çıtırlaştırın.",
+      "Fesleğen yapraklarını sıcak yağda 5 saniye kızartın (sıçrayabilir, dikkatli olun).",
+      "Tavukları serpme baharatıyla harmanlayıp kızarmış fesleğenle sıcak servis edin. Afiyet olsun!"
+    ],
+    "not": "Tayvan gece pazarlarının en sevilen atıştırmalığıdır; kâğıt külahta kürdanla yenir."
+  },
+  {
+    "id": "tavuk-129",
+    "baslik": "Dakdoritang (Acılı Kore Tavuk Yahnisi)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk (but ve kanat, parçalanmış)",
+      "3 adet patates (iri doğranmış)",
+      "1 adet havuç (iri doğranmış)",
+      "1 adet soğan (iri doğranmış)",
+      "2 adet yeşil acı biber",
+      "3 dal yeşil soğan",
+      "Sosu için:",
+      "3 yemek kaşığı gochujang",
+      "2 yemek kaşığı pul biber (gochugaru)",
+      "4 yemek kaşığı soya sosu",
+      "2 yemek kaşığı şeker",
+      "5 diş sarımsak (ezilmiş)",
+      "1 tatlı kaşığı rendelenmiş zencefil",
+      "1 yemek kaşığı susam yağı",
+      "3 su bardağı su"
+    ],
+    "yapilis": [
+      "Tavuk parçalarını kaynar suda 3 dakika haşlayıp süzün ve yıkayın.",
+      "Sos malzemelerini karıştırın.",
+      "Tavuğu tencereye alıp sosu ve suyu ekleyin; kaynayınca kapağı kapalı 15 dakika pişirin.",
+      "Patates ve havucu ekleyip 20 dakika pişirin; soğan ve acı biberi ekleyip sos koyulaşana kadar 10 dakika daha pişirin.",
+      "Yeşil soğanı ekleyip pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kore'nin acılı tavuk yahnisidir; adının 'doritang' kısmı tavuğun parçalara 'doğranmasından' gelir."
+  },
+  {
+    "id": "tavuk-130",
+    "baslik": "Dakkochi (Kore Usulü Tavuk Şişi)",
+    "porsiyon": 4,
+    "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "kore",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk but (kemiksiz, iri kuşbaşı)",
+      "4 dal kalın yeşil soğan ya da pırasa (4 cm boyunda)",
+      "Marinasyonu için:",
+      "2 yemek kaşığı soya sosu",
+      "1 yemek kaşığı rendelenmiş armut ya da elma",
+      "1 çay kaşığı rendelenmiş zencefil",
+      "Karabiber",
+      "Sosu için:",
+      "2 yemek kaşığı gochujang",
+      "2 yemek kaşığı ketçap",
+      "2 yemek kaşığı bal",
+      "1 yemek kaşığı soya sosu",
+      "1 diş sarımsak (rendelenmiş)",
+      "Üzeri için susam",
+      "Bambu şişler (ıslatılmış)"
+    ],
+    "yapilis": [
+      "Tavukları marinasyon malzemeleriyle 30 dakika bekletin.",
+      "Tavuk ve yeşil soğan parçalarını sırayla şişlere dizin.",
+      "Sos malzemelerini tavada 2 dakika kaynatın.",
+      "Şişleri ızgarada ya da tavada her yüzü 4-5 dakika, kızarıp pişene kadar çevirin.",
+      "Son dakikada sosla bolca fırçalayıp susam serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Kore'nin sokak tezgâhlarında gece geç saatlere kadar satılan şiştir; sosunun acı ya da tatlı oluşunu müşteri seçer."
+  },
+  {
+    "id": "tavuk-131",
+    "baslik": "Ayam Penyet (Ezilmiş Kızarmış Tavuk ve Sambal)",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet tavuk but",
+      "Haşlama baharatı için:",
+      "4 diş sarımsak, 4 arpacık soğan, 1 parça zencefil, 1 çay kaşığı zerdeçal, 1 çay kaşığı kişniş tohumu (ezilmiş)",
+      "2 adet limon otu ve 2 adet defne yaprağı",
+      "Tuz",
+      "Kızartmak için sıvı yağ",
+      "Sambal için:",
+      "6 adet kırmızı acı biber",
+      "2 adet domates",
+      "3 adet arpacık soğan ve 2 diş sarımsak",
+      "1 çay kaşığı esmer şeker",
+      "Yarım misket limonu suyu",
+      "Tuz",
+      "Servis için salatalık, lahana, tofu ve pilav"
+    ],
+    "yapilis": [
+      "Haşlama baharatlarını ezip tavuklarla birlikte tencereye alın; 2 su bardağı suyla tavuklar pişip su çekilene kadar 30 dakika pişirin.",
+      "Tavukları kızgın yağda dışları çıtır ve koyu altın rengi olana kadar kızartın.",
+      "Sambal malzemelerini (limon hariç) yağda 5 dakika soteleyip havanda kaba ezin; limon suyu ve tuzu ekleyin.",
+      "Tavukları havanda ya da kesme tahtasında havaneliyle hafifçe ezerek etini gevşetin.",
+      "Ezilmiş tavuğun üzerine sambal koyup salatalık, lahana, tofu ve pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Doğu Cava'nın 'ezilmiş tavuk' yemeğidir; tavuk sambalı iyice emsin diye havanda ezilir."
+  },
+  {
+    "id": "tavuk-132",
+    "baslik": "Ayam Bakar (Endonezya Usulü Izgara Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet tavuk (4'e bölünmüş) ya da 4 adet but",
+      "Baharat ezmesi için:",
+      "6 arpacık soğan, 4 diş sarımsak",
+      "1 parça zencefil ve 1 parça galangal",
+      "1 çay kaşığı zerdeçal",
+      "1 çay kaşığı kişniş tohumu",
+      "3 adet kemiri ya da makademya",
+      "Pişirmek için:",
+      "2 adet limon otu ve 3 adet misket limonu yaprağı",
+      "5 yemek kaşığı tatlı soya sosu (kecap manis)",
+      "1 yemek kaşığı demirhindi suyu",
+      "1 su bardağı hindistan cevizi sütü",
+      "Tuz",
+      "Servis için sambal, salatalık ve pilav"
+    ],
+    "yapilis": [
+      "Baharat ezmesi malzemelerini pürüzsüz bir macun haline getirip 2 yemek kaşığı yağda kokusu çıkana kadar kavurun.",
+      "Tavukları, limon otu, limon yaprakları, tatlı soya sosunun yarısı, demirhindi, hindistan cevizi sütü ve tuzu ekleyin.",
+      "Kapağı kapalı 30 dakika pişirin; kapağı açıp sos koyulaşıp tavuğa yapışana kadar pişirmeye devam edin.",
+      "Tavukları kalan tatlı soya sosu ve tencere sosuyla fırçalayıp mangalda ya da ızgarada her yüzünü 5 dakika, kenarları karamelize olana kadar pişirin.",
+      "Sambal, salatalık ve pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Önce baharatlı sosta pişirilip sonra közde karamelize edilen Endonezya klasiğidir; mangalda tatlı soya sosunun isli kokusuyla tanınır."
+  },
+  {
+    "id": "tavuk-133",
+    "baslik": "Ayam Betutu (Bali Usulü Baharatlı Bütün Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 180,
+    "etiketler": [
+      "dünya mutfağı",
+      "endonezya",
+      "tavuk",
+      "glutensiz",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (1,5 kg)",
+      "Base genep baharat ezmesi için:",
+      "8 arpacık soğan ve 6 diş sarımsak",
+      "5 adet kırmızı acı biber",
+      "1 parça zencefil, 1 parça galangal, 1 parça zerdeçal kökü (ya da 1 çay kaşığı zerdeçal)",
+      "4 adet kemiri ya da makademya",
+      "1 çay kaşığı kişniş tohumu ve yarım çay kaşığı karabiber",
+      "2 adet limon otu (ince kıyılmış)",
+      "1 yemek kaşığı esmer şeker ve tuz",
+      "3 yemek kaşığı sıvı yağ",
+      "İçi için 1 demet ıspanak ya da manyok yaprağı",
+      "Sarmak için muz yaprağı ya da folyo"
+    ],
+    "yapilis": [
+      "Baharat ezmesi malzemelerini havanda ya da robotta ezip yağda 5 dakika kavurun ve soğutun.",
+      "Tavuğu baharat ezmesinin yarısıyla içli dışlı ovun.",
+      "Kalan ezmeyi ıspanak yapraklarıyla karıştırıp tavuğun içine doldurun.",
+      "Tavuğu muz yapraklarına, sonra folyoya sıkıca sarın; 160 °C fırında 2,5 saat pişirin.",
+      "Paketi açıp üst ızgarada 10 dakika renk aldırın ve kendi suyu ve yapraklarla servis edin. Afiyet olsun!"
+    ],
+    "not": "Bali'de tören ve bayramlar için hazırlanan, geleneksel olarak közün içine gömülerek bütün gece pişirilen baharatlı tavuktur."
+  },
+  {
+    "id": "tavuk-134",
+    "baslik": "Ayam Masak Merah (Kırmızı Soslu Malezya Tavuğu)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "malezya",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk (but ve kanat)",
+      "1 çay kaşığı zerdeçal ve tuz (ön kızartma için)",
+      "Kızartmak için sıvı yağ",
+      "Sosu için:",
+      "8 adet kuru kırmızı biber (ıslatılmış)",
+      "6 arpacık soğan ve 4 diş sarımsak",
+      "1 parça zencefil",
+      "1 adet limon otu (ezilmiş)",
+      "1 çubuk tarçın, 3 karanfil, 2 yıldız anason",
+      "3 yemek kaşığı domates salçası ya da 400 gr domates püresi",
+      "1 su bardağı su",
+      "2 yemek kaşığı şeker",
+      "Tuz",
+      "Servis için bezelye ve nasi minyak (tereyağlı pilav)"
+    ],
+    "yapilis": [
+      "Tavukları zerdeçal ve tuzla ovup kızgın yağda yarı pişene ve altın rengi olana kadar kızartın.",
+      "Kuru biber, arpacık, sarımsak ve zencefili pürüzsüz bir ezme haline getirin.",
+      "3 yemek kaşığı yağda bütün baharatları ve limon otunu kavurup ezmeyi ekleyin; yağ ayrılana kadar 10 dakika pişirin.",
+      "Domates salçası, su, şeker ve tuzu ekleyip 5 dakika kaynatın; tavukları ekleyip sos koyulaşana kadar 15 dakika pişirin.",
+      "Bezelye serpip nasi minyak ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Malay düğünlerinin ve bayramlarının kırmızı soslu tavuğudur; adı 'kırmızı pişmiş tavuk' demektir."
+  },
+  {
+    "id": "tavuk-135",
+    "baslik": "Chicken Inasal (Filipin Usulü Izgara Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "filipin",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet tavuk but (but ve üst but birlikte)",
+      "Marinasyonu için:",
+      "Yarım su bardağı elma ya da hindistan cevizi sirkesi",
+      "3 yemek kaşığı misket limonu suyu (ya da kalamansi)",
+      "2 adet limon otu (ince kıyılmış)",
+      "1 parça zencefil (rendelenmiş)",
+      "6 diş sarımsak (ezilmiş)",
+      "1 yemek kaşığı esmer şeker",
+      "1 çay kaşığı karabiber",
+      "Tuz",
+      "Fırçalamak için:",
+      "3 yemek kaşığı tereyağı",
+      "1 yemek kaşığı annatto yağı ya da 1 çay kaşığı tatlı toz biber",
+      "Servis için pilav, soya sosu-sirke-acı biber karışımı"
+    ],
+    "yapilis": [
+      "Tüm marinasyon malzemelerini karıştırın ve tavukları en az 4 saat, tercihen bir gece marine edin.",
+      "Tereyağını eritip annatto yağı ya da toz biberle karıştırarak turuncu bir fırçalama yağı hazırlayın; içine 2 kaşık marinasyon ekleyin.",
+      "Tavukları orta ateşte mangalda ya da ızgarada ara ara çevirerek 30-35 dakika pişirin.",
+      "Pişirme boyunca turuncu yağla sık sık fırçalayın; kenarları hafif kararmalı.",
+      "Pilav ve soya sosu-sirke-acı biber karışımıyla servis edin. Afiyet olsun!"
+    ],
+    "not": "Filipinler'in Bacolod kentinin ızgara tavuğudur; pilavın üzerine fırçalama yağından gezdirilerek yenir."
+  },
+  {
+    "id": "tavuk-136",
+    "baslik": "Tavuk Afritada (Filipin Usulü Domatesli Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "filipin",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk (but ve göğüs, parçalanmış)",
+      "2 yemek kaşığı sıvı yağ",
+      "1 adet soğan ve 4 diş sarımsak (doğranmış)",
+      "400 gr domates sosu",
+      "1 su bardağı tavuk suyu",
+      "2 adet patates (iri küp)",
+      "1 adet havuç (iri küp)",
+      "1 adet kırmızı ve 1 adet yeşil kapya biber (iri doğranmış)",
+      "1/2 su bardağı yeşil bezelye",
+      "2 adet defne yaprağı",
+      "1 yemek kaşığı balık sosu (isteğe bağlı)",
+      "Tuz, karabiber",
+      "Servis için pilav"
+    ],
+    "yapilis": [
+      "Tavukları tuz ve karabiberle tatlandırıp yağda her yüzü renk alana kadar kızartın.",
+      "Soğan ve sarımsağı ekleyip yumuşayana kadar kavurun.",
+      "Domates sosu, tavuk suyu, defne yaprağı ve balık sosunu ekleyip kapağı kapalı 15 dakika pişirin.",
+      "Patates ve havucu ekleyip 15 dakika daha pişirin.",
+      "Biberleri ve bezelyeyi ekleyip 5 dakika pişirin; sos koyulaşınca pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "İspanyolca 'kızartılmış' sözcüğünden adını alan, Filipin evlerinin en sık pişen domatesli yahnisidir."
+  },
+  {
+    "id": "tavuk-137",
+    "baslik": "King Ranch Tavuk (Tortillalı Fırın Tavuk)",
+    "porsiyon": 8,
+    "sure_dk": 70,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "600 gr haşlanmış tavuk (didiklenmiş)",
+      "10 adet mısır tortillası (dörde kesilmiş)",
+      "2 yemek kaşığı tereyağı",
+      "1 adet soğan ve 1 adet yeşil biber (doğranmış)",
+      "2 diş sarımsak",
+      "200 gr mantar (doğranmış)",
+      "2 yemek kaşığı un",
+      "1,5 su bardağı tavuk suyu",
+      "Yarım su bardağı krema",
+      "400 gr konserve domates ve yeşil biber (Rotel tarzı) ya da doğranmış domates + jalapeno",
+      "1 çay kaşığı kimyon ve 1 çay kaşığı toz biber",
+      "2 su bardağı rendelenmiş cheddar",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tereyağında soğan, biber, sarımsak ve mantarı yumuşayana kadar soteleyin.",
+      "Unu ekleyip 1 dakika kavurun; tavuk suyu ve kremayı ekleyip koyulaşana kadar karıştırın.",
+      "Domates, baharatlar ve didiklenmiş tavuğu katıp tuz ve karabiberle tatlandırın.",
+      "Yağlanmış fırın kabına tortilla, tavuklu sos ve cheddardan oluşan katları üçer kez tekrarlayın; en üstte peynir olsun.",
+      "180 °C fırında 30-35 dakika, kenarları köpürüp üstü kızarana kadar pişirin; 10 dakika dinlendirip dilimleyin. Afiyet olsun!"
+    ],
+    "not": "Adını Teksas'ın ünlü King Ranch çiftliğinden alan, kiliselerin ve aile toplantılarının vazgeçilmez Tex-Mex güvecidir."
+  },
+  {
+    "id": "tavuk-138",
+    "baslik": "Chicken Bog (Dana Sosisli Tavuklu Pilav)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (ya da 1 kg tavuk but)",
+      "1 adet soğan (dörde bölünmüş)",
+      "2 sap kereviz",
+      "2 adet defne yaprağı",
+      "250 gr füme dana sosis (halka doğranmış)",
+      "1 adet soğan (ince doğranmış)",
+      "2 yemek kaşığı tereyağı",
+      "2 su bardağı uzun taneli pirinç",
+      "1 çay kaşığı karabiber",
+      "Yarım çay kaşığı pul biber",
+      "Tuz",
+      "Servis için yeşil soğan"
+    ],
+    "yapilis": [
+      "Tavuğu soğan, kereviz, defne yaprağı ve tuzla kaplayacak kadar suda 45 dakika haşlayın; suyunu süzüp 4 su bardağı ayırın.",
+      "Tavuğun etini kemik ve derisinden ayırıp didikleyin.",
+      "Tereyağında doğranmış soğanı ve sosis halkalarını hafif kızarana kadar kavurun.",
+      "Pirinci ekleyip 2 dakika çevirin; ayırdığınız tavuk suyunu, didiklenmiş tavuğu, karabiber ve pul biberi ekleyip kaynatın.",
+      "Kapağı kapalı kısık ateşte 20-25 dakika, pirinç suyu çekip nemli ve yumuşak kalana kadar pişirin; yeşil soğan serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney Carolina'nın Pee Dee bölgesinin 'bataklık' kıvamlı pilavıdır; kalabalık sofralar için büyük kazanlarda pişer. Yöresel tarifteki domuz sosisi yerine dana sosis kullanılmıştır."
+  },
+  {
+    "id": "tavuk-139",
+    "baslik": "Country Captain (Körili Tavuk Güveç)",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk but ve göğüs (parçalanmış)",
+      "3 yemek kaşığı tereyağı",
+      "1 adet soğan ve 1 adet yeşil biber (doğranmış)",
+      "2 diş sarımsak",
+      "2 yemek kaşığı köri tozu",
+      "1 çay kaşığı kekik",
+      "800 gr konserve domates",
+      "1/3 su bardağı kuru üzüm ya da frenk üzümü",
+      "1 adet yeşil elma (küp doğranmış, isteğe bağlı)",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Beyaz pilav",
+      "Kavrulmuş dilimlenmiş badem",
+      "Kıyılmış maydanoz ve chutney"
+    ],
+    "yapilis": [
+      "Tavukları tuz ve karabiberle tatlandırıp tereyağında her yüzünü kızartın ve alın.",
+      "Aynı tencerede soğan, biber ve sarımsağı yumuşatın; köri tozu ve kekiği ekleyip 1 dakika kavurun.",
+      "Domates, kuru üzüm ve elmayı ekleyip kaynatın.",
+      "Tavukları sosa geri koyup kapağı kapalı kısık ateşte ya da 170 °C fırında 40 dakika pişirin.",
+      "Pilavın üzerine koyup kavrulmuş badem ve maydanoz serperek chutney ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Hindistan'dan baharat getiren bir İngiliz gemi kaptanının Georgia limanına taşıdığı anlatılan, Amerikan Güneyi'nin körili tavuğudur."
+  },
+  {
+    "id": "tavuk-140",
+    "baslik": "Nashville Usulü Acı Tavuk",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but ve göğüs (kemikli parçalar)",
+      "Marinasyonu için:",
+      "2 su bardağı ayran",
+      "1 yemek kaşığı acı biber sosu",
+      "1 çay kaşığı tuz",
+      "Kaplaması için:",
+      "2 su bardağı un",
+      "1 yemek kaşığı tuz ve 1 çay kaşığı karabiber",
+      "1 çay kaşığı sarımsak tozu",
+      "Kızartmak için sıvı yağ",
+      "Acı yağ için:",
+      "1/2 su bardağı kızartma yağı (sıcak)",
+      "3 yemek kaşığı acı kırmızı toz biber (cayenne)",
+      "1 yemek kaşığı esmer şeker",
+      "1 çay kaşığı tatlı toz biber ve 1 çay kaşığı sarımsak tozu",
+      "Servis için beyaz tost ekmeği ve kornişon turşu"
+    ],
+    "yapilis": [
+      "Tavukları ayran, acı sos ve tuzla en az 4 saat marine edin.",
+      "Unu tuz, karabiber ve sarımsak tozuyla karıştırın; tavukları süzüp una bulayın, ayrana tekrar batırıp ikinci kez una bulayın.",
+      "165 °C'deki yağda tavukları 12-15 dakika, kaplama koyu altın rengi olup içi pişene kadar kızartın.",
+      "Kızartma yağından yarım su bardak alıp acı toz biber, esmer şeker ve diğer baharatlarla karıştırarak acı yağı hazırlayın.",
+      "Sıcak tavukları acı yağla bolca fırçalayıp beyaz tost ekmeği üzerinde turşu dilimleriyle servis edin. Afiyet olsun!"
+    ],
+    "not": "1930'larda Nashville'de sevgilisini cezalandırmak için tavuğuna bol acı biber koyan bir kadının icadı olduğu, ama adamın yemeği çok sevip restoran açtığı anlatılır."
+  },
+  {
+    "id": "tavuk-141",
+    "baslik": "Tavuk ve Waffle (Akçaağaç Şuruplu)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "amerikan",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "8 adet tavuk kanadı ya da 4 adet but",
+      "Marinasyon için 2 su bardağı ayran ve 1 çay kaşığı tuz",
+      "Kaplaması için 1,5 su bardağı un, 1 çay kaşığı tatlı toz biber, 1 çay kaşığı sarımsak tozu, tuz ve karabiber",
+      "Kızartmak için sıvı yağ",
+      "Waffle için:",
+      "2 su bardağı un",
+      "1 paket kabartma tozu",
+      "2 yemek kaşığı şeker",
+      "2 adet yumurta",
+      "1,5 su bardağı süt",
+      "80 gr tereyağı (eritilmiş)",
+      "Bir tutam tuz",
+      "Servis için akçaağaç şurubu ya da bal ve tereyağı"
+    ],
+    "yapilis": [
+      "Tavukları ayranla en az 2 saat marine edin; baharatlı una bulayıp 170 °C'deki yağda 10-12 dakika, çıtır ve altın rengi olana kadar kızartın.",
+      "Waffle için kuru malzemeleri karıştırın; yumurta, süt ve tereyağını ekleyip pürüzsüz bir hamur çırpın.",
+      "Waffle makinesini ısıtıp yağlayın ve hamurdan waffle'ları altın rengi olana kadar pişirin.",
+      "Tabağa bir waffle koyup üzerine kızarmış tavukları yerleştirin.",
+      "Üzerine bir parça tereyağı koyup akçaağaç şurubu ya da bal gezdirerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Harlem'in caz kulüplerinde gece yarısından sonra akşam yemeği mi kahvaltı mı karar veremeyen müşteriler için doğduğu anlatılan tatlı-tuzlu Amerikan klasiğidir."
+  },
+  {
+    "id": "tavuk-142",
+    "baslik": "Pojarski Kotlet (Pane Tavuk Köftesi)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "600 gr tavuk göğsü ya da but (kıyma makinesinden çekilmiş)",
+      "2 dilim bayat beyaz ekmek (kenarsız)",
+      "1/2 su bardağı süt",
+      "60 gr soğuk tereyağı (rendelenmiş)",
+      "Tuz, beyaz karabiber",
+      "Bir tutam muskat",
+      "Kaplaması için:",
+      "1 adet yumurta (çırpılmış)",
+      "2 su bardağı küçük küp doğranmış bayat beyaz ekmek ya da galeta unu",
+      "Kızartmak için 3 yemek kaşığı tereyağı ve 2 yemek kaşığı sıvı yağ",
+      "Servis için patates püresi ve salatalık turşusu"
+    ],
+    "yapilis": [
+      "Ekmeği sütte ıslatıp sıkın ve tavuk kıymasıyla karıştırın; tuz, karabiber ve muskatı ekleyip iyice yoğurun.",
+      "Rendelenmiş soğuk tereyağını hızla karışıma katıp 30 dakika buzdolabında dinlendirin.",
+      "Islak ellerle 8 oval köfte yapın; yumurtaya batırıp küp ekmek parçalarına ya da galeta ununa bastırarak kaplayın.",
+      "Tavada tereyağı ve yağı ısıtıp köftelerin her yüzünü orta ateşte 5-6 dakika, altın rengi olup içi pişene kadar kızartın.",
+      "Patates püresi ve turşuyla servis edin. Afiyet olsun!"
+    ],
+    "not": "19. yüzyılda Torjok kasabasında Pojarski adlı han işletmecisinin Çar I. Nikolay'a sunduğu efsanevi tavuk köftesidir; içindeki tereyağı onu sulu yapar."
+  },
+  {
+    "id": "tavuk-143",
+    "baslik": "Tavuk Tabaka (Gürcü Usulü Bastırılmış Tavuk)",
+    "porsiyon": 2,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "gürcü",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet piliç (800 gr-1 kg, göğüs kemiğinden açılmış)",
+      "4 diş sarımsak (ezilmiş)",
+      "1 çay kaşığı tuz",
+      "1 çay kaşığı karabiber",
+      "1 çay kaşığı kişniş tozu",
+      "1 çay kaşığı tatlı toz biber",
+      "3 yemek kaşığı tereyağı",
+      "Sarımsak sosu için:",
+      "4 diş sarımsak (ezilmiş)",
+      "Yarım su bardağı tavuk suyu ya da su",
+      "Tuz",
+      "Servis için domates, salatalık turşusu ve kişniş"
+    ],
+    "yapilis": [
+      "Pilici göğüs kemiğinden açıp düzleştirin ve et çekiciyle hafifçe döverek eşit kalınlık verin.",
+      "Tuz, karabiber, kişniş, toz biber ve sarımsakla ovup 30 dakika bekletin.",
+      "Geniş döküm tavada tereyağını eritip pilici derisi alta gelecek şekilde yerleştirin; üzerine bir kapak ve ağır bir taş ya da su dolu tencere koyarak bastırın.",
+      "Orta-kısık ateşte her yüzünü 15-20 dakika, derisi çıtır ve koyu altın rengi olup içi pişene kadar pişirin.",
+      "Sarımsağı ılık su ve tuzla karıştırıp sos yapın; pilici sosla birlikte domates, turşu ve kişnişle servis edin. Afiyet olsun!"
+    ],
+    "not": "Adını içinde piştiği ağır kapaklı Gürcü tavası 'tapa'dan alır; Sovyet restoranlarında 'tsıplyonok tabaka' olarak ünlenmiştir."
+  },
+  {
+    "id": "tavuk-144",
+    "baslik": "Şkmeruli (Sarımsaklı Sütlü Gürcü Tavuğu)",
+    "porsiyon": 2,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "gürcü",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet piliç (göğüs kemiğinden açılmış) ya da 4 adet but",
+      "3 yemek kaşığı tereyağı",
+      "Tuz, karabiber",
+      "Sosu için:",
+      "10-12 diş sarımsak (ince kıyılmış ya da ezilmiş)",
+      "1 su bardağı süt",
+      "Yarım su bardağı krema",
+      "Yarım çay kaşığı kişniş tozu",
+      "Bir tutam pul biber",
+      "Servis için taze kişniş ve mısır ekmeği (mçadi) ya da lavaş"
+    ],
+    "yapilis": [
+      "Pilici tuz ve karabiberle ovun.",
+      "Döküm tavada tereyağında pilici derisi alta gelecek şekilde, üzerine ağırlık koyarak her yüzünü 12-15 dakika kızartıp pişirin.",
+      "Pişen pilici toprak ya da döküm servis kabına alın.",
+      "Aynı tavada sarımsağı 1 dakika kavurup süt, krema, kişniş, pul biber ve tuzu ekleyip 3-4 dakika kaynatın.",
+      "Sıcak sarımsaklı sosu tavuğun üzerine dökün, 200 °C fırında 5 dakika köpürtün ve kişniş serperek servis edin. Afiyet olsun!"
+    ],
+    "not": "Gürcistan'ın Raça bölgesindeki Şkmeri köyünün adını taşıyan, bol sarımsaklı sütlü sosuyla ünlü tavuk yemeğidir."
+  },
+  {
+    "id": "tavuk-145",
+    "baslik": "Poule au Pot (Fransız Usulü Tavuk Haşlama)",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet bütün tavuk (1,8 kg)",
+      "4 adet havuç",
+      "2 sap pırasa",
+      "1 adet şalgam",
+      "1 adet soğan (karanfil batırılmış)",
+      "Yarım beyaz lahana (dilimlenmiş)",
+      "Kekik, defne yaprağı ve maydanoz sapı demeti",
+      "1 çay kaşığı karabiber tanesi",
+      "Tuz",
+      "İç dolgu için (isteğe bağlı):",
+      "150 gr tavuk ciğeri ve 100 gr dana kıyma",
+      "2 dilim bayat ekmek (sütte ıslatılmış)",
+      "1 adet yumurta, maydanoz, sarımsak, tuz, karabiber",
+      "Servis için hardal ve kornişon turşu"
+    ],
+    "yapilis": [
+      "İsterseniz dolgu malzemelerini yoğurup tavuğun içine doldurun ve açıklığı dikin ya da kürdanla kapatın.",
+      "Tavuğu derin bir tencereye koyup üzerini geçecek kadar soğuk su ekleyin; kaynatıp köpüğünü alın.",
+      "Soğan, ot demeti, karabiber ve tuzu ekleyip kapağı aralık kısık ateşte 1 saat pişirin.",
+      "Havuç, pırasa, şalgam ve lahanayı ekleyip 45 dakika daha, tavuk ve sebzeler yumuşayana kadar pişirin.",
+      "Önce suyunu çorba olarak, sonra tavuk ve sebzeleri hardal ve turşuyla ana yemek olarak servis edin. Afiyet olsun!"
+    ],
+    "not": "Kral IV. Henri'nin 'her köylünün pazar günü tenceresinde bir tavuk olsun' dileğiyle Fransız tarihine geçmiş haşlama yemeğidir."
+  },
+  {
+    "id": "tavuk-146",
+    "baslik": "Ají de Gallina (Peru Usulü Kremalı Acı Biberli Tavuk)",
+    "porsiyon": 6,
+    "sure_dk": 75,
+    "etiketler": [
+      "dünya mutfağı",
+      "peru",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 kg tavuk göğsü",
+      "1 adet soğan, 1 adet havuç (haşlama için)",
+      "4 dilim beyaz ekmek (kenarsız)",
+      "1 su bardağı süt (ya da buharlaştırılmış süt)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan (ince doğranmış)",
+      "3 diş sarımsak",
+      "3 yemek kaşığı aji amarillo ezmesi (ya da sarı közlenmiş biber ezmesi ve 1 acı biber)",
+      "1/2 su bardağı ceviz içi (ince çekilmiş)",
+      "1/2 su bardağı rendelenmiş parmesan",
+      "1 çay kaşığı zerdeçal",
+      "Tuz, karabiber",
+      "Servis için:",
+      "Haşlanmış sarı patates",
+      "4 adet haşlanmış yumurta ve siyah zeytin",
+      "Beyaz pilav"
+    ],
+    "yapilis": [
+      "Tavukları soğan, havuç ve tuzla 25 dakika haşlayın; didikleyip 2 su bardağı suyunu ayırın.",
+      "Ekmeği sütte ıslatıp blenderda pürüzsüz bir hale getirin.",
+      "Yağda soğan ve sarımsağı yumuşatıp ají amarillo ve zerdeçalı ekleyerek 5 dakika kavurun.",
+      "Ekmekli sütü ve ayırdığınız tavuk suyunu ekleyip koyulaşana kadar karıştırarak pişirin; tavuk, ceviz ve parmesanı katıp 5 dakika daha pişirin.",
+      "Patates dilimlerinin üzerine dökün; yumurta ve zeytinle süsleyip pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Lima'nın en sevilen ev yemeklerindendir; İspanyol sömürge döneminin 'beyaz yemek' (manjar blanco) geleneğinin Peru sarı biberiyle buluşmasıdır."
+  },
+  {
+    "id": "tavuk-147",
+    "baslik": "Pepián (Guatemala Tavuk Yahnisi)",
+    "porsiyon": 6,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "guatemala",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk (parçalanmış)",
+      "2 adet patates ve 1 adet kabak (iri küp)",
+      "1 su bardağı taze fasulye (doğranmış)",
+      "2 adet havuç (doğranmış)",
+      "Sosu için:",
+      "4 adet domates",
+      "1 adet soğan",
+      "4 diş sarımsak",
+      "2 adet kuru kırmızı biber (çekirdeksiz)",
+      "1/4 su bardağı kabak çekirdeği",
+      "2 yemek kaşığı susam",
+      "1 çubuk tarçın",
+      "1 dilim bayat ekmek ya da mısır tortillası",
+      "Tuz",
+      "Servis için pilav ve mısır tortillası"
+    ],
+    "yapilis": [
+      "Tavukları 6 su bardağı tuzlu suda 30 dakika haşlayın; suyunu ayırın.",
+      "Domates, soğan, sarımsak ve kuru biberleri kuru tavada kabukları kararana kadar közleyin; kabak çekirdeği, susam, tarçın ve ekmeği ayrı ayrı kuru tavada kavurun.",
+      "Közlenmiş ve kavrulmuş malzemeleri 2 su bardağı tavuk suyuyla blenderda pürüzsüz bir sos haline getirin.",
+      "Sosu tencereye süzerek alıp 10 dakika kaynatın; sebzeleri ve tavukları ekleyip yeterli suyla 25 dakika pişirin.",
+      "Sos koyulaşınca pilav ve tortillayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Maya ve İspanyol mutfaklarının buluşmasından doğan, Guatemala'nın kültürel mirası ilan edilmiş ulusal yemeğidir."
+  },
+  {
+    "id": "tavuk-148",
+    "baslik": "Galinhada (Safranlı Tavuklu Brezilya Pilavı)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "brezilya",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but ve üst but (parçalanmış)",
+      "3 yemek kaşığı sıvı yağ",
+      "1 adet soğan ve 4 diş sarımsak (doğranmış)",
+      "1 adet kırmızı kapya biber (doğranmış)",
+      "2 adet domates (doğranmış)",
+      "2 su bardağı uzun taneli pirinç",
+      "1 çay kaşığı zerdeçal ya da bir tutam safran",
+      "1 su bardağı mısır ve 1 su bardağı bezelye",
+      "4 su bardağı sıcak tavuk suyu",
+      "Tuz, karabiber, limon suyu",
+      "Servis için haşlanmış yumurta dilimleri, kıyılmış maydanoz ve yeşil soğan"
+    ],
+    "yapilis": [
+      "Tavukları limon suyu, tuz, karabiber ve sarımsağın yarısıyla 30 dakika marine edin.",
+      "Geniş bir tencerede yağda tavukları her yüzü kızarana kadar kavurun.",
+      "Soğan, kalan sarımsak ve biberi ekleyip yumuşatın; domatesi ekleyip 5 dakika pişirin.",
+      "Pirinç ve zerdeçalı ekleyip 2 dakika çevirin; sıcak tavuk suyunu döküp kapağı kapalı 15 dakika pişirin, mısır ve bezelyeyi ekleyip 5 dakika daha pişirin.",
+      "Haşlanmış yumurta, maydanoz ve yeşil soğanla süsleyip tencerede servis edin. Afiyet olsun!"
+    ],
+    "not": "Brezilya'nın Goiás ve Minas Gerais eyaletlerinde pazar günleri ve şenliklerde pişirilen tek tencerelik tavuklu pilavdır."
+  },
+  {
+    "id": "tavuk-149",
+    "baslik": "Tahçin (Fırında Safranlı Yoğurtlu Tavuklu Pilav)",
+    "porsiyon": 6,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "iran",
+      "tavuk",
+      "fırın",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2,5 su bardağı basmati pirinç",
+      "600 gr tavuk göğsü ya da but",
+      "1 adet soğan (dilimlenmiş)",
+      "1 çay kaşığı zerdeçal",
+      "1,5 su bardağı süzme yoğurt",
+      "3 adet yumurta sarısı",
+      "Bir tutam safran (3 yemek kaşığı sıcak suda bekletilmiş)",
+      "80 gr tereyağı (eritilmiş) ve 2 yemek kaşığı sıvı yağ",
+      "Tuz, karabiber",
+      "Süslemek için:",
+      "1/4 su bardağı kurutulmuş kızılcık ya da zereşk",
+      "1 yemek kaşığı şeker ve 1 yemek kaşığı tereyağı",
+      "Kıyılmış Antep fıstığı ve badem"
+    ],
+    "yapilis": [
+      "Tavuğu soğan, zerdeçal, tuz ve az suyla 30 dakika pişirip didikleyin.",
+      "Pirinci 1 saat tuzlu suda bekletin; bol kaynar suda 6-7 dakika haşlayıp süzün.",
+      "Yoğurt, sarılar, safranlı su, eritilmiş tereyağının yarısı, tuz ve karabiberi çırpıp pirincin yarısıyla karıştırın.",
+      "Derin fırın kabını kalan tereyağı ve yağla yağlayıp yoğurtlu pirincin yarısını bastırarak yayın; tavukları dizin, kalan yoğurtlu ve sade pirinçle kapatıp bastırın.",
+      "Folyoyla kapatıp 190 °C fırında 1,5 saat, altı çıtır altın kabuk olana kadar pişirin; ters çevirip şekerli tereyağında çevrilmiş kızılcık ve fıstıkla süsleyin. Afiyet olsun!"
+    ],
+    "not": "Adı Farsça 'dibe dizilmiş' demektir; altında oluşan çıtır safranlı kabuk (tahdig) yemeğin en değerli kısmıdır."
+  },
+  {
+    "id": "tavuk-150",
+    "baslik": "Poulet Yassa (Limonlu Soğanlı Senegal Tavuğu)",
+    "porsiyon": 4,
+    "sure_dk": 90,
+    "etiketler": [
+      "dünya mutfağı",
+      "senegal",
+      "tavuk",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1,2 kg tavuk (parçalanmış)",
+      "5 adet soğan (ince dilimlenmiş)",
+      "4 adet limonun suyu",
+      "4 diş sarımsak (ezilmiş)",
+      "2 yemek kaşığı Dijon hardalı",
+      "1 adet acı biber (habanero ya da yeşil acı biber, bütün)",
+      "4 yemek kaşığı sıvı yağ",
+      "2 adet defne yaprağı",
+      "1 et ya da tavuk bulyonu",
+      "1/4 su bardağı yeşil zeytin (isteğe bağlı)",
+      "Tuz, karabiber",
+      "Servis için beyaz pilav"
+    ],
+    "yapilis": [
+      "Tavuk, soğan, limon suyu, sarımsak, hardal, tuz ve karabiberi karıştırıp en az 4 saat, tercihen bir gece marine edin.",
+      "Tavukları marinasyondan çıkarıp ızgarada ya da tavada her yüzü kızarana kadar pişirin.",
+      "Marinasyondaki soğanları süzüp yağda kısık ateşte 20 dakika yumuşayıp karamelize olana kadar kavurun.",
+      "Marinasyon suyu, bulyon, defne yaprağı, acı biber ve yarım su bardağı suyu ekleyin; tavukları sosa koyup 25 dakika pişirin.",
+      "Zeytinleri ekleyip 5 dakika daha pişirin ve pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Senegal'in Casamance bölgesinden çıkıp tüm Batı Afrika'ya yayılmış, bol soğanlı ve limonlu tavuktur."
+  },
+  {
+    "id": "tavuk-151",
+    "baslik": "Pastilla (Fas Usulü Tavuklu Bademli Börek)",
+    "porsiyon": 8,
+    "sure_dk": 150,
+    "etiketler": [
+      "dünya mutfağı",
+      "fas",
+      "tavuk",
+      "fırın"
+    ],
+    "malzemeler": [
+      "1 kg tavuk but",
+      "2 adet soğan (rendelenmiş)",
+      "100 gr tereyağı",
+      "1 çay kaşığı zencefil, 1 çay kaşığı tarçın, yarım çay kaşığı zerdeçal, bir tutam safran",
+      "1 demet maydanoz ve 1 demet kişniş (kıyılmış)",
+      "5 adet yumurta (çırpılmış)",
+      "Badem katı için:",
+      "250 gr badem (kavrulup iri çekilmiş)",
+      "1/3 su bardağı pudra şekeri",
+      "1 çay kaşığı tarçın",
+      "1 yemek kaşığı portakal çiçeği suyu",
+      "10 yaprak yufka ya da warka (brik) yaprağı",
+      "Üzeri için pudra şekeri ve tarçın"
+    ],
+    "yapilis": [
+      "Tavuğu soğan, tereyağının yarısı, baharatlar, yeşillikler, tuz ve 1 su bardağı suyla 1 saat pişirin; tavuğu çıkarıp didikleyin.",
+      "Tencerede kalan sosu yarıya indirip çırpılmış yumurtaları ekleyerek kremamsı bir omlet kıvamında pişirin.",
+      "Bademi pudra şekeri, tarçın ve portakal çiçeği suyuyla karıştırın.",
+      "Yağlanmış yuvarlak kalıba yufkaları kenarlardan taşacak şekilde tereyağı sürerek serin; sırasıyla yumurtalı sos, tavuk ve badem katlarını yayın, taşan yaprakları üstüne katlayıp iki yaprak daha kapatın.",
+      "Tereyağı sürüp 190 °C fırında 30-35 dakika altın rengi olana kadar pişirin; üzerine pudra şekeri eleyip tarçınla kafes desen çizerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Fes'in düğün ve bayram sofralarının tatlı-tuzlu böreğidir; Endülüs'ten Fas'a göçenlerin mutfağından gelir. Geleneksel olarak güvercin etiyle yapılır."
+  },
+  {
+    "id": "tavuk-152",
+    "baslik": "Pekin Ördeği",
+    "porsiyon": 4,
+    "sure_dk": 300,
+    "etiketler": [
+      "dünya mutfağı",
+      "çin",
+      "ördek"
+    ],
+    "malzemeler": [
+      "1 adet bütün ördek (2-2,5 kg)",
+      "1 çay kaşığı beş baharat",
+      "1 çay kaşığı tuz",
+      "Kabuğu için:",
+      "3 yemek kaşığı bal",
+      "2 yemek kaşığı pirinç sirkesi ya da elma sirkesi",
+      "1 yemek kaşığı soya sosu",
+      "1 su bardağı kaynar su",
+      "Servis için:",
+      "Çin krepi (ince buğday gözlemesi)",
+      "Hoisin sosu ya da tatlı fasulye sosu",
+      "Jülyen salatalık ve yeşil soğan"
+    ],
+    "yapilis": [
+      "Ördeğin içini beş baharat ve tuzla ovun; derisinin üzerine kaynar su dökerek gerginleştirin ve kurulayın.",
+      "Bal, sirke, soya sosu ve kaynar suyu karıştırıp ördeğin derisini birkaç kez fırçalayın.",
+      "Ördeği serin ve havadar bir yerde ya da buzdolabında açık olarak 24 saat, derisi kâğıt gibi kuruyana kadar asılı ya da ızgarada bekletin.",
+      "Ördeği fırın ızgarasına, altına su dolu tepsi koyarak yerleştirin; 200 °C'de 30 dakika, 170 °C'de 1 saat, sonra 220 °C'de 10-15 dakika derisi parlak ve çıtır olana kadar pişirin.",
+      "Derisini ve etini ince dilimleyin; krepe hoisin sosu sürüp ördek, salatalık ve yeşil soğan koyarak sarıp yiyin. Afiyet olsun!"
+    ],
+    "not": "Yuan ve Ming hanedanlarından beri Pekin'in sembolü olan yemektir; masada usta aşçı tarafından onlarca ince dilime ayrılır."
+  },
+  {
+    "id": "tavuk-153",
+    "baslik": "Portakallı Ördek (Canard à l'Orange)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "ördek",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet ördek göğsü",
+      "Tuz, karabiber",
+      "Sosu için:",
+      "3 yemek kaşığı şeker",
+      "3 yemek kaşığı elma sirkesi",
+      "2 adet portakalın suyu ve 1 portakalın kabuğu (ince jülyen)",
+      "1 adet limonun suyu",
+      "1 su bardağı tavuk ya da ördek suyu",
+      "1 çay kaşığı mısır nişastası (1 yemek kaşığı suyla açılmış)",
+      "30 gr soğuk tereyağı",
+      "Servis için portakal dilimleri ve pilav"
+    ],
+    "yapilis": [
+      "Ördek göğüslerinin derisini etine kadar inmeden çapraz çizin; tuz ve karabiberle tatlandırın.",
+      "Soğuk tavaya derisi alta gelecek şekilde koyup orta ateşte 10-12 dakika, yağı eriyip derisi çıtırlaşana kadar pişirin; çevirip 3-4 dakika daha pişirin ve 10 dakika dinlendirin.",
+      "Portakal kabuklarını kaynar suda 2 dakika haşlayıp süzün.",
+      "Şekeri açık karamel olana kadar eritip sirkeyi ekleyin; portakal ve limon suyu ile et suyunu ekleyip yarıya inene kadar kaynatın, nişastayla hafifçe koyulaştırıp tereyağı ve kabukları katın.",
+      "Ördeği dilimleyip sosu üzerine dökün; portakal dilimleri ve pilavla servis edin. Afiyet olsun!"
+    ],
+    "not": "Kökeni Floransa'ya dayandırılsa da 1960'larda Fransız restoran mutfağının simgesi olmuştur; özgün tarifte sosa portakal likörü eklenir, burada kullanılmamıştır."
+  },
+  {
+    "id": "tavuk-154",
+    "baslik": "Ördek Konfi (Kendi Yağında Ağır Pişmiş Ördek But)",
+    "porsiyon": 4,
+    "sure_dk": 210,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız",
+      "ördek",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet ördek budu",
+      "2 yemek kaşığı iri deniz tuzu",
+      "4 diş sarımsak (ezilmiş)",
+      "4 dal kekik ve 2 adet defne yaprağı",
+      "1 çay kaşığı karabiber tanesi",
+      "Yaklaşık 750 gr ördek yağı (ya da ördek yağı ile zeytinyağı karışımı)",
+      "Servis için:",
+      "Ördek yağında kızartılmış patates (Sarlat usulü)",
+      "Sarımsak ve maydanoz",
+      "Yeşil salata"
+    ],
+    "yapilis": [
+      "Butları tuz, ezilmiş sarımsak, kekik, defne ve karabiberle ovup buzdolabında bir gece bekletin.",
+      "Butların tuzunu silip yıkayın ve iyice kurulayın.",
+      "Butları derin bir fırın kabına sığacak şekilde dizip üzerini tamamen örtecek kadar eritilmiş ördek yağı dökün.",
+      "130 °C fırında 2,5-3 saat, et kemikten kolayca ayrılana kadar pişirin.",
+      "Butları yağdan çıkarıp kızgın tavada derileri çıtırlaşana kadar kızartın; ördek yağında kızartılmış sarımsaklı patates ve salatayla servis edin. Afiyet olsun!"
+    ],
+    "not": "Güneybatı Fransa'nın Gaskonya bölgesinde etleri kendi yağında saklama yöntemidir; yağın içinde aylarca bozulmadan durur."
+  },
+  {
+    "id": "tavuk-155",
+    "baslik": "Backhendl (Viyana Usulü Pane Tavuk)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "avusturya",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "1 adet piliç (8 parçaya bölünmüş, derisi alınmış) ya da 1 kg tavuk but ve göğüs",
+      "1 adet limonun suyu",
+      "Tuz, karabiber",
+      "Kaplaması için:",
+      "Yarım su bardağı un",
+      "2 adet yumurta (çırpılmış)",
+      "2 su bardağı ince galeta unu",
+      "Kızartmak için sıvı yağ",
+      "Servis için:",
+      "Limon dilimleri ve maydanoz",
+      "Avusturya usulü patates salatası (sirkeli)"
+    ],
+    "yapilis": [
+      "Tavuk parçalarını limon suyu, tuz ve karabiberle 30 dakika marine edin.",
+      "Parçaları sırasıyla una, yumurtaya ve galeta ununa bulayın; galeta unu bastırılmadan gevşek kalmalı.",
+      "160 °C'deki derin yağda parçaları 12-15 dakika, ara ara çevirerek altın rengi olup içi tamamen pişene kadar kızartın.",
+      "Kâğıt havluya alıp yağını süzdürün.",
+      "Limon dilimleri ve kızartılmış maydanozla, yanında sirkeli patates salatası ile servis edin. Afiyet olsun!"
+    ],
+    "not": "18. yüzyıldan beri Viyana'nın pazar sofralarının pane tavuğudur; Wiener Schnitzel'in kümes hayvanı kardeşi sayılır."
+  },
+  {
+    "id": "tavuk-156",
+    "baslik": "Katsu Sando (Pane Tavuklu Japon Sandviçi)",
+    "porsiyon": 2,
+    "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "2 adet tavuk göğsü (yatay ikiye kesilip inceltilmiş)",
+      "Tuz, karabiber",
+      "Yarım su bardağı un",
+      "1 adet yumurta (çırpılmış)",
+      "1 su bardağı panko",
+      "Kızartmak için sıvı yağ",
+      "4 dilim yumuşak beyaz tost ekmeği (shokupan)",
+      "1 su bardağı ince doğranmış beyaz lahana",
+      "2 yemek kaşığı mayonez",
+      "Tonkatsu sosu için:",
+      "3 yemek kaşığı ketçap",
+      "2 yemek kaşığı Worcestershire sosu",
+      "1 yemek kaşığı soya sosu",
+      "1 çay kaşığı şeker"
+    ],
+    "yapilis": [
+      "Tavukları tuz ve karabiberle tatlandırıp sırasıyla una, yumurtaya ve pankoya bulayın.",
+      "170 °C'deki yağda her yüzünü 3-4 dakika, altın rengi olup içi pişene kadar kızartın ve tel ızgarada dinlendirin.",
+      "Tonkatsu sosu malzemelerini karıştırın.",
+      "Ekmeklerin iç yüzlerine mayonez sürün; birine lahana, sosa batırılmış tavuk ve biraz daha sos koyup diğer ekmekle kapatın.",
+      "Sandviçi hafifçe bastırıp kenarlarını kesin ve üçe bölerek servis edin. Afiyet olsun!"
+    ],
+    "not": "Japon konbini ve tren istasyonu büfelerinin vazgeçilmezidir; özgün hali domuz katsuyla yapılır, burada tavuk kullanılmıştır."
+  },
+  {
+    "id": "tavuk-157",
+    "baslik": "Taquitos (Tavuklu Kızarmış Rulo Tortilla)",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika",
+      "tavuk"
+    ],
+    "malzemeler": [
+      "12 adet mısır tortillası",
+      "400 gr haşlanmış tavuk (didiklenmiş)",
+      "1 adet soğan (ince doğranmış)",
+      "1 adet domates (rendelenmiş)",
+      "1 çay kaşığı kimyon ve 1 çay kaşığı toz biber",
+      "Tuz",
+      "Kızartmak için sıvı yağ",
+      "Servis için:",
+      "İnce kıyılmış marul",
+      "Rendelenmiş beyaz peynir ya da cheddar",
+      "Ekşi krema",
+      "Salsa verde ya da guacamole"
+    ],
+    "yapilis": [
+      "Soğanı bir kaşık yağda yumuşatıp domates, baharatlar, tuz ve tavuğu ekleyerek suyunu çekene kadar 5 dakika pişirin.",
+      "Tortillaları kuru tavada ya da mikrodalgada nemli bir bezle ısıtarak yumuşatın.",
+      "Her tortillanın bir kenarına bir sıra harç koyup sıkıca rulo yapın ve kürdanla tutturun.",
+      "Ruloları ek yeri alta gelecek şekilde 175 °C'deki yağda 2-3 dakika, çıtır ve altın rengi olana kadar kızartın.",
+      "Marul yatağına dizip üzerine peynir serpin; ekşi krema ve salsa ile servis edin. Afiyet olsun!"
+    ],
+    "not": "Adı İspanyolca 'küçük taco' demektir; Meksika'da 'flauta' (flüt) adıyla da bilinir."
   }
 ]

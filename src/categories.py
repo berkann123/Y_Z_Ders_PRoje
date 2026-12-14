@@ -2,7 +2,8 @@
 
 Her kategorinin tarifleri `data/recipes/<kod>.json` dosyasında durur ve kimlikleri
 o kodla başlar ("et-001", "tavuk-014"). Sıra, arayüzdeki "Yemek türü" listesinin sırasıdır.
-`hedef`, o kategoride toplanması planlanan tarif sayısıdır (ön işleme ilerlemeyi gösterir).
+`hedef`, o kategoride toplanması planlanan tarif sayısıdır (ön işleme ilerlemeyi gösterir);
+1791 tarife ulaşıldığında güncel sayılara eşitlendi.
 """
 from dataclasses import dataclass
 
@@ -16,18 +17,18 @@ class Category:
 
 
 CATEGORIES: list[Category] = [
-    Category("corba", "Çorbalar", "🍲", 40),
-    Category("et", "Kırmızı Et Yemekleri", "🥩", 60),
-    Category("tavuk", "Tavuk Yemekleri", "🍗", 50),
-    Category("balik", "Balık ve Deniz Ürünleri", "🐟", 30),
-    Category("sebze", "Sebze Yemekleri", "🥘", 50),
-    Category("zeytinyagli", "Zeytinyağlılar", "🫒", 40),
-    Category("bakliyat", "Bakliyat ve Pilavlar", "🫘", 60),
-    Category("makarna", "Makarnalar", "🍝", 30),
-    Category("hamur", "Hamur İşleri", "🥐", 50),
-    Category("kahvalti", "Kahvaltılık", "🍳", 30),
-    Category("meze", "Salata ve Soğuk Mezeler", "🥗", 45),
-    Category("tatli", "Tatlılar", "🍮", 85),
+    Category("corba", "Çorbalar", "🍲", 164),
+    Category("et", "Kırmızı Et Yemekleri", "🥩", 312),
+    Category("tavuk", "Tavuk Yemekleri", "🍗", 156),
+    Category("balik", "Balık ve Deniz Ürünleri", "🐟", 105),
+    Category("sebze", "Sebze Yemekleri", "🥘", 112),
+    Category("zeytinyagli", "Zeytinyağlılar", "🫒", 26),
+    Category("bakliyat", "Bakliyat ve Pilavlar", "🫘", 128),
+    Category("makarna", "Makarnalar", "🍝", 108),
+    Category("hamur", "Hamur İşleri", "🥐", 160),
+    Category("kahvalti", "Kahvaltılık", "🍳", 94),
+    Category("meze", "Salata ve Soğuk Mezeler", "🥗", 130),
+    Category("tatli", "Tatlılar", "🍮", 296),
 ]
 
 BY_CODE = {c.code: c for c in CATEGORIES}

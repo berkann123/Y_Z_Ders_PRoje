@@ -7,7 +7,7 @@ Bir tarifin fotoğrafı iki yerden gelir; ilk bulunan kullanılır:
    bir fotoğrafa bağlar. Arşiv fotoğrafları ücretsiz lisanslıdır (CC BY, CC BY-SA, CC0, kamu malı);
    lisans gereği altlarında fotoğrafçı ve lisans yazılır (`assets/images/commons/credits.json`).
 
-Fotoğrafı olmayan tarifte arayüz kategori simgesini gösterir. Eşleşmeler
+Aynı yemeğin fotoğrafı yoksa benzer yemeğin fotoğrafı "temsili" diye işaretlenir. Eşleşmeler
 `streamlit run review_photos.py` ile tek tek kontrol edilip düzeltilebilir.
 """
 import json
@@ -74,8 +74,9 @@ def _url(u: str) -> str:
     return u.replace("(", "%28").replace(")", "%29")
 
 
-def credit_text(info: dict) -> str:
-    """Lisansın istediği kaynak satırı: fotoğrafçı, lisans ve Commons bağlantısı."""
+def credit_text(info: dict, representative: bool = False) -> str:
+    """Lisansın istediği kaynak satırı: fotoğrafçı, lisans ve Commons bağlantısı.
+    representative=True: fotoğraf tarifin kendisini değil, benzer bir yemeği gösterir (temsili)."""
     author = info.get("author", "").strip()
     m = re.match(r"No machine-readable author provided\. (.+) assumed", author)
     if m:
@@ -86,7 +87,8 @@ def credit_text(info: dict) -> str:
     lic = info.get("license", "")
     if lic:
         parts.append(f"[{lic}]({_url(info['license_url'])})" if info.get("license_url") else lic)
-    return "Fotoğraf: " + " · ".join(parts)
+    prefix = "Temsili fotoğraf (benzer yemek) · " if representative else ""
+    return prefix + "Fotoğraf: " + " · ".join(parts)
 
 
 def photo_for(recipe_id: str) -> Photo | None:
@@ -94,6 +96,10 @@ def photo_for(recipe_id: str) -> Photo | None:
         return Photo(own)
     entry = load_map().get(recipe_id)
     if entry and (path := ARCHIVE_DIR / entry["foto"]).exists():
+        # "temsili": aynı yemeğin fotoğrafı bulunamadı, benzer bir yemeğin fotoğrafı gösteriliyor
+        representative = bool(entry.get("temsili"))
         info = archive_credits().get(entry["foto"])
-        return Photo(path, credit_text(info) if info else None)
+        if info:
+            return Photo(path, credit_text(info, representative))
+        return Photo(path, "Temsili fotoğraf (benzer yemek)" if representative else None)
     return None

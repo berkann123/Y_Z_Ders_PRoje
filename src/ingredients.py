@@ -4,6 +4,7 @@
         "1 tatlı kaşığı pulbiber"                      ->  "pul biber"
 """
 import html
+import itertools
 import re
 import unicodedata
 
@@ -312,6 +313,15 @@ def is_pantry(recipe_ing: str) -> bool:
 # 4) Sözlük yedeği: Gemini'ye ulaşılamazsa kullanıcı metninden malzeme çıkarır.
 #    Sözlük, veri setinde sık geçen malzeme adlarından otomatik oluşturulur.
 # ---------------------------------------------------------------------------
+MAX_PHRASE = 4   # sözlükte aranan en uzun malzeme adı (kelime)
+
+# Kullanıcı cümlesindeki malzeme olmayan kelimeler: "Elimde ... var" -> "el" malzeme sanılmasın
+# ("el", sözlüğe "ras el hanout" ve "el geniş erişte"den girer)
+USER_FILLER = {
+    "el", "elde", "elimde", "elimizde", "elinde", "ev", "evde", "evimde", "dolap", "dolapta",
+    "dolabımda", "buzdolabı", "buzdolabında", "buzdolabımda", "mutfakta", "mutfağımda",
+    "var", "yok", "sadece", "bir", "biraz", "ne", "yapabilirim", "yapayım", "pişirebilirim",
+}
 SUFFIXES = sorted([
     "ları", "leri", "lar", "ler", "lı", "li", "lu", "lü", "sı", "si", "su", "sü",
     "ım", "im", "um", "üm", "ımız", "imiz", "dan", "den", "tan", "ten", "da", "de",
@@ -320,19 +330,23 @@ SUFFIXES = sorted([
 
 
 def _stem_candidates(token: str) -> list[str]:
+    """Kelimenin kendisi ve eklerinden arındırılmış halleri; en fazla iki ek atılır
+    ("domateslerim" -> "domatesler" -> "domates", "etini" -> "eti" -> "et")."""
     cands = [token, STEMS.get(token, token)]
-    for suf in SUFFIXES:
-        if token.endswith(suf) and len(token) - len(suf) >= 2:
-            cands.append(token[: -len(suf)])
+    for _ in range(2):
+        for c in list(cands):
+            for suf in SUFFIXES:
+                if c.endswith(suf) and len(c) - len(suf) >= 2 and c[: -len(suf)] not in cands:
+                    cands.append(c[: -len(suf)])
     return cands
 
 
 def dictionary_extract(text: str, vocab: set[str]) -> list[str]:
     """Serbest metinden, `vocab` içinde geçen malzemeleri bulur.
 
-    Önce iki kelimelik ifadelere ("tavuk göğüs"), sonra tek kelimelere bakar;
+    Önce uzun ifadelere ("kuşbaşı kuzu et", "tavuk göğüs"), sonra tek kelimelere bakar;
     "soğanları", "tavuklu" gibi ekli kelimeler kökleriyle denenir.
-    İki kelimelik ifade virgülü aşmaz: "domates, salça" iki ayrı malzemedir, "domates salçası" değil.
+    Çok kelimelik ifade virgülü aşmaz: "domates, salça" iki ayrı malzemedir, "domates salçası" değil.
     """
     found: list[str] = []
     for segment in re.split(r"[,;\n]", _normalize(text)):
@@ -343,23 +357,35 @@ def dictionary_extract(text: str, vocab: set[str]) -> list[str]:
 
 
 def _extract_segment(words: list[str], vocab: set[str]) -> list[str]:
+    """Kelimeleri soldan tarar; her yerde önce en uzun ifadeyi ("kuşbaşı kuzu et"), sonra
+    kısalarını dener. Böylece üç kelimelik malzeme "kuşbaşı kuzu" + "et" diye bölünmez."""
     found: list[str] = []
     i = 0
     while i < len(words):
-        hit = None
-        if i + 1 < len(words):
-            for a in _stem_candidates(words[i]):
-                for b in _stem_candidates(words[i + 1]):
-                    if f"{a} {b}" in vocab:
-                        hit = f"{a} {b}"
-                        break
-                if hit:
-                    break
+        hit, size = None, 1
+        for n in range(min(MAX_PHRASE, len(words) - i), 0, -1):
+            hit = _phrase(words[i:i + n], vocab)
             if hit:
-                i += 2
-        if not hit:
-            hit = next((c for c in _stem_candidates(words[i]) if c in vocab), None)
-            i += 1
-        if hit and hit not in found:
+                size = n
+                break
+        i += size
+        # tek başına "el" gibi dolgu kelimesi malzeme sayılmaz; "ras el hanout" ise sayılır
+        if hit and hit not in found and hit not in USER_FILLER:
             found.append(hit)
     return found
+
+
+def _phrase(words: list[str], vocab: set[str]) -> str | None:
+    """Kelimelerin tamamı sözlükte bir malzeme mi? Ekli kelimeler köküyle denenir.
+    Üç ve daha uzun ifadelerde yalnızca son kelime ek alır ("kuşbaşı kuzu etini")."""
+    if len(words) <= 2:
+        options = [_stem_candidates(w) for w in words]
+    else:
+        options = [[w, STEMS.get(w, w)] for w in words[:-1]] + [_stem_candidates(words[-1])]
+    for combo in itertools.product(*options):
+        name = " ".join(combo)
+        if name in vocab:
+            return name
+    return None
+
+

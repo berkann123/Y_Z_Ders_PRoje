@@ -483,7 +483,8 @@
     "sure_dk": 75,
     "etiketler": [
       "vejetaryen",
-      "vegan"
+      "vegan",
+      "yöresel"
     ],
     "malzemeler": [
       "4 adet çanak enginar",
@@ -543,7 +544,8 @@
     "sure_dk": 90,
     "etiketler": [
       "vejetaryen",
-      "vegan"
+      "vegan",
+      "yöresel"
     ],
     "malzemeler": [
       "20 adet kuru patlıcan",
@@ -600,6 +602,233 @@
       "İç baklayı ekleyin, çanak enginarları çanak kısmı altta kalacak şekilde baklanın üzerine yerleştirin.",
       "Limon suyu, kesme şeker ve tuzu ekleyip pişmeye bırakın.",
       "Pişince kıyılmış dereotunu ekleyin, kapağı kapalı bekletin. Ilık ya da soğuk servis edin. Afiyet olsun."
+    ]
+  },
+  {
+    "id": "zeytinyagli-020",
+    "baslik": "Caponata",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet patlıcan (küp)",
+      "1 adet soğan",
+      "2 sap kereviz",
+      "Yarım su bardağı zeytinyağı",
+      "1 su bardağı domates püresi",
+      "2 adet domates (küp)",
+      "1 yemek kaşığı kapari",
+      "15 adet yeşil zeytin (çekirdeksiz)",
+      "3 yemek kaşığı üzüm sirkesi",
+      "1 yemek kaşığı şeker",
+      "2 yemek kaşığı kuş üzümü (isteğe bağlı)",
+      "2 yemek kaşığı çam fıstığı",
+      "Fesleğen",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları tuzlayıp 30 dakika bekletin, sıkıp kurulayın ve zeytinyağında kızartıp çıkarın.",
+      "Aynı yağda doğranmış soğan ve kerevizi 8 dakika yumuşatın.",
+      "Domates püresi, domates, kapari, zeytin ve kuş üzümünü ekleyip 10 dakika pişirin.",
+      "Sirke ve şekeri ekleyip 2 dakika kaynatın; patlıcanları ekleyip 5 dakika birlikte pişirin.",
+      "Çam fıstığı ve fesleğen serpip oda sıcaklığında ya da soğuk servis edin. Afiyet olsun!"
+    ],
+    "not": "Sicilya'nın tatlı-ekşi ('agrodolce') patlıcan yemeğidir; bir gün sonra daha da lezzetlenir."
+  },
+  {
+    "id": "zeytinyagli-021",
+    "baslik": "Pisto (Yumurtalı İspanyol Sebze Yahnisi)",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "vejetaryen",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "1 adet soğan",
+      "1 adet yeşil biber",
+      "1 adet kırmızı biber",
+      "1 adet kabak",
+      "1 adet patlıcan (isteğe bağlı)",
+      "5 adet olgun domates (rendelenmiş)",
+      "2 diş sarımsak",
+      "5 yemek kaşığı zeytinyağı",
+      "1 çay kaşığı şeker",
+      "Tuz",
+      "4 adet yumurta (servis için tavada pişirilmiş)",
+      "Kızarmış köy ekmeği"
+    ],
+    "yapilis": [
+      "Zeytinyağında küçük doğranmış soğan ve sarımsağı 5 dakika yumuşatın.",
+      "Biberleri ekleyip 8 dakika, ardından kabak ve patlıcanı ekleyip 8 dakika daha pişirin.",
+      "Rendelenmiş domatesi, şekeri ve tuzu ekleyip kısık ateşte 20 dakika, suyunu çekip koyulaşana kadar pişirin.",
+      "Ayrı tavada yumurtaları sarısı akışkan kalacak şekilde pişirin.",
+      "Pistoyu tabağa alıp üzerine yumurtayı koyun; kızarmış ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "La Mancha bölgesinin bizim türlüye benzeyen yaz sebzesi yahnisidir."
+  },
+  {
+    "id": "zeytinyagli-022",
+    "baslik": "Escalivada (Katalan Közlemesi)",
+    "porsiyon": 4,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "ispanyol",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet patlıcan",
+      "3 adet kırmızı kapya biber",
+      "2 adet kırmızı soğan",
+      "5 yemek kaşığı sızma zeytinyağı",
+      "2 diş sarımsak (ince kıyılmış)",
+      "1 yemek kaşığı sirke (isteğe bağlı)",
+      "Maydanoz",
+      "Deniz tuzu"
+    ],
+    "yapilis": [
+      "Patlıcan, biber ve soğanları bütün olarak zeytinyağıyla ovun.",
+      "Kömür ateşinde ya da 220 °C fırında 45-50 dakika, kabukları kararıp içleri yumuşayana kadar közleyin.",
+      "Sebzeleri bir kaba alıp üzerini kapatarak 15 dakika terletin.",
+      "Kabuklarını soyup patlıcan ve biberleri uzun şeritler halinde, soğanları dilimler halinde ayırın.",
+      "Servis tabağına yan yana dizip zeytinyağı, sarımsak, tuz ve maydanozla tatlandırın; köy ekmeği üzerinde de servis edebilirsiniz. Afiyet olsun!"
+    ],
+    "not": "Adı Katalanca 'közde pişirmek' fiilinden gelir."
+  },
+  {
+    "id": "zeytinyagli-023",
+    "baslik": "Peperonata",
+    "porsiyon": 4,
+    "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "4 adet kırmızı ve sarı kapya biber (şerit)",
+      "1 adet soğan (ince dilim)",
+      "3 adet domates (küp)",
+      "2 diş sarımsak",
+      "4 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı üzüm sirkesi",
+      "1 çay kaşığı şeker",
+      "Fesleğen",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Zeytinyağında soğanı 5 dakika yumuşatın; sarımsağı ekleyin.",
+      "Biberleri ekleyip 10 dakika orta ateşte çevirin.",
+      "Domatesleri ekleyip kapağı kapalı 20 dakika, biberler iyice yumuşayana kadar pişirin.",
+      "Sirke, şeker, tuz ve karabiberi ekleyip kapağı açık 5 dakika suyunu çektirin.",
+      "Fesleğen ekleyip sıcak ya da oda sıcaklığında, et yanında ya da ekmek üzerinde servis edin. Afiyet olsun!"
+    ]
+  },
+  {
+    "id": "zeytinyagli-024",
+    "baslik": "Roma Usulü Enginar",
+    "porsiyon": 4,
+    "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "8 adet saplı enginar",
+      "2 adet limon",
+      "1 demet nane (tercihen yaban nanesi)",
+      "Yarım demet maydanoz",
+      "3 diş sarımsak",
+      "Yarım su bardağı zeytinyağı",
+      "Yarım su bardağı su",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Enginarların sert dış yapraklarını koparın, uçlarını kesin ve saplarını soyun; içlerindeki tüyleri çıkarıp limonlu suya atın.",
+      "Nane, maydanoz ve sarımsağı ince kıyıp tuz, karabiber ve biraz zeytinyağıyla karıştırın.",
+      "Yeşillik karışımını enginarların ortasına ve yapraklarının arasına doldurun.",
+      "Enginarları saplarıyla yukarı bakacak şekilde, sıkışık olarak tencereye dizin; zeytinyağı ve suyu ekleyip ıslak kâğıt ve kapakla kapatın.",
+      "Kısık ateşte 30-35 dakika, enginarlar bıçakla kolayca delinene kadar pişirin; ılık ya da oda sıcaklığında servis edin. Afiyet olsun!"
+    ],
+    "not": "Roma'nın bahar sofralarının klasiğidir; enginarlar ters dizilerek pişirilir."
+  },
+  {
+    "id": "zeytinyagli-025",
+    "baslik": "Ciambotta (Güney İtalya Türlüsü)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "italyan",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "2 adet patlıcan",
+      "3 adet patates",
+      "2 adet kapya biber",
+      "2 adet kabak",
+      "1 adet soğan",
+      "4 adet domates (ya da 10 çeri domates)",
+      "3 diş sarımsak",
+      "Yarım su bardağı zeytinyağı",
+      "Fesleğen",
+      "Tuz, karabiber"
+    ],
+    "yapilis": [
+      "Tüm sebzeleri iri parçalar halinde doğrayın.",
+      "Zeytinyağında soğan ve sarımsağı 5 dakika yumuşatın.",
+      "Patatesleri ekleyip 10 dakika, ardından biber ve patlıcanı ekleyip 10 dakika çevirerek pişirin.",
+      "Kabak ve domatesleri ekleyip kapağı kapalı 20 dakika, sebzeler yumuşayana kadar pişirin.",
+      "Tuz, karabiber ve fesleğenle tatlandırıp ekmekle servis edin. Afiyet olsun!"
+    ],
+    "not": "Güney İtalya'nın, özellikle Calabria ve Campania'nın yaz sebzesi yahnisidir."
+  },
+  {
+    "id": "zeytinyagli-026",
+    "baslik": "Acapsandali (Gürcü Sebze Yahnisi)",
+    "porsiyon": 6,
+    "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "kafkas",
+      "vegan",
+      "glutensiz"
+    ],
+    "malzemeler": [
+      "3 adet patlıcan (küp)",
+      "3 adet kapya biber",
+      "2 adet soğan",
+      "4 adet domates",
+      "2 adet patates (isteğe bağlı)",
+      "4 diş sarımsak",
+      "1 adet acı biber",
+      "Yarım su bardağı ayçiçek yağı",
+      "1 çay kaşığı hmeli suneli ya da kişniş ve çemen karışımı",
+      "1 demet kişniş",
+      "Yarım demet fesleğen",
+      "Yarım demet maydanoz",
+      "4 dal yeşil soğan",
+      "Tuz"
+    ],
+    "yapilis": [
+      "Patlıcanları tuzlayıp 20 dakika bekletin, sıkıp yağda hafifçe kızartın.",
+      "Aynı yağda soğan ve biberleri 8 dakika soteleyin.",
+      "Domates ve patatesleri ekleyip 15 dakika pişirin.",
+      "Patlıcanları, baharatı ve acı biberi ekleyip kapağı kapalı 15 dakika pişirin.",
+      "Sarımsak ve bolca kıyılmış yeşillikleri ekleyip ocağı kapatın; yeşil soğan serpip ılık servis edin. Afiyet olsun!"
     ]
   }
 ]
