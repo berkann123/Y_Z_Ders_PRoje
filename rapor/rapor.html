@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>SofrAI — Proje Raporu</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --kiremit: #AA422B;
+    --koyu-kiremit: #8F3522;
+    --krem: #FFF4E4;
+    --acik-krem: #FFE9C4;
+    --kahve: #3B1E13;
+    --seftali: #D9826A;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Segoe UI", Calibri, Arial, sans-serif; color: var(--kahve); }
+  .sayfa { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; }
+  .sayfa:last-child { page-break-after: auto; }
+
+  /* ---------------- Kapak ---------------- */
+  .kapak { background: var(--kiremit); color: var(--krem); }
+  .kapak .cerceve {
+    position: absolute; inset: 12mm; border: 1.2pt solid var(--seftali); border-radius: 4mm;
+  }
+  .kapak .ic-cerceve {
+    position: absolute; inset: 14.5mm; border: 0.5pt solid rgba(255, 233, 196, 0.45); border-radius: 3mm;
+  }
+  .kapak .ust {
+    position: absolute; top: 30mm; left: 0; right: 0; text-align: center;
+    font-size: 10.5pt; letter-spacing: 4pt; text-transform: uppercase; color: var(--acik-krem);
+  }
+  .kapak .ust .ders { font-family: Georgia, "Times New Roman", serif; font-size: 20pt; letter-spacing: 1pt;
+    text-transform: none; color: var(--krem); margin-top: 3mm; font-weight: 600; }
+  .kapak .ust .hoca { margin-top: 2.5mm; font-size: 12pt; letter-spacing: 0.5pt; text-transform: none; }
+
+  .kapak .orta { position: absolute; top: 92mm; left: 0; right: 0; text-align: center; }
+  .kapak .tabak {
+    width: 46mm; height: 46mm; margin: 0 auto 9mm; border-radius: 50%;
+    border: 1.5pt solid var(--acik-krem); display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(circle, var(--koyu-kiremit) 0 58%, transparent 59%);
+    box-shadow: 0 0 0 3mm rgba(255, 233, 196, 0.10);
+  }
+  .kapak .tabak span { font-family: Georgia, "Times New Roman", serif; font-size: 30pt; font-weight: 700;
+    color: var(--krem); letter-spacing: 1pt; }
+  .kapak h1 { font-family: Georgia, "Times New Roman", serif; font-size: 52pt; font-weight: 700;
+    letter-spacing: 6pt; line-height: 1; }
+  .kapak h1 .ai { color: var(--acik-krem); font-style: italic; }
+  .kapak .alt-baslik { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 20pt;
+    margin-top: 5mm; color: var(--acik-krem); }
+  .kapak .ayrac { width: 60mm; height: 0; border-top: 1pt solid var(--seftali); margin: 8mm auto; }
+  .kapak .aciklama { font-size: 12.5pt; line-height: 1.55; max-width: 135mm; margin: 0 auto; }
+
+  .kapak .grup { position: absolute; left: 32mm; right: 32mm; bottom: 34mm; }
+  .kapak .grup h2 { font-size: 10.5pt; letter-spacing: 4pt; text-transform: uppercase; color: var(--acik-krem);
+    text-align: center; font-weight: 600; margin-bottom: 6mm; }
+  .kapak .uyeler { display: grid; grid-template-columns: 1fr 1fr; column-gap: 14mm; row-gap: 9mm; }
+  .kapak .uye { border-bottom: 0.8pt solid var(--acik-krem); position: relative; padding: 0 0 1.5mm 5mm; }
+  .kapak .uye::before { content: attr(data-no); position: absolute; left: 0; bottom: 1.5mm;
+    font-size: 9pt; color: var(--seftali); }
+  .kapak .uye .ad { display: block; font-size: 11pt; font-weight: 600; letter-spacing: 1pt; color: var(--krem); white-space: nowrap; }
+  .kapak .uye .ogrno { display: block; font-size: 9pt; letter-spacing: 1pt; color: var(--acik-krem); }
+  .kapak .tarih { position: absolute; bottom: 20mm; left: 0; right: 0; text-align: center;
+    font-size: 10.5pt; letter-spacing: 2pt; color: var(--acik-krem); }
+
+  /* ---------------- İç sayfalar ---------------- */
+  .ic { background: #FFFBF4; padding: 20mm 24mm 20mm; font-size: 11pt; line-height: 1.55; }
+  .ic .bolum-no { font-size: 9.5pt; letter-spacing: 3pt; text-transform: uppercase; color: var(--kiremit); font-weight: 600; }
+  .ic h2 { font-family: Georgia, "Times New Roman", serif; font-size: 26pt; color: var(--kiremit); margin: 1mm 0 3mm; }
+  .ic .cizgi { width: 22mm; border-top: 2pt solid var(--seftali); margin-bottom: 4mm; }
+  .ic h3 { font-family: Georgia, "Times New Roman", serif; font-size: 14pt; color: var(--koyu-kiremit); margin: 5.5mm 0 2mm; }
+  .ic p { margin-bottom: 3mm; text-align: justify; }
+  .ic .ornek { background: #F6E6D3; border-left: 3pt solid var(--kiremit); padding: 3mm 5mm; margin: 4mm 0 5mm;
+    font-style: italic; color: var(--kahve); }
+  .ic ul { margin: 0 0 3mm 5mm; }
+  .ic li { margin-bottom: 2mm; }
+  .ic .sayilar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin: 4mm 0 5mm; }
+  .ic .sayi { border: 1pt solid var(--seftali); border-radius: 2.5mm; padding: 3.5mm 2mm; text-align: center; }
+  .ic .sayi b { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 20pt; color: var(--kiremit); line-height: 1.1; }
+  .ic .sayi span { font-size: 9.5pt; }
+  .ic .altbilgi { position: absolute; bottom: 10mm; left: 24mm; right: 24mm; border-top: 0.6pt solid var(--seftali);
+    padding-top: 2mm; font-size: 9pt; color: #8a6a5c; display: flex; justify-content: space-between; }
+
+  /* ---------------- Giriş: kartlı düzen ---------------- */
+  .giris { font-weight: 600; font-size: 10.4pt; line-height: 1.45; padding-top: 16mm; }
+  .giris .bolum-no { font-weight: 700; }
+  .giris h2 { font-size: 32pt; font-weight: 700; -webkit-text-stroke: 0.6pt var(--kiremit); margin-bottom: 1mm; }
+  .giris .kartlar { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .giris .kart { background: #F6E6D3; border: 1pt solid var(--seftali); border-radius: 3mm; padding: 4mm 5mm; }
+  .giris .kart.genis { grid-column: 1 / -1; }
+  .giris .kart h3 { margin: 0 0 2.5mm; font-size: 18pt; font-weight: 700; -webkit-text-stroke: 0.4pt var(--koyu-kiremit);
+    border-bottom: 1.2pt solid var(--seftali); padding-bottom: 1.5mm; }
+  .giris .kart p { margin: 0; text-align: left; }
+  .giris .alt-kartlar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-bottom: 3mm; }
+  .giris .alt-kart { background: #FFFBF4; border: 1pt solid var(--seftali); border-radius: 2.5mm; padding: 3mm 3.5mm; }
+  .giris .alt-kart b { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 12pt; font-weight: 700;
+    color: var(--kiremit); margin-bottom: 1mm; white-space: nowrap; }
+  .giris .sayilar { margin: 1mm 0 3mm; }
+  .giris .sayi { background: #FFFBF4; padding: 2.5mm 2mm; }
+  .giris .sayi b { -webkit-text-stroke: 0.3pt var(--kiremit); }
+
+  /* ---------------- Mimari ---------------- */
+  .alt-kart ul { margin: 0 0 0 4mm; } .alt-kart li { margin-bottom: 0.8mm; }
+  .giris .alt-kartlar.iki { grid-template-columns: 1fr 1fr; margin-bottom: 0; }
+  .akis { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 6mm; row-gap: 4mm; margin-bottom: 3mm; }
+  .adim { position: relative; background: #FFFBF4; border: 1pt solid var(--seftali); border-radius: 2.5mm; padding: 2.5mm 2.5mm; }
+  .adim .no { display: inline-block; width: 6mm; height: 6mm; border-radius: 50%; background: var(--kiremit); color: var(--krem);
+    text-align: center; line-height: 6mm; font-size: 9pt; font-weight: 700; margin-right: 1mm; }
+  .adim b { font-family: Georgia, "Times New Roman", serif; font-size: 9.8pt; white-space: nowrap; letter-spacing: -0.2pt; color: var(--kiremit); }
+  .adim .ac { margin-top: 1mm; font-size: 9.5pt; }
+  .adim .yedek { margin-top: 1mm; font-size: 8.8pt; color: #8a6a5c; }
+  .adim:not(:nth-child(3n))::after { content: "→"; position: absolute; right: -5.3mm; top: 50%; transform: translateY(-50%);
+    color: var(--kiremit); font-size: 14pt; font-weight: 700; }
+  .moduller { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .modul { display: grid; grid-template-columns: 33mm 1fr; border-bottom: 0.6pt solid var(--seftali); padding: 1.1mm 0; font-size: 9.8pt; }
+  .modul code { display: block; font-family: Consolas, monospace; font-size: 9.8pt; font-weight: 700; color: var(--kiremit); }
+
+  /* ---------------- Veri seti ---------------- */
+  .gelisim { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 6mm; }
+  .gelisim .adim::after { content: "→"; position: absolute; right: -5.3mm; top: 50%; transform: translateY(-50%);
+    color: var(--kiremit); font-size: 14pt; font-weight: 700; }
+  .gelisim .adim:last-child::after { content: none; }
+  .gelisim .adim.son { border-width: 1.8pt; border-color: var(--kiremit); }
+  .cubuklar { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; row-gap: 0.8mm; }
+  .cubuk { display: grid; grid-template-columns: 37mm 1fr 10mm; align-items: center; font-size: 9.6pt; }
+  .cubuk .bar { height: 3.4mm; background: var(--kiremit); border-radius: 1mm; }
+  .cubuk .say { text-align: right; font-weight: 700; color: var(--kiremit); }
+  .giris .kart ul.duz { margin: 0 0 0 4.5mm; } .giris .kart ul.duz li { margin-bottom: 1mm; }
+  .alanlar { display: grid; grid-template-columns: 24mm 1fr; row-gap: 0.4mm; font-size: 9.8pt; }
+  .alanlar code { font-family: Consolas, monospace; font-weight: 700; color: var(--kiremit); }
+
+  /* ---------------- Sıralama ---------------- */
+  .formul { background: #FFFBF4; border: 1.5pt solid var(--kiremit); border-radius: 2.5mm; padding: 3.5mm 4mm; margin-bottom: 3mm;
+    text-align: center; font-family: Georgia, "Times New Roman", serif; font-size: 15pt; font-weight: 700; color: var(--kahve); line-height: 1.5; }
+  .formul.kucuk { font-size: 11.5pt; padding: 2.5mm 3mm; margin: 2mm 0; }
+  .formul i { color: var(--kiremit); }
+  .giris .alt-kartlar.dort { grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-bottom: 0; }
+  .giris .alt-kartlar.dort .alt-kart { font-size: 9.6pt; padding: 2.5mm 3mm; }
+  .giris .alt-kartlar.dort .alt-kart b { font-size: 11pt; }
+  table.agirlik { width: 100%; border-collapse: collapse; font-size: 10pt; background: #FFFBF4; }
+  table.agirlik th, table.agirlik td { border: 0.8pt solid var(--seftali); padding: 1.4mm 2mm; text-align: center; }
+  table.agirlik th { background: var(--kiremit); color: var(--krem); font-weight: 700; }
+  table.agirlik td:first-child { text-align: left; font-weight: 700; color: var(--kiremit); }
+
+  /* ---------------- Değerlendirme ---------------- */
+  .giris .alt-kartlar.uc-sayi .alt-kart { text-align: center; }
+  .giris .alt-kartlar.uc-sayi .alt-kart b { font-size: 20pt; white-space: nowrap; }
+  .giris .alt-kartlar.uc-sayi .alt-kart i { display: block; font-style: normal; font-family: Georgia, serif; font-weight: 700; color: var(--koyu-kiremit); margin-bottom: 1mm; }
+  .kiyas { display: grid; grid-template-columns: 28mm 1fr 10mm; align-items: center; row-gap: 1.2mm; column-gap: 3mm; font-size: 9.8pt; }
+  .kiyas .bar { height: 4mm; border-radius: 1mm; background: var(--kiremit); }
+  .kiyas .bar.acik { background: var(--seftali); }
+  .kiyas .say { text-align: right; font-weight: 700; color: var(--kiremit); }
+  .kiyas .grup { grid-column: 1 / -1; font-family: Georgia, serif; font-weight: 700; color: var(--koyu-kiremit); margin-top: 1mm; }
+  .dipnot { font-size: 8.8pt; color: #8a6a5c; margin-top: 2mm; }
+  /* ---------------- Okunaklılık: metinler kalın, soluk yazılar koyu ---------------- */
+  .giris { font-weight: 700; line-height: 1.4; }
+  .giris p, .giris li, .giris .alt-kart, .giris td, .giris .cubuk, .giris .kiyas { font-weight: 700; }
+  .adim .yedek, .dipnot, .ic .altbilgi { font-weight: 700; color: #5E3F32; }
+  .ic .sayi { font-weight: 700; }
+  .kapak .ust, .kapak .alt-baslik, .kapak .uye .ogrno, .kapak .tarih { font-weight: 700; }
+  .kapak .uye .ad, .kapak .aciklama, .kapak .grup h2 { font-weight: 700; }
+  .kapak .uye::before { font-weight: 700; color: var(--acik-krem); }
+</style>
+</head>
+<body>
+
+<!-- ======================= SAYFA 1: KAPAK ======================= -->
+<section class="sayfa kapak">
+  <div class="cerceve"></div>
+  <div class="ic-cerceve"></div>
+
+  <div class="ust">
+    Proje Raporu
+    <div class="ders">Yapay Zekâ</div>
+    <div class="hoca">Doç. Dr. Kutan Koruyan</div>
+  </div>
+
+  <div class="orta">
+    <div class="tabak">
+      <svg width="30mm" height="30mm" viewBox="0 0 120 120" fill="none" stroke="#FFF4E4" stroke-linecap="round">
+        <!-- çatal -->
+        <path d="M18 22 V50 M26 22 V50 M34 22 V50 M18 50 Q26 60 34 50 M26 56 V98" stroke-width="4"/>
+        <!-- tabak -->
+        <circle cx="60" cy="60" r="20" stroke-width="3"/>
+        <circle cx="60" cy="60" r="12" stroke-width="1.5" opacity="0.6"/>
+        <!-- bıçak -->
+        <path d="M96 22 C86 34 86 52 96 58 V98" stroke-width="4"/>
+      </svg>
+    </div>
+    <h1>SOFR<span class="ai">AI</span></h1>
+    <div class="alt-baslik">Dolapta Ne Var?</div>
+    <div class="ayrac"></div>
+    <p class="aciklama">
+      Elindeki malzemeleri yaz; yapay zekâ 1.791 tarif arasından
+      sana en uygun 5 tarifi bulsun.
+    </p>
+  </div>
+
+  <div class="grup">
+    <h2>Grup Üyeleri</h2>
+    <div class="uyeler">
+      <div class="uye" data-no="1."><span class="ad">BERKAN NEÖNGAY</span></div>
+      <div class="uye" data-no="2."><span class="ad">AYTUĞ KORKMAZ</span></div>
+      <div class="uye" data-no="3."><span class="ad">FURKAN YEL</span></div>
+      <div class="uye" data-no="4."><span class="ad">BÜŞRA ÇELİK</span></div>
+    </div>
+  </div>
+
+  <div class="tarih">ARALIK 2026</div>
+</section>
+
+<!-- ======================= SAYFA 2: GİRİŞ ======================= -->
+<section class="sayfa ic giris">
+  <div class="bolum-no">Bölüm 1</div>
+  <h2>Giriş</h2>
+  <div class="cizgi"></div>
+
+  <div class="kartlar">
+    <div class="kart">
+      <h3>Projenin Tanımı</h3>
+      <p>SofrAI, kullanıcının elindeki malzemelere göre tarif öneren, yapay zekâ destekli bir tarif öneri
+      sistemidir. Kullanıcı malzemelerini serbest metin olarak girer; sistem bu malzemelerle en iyi
+      eşleşen tarifleri bulur ve en uygun beş tarifi sıralı olarak sunar.</p>
+    </div>
+    <div class="kart">
+      <h3>Amaç</h3>
+      <p>Tarif aramayı yemeğin adına değil eldeki malzemelere dayandırmak. Öneriler, kullanıcının
+      malzemelerini en çok kullanan ve en az eksik malzeme gerektiren tarifler öne çıkacak şekilde
+      sıralanır. Her öneride eksik malzemeler, süre, porsiyon ve yapılış adımları gösterilir.</p>
+    </div>
+
+    <div class="kart genis">
+      <h3>Sistemin Bileşenleri</h3>
+      <div class="alt-kartlar">
+        <div class="alt-kart"><b>Malzeme Ayıklama</b>Kullanıcının yazdığı metin, Gemini dil modeliyle
+        malzeme listesine dönüştürülür.</div>
+        <div class="alt-kart"><b>Tarif Arama</b>Tarifler ve malzemeler embedding modeliyle vektörlere
+        çevrilir; benzerliğe göre aday tarifler belirlenir.</div>
+        <div class="alt-kart"><b>Sıralama</b>Adaylar benzerlik, malzeme kapsama ve eksik malzeme
+        oranından oluşan bir puanla sıralanır.</div>
+      </div>
+      <p>Dil modeline ulaşılamadığında malzemeler sözlük tabanlı bir yöntemle ayıklanır ve arama TF-IDF
+      yöntemiyle yapılır. Böylece sistem internet bağlantısı ya da API anahtarı olmadan da çalışır.</p>
+    </div>
+
+    <div class="kart genis">
+      <h3>Kapsam</h3>
+      <div class="sayilar">
+        <div class="sayi"><b>1.791</b><span>tarif</span></div>
+        <div class="sayi"><b>12</b><span>kategori</span></div>
+        <div class="sayi"><b>81</b><span>ilden yöresel</span></div>
+        <div class="sayi"><b>830</b><span>dünya mutfağı</span></div>
+      </div>
+      <p>Tarif veritabanı elle derlenmiş Türkçe tariflerden oluşur; Türk mutfağının yanında Türk damak
+      tadına uygun dünya mutfağı tariflerini de içerir. Uygulama Python ile geliştirilmiş, arayüzü
+      Streamlit ile hazırlanmıştır.</p>
+    </div>
+  </div>
+
+  <div class="altbilgi"><span>SofrAI — Dolapta Ne Var?</span><span>2</span></div>
+</section>
+
+<!-- ======================= SAYFA 3: SİSTEM MİMARİSİ ======================= -->
+<section class="sayfa ic giris mimari">
+  <style>
+    /* İki Aşamalı Yapı kaldırıldı: kalan iki kart sayfayı doldursun diye büyütüldü */
+    .mimari .kartlar { gap: 6mm; }
+    .mimari .kart { padding: 5mm 6mm; }
+    .mimari .kart h3 { font-size: 20pt; margin-bottom: 4mm; }
+    .mimari .akis { row-gap: 8mm; column-gap: 6mm; margin-bottom: 4mm; }
+    .mimari .adim { padding: 4mm 2.8mm; min-height: 38mm; }
+    .mimari .adim .no { width: 6.5mm; height: 6.5mm; line-height: 6.5mm; font-size: 9.5pt; margin-right: 0.8mm; }
+    .mimari .adim b { font-size: 9.8pt; letter-spacing: -0.3pt; }
+    .mimari .adim { padding-left: 2.4mm; padding-right: 2.4mm; }
+    .mimari .adim .ac { margin-top: 2mm; font-size: 10.5pt; }
+    .mimari .adim .yedek { margin-top: 1.5mm; font-size: 9.4pt; }
+    .mimari .adim:not(:nth-child(3n))::after { right: -5.3mm; }
+    .mimari .kart > p { font-size: 11pt; }
+    .mimari .moduller { column-gap: 8mm; }
+    .mimari .modul { grid-template-columns: 35mm 1fr; padding: 3.3mm 0; font-size: 10.6pt; white-space: nowrap; }
+    .mimari .modul code { font-size: 10.4pt; }
+  </style>
+  <div class="bolum-no">Bölüm 2</div>
+  <h2>Sistem Mimarisi</h2>
+  <div class="cizgi"></div>
+
+  <div class="kartlar">
+    <div class="kart genis">
+      <h3>Öneri Akışı</h3>
+      <div class="akis">
+        <div class="adim"><span class="no">1</span><b>Malzeme Ayıklama</b>
+          <div class="ac">Metin, malzeme listesine dönüştürülür.</div>
+          <div class="yedek">Gemini · yedek: sözlük</div></div>
+        <div class="adim"><span class="no">2</span><b>Vektörleştirme</b>
+          <div class="ac">Malzemeler sayısal vektöre çevrilir.</div>
+          <div class="yedek">Gemini embedding · yedek: TF-IDF</div></div>
+        <div class="adim"><span class="no">3</span><b>Aday Seçimi</b>
+          <div class="ac">Gemini ve TF-IDF'in en benzer 300'er tarifi birleştirilir.</div>
+          <div class="yedek">Kosinüs benzerliği · en fazla 600 aday</div></div>
+        <div class="adim"><span class="no">4</span><b>Karma Sıralama</b>
+          <div class="ac">Benzerlik, kapsama ve eksik malzemeyle puanlanır.</div>
+          <div class="yedek">Nadirlik ağırlıklı</div></div>
+        <div class="adim"><span class="no">5</span><b>Çeşitlendirme</b>
+          <div class="ac">İlk 5 sonucun farklı malzemelere dağılması sağlanır.</div>
+          <div class="yedek">Önce Türk, tekrarda dünya mutfağı</div></div>
+        <div class="adim"><span class="no">6</span><b>Arayüz</b>
+          <div class="ac">Sonuçlar tarif kartları olarak gösterilir.</div>
+          <div class="yedek">Streamlit</div></div>
+      </div>
+      <p>Gemini'ye ulaşılamazsa akış yerel yedek yöntemlerle devam eder.</p>
+    </div>
+
+    <div class="kart genis">
+      <h3>Modüller</h3>
+      <div class="moduller">
+        <div class="modul"><code>app.py</code>Streamlit arayüzü</div>
+        <div class="modul"><code>recommender.py</code>Arama ve sıralama</div>
+        <div class="modul"><code>llm.py</code>Gemini ile iletişim</div>
+        <div class="modul"><code>preprocess.py</code>Ön işleme, indeksler</div>
+        <div class="modul"><code>ingredients.py</code>Malzeme kuralları</div>
+        <div class="modul"><code>images.py</code>Tarif fotoğrafları</div>
+        <div class="modul"><code>data/recipes/</code>JSON tarif dosyaları</div>
+        <div class="modul"><code>evaluate.py</code>Başarı ölçümü</div>
+        <div class="modul"><code>tune.py</code>Ağırlık ayarı</div>
+        <div class="modul"><code>tests/</code>Otomatik testler</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="altbilgi"><span>SofrAI — Dolapta Ne Var?</span><span>3</span></div>
+</section>
+
+<!-- ======================= SAYFA 4: VERİ SETİ ======================= -->
+<section class="sayfa ic giris" style="padding-top:12mm">
+  <div class="bolum-no">Bölüm 3</div>
+  <h2>Veri Seti ve Tarifler</h2>
+  <div class="cizgi"></div>
+
+  <div class="kartlar">
+    <div class="kart genis">
+      <h3>Tarif Veritabanımız</h3>
+      <div class="gelisim">
+        <div class="adim"><b>Derleme</b>
+          <div class="ac">1.791 tarifin tamamı tek tek elle eklendi.</div></div>
+        <div class="adim"><b>Düzenleme</b>
+          <div class="ac">Malzemeler ölçüleriyle yazıldı, yapılış adımları sadeleştirildi.</div></div>
+        <div class="adim"><b>Doğrulama</b>
+          <div class="ac">Her tarif ön işlemede ve arama testinde kontrol edildi.</div></div>
+      </div>
+    </div>
+
+    <div class="kart genis">
+      <h3>Kategoriler</h3>
+      <div class="cubuklar">
+        <div class="cubuk"><span>Kırmızı Et Yemekleri</span><div class="bar" style="width:100%"></div><span class="say">312</span></div>
+        <div class="cubuk"><span>Tatlılar</span><div class="bar" style="width:95%"></div><span class="say">296</span></div>
+        <div class="cubuk"><span>Çorbalar</span><div class="bar" style="width:53%"></div><span class="say">164</span></div>
+        <div class="cubuk"><span>Hamur İşleri</span><div class="bar" style="width:51%"></div><span class="say">160</span></div>
+        <div class="cubuk"><span>Tavuk Yemekleri</span><div class="bar" style="width:50%"></div><span class="say">156</span></div>
+        <div class="cubuk"><span>Salata ve Mezeler</span><div class="bar" style="width:42%"></div><span class="say">130</span></div>
+        <div class="cubuk"><span>Bakliyat ve Pilavlar</span><div class="bar" style="width:41%"></div><span class="say">128</span></div>
+        <div class="cubuk"><span>Sebze Yemekleri</span><div class="bar" style="width:36%"></div><span class="say">112</span></div>
+        <div class="cubuk"><span>Makarnalar</span><div class="bar" style="width:35%"></div><span class="say">108</span></div>
+        <div class="cubuk"><span>Balık ve Deniz Ürünleri</span><div class="bar" style="width:34%"></div><span class="say">105</span></div>
+        <div class="cubuk"><span>Kahvaltılık</span><div class="bar" style="width:30%"></div><span class="say">94</span></div>
+        <div class="cubuk"><span>Zeytinyağlılar</span><div class="bar" style="width:8%"></div><span class="say">26</span></div>
+      </div>
+    </div>
+
+    <div class="kart">
+      <h3>Tarif Yapısı</h3>
+      <p style="margin-bottom:2mm">Her kategori ayrı bir JSON dosyasıdır. Tarif alanları:</p>
+      <div class="alanlar">
+        <code>id</code><span>Sabit kimlik (et-001)</span>
+        <code>baslik</code><span>Tarifin adı</span>
+        <code>malzemeler</code><span>Ölçüleriyle malzeme satırları</span>
+        <code>yapilis</code><span>Yapılış adımları</span>
+        <code>sure_dk</code><span>Aktif hazırlama süresi</span>
+        <code>porsiyon</code><span>Kaç kişilik olduğu</span>
+        <code>etiketler</code><span>Vejetaryen, fırın, yöresel…</span>
+        <code>not</code><span>Yöre, kaynak, öneri</span>
+      </div>
+    </div>
+    <div class="kart">
+      <h3>Derleme Kuralları</h3>
+      <ul class="duz">
+        <li>Tarifler Türkçe yazılır.</li>
+        <li>Aynı tarifin ikinci kopyası eklenmez.</li>
+        <li>Süre yalnızca aktif yapılış süresidir; bekleme süreleri sayılmaz.</li>
+        <li>"İsteğe bağlı" malzemeler aramada hesaba katılmaz.</li>
+        <li>Fotoğraflar Wikimedia Commons'tan alınır; lisans bilgisi kartta yazılır.</li>
+      </ul>
+    </div>
+
+    <div class="kart genis">
+      <h3>Etiketler ve Fotoğraflar</h3>
+      <div class="sayilar" style="margin-bottom:0">
+        <div class="sayi"><b>274</b><span>yöresel tarif</span></div>
+        <div class="sayi"><b>830</b><span>dünya mutfağı</span></div>
+        <div class="sayi"><b>1.403</b><span>birebir fotoğraf</span></div>
+        <div class="sayi"><b>388</b><span>temsili fotoğraf</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="altbilgi"><span>SofrAI — Dolapta Ne Var?</span><span>4</span></div>
+</section>
+
+<!-- ======================= SAYFA 5: DEĞERLENDİRME ======================= -->
+<section class="sayfa ic giris" style="padding-top:12mm">
+  <div class="bolum-no">Bölüm 4</div>
+  <h2>Değerlendirme</h2>
+  <div class="cizgi"></div>
+
+  <div class="kartlar">
+    <div class="kart genis">
+      <h3>Nasıl Ölçtük?</h3>
+      <div class="alt-kartlar uc-sayi">
+        <div class="alt-kart"><i>Ayar Seti</i><b>25</b>sorgu; ağırlıklar burada seçildi</div>
+        <div class="alt-kart"><i>Ölçüm Seti</i><b>38</b>sorgu; sistem bunları hiç görmedi</div>
+        <div class="alt-kart"><i>Tarif Testi</i><b>1.791</b>tarif; malzemeleri karışık sırayla yazılıp arandı</div>
+      </div>
+      <p>Her sorgu için beklenen yemekler elle belirlendi. <b>İsabet@5:</b> ilk 5 sonucun kaçı beklenen
+      yemeklerden. <b>Bulma@5:</b> aranan tarif ilk 5'te çıktı mı. Ölçümler mutfak önceliği kapalıyken yapıldı;
+      tarif testinde Gemini, kota nedeniyle 270 tarifle ölçüldü.</p>
+    </div>
+
+    <div class="kart genis">
+      <h3>Arama Yöntemlerinin Başarısı</h3>
+      <table class="agirlik">
+        <tr><th>Yöntem</th><th>İsabet@5<br>(ölçüm seti)</th><th>İlk sonuç doğru<br>(ölçüm seti)</th><th>Bulma@5<br>(3 malzeme)</th><th>Bulma@5<br>(5 malzeme)</th></tr>
+        <tr><td>Gemini embedding</td><td><b>%56</b></td><td><b>%82</b></td><td>%79</td><td>%93</td></tr>
+        <tr><td>TF-IDF</td><td>%47</td><td>%74</td><td><b>%87</b></td><td><b>%97</b></td></tr>
+      </table>
+    </div>
+
+    <div class="kart">
+      <h3>Sıralamanın Etkisi</h3>
+      <p style="margin-bottom:2mm">İsabet@5, ölçüm seti:</p>
+      <div class="kiyas">
+        <div class="grup">TF-IDF</div>
+        <span>Sadece benzerlik</span><div class="bar acik" style="width:85%"></div><span class="say">%40</span>
+        <span>Karma skor</span><div class="bar" style="width:100%"></div><span class="say">%47</span>
+      </div>
+    </div>
+    <div class="kart">
+      <h3>Gemini'nin Katkısı</h3>
+      <ul class="duz">
+        <li>Gemini embedding, test setlerinde en isabetli arama yöntemi oldu.</li>
+        <li>İlk sonucu Gemini'nin seçmesi, ölçüm setinde ilk sonuç doğruluğunu <b>%76'dan %82'ye</b> çıkardı.</li>
+        <li>Gemini'ye ulaşılamadığında devreye giren sözlük yedeği, "Elimde X, Y ve Z var" biçimindeki test cümlelerinde malzemelerin <b>%100</b>'ünü buldu; böylece sistem internet olmadan da çalışabiliyor.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="altbilgi"><span>SofrAI — Dolapta Ne Var?</span><span>5</span></div>
+</section>
+
+<!-- ======================= SAYFA 6: SONUÇ ======================= -->
+<section class="sayfa ic giris sonuc">
+  <style>
+    .sonuc .kart.genis { height: 212mm; display: flex; flex-direction: column; }
+    .sonuc .kart h3 { font-size: 22pt; margin-bottom: 5mm; }
+    .sonuc .alt-kartlar.iki { flex: 1; grid-template-rows: 1fr 1fr; gap: 6mm; counter-reset: sira; }
+    .sonuc .alt-kart { display: flex; flex-direction: column; justify-content: flex-start; padding: 12mm 7mm 8mm;
+      font-size: 12.5pt; line-height: 1.55; counter-increment: sira; position: relative; }
+    .sonuc .alt-kart::before { content: "0" counter(sira); font-family: Georgia, "Times New Roman", serif; font-size: 34pt;
+      font-weight: 700; color: var(--seftali); line-height: 1; margin-bottom: 4mm; }
+    .sonuc .alt-kart b { font-size: 15pt; white-space: nowrap; margin-bottom: 3mm;
+      border-bottom: 1pt solid var(--seftali); padding-bottom: 2mm; }
+  </style>
+  <div class="bolum-no">Bölüm 5</div>
+  <h2>Sonuç</h2>
+  <div class="cizgi"></div>
+
+  <div class="kartlar">
+    <div class="kart genis">
+      <div class="alt-kartlar iki">
+        <div class="alt-kart"><b>Malzemeden Tarife</b>Kullanıcı yemeğin adını bilmeden, yalnızca elindeki
+        malzemelerle tarif bulabiliyor.</div>
+        <div class="alt-kart"><b>Kesintisiz Çalışma</b>Gemini'ye ulaşılamasa da sistem yerel yöntemlerle
+        çalışmaya devam ediyor.</div>
+        <div class="alt-kart"><b>Kendi Veritabanımız</b>1.791 tarif, 12 kategori ve 81 ilin yöresel
+        tarifleriyle Türkçe bir tarif veritabanı oluşturduk.</div>
+        <div class="alt-kart"><b>Ölçülebilir Başarı</b>Kararları tahminle değil, test sonuçlarına bakarak
+        verdik; en isabetli yöntem Gemini embedding oldu.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="altbilgi"><span>SofrAI — Dolapta Ne Var?</span><span>6</span></div>
+</section>
+
+<!-- ======================= SAYFA 7: TEŞEKKÜRLER ======================= -->
+<section class="sayfa kapak">
+  <div class="cerceve"></div>
+  <div class="ic-cerceve"></div>
+
+  <div class="orta" style="top:96mm">
+    <div class="tabak">
+      <svg width="30mm" height="30mm" viewBox="0 0 120 120" fill="none" stroke="#FFF4E4" stroke-linecap="round">
+        <path d="M18 22 V50 M26 22 V50 M34 22 V50 M18 50 Q26 60 34 50 M26 56 V98" stroke-width="4"/>
+        <circle cx="60" cy="60" r="20" stroke-width="3"/>
+        <circle cx="60" cy="60" r="12" stroke-width="1.5" opacity="0.6"/>
+        <path d="M96 22 C86 34 86 52 96 58 V98" stroke-width="4"/>
+      </svg>
+    </div>
+    <h1 style="font-size:34pt; letter-spacing:2pt; line-height:1.25">Dinlediğiniz İçin<br>Teşekkürler</h1>
+  </div>
+</section>
+
+</body>
+</html>
