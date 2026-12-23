@@ -14947,5 +14947,1224 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kinilaw_of_Northern_Mindanao.jpg",
     "commons_file": "Kinilaw_of_Northern_Mindanao.jpg"
+  },
+  "lufer_kulbasti_2": {
+    "file": "lufer_kulbasti_2.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lufer.jpg",
+    "commons_file": "Lufer.jpg"
+  },
+  "lakerda": {
+    "file": "lakerda.jpg",
+    "author": "Maor X",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lakerda_steaks_in_oil.jpg",
+    "commons_file": "Lakerda_steaks_in_oil.jpg"
+  },
+  "kelle_paca_corbasi_2": {
+    "file": "kelle_paca_corbasi_2.jpg",
+    "author": "Jwslubbock",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kelle_pa%C3%A7a_%C3%A7orbas%C4%B1_-_head_and_leg_soup.jpg",
+    "commons_file": "Kelle_paça_çorbası_-_head_and_leg_soup.jpg"
+  },
+  "sahanda_yumurta_bakir": {
+    "file": "sahanda_yumurta_bakir.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sahanda_yumurta.jpg",
+    "commons_file": "Sahanda_yumurta.jpg"
+  },
+  "kiymali_burgu_makarna": {
+    "file": "kiymali_burgu_makarna.jpg",
+    "author": "Horacio Cambeiro",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Argentine_Tirabuz%C3%B3n_Molto_pasta_stew_with_minced_meat_sauce.jpg",
+    "commons_file": "Argentine_Tirabuzón_Molto_pasta_stew_with_minced_meat_sauce.jpg"
+  },
+  "sosisli_spagetti": {
+    "file": "sosisli_spagetti.jpg",
+    "author": "Ralff Nestor Nacor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_with_Bolognese_Sausages_(Taiwan).jpg",
+    "commons_file": "Spaghetti_with_Bolognese_Sausages_(Taiwan).jpg"
+  },
+  "atom_mezesi_kase": {
+    "file": "atom_mezesi_kase.jpg",
+    "author": "Satirdan kahraman",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atom_mezesi.jpg",
+    "commons_file": "Atom_mezesi.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "ispanak_mucveri_tabak": {
+    "file": "ispanak_mucveri_tabak.jpg",
+    "author": "Red-back spider",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Actual_spinach_fritters.jpg",
+    "commons_file": "Actual_spinach_fritters.jpg"
+  },
+  "hindistancevizli_yas_pasta": {
+    "file": "hindistancevizli_yas_pasta.jpg",
+    "author": "Toby Oxborrow from Kowloon, Hong Kong",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_slice_of_coconut_cake.jpg",
+    "commons_file": "A_slice_of_coconut_cake.jpg"
+  },
+  "kozlenmis_domates_corbasi": {
+    "file": "kozlenmis_domates_corbasi.jpg",
+    "author": "jeffreyw",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grilled_cheese_sandwich_with_roasted_tomato_soup.jpg",
+    "commons_file": "Grilled_cheese_sandwich_with_roasted_tomato_soup.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "somon_sebze_sis": {
+    "file": "somon_sebze_sis.jpg",
+    "author": "rjp from London, UK",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salmon_kebabs.jpg",
+    "commons_file": "Salmon_kebabs.jpg",
+    "temsili": true
+  },
+  "izmir_gozleme": {
+    "file": "izmir_gozleme.jpg",
+    "author": "Samizambak",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Izmir_g%C3%B6zleme.jpg",
+    "commons_file": "Izmir_gözleme.jpg",
+    "temsili": true
+  },
+  "kuru_borulce_yemegi": {
+    "file": "kuru_borulce_yemegi.jpg",
+    "author": "Divya Kudua",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lobia_Masala.jpg",
+    "commons_file": "Lobia_Masala.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "nohut_koftesi_tabakta": {
+    "file": "nohut_koftesi_tabakta.jpg",
+    "author": "Heather Kennedy @ Flickr",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chickpea_Cutlet.jpg",
+    "commons_file": "Chickpea_Cutlet.jpg"
+  },
+  "garniturlu_pirinc_pilavi_2": {
+    "file": "garniturlu_pirinc_pilavi_2.jpg",
+    "author": "Dhivya Bharathi Official",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Special_Vegetable_Rice.jpg",
+    "commons_file": "Special_Vegetable_Rice.jpg"
+  },
+  "havuclu_sari_pilav": {
+    "file": "havuclu_sari_pilav.jpg",
+    "author": "Halima Waziri",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrots_fried_rice.jpg",
+    "commons_file": "Carrots_fried_rice.jpg"
+  },
+  "deniz_tarakli_pilav": {
+    "file": "deniz_tarakli_pilav.jpg",
+    "author": "pelican from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scallop_rice_(3777003373).jpg",
+    "commons_file": "Scallop_rice_(3777003373).jpg"
+  },
+  "firinda_sazan_patatesli": {
+    "file": "firinda_sazan_patatesli.jpg",
+    "author": "Benreis",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karpfen_gebacken_Pfreimd.jpg",
+    "commons_file": "Karpfen_gebacken_Pfreimd.jpg"
+  },
+  "levrek_bugulama": {
+    "file": "levrek_bugulama.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Levrek_bugulama.jpg",
+    "commons_file": "Levrek_bugulama.jpg"
+  },
+  "domatesli_patlican_yemegi": {
+    "file": "domatesli_patlican_yemegi.jpg",
+    "author": "gran",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eggplant_stew_dish.jpg",
+    "commons_file": "Eggplant_stew_dish.jpg"
+  },
+  "soganli_bezelye": {
+    "file": "soganli_bezelye.jpg",
+    "author": "HaJunkiyada",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Peas_cooked_with_onion_and_cilantro.jpg",
+    "commons_file": "Liat_Portal_for_Foodie_Disorder_-_Peas_cooked_with_onion_and_cilantro.jpg"
+  },
+  "yogurtlu_bugday_corbasi": {
+    "file": "yogurtlu_bugday_corbasi.jpg",
+    "author": "Hakskdnsnsnnd",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Armenian_Spas_Soup.jpg",
+    "commons_file": "Armenian_Spas_Soup.jpg"
+  },
+  "nohutlu_yarma_corbasi_2": {
+    "file": "nohutlu_yarma_corbasi_2.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayran_a%C5%9F%C4%B1_-_detalles.jpg",
+    "commons_file": "Ayran_aşı_-_detalles.jpg"
+  },
+  "havuclu_tavuk_sehriye_corbasi": {
+    "file": "havuclu_tavuk_sehriye_corbasi.jpg",
+    "author": "Daderot",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_noodle_soup_-_Massachusetts_2.jpg",
+    "commons_file": "Chicken_noodle_soup_-_Massachusetts_2.jpg"
+  },
+  "kremali_ispanak_corbasi": {
+    "file": "kremali_ispanak_corbasi.jpg",
+    "author": "goblinbox_(queen_of_ad_hoc_bento) from Minneapolis, MN, US",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Creamy_spinach_soup.jpg",
+    "commons_file": "Creamy_spinach_soup.jpg"
+  },
+  "enginar_corbasi_2": {
+    "file": "enginar_corbasi_2.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cream_of_artichoke.jpg",
+    "commons_file": "Cream_of_artichoke.jpg"
+  },
+  "firinda_makarna_gratin": {
+    "file": "firinda_makarna_gratin.jpg",
+    "author": "Martin",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baked_macaroni_and_cheese_1.jpg",
+    "commons_file": "Baked_macaroni_and_cheese_1.jpg"
+  },
+  "kremali_tavuklu_fettuccine": {
+    "file": "kremali_tavuklu_fettuccine.jpg",
+    "author": "Akshat S. Chaturvedi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fettuccine_Alfredo_Chicken.jpg",
+    "commons_file": "Fettuccine_Alfredo_Chicken.jpg"
+  },
+  "kremali_domatesli_penne": {
+    "file": "kremali_domatesli_penne.jpg",
+    "author": "tomatoes and friends",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegan_Creamy_Sun-Dried_Tomato_Penne_(14436515807).jpg",
+    "commons_file": "Vegan_Creamy_Sun-Dried_Tomato_Penne_(14436515807).jpg"
+  },
+  "kremali_tavuklu_penne": {
+    "file": "kremali_tavuklu_penne.jpg",
+    "author": "Geoffreyrabbit",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_with_chicken.jpg",
+    "commons_file": "Pasta_with_chicken.jpg"
+  },
+  "dana_etli_makarna": {
+    "file": "dana_etli_makarna.jpg",
+    "author": "Geoffreyrabbit",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_with_beef.jpg",
+    "commons_file": "Pasta_with_beef.jpg"
+  },
+  "biberli_domatesli_tavuk_sote": {
+    "file": "biberli_domatesli_tavuk_sote.jpg",
+    "author": "Arnaud 25",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Poulet_basquaise_02.jpg",
+    "commons_file": "Poulet_basquaise_02.jpg"
+  },
+  "mantar_soslu_tavuk": {
+    "file": "mantar_soslu_tavuk.jpg",
+    "author": "Jon Sullivan",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Mushrooms_chicken.jpg",
+    "commons_file": "Mushrooms_chicken.jpg"
+  },
+  "patlican_lazanya_2": {
+    "file": "patlican_lazanya_2.jpg",
+    "author": "Kate Hopkins",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lasagnes_aux_aubergines.jpg",
+    "commons_file": "Lasagnes_aux_aubergines.jpg"
+  },
+  "patatesli_tavuk_graten": {
+    "file": "patatesli_tavuk_graten.jpg",
+    "author": "pelican from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_potato_gratin_(5022340365).jpg",
+    "commons_file": "Chicken_potato_gratin_(5022340365).jpg"
+  },
+  "tavuklu_dovme_harisa": {
+    "file": "tavuklu_dovme_harisa.jpg",
+    "author": "Ketone16",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Armenian_Harisa.JPG",
+    "commons_file": "Armenian_Harisa.JPG"
+  },
+  "domates_soslu_kofte_tava": {
+    "file": "domates_soslu_kofte_tava.jpg",
+    "author": "Juan Emilio Prades Bel",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meatballs_with_tomato_sauce_(Spain).jpg",
+    "commons_file": "Meatballs_with_tomato_sauce_(Spain).jpg"
+  },
+  "rosto_kofte_pureli": {
+    "file": "rosto_kofte_pureli.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dalyan_k%C3%B6fte.jpg",
+    "commons_file": "Dalyan_köfte.jpg"
+  },
+  "kiymali_patates_dizmesi": {
+    "file": "kiymali_patates_dizmesi.jpg",
+    "author": "Bomac (talk)",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Moussaka_with_potatoes.jpg",
+    "commons_file": "Moussaka_with_potatoes.jpg"
+  },
+  "kofteli_bezelye": {
+    "file": "kofteli_bezelye.jpg",
+    "author": "Myself",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Polpette_in_umido_con_piselli.JPG",
+    "commons_file": "Polpette_in_umido_con_piselli.JPG"
+  },
+  "guvecte_soslu_kofte_2": {
+    "file": "guvecte_soslu_kofte_2.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Polpette_Al_Sugo_-_Nanninella.jpg",
+    "commons_file": "Polpette_Al_Sugo_-_Nanninella.jpg"
+  },
+  "patlicanli_kofte_tabak": {
+    "file": "patlicanli_kofte_tabak.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Patlicanli_kofte.jpg",
+    "commons_file": "Patlicanli_kofte.jpg"
+  },
+  "kitel_2": {
+    "file": "kitel_2.jpg",
+    "author": "Gomada",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kutilk.(kurd-dish).jpg",
+    "commons_file": "Kutilk.(kurd-dish).jpg"
+  },
+  "kavurma_yakin": {
+    "file": "kavurma_yakin.jpg",
+    "author": "Noumenon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kavurma_closeup.jpg",
+    "commons_file": "Kavurma_closeup.jpg"
+  },
+  "soganli_ciger_guvec": {
+    "file": "soganli_ciger_guvec.jpg",
+    "author": "Jon Gudorf Photography",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liver_and_onions_in_Republic_of_Georgia.jpg",
+    "commons_file": "Liver_and_onions_in_Republic_of_Georgia.jpg"
+  },
+  "haslanmis_dana_dili": {
+    "file": "haslanmis_dana_dili.jpg",
+    "author": "Peachyeung316",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_homestyle_Beef_tongue.jpg",
+    "commons_file": "A_homestyle_Beef_tongue.jpg"
+  },
+  "patatesli_rulo_borek": {
+    "file": "patatesli_rulo_borek.jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pita_krompiru%C5%A1a_.jpg",
+    "commons_file": "Pita_krompiruša_.jpg"
+  },
+  "pide_pogaca": {
+    "file": "pide_pogaca.jpg",
+    "author": "Samizambak",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Po%C4%9Fa%C3%A7a_2025.jpg",
+    "commons_file": "Poğaça_2025.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "kete_dilimleri": {
+    "file": "kete_dilimleri.jpg",
+    "author": "Ömer Fadıl USTA",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baked_kete_photo.jpg",
+    "commons_file": "Baked_kete_photo.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "sam_boregi_2": {
+    "file": "sam_boregi_2.jpg",
+    "author": "Miansari66",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Sambousek.JPG",
+    "commons_file": "Sambousek.JPG"
+  },
+  "kuru_domates_mezesi": {
+    "file": "kuru_domates_mezesi.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kurutulmus_domates_mezesi.jpg",
+    "commons_file": "Kurutulmus_domates_mezesi.jpg"
+  },
+  "kasarli_kekikli_domates": {
+    "file": "kasarli_kekikli_domates.jpg",
+    "author": "Homemade-Flavours",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baked_Parmesan_Tomatoes04.jpg",
+    "commons_file": "Baked_Parmesan_Tomatoes04.jpg"
+  },
+  "patates_tava_rosti": {
+    "file": "patates_tava_rosti.jpg",
+    "author": "Benutzer:Mussklprozz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Roesti.jpg",
+    "commons_file": "Roesti.jpg"
+  },
+  "muhallebili_milfoy": {
+    "file": "muhallebili_milfoy.jpg",
+    "author": "MikyM",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Krempita_2.jpg",
+    "commons_file": "Krempita_2.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "cevizli_lalanga": {
+    "file": "cevizli_lalanga.jpg",
+    "author": "Anna31415",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pancakes_with_Walnuts.png",
+    "commons_file": "Pancakes_with_Walnuts.png"
+  },
+  "nisasta_helvasi_2": {
+    "file": "nisasta_helvasi_2.jpg",
+    "author": "Catlemur",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Farsala_Style_Halva_AB.jpg",
+    "commons_file": "Farsala_Style_Halva_AB.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "kahiye": {
+    "file": "kahiye.jpg",
+    "author": "MohammadHuzam",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Perfect_kahi.png",
+    "commons_file": "Perfect_kahi.png"
+  },
+  "tavuklu_makarna_salatasi_2": {
+    "file": "tavuklu_makarna_salatasi_2.jpg",
+    "author": "digipam",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_macaroni_salad.jpg",
+    "commons_file": "Chicken_macaroni_salad.jpg"
+  },
+  "patlican_ezme_ekmekte": {
+    "file": "patlican_ezme_ekmekte.jpg",
+    "author": "Georgian Recipes at Georgia About",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eggplant_caviar.jpg",
+    "commons_file": "Eggplant_caviar.jpg"
+  },
+  "peynirli_kirmizi_biber_dolmasi_2": {
+    "file": "peynirli_kirmizi_biber_dolmasi_2.jpg",
+    "author": "Ivana Sokolović",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paprika_punjena_sirom_(10844071935).jpg",
+    "commons_file": "Paprika_punjena_sirom_(10844071935).jpg"
+  },
+  "firinda_kabak_domates_dizme": {
+    "file": "firinda_kabak_domates_dizme.jpg",
+    "author": "Renhour48",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Tian_-_Tian_Tomates_-_Poivrons-_Courgettes-_Oignons.jpg",
+    "commons_file": "Tian_-_Tian_Tomates_-_Poivrons-_Courgettes-_Oignons.jpg"
+  },
+  "tavada_karnabahar": {
+    "file": "tavada_karnabahar.jpg",
+    "author": "gran",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fried_cauliflower.jpg",
+    "commons_file": "Fried_cauliflower.jpg"
+  },
+  "patates_mucveri_tava": {
+    "file": "patates_mucveri_tava.jpg",
+    "author": "User:senapa",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Potato_pancakes_in_a_frying_pan.jpg",
+    "commons_file": "Potato_pancakes_in_a_frying_pan.jpg"
+  },
+  "soganli_mantar_kavurma": {
+    "file": "soganli_mantar_kavurma.jpg",
+    "author": "AS Photography from Poland",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frying_red_pine_mushrooms_in_a_pan_(54064465568).jpg",
+    "commons_file": "Frying_red_pine_mushrooms_in_a_pan_(54064465568).jpg"
+  },
+  "ispanakli_goz_yumurta": {
+    "file": "ispanakli_goz_yumurta.jpg",
+    "author": "Robert Lender from Vienna, Austria",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spinat_mit_Spiegelei_(51667939418).jpg",
+    "commons_file": "Spinat_mit_Spiegelei_(51667939418).jpg"
+  },
+  "maklube_2": {
+    "file": "maklube_2.jpg",
+    "author": "Ramadan9044",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%B7%D8%A8%D8%AE%D8%A9_%D8%A7%D9%84%D9%85%D9%82%D9%84%D9%88%D8%A8%D8%A9_Maqluba.jpg",
+    "commons_file": "طبخة_المقلوبة_Maqluba.jpg",
+    "temsili": true
+  },
+  "nohutlu_basmati_pilavi": {
+    "file": "nohutlu_basmati_pilavi.jpg",
+    "author": "Miansari66",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Kala_Chana_Pulao.JPG",
+    "commons_file": "Kala_Chana_Pulao.JPG",
+    "temsili": true
+  },
+  "kajulu_sebzeli_pilav": {
+    "file": "kajulu_sebzeli_pilav.jpg",
+    "author": "Monali.mishra",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Pilaf.jpg",
+    "commons_file": "Vegetable_Pilaf.jpg",
+    "temsili": true
+  },
+  "balkabakli_pilav": {
+    "file": "balkabakli_pilav.jpg",
+    "author": "Luca Nebuloni from Milan, Italy",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Risotto-alla-zucca.jpg",
+    "commons_file": "Risotto-alla-zucca.jpg",
+    "temsili": true
+  },
+  "patatesli_cipura": {
+    "file": "patatesli_cipura.jpg",
+    "author": "MOs810",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sparus_aurata,_dorada,_potatoes.JPG",
+    "commons_file": "Sparus_aurata,_dorada,_potatoes.JPG",
+    "temsili": true
+  },
+  "izgara_istavrit": {
+    "file": "izgara_istavrit.jpg",
+    "author": "Xemenendura",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jurel_a_la_plancha.jpg",
+    "commons_file": "Jurel_a_la_plancha.jpg",
+    "temsili": true
+  },
+  "yogurtlu_bakla_yemegi": {
+    "file": "yogurtlu_bakla_yemegi.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C4%B1cak_bakla_yeme%C4%9Fi.jpg",
+    "commons_file": "Sıcak_bakla_yemeği.jpg",
+    "temsili": true
+  },
+  "mantar_soslu_penne": {
+    "file": "mantar_soslu_penne.jpg",
+    "author": "Schwäbin",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_mit_Champignonso%C3%9Fe.jpg",
+    "commons_file": "Pasta_mit_Champignonsoße.jpg",
+    "temsili": true
+  },
+  "kofte_patates_biber": {
+    "file": "kofte_patates_biber.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6fte_and_potato_wedges.jpg",
+    "commons_file": "Köfte_and_potato_wedges.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "domates_soslu_kofte_yakin": {
+    "file": "domates_soslu_kofte_yakin.jpg",
+    "author": "Juan Emilio Prades Bel",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alb%C3%B3ndigas_de_carne_con_salsa_de_tomate_frito_(Espa%C3%B1a).jpg",
+    "commons_file": "Albóndigas_de_carne_con_salsa_de_tomate_frito_(España).jpg",
+    "temsili": true
+  },
+  "kiymali_patlican_sandal": {
+    "file": "kiymali_patlican_sandal.jpg",
+    "author": "Michael Wittwer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Papoutsakia_2022.jpg",
+    "commons_file": "Papoutsakia_2022.jpg",
+    "temsili": true
+  },
+  "ciger_sis_sofrada": {
+    "file": "ciger_sis_sofrada.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ci%C4%9Fer_shish_kebab.jpg",
+    "commons_file": "Ciğer_shish_kebab.jpg",
+    "temsili": true
+  },
+  "yumurtali_patates": {
+    "file": "yumurtali_patates.jpg",
+    "author": "Silar",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:03441_Fried_Eggs_with_Potatoes.JPG",
+    "commons_file": "03441_Fried_Eggs_with_Potatoes.JPG",
+    "temsili": true
+  },
+  "tepside_kadayif_dilimleri": {
+    "file": "tepside_kadayif_dilimleri.jpg",
+    "author": "Noumenon",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kadayif.jpg",
+    "commons_file": "Kadayif.jpg",
+    "temsili": true
+  },
+  "balkabakli_sutlu_tatli": {
+    "file": "balkabakli_sutlu_tatli.jpg",
+    "author": "Dilip2292",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pumpkin_kheer.jpg",
+    "commons_file": "Pumpkin_kheer.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "patates_toplari": {
+    "file": "patates_toplari.jpg",
+    "author": "Be Hungry Cooking",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Potato_Balls_by_be_hungry.jpg",
+    "commons_file": "Potato_Balls_by_be_hungry.jpg",
+    "temsili": true
+  },
+  "mutebbel_narli": {
+    "file": "mutebbel_narli.jpg",
+    "author": "El Mono Español",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AA%D8%A8%D9%84_Mutabbal_(Las_Siete_Orillas_project).jpg",
+    "commons_file": "متبل_Mutabbal_(Las_Siete_Orillas_project).jpg",
+    "temsili": true
+  },
+  "pancarli_yogurt": {
+    "file": "pancarli_yogurt.jpg",
+    "author": "Nithyasrm",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beetroot_carrot_raita_picture.JPG",
+    "commons_file": "Beetroot_carrot_raita_picture.JPG",
+    "temsili": true
+  },
+  "tavada_pirasa": {
+    "file": "tavada_pirasa.jpg",
+    "author": "Jasenlee",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leek-Saut%C3%A9.JPG",
+    "commons_file": "Leek-Sauté.JPG",
+    "temsili": true
+  },
+  "pureli_et_sote": {
+    "file": "pureli_et_sote.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tas_kebap_and_puree.jpg",
+    "commons_file": "Tas_kebap_and_puree.jpg"
+  },
+  "yesil_mercimek_corbasi_3": {
+    "file": "yesil_mercimek_corbasi_3.jpg",
+    "author": "Lemur12",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lentil_soup.JPG",
+    "commons_file": "Lentil_soup.JPG"
+  },
+  "yuvalama_corbasi": {
+    "file": "yuvalama_corbasi.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yuvalama_or_yuvarlama_(details).jpg",
+    "commons_file": "Yuvalama_or_yuvarlama_(details).jpg",
+    "temsili": true
+  },
+  "sulu_kofte_salcali": {
+    "file": "sulu_kofte_salcali.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sulu_k%C3%B6fte.jpg",
+    "commons_file": "Sulu_köfte.jpg",
+    "temsili": true
+  },
+  "sebzeli_beyaz_pilav": {
+    "file": "sebzeli_beyaz_pilav.jpg",
+    "author": "Subhankar.c",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable_pulao.JPG",
+    "commons_file": "Vegetable_pulao.JPG",
+    "temsili": true
+  },
+  "ton_balikli_kroket": {
+    "file": "ton_balikli_kroket.jpg",
+    "author": "Tbhotch",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Croquetas_de_at%C3%BAn_(El_Port%C3%B3n).jpg",
+    "commons_file": "Croquetas_de_atún_(El_Portón).jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "korili_balik": {
+    "file": "korili_balik.jpg",
+    "author": "Vibitha vijay",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fish_curry.JPG",
+    "commons_file": "Fish_curry.JPG",
+    "temsili": true
+  },
+  "galeta_unlu_alabalik": {
+    "file": "galeta_unlu_alabalik.jpg",
+    "author": "Benreis",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Forelle_gebacken_Schorrm%C3%BChle_Thurnau.JPG",
+    "commons_file": "Forelle_gebacken_Schorrmühle_Thurnau.JPG",
+    "temsili": true
+  },
+  "mas_fasulyesi_corbasi": {
+    "file": "mas_fasulyesi_corbasi.jpg",
+    "author": "Ralffralff",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ginisang_Munggo,_Apr_2024.jpg",
+    "commons_file": "Ginisang_Munggo,_Apr_2024.jpg",
+    "temsili": true
+  },
+  "hedik_kasede": {
+    "file": "hedik_kasede.jpg",
+    "author": "Tərxan Paşazadə",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:H%C9%99dik,_20.10.2014_-_02.jpg",
+    "commons_file": "Hədik,_20.10.2014_-_02.jpg",
+    "temsili": true
+  },
+  "hasanpasa_kofte": {
+    "file": "hasanpasa_kofte.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hasanpa%C5%9Fa_k%C3%B6fte.jpg",
+    "commons_file": "Hasanpaşa_köfte.jpg",
+    "temsili": true
+  },
+  "konya_tiridi": {
+    "file": "konya_tiridi.jpg",
+    "author": "Zafer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Konya_Tiridi.jpg",
+    "commons_file": "Konya_Tiridi.jpg",
+    "temsili": true
+  },
+  "kiymali_patates_musakka": {
+    "file": "kiymali_patates_musakka.jpg",
+    "author": "Gordana Adzieva",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D1%81%D0%B0%D0%BA%D0%B0_%D1%81%D0%BE_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D1%80%D0%B8_%D0%B8_%D0%BC%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE_%D0%BC%D0%B5%D1%81%D0%BE.jpg",
+    "commons_file": "Мусака_со_компири_и_мелено_месо.jpg",
+    "temsili": true
+  },
+  "kiymali_milfoy_lokmalik": {
+    "file": "kiymali_milfoy_lokmalik.jpg",
+    "author": "Off-shell",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pirozhki_-_Puff_Pastry_with_Meat.JPG",
+    "commons_file": "Pirozhki_-_Puff_Pastry_with_Meat.JPG",
+    "temsili": true
+  },
+  "kizarmis_peynirli_borek": {
+    "file": "kizarmis_peynirli_borek.jpg",
+    "author": "Mauro Cateb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pastel_-_Brazilian_fried_pastry.jpg",
+    "commons_file": "Pastel_-_Brazilian_fried_pastry.jpg",
+    "temsili": true
+  },
+  "kizarmis_yufka_rulo": {
+    "file": "kizarmis_yufka_rulo.jpg",
+    "author": "HakanIST",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fried_phyllo_pastry_(with_pastrami).jpg",
+    "commons_file": "Fried_phyllo_pastry_(with_pastrami).jpg",
+    "temsili": true
+  },
+  "domatesli_peynir_salatasi": {
+    "file": "domatesli_peynir_salatasi.jpg",
+    "author": "jeffreyw",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cucumber_tomato_feta_salad.jpg",
+    "commons_file": "Cucumber_tomato_feta_salad.jpg",
+    "temsili": true
+  },
+  "pazi_kavurma": {
+    "file": "pazi_kavurma.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paz%C4%B1_kavurma.jpg",
+    "commons_file": "Pazı_kavurma.jpg",
+    "temsili": true
+  },
+  "sarayli_tatlisi_serbetli": {
+    "file": "sarayli_tatlisi_serbetli.jpg",
+    "author": "Alpha",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saragli_and_Amigdalota.jpg",
+    "commons_file": "Saragli_and_Amigdalota.jpg",
+    "temsili": true
+  },
+  "sebzeli_tavuk_yahnisi": {
+    "file": "sebzeli_tavuk_yahnisi.jpg",
+    "author": "FBenjr123",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_stew_with_mixed_vegetables.jpg",
+    "commons_file": "Chicken_stew_with_mixed_vegetables.jpg",
+    "temsili": true
+  },
+  "iskembe_dolmasi_tabak": {
+    "file": "iskembe_dolmasi_tabak.jpg",
+    "author": "Osps7",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%83%D8%B1%D8%B4%D8%A9_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82%D8%A9_%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9.jpg",
+    "commons_file": "كرشة_على_الطريقة_الفلسطينية.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "salgam_dolmasi_tepsi": {
+    "file": "salgam_dolmasi_tepsi.jpg",
+    "author": "M sh شراونة محمد",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AD%D8%B4%D9%8A_%D9%84%D9%81%D8%AA.jpg",
+    "commons_file": "محشي_لفت.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "tavuk_sac_kavurma": {
+    "file": "tavuk_sac_kavurma.jpg",
+    "author": "تالا",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%B5%D8%A7%D8%AC%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC.jpg",
+    "commons_file": "صاجية_الدجاج.jpg"
+  },
+  "firinda_baget_patates": {
+    "file": "firinda_baget_patates.jpg",
+    "author": "Aleksandra Ristova",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BF%D0%B0%D0%BD%D0%B8_%D1%81%D0%BE_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D1%80%D0%B8_%D0%B8_%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%B8.jpg",
+    "commons_file": "Копани_со_компири_и_салати.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "biber_kavurma_tavada": {
+    "file": "biber_kavurma_tavada.jpg",
+    "author": "Darkocv",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B6%D0%B5%D0%BD%D0%B8_%D0%BF%D0%B8%D0%BF%D0%B5%D1%80%D0%BA%D0%B8.jpg",
+    "commons_file": "Пржени_пиперки.jpg"
+  },
+  "lahanali_borek_dilimi": {
+    "file": "lahanali_borek_dilimi.jpg",
+    "author": "E.delova",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D1%82%D0%B0_%D1%81%D0%BE_%D0%BA%D0%B8%D1%81%D0%B5%D0%BB%D0%B0_%D0%B7%D0%B5%D0%BB%D0%BA%D0%B0.jpg",
+    "commons_file": "Пита_со_кисела_зелка.jpg"
+  },
+  "kirma_borek_dilimleri": {
+    "file": "kirma_borek_dilimleri.jpg",
+    "author": "АннаМариа",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B8%D0%B1%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D1%81%D0%BE_%D1%81%D0%B8%D1%80%D0%B5%D1%9A%D0%B5_(1).jpg",
+    "commons_file": "Гибаница_со_сирење_(1).jpg"
+  },
+  "susamli_peynirli_pogaca": {
+    "file": "susamli_peynirli_pogaca.jpg",
+    "author": "MadMona",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B3%D0%B0%D1%87%D0%B8%D1%86%D0%B8_%D1%81%D0%BE_%D1%81%D1%83%D1%81%D0%B0%D0%BC.jpg",
+    "commons_file": "Погачици_со_сусам.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "malaga_pasta_tabakta": {
+    "file": "malaga_pasta_tabakta.jpg",
+    "author": "Mihail Verbal",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD_%D0%B4%D0%B5%D1%81%D0%B5%D1%80%D1%82_,_%D0%BC%D0%B0%D0%BB%D0%B0%D0%B3%D0%B0_,_%D0%B2%D0%BE_%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0_%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%BB%D0%B0_%D1%87%D0%B8%D0%BD%D0%B8%D1%98%D0%B0.jpg",
+    "commons_file": "Чоколаден_десерт_,_малага_,_во_зелена_округла_чинија.jpg"
+  },
+  "sarayli_baklava_tepside": {
+    "file": "sarayli_baklava_tepside.jpg",
+    "author": "Lili Arsova",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BA%D0%BB%D0%B0%D0%B2%D0%B0-_%D1%81%D0%B0%D1%80%D0%B0%D1%98%D0%BA%D0%B0.jpg",
+    "commons_file": "Баклава-_сарајка.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "tavuklu_arpa_sehriye": {
+    "file": "tavuklu_arpa_sehriye.jpg",
+    "author": "Deodora333",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%B7%D0%BE_%D1%81%D0%BE_%D0%BF%D0%B8%D0%BB%D0%B5%D1%88%D0%BA%D0%BE.jpg",
+    "commons_file": "Орзо_со_пилешко.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "kremali_tavuk_corbasi_sebzeli": {
+    "file": "kremali_tavuk_corbasi_sebzeli.jpg",
+    "author": "Тиверополник",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B0_%D0%BF%D0%B8%D0%BB%D0%B5%D1%88%D0%BA%D0%B0_%D1%87%D0%BE%D1%80%D0%B1%D0%B0.jpg",
+    "commons_file": "Домашна_пилешка_чорба.jpg"
+  },
+  "havuclu_bezelyeli_pilav": {
+    "file": "havuclu_bezelyeli_pilav.jpg",
+    "author": "Vivaystn",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A3%D8%B1%D8%B2_%D8%A8%D8%A7%D9%84%D8%AE%D8%B6%D8%B1.JPG",
+    "commons_file": "أرز_بالخضر.JPG"
+  },
+  "lor_koftesi_tavada": {
+    "file": "lor_koftesi_tavada.jpg",
+    "author": "Bestalex",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B2%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%D0%B8_2026-01-06.jpg",
+    "commons_file": "Творожники_2026-01-06.jpg",
+    "temsili": true
+  },
+  "labada_sarmasi": {
+    "file": "labada_sarmasi.jpg",
+    "author": "Ssofija",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D1%80%D0%BC%D0%B0_%D0%BE%D0%B4_%D1%88%D1%82%D0%B0%D0%B2%D0%B5%D1%98.jpg",
+    "commons_file": "Сарма_од_штавеј.jpg",
+    "temsili": true
+  },
+  "firinda_kasarli_patlican": {
+    "file": "firinda_kasarli_patlican.jpg",
+    "author": "Gagaut",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%87%D0%B5%D0%BD_%D0%BC%D0%BE%D0%B4%D0%B0%D1%80_%D0%BF%D0%B0%D1%82%D0%BB%D0%B8%D1%9F%D0%B0%D0%BD_%D1%81%D0%BE_%D0%BA%D0%B0%D1%88%D0%BA%D0%B0%D0%B2%D0%B0%D0%BB,_%D0%BA%D0%BE%D1%87%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%BE%D1%80%D0%B8%D0%B7_%D0%B8_%D0%B4%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D0%BD_%D1%81%D0%BE%D1%81.jpg",
+    "commons_file": "Печен_модар_патлиџан_со_кашкавал,_кочански_ориз_и_доматен_сос.jpg",
+    "temsili": true
+  },
+  "yogurtlu_icli_kofte": {
+    "file": "yogurtlu_icli_kofte.jpg",
+    "author": "Mr.TAMER.Shlash",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%83%D8%A8%D8%A9_%D9%84%D8%A8%D9%86%D9%8A%D8%A9.jpg",
+    "commons_file": "كبة_لبنية.jpg",
+    "temsili": true
+  },
+  "salcali_arpa_corbasi": {
+    "file": "salcali_arpa_corbasi.jpg",
+    "author": "Ovva olfa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%B1%D8%A8%D8%A9_%D8%B4%D8%B9%D9%8A%D8%B1.JPG",
+    "commons_file": "شربة_شعير.JPG",
+    "temsili": true
+  },
+  "kiymali_tepsi_boregi_dilim": {
+    "file": "kiymali_tepsi_boregi_dilim.jpg",
+    "author": "Smilebocy",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AC%D9%8F%D9%84%D8%A7%D8%B4_%D8%A8%D8%A7%D9%84%D9%84%D8%AD%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%81%D8%B1%D9%88%D9%85%D8%A9.jpg",
+    "commons_file": "جُلاش_باللحمة_المفرومة.jpg",
+    "temsili": true
+  },
+  "tavuklu_firin_pilavi": {
+    "file": "tavuklu_firin_pilavi.jpg",
+    "author": "BlueEagle1",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%B8%D0%B7_%D1%82%D0%B0%D0%B2%D0%B0_%D1%81%D0%BE_%D0%BF%D0%B8%D0%BB%D0%B5%D1%88%D0%BA%D0%B8_%D0%BA%D0%BE%D0%BF%D0%B0%D0%BD%D0%B8.jpg",
+    "commons_file": "Ориз_тава_со_пилешки_копани.jpg",
+    "temsili": true
+  },
+  "balikli_firin_pilavi": {
+    "file": "balikli_firin_pilavi.jpg",
+    "author": "Тиверополник",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D0%BF_%D1%81%D0%BE_%D0%BE%D1%80%D0%B8%D0%B7_%D0%B8_%D0%BF%D1%80%D0%B0%D0%B7.jpg",
+    "commons_file": "Крап_со_ориз_и_праз.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "firinda_peynirli_makarna_tepsi": {
+    "file": "firinda_peynirli_makarna_tepsi.jpg",
+    "author": "Gurman chef",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%B8_%D1%81%D0%BE_%D1%81%D0%B8%D1%80%D0%B5%D1%9A%D0%B5_%D0%B2%D0%BE_%D1%84%D1%83%D1%80%D0%BD%D0%B0.jpg",
+    "commons_file": "Макарони_со_сирење_во_фурна.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "firinda_baharatli_patates": {
+    "file": "firinda_baharatli_patates.jpg",
+    "author": "Viktorija N. Ivanov",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%87%D0%B5%D0%BD%D0%B8_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D1%80%D0%B8_%D1%81%D0%BE_%D0%B7%D0%B0%D1%87%D0%B8%D0%BD%D0%B8_%D0%B8_%D1%81%D1%83%D1%81%D0%B0%D0%BC.jpg",
+    "commons_file": "Печени_компири_со_зачини_и_сусам.jpg",
+    "temsili": true
+  },
+  "guvecte_etli_sebze": {
+    "file": "guvecte_etli_sebze.jpg",
+    "author": "Kiril Petreski",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D0%B2%D0%B0_%D1%81%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D1%88%D0%BA%D0%BE_%D0%BC%D0%B5%D1%81%D0%BE_%D0%B2%D0%BE_%D0%B7%D0%B5%D0%BC%D1%98%D0%B5%D0%BD_%D1%81%D0%B0%D0%B4.jpg",
+    "commons_file": "Тава_со_телешко_месо_во_земјен_сад.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "susamli_tuzlu_kek": {
+    "file": "susamli_tuzlu_kek.jpg",
+    "author": "Gordana Adzieva",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%BB%D0%B5%D0%BD_%D0%BA%D0%B5%D0%BA%D1%81_%D0%BE%D0%B4_%D0%BF%D1%80%D0%BE%D1%81%D0%BE.jpg",
+    "commons_file": "Солен_кекс_од_просо.jpg",
+    "temsili": true
+  },
+  "firinda_karnabahar_baharatli": {
+    "file": "firinda_karnabahar_baharatli.jpg",
+    "author": "Deodora333",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%87%D0%B5%D0%BD_%D0%BA%D0%B0%D1%80%D1%84%D0%B8%D0%BE%D0%BB.jpg",
+    "commons_file": "Печен_карфиол.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "firinda_kabak_sandal": {
+    "file": "firinda_kabak_sandal.jpg",
+    "author": "Deodora333",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%80%D0%BE%D0%B4%D1%87%D0%B8%D1%9A%D0%B0_%D0%BE%D0%B4_%D1%82%D0%B8%D0%BA%D0%B2%D0%B8%D1%87%D0%BA%D0%B8.jpg",
+    "commons_file": "Бродчиња_од_тиквички.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "sebzeli_makarna_salatasi": {
+    "file": "sebzeli_makarna_salatasi.jpg",
+    "author": "Viktorija N. Ivanov",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D1%81%D0%B8%D1%82%D0%BD%D0%B8_%D0%BC%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%B8_%D0%B8_%D0%BC%D0%B5%D1%88%D0%B0%D0%BD_%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%87%D1%83%D0%BA.jpg",
+    "commons_file": "Салата_со_ситни_макарони_и_мешан_зеленчук.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "pancarli_havuclu_salata": {
+    "file": "pancarli_havuclu_salata.jpg",
+    "author": "BeatriceKitchen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D1%86%D0%B2%D0%B5%D0%BA%D0%BB%D0%BE_%D0%B8_%D0%BC%D0%BE%D1%80%D0%BA%D0%BE%D0%B2.jpg",
+    "commons_file": "Салата_со_цвекло_и_морков.jpg",
+    "temsili": true
+  },
+  "sogan_halkali_koyun_kavurma": {
+    "file": "sogan_halkali_koyun_kavurma.jpg",
+    "author": "FloGalsen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saut%C3%A9_de_mouton.jpg",
+    "commons_file": "Sauté_de_mouton.jpg"
+  },
+  "etli_kare_hamur": {
+    "file": "etli_kare_hamur.jpg",
+    "author": "Apluswiki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beshbarmak_photo.jpg",
+    "commons_file": "Beshbarmak_photo.jpg",
+    "temsili": true
+  },
+  "arpa_sehriye_salatasi_kase": {
+    "file": "arpa_sehriye_salatasi_kase.jpg",
+    "author": "Deodora333",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%B7%D0%BE_%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%B0.jpg",
+    "commons_file": "Орзо_салата.jpg",
+    "temsili": true
+  },
+  "pirinc_patlakli_cikolata": {
+    "file": "pirinc_patlakli_cikolata.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Confectionery_Nippon,_brand_of_Hosta-5018.jpg",
+    "commons_file": "Confectionery_Nippon,_brand_of_Hosta-5018.jpg"
+  },
+  "hangel_yogurtlu": {
+    "file": "hangel_yogurtlu.jpg",
+    "author": "Tərxan Paşazadə",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:X%C9%99ng%C9%99l_-_01.jpg",
+    "commons_file": "Xəngəl_-_01.jpg",
+    "degisiklik": "kırpıldı"
+  },
+  "serbetli_irmikli_kurabiye": {
+    "file": "serbetli_irmikli_kurabiye.jpg",
+    "author": "Richard Arthur Norton (1958- ) at en.wikipedia",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Finikia_at_the_2011_Greek_Festival.jpg",
+    "commons_file": "Finikia_at_the_2011_Greek_Festival.jpg"
+  },
+  "yumurtali_rulo_kofte": {
+    "file": "yumurtali_rulo_kofte.jpg",
+    "author": "Urek Meniashvili",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C6%8Ft_ruleti.JPG",
+    "commons_file": "Ət_ruleti.JPG"
+  },
+  "kremali_domatesli_tavuk_tepsi": {
+    "file": "kremali_domatesli_tavuk_tepsi.jpg",
+    "author": "P1898",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marry_Me_Chicken_at_Brasserie_on_3_foods_December_17_2026_Conrad_Manila_Pasay_04.jpg",
+    "commons_file": "Marry_Me_Chicken_at_Brasserie_on_3_foods_December_17_2026_Conrad_Manila_Pasay_04.jpg",
+    "temsili": true,
+    "degisiklik": "kırpıldı"
+  },
+  "pureli_bezelyeli_tavuk": {
+    "file": "pureli_bezelyeli_tavuk.jpg",
+    "author": "Kagor",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kurka_Tushkovana.jpg",
+    "commons_file": "Kurka_Tushkovana.jpg",
+    "temsili": true
   }
 }

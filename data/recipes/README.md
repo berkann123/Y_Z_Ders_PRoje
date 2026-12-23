@@ -18,7 +18,7 @@ Her kategorinin tarifleri kendi dosyasındadır. Kategoriler `src/categories.py`
 | `tatli.json` | Tatlılar (kek, kurabiye ve pastalar dahil) | 296 |
 | | **Toplam** | **1791** |
 
-İlk 1000 tarif ağırlıkla Türk mutfağındandır. Sonradan eklenen 791 tarif Türk damak tadına uygun dünya mutfağındandır: İtalyan
+961 tarif Türk mutfağındandır ya da Türk evlerinde yapılan yemeklerdir. 830 tarif ise Türk damak tadına uygun dünya mutfağındandır: İtalyan
 makarnaları, Fransız dana yemekleri, Amerikan etleri, Asya, Afrika ve Latin Amerika yemekleri, Avrupa tatlıları.
 Bu tarifler `dünya mutfağı` etiketi ve bir mutfak etiketi taşır (`italyan`, `fransız`, `japon`…).
 Hepsi Türkçe yazılmıştır, domuz eti ve alkol içermez. Özgün tarifte bunlar varsa yerine dana

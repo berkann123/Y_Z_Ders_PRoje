@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>SofrAI — Sunum Rehberi</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --kiremit: #AA422B; --koyu: #8F3522; --krem: #FFF4E4; --acik: #FFE9C4;
+    --kahve: #3B1E13; --seftali: #D9826A; --gri: #6B5A52; --cizgi: #E8D5BF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Segoe UI", Calibri, Arial, sans-serif; color: var(--kahve); font-size: 10.6pt; line-height: 1.5; }
+  .sayfa { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always;
+           padding: 18mm 18mm 20mm; background: #fff; }
+  .sayfa:last-child { page-break-after: auto; }
+
+  /* üst bant ve sayfa numarası */
+  .bant { position: absolute; top: 0; left: 0; right: 0; height: 7mm; background: var(--kiremit); }
+  .no { position: absolute; bottom: 9mm; right: 18mm; font-size: 8.5pt; color: var(--gri); }
+  .marka { position: absolute; bottom: 9mm; left: 18mm; font-size: 8.5pt; color: var(--gri); letter-spacing: 1pt; }
+
+  h1.bolum { font-family: Georgia, "Times New Roman", serif; font-size: 23pt; color: var(--kiremit);
+             margin: 4mm 0 1.5mm; }
+  .bolum-no { font-size: 9pt; letter-spacing: 3pt; color: var(--seftali); text-transform: uppercase; font-weight: 600; margin-top: 3mm; }
+  .giris { font-size: 11.5pt; color: var(--gri); margin-bottom: 6mm; max-width: 160mm; }
+  h2 { font-size: 12.5pt; color: var(--koyu); margin: 5mm 0 2mm; }
+  p { margin-bottom: 2.2mm; }
+  ul { margin: 0 0 2.5mm 5mm; }
+  li { margin-bottom: 1.2mm; }
+  b, strong { color: var(--kahve); }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 9.3pt; background: var(--krem);
+         padding: 0.3mm 1.4mm; border-radius: 1mm; }
+
+  /* "Anlatırken" kutusu */
+  .anlat { border-left: 3pt solid var(--kiremit); background: var(--krem); padding: 3mm 4.5mm; border-radius: 0 2mm 2mm 0;
+           margin: 4mm 0; font-size: 10.2pt; }
+  .anlat .etiket { font-size: 8pt; letter-spacing: 2pt; text-transform: uppercase; color: var(--kiremit); font-weight: 700;
+                   display: block; margin-bottom: 1mm; }
+
+  .kart-izgara { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 3mm 0; }
+  .kart-izgara.uc { grid-template-columns: 1fr 1fr 1fr; }
+  .kart { border: 0.8pt solid var(--cizgi); border-radius: 2.5mm; padding: 3.5mm 4mm; }
+  .kart h3 { font-size: 10.8pt; color: var(--kiremit); margin-bottom: 1.2mm; }
+  .kart p { font-size: 9.8pt; margin: 0; }
+  .sayi { font-family: Georgia, serif; font-size: 22pt; color: var(--kiremit); font-weight: 700; line-height: 1.1; }
+  .sayi-alt { font-size: 9pt; color: var(--gri); }
+
+  table { width: 100%; border-collapse: collapse; margin: 2.5mm 0 3mm; font-size: 9.6pt; }
+  th { background: var(--kiremit); color: var(--krem); text-align: left; padding: 1.8mm 2.5mm; font-weight: 600; }
+  td { padding: 1.7mm 2.5mm; border-bottom: 0.6pt solid var(--cizgi); vertical-align: top; }
+  tr:nth-child(even) td { background: #FFFAF2; }
+  td.sag, th.sag { text-align: right; }
+  tr.vurgu td { font-weight: 700; background: var(--acik) !important; }
+
+  /* akış şeması */
+  .akis { display: flex; flex-direction: column; gap: 0; margin: 3mm 0; }
+  .adim { display: grid; grid-template-columns: 11mm 1fr 52mm; align-items: center; gap: 3mm;
+          border: 0.8pt solid var(--cizgi); border-radius: 2.5mm; padding: 2.4mm 3mm; background: #fff; }
+  .adim .n { width: 9mm; height: 9mm; border-radius: 50%; background: var(--kiremit); color: var(--krem);
+             display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 11pt; }
+  .adim .ad { font-weight: 700; font-size: 10.8pt; }
+  .adim .ac { font-size: 9.4pt; color: var(--gri); }
+  .adim .ornek { font-size: 8.8pt; background: var(--krem); border-radius: 1.5mm; padding: 1.5mm 2.5mm; color: var(--kahve); }
+  .ok { text-align: center; color: var(--seftali); font-size: 11pt; line-height: 1; height: 4.5mm; }
+
+  .formul { text-align: center; font-family: Georgia, serif; font-size: 14pt; background: var(--krem);
+            border: 1pt solid var(--seftali); border-radius: 3mm; padding: 4mm; margin: 3mm 0 4mm; }
+  .formul .k { color: var(--kiremit); font-weight: 700; }
+
+  /* kapak */
+  .kapak { background: var(--kiremit); color: var(--krem); padding: 0; }
+  .kapak .cerceve { position: absolute; inset: 12mm; border: 1.2pt solid var(--seftali); border-radius: 4mm; }
+  .kapak .ic { position: absolute; inset: 14.5mm; border: 0.5pt solid rgba(255,233,196,.45); border-radius: 3mm; }
+  .kapak .ust { position: absolute; top: 34mm; left: 0; right: 0; text-align: center; font-size: 10.5pt;
+                letter-spacing: 4pt; text-transform: uppercase; color: var(--acik); }
+  .kapak .orta { position: absolute; top: 88mm; left: 0; right: 0; text-align: center; }
+  .kapak .tabak { width: 44mm; height: 44mm; margin: 0 auto 9mm; border-radius: 50%; border: 1.5pt solid var(--acik);
+                  display: flex; align-items: center; justify-content: center;
+                  background: radial-gradient(circle, var(--koyu) 0 58%, transparent 59%); }
+  .kapak .tabak span { font-family: Georgia, serif; font-size: 28pt; font-weight: 700; }
+  .kapak h1 { font-family: Georgia, serif; font-size: 52pt; letter-spacing: 6pt; line-height: 1; }
+  .kapak h1 i { color: var(--acik); }
+  .kapak .alt { font-family: Georgia, serif; font-style: italic; font-size: 19pt; margin-top: 5mm; color: var(--acik); }
+  .kapak .ayrac { width: 60mm; border-top: 1pt solid var(--seftali); margin: 9mm auto; }
+  .kapak .aciklama { font-size: 12.5pt; line-height: 1.6; max-width: 140mm; margin: 0 auto; }
+  .kapak .alt-bilgi { position: absolute; bottom: 30mm; left: 0; right: 0; text-align: center; font-size: 10pt;
+                      letter-spacing: 1pt; color: var(--acik); }
+
+  .iki-sutun { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .kucuk { font-size: 9.2pt; color: var(--gri); }
+  .ornek-kutu { font-family: Consolas, monospace; font-size: 8.9pt; background: var(--kahve); color: var(--krem);
+                border-radius: 2mm; padding: 3mm 4mm; line-height: 1.45; white-space: pre; margin: 2mm 0 3mm; }
+  .cubuk { display: grid; grid-template-columns: 38mm 1fr 14mm; align-items: center; gap: 3mm; margin: 1.6mm 0; font-size: 9.6pt; }
+  .cubuk .yol { background: var(--krem); border-radius: 1.5mm; height: 5mm; overflow: hidden; }
+  .cubuk .dolu { background: var(--kiremit); height: 100%; border-radius: 1.5mm; }
+  .cubuk .dolu.acik { background: var(--seftali); }
+  .soru { margin-bottom: 3mm; }
+  .soru b { display: block; color: var(--kiremit); }
+</style>
+</head>
+<body>
+
+<!-- ============ KAPAK ============ -->
+<section class="sayfa kapak">
+  <div class="cerceve"></div><div class="ic"></div>
+  <div class="ust">Proje Sunum Rehberi</div>
+  <div class="orta">
+    <div class="tabak"><span>S</span></div>
+    <h1>Sofr<i>AI</i></h1>
+    <div class="alt">Dolapta ne var?</div>
+    <div class="ayrac"></div>
+    <div class="aciklama">
+      Elindeki malzemeleri yazdığında, 1791 tarif arasından sana en uygun
+      5 tarifi bulan yapay zekâ destekli tarif öneri sistemi.
+    </div>
+  </div>
+  <div class="alt-bilgi">Amaç · Sistem yapısı · Algoritma · Ölçüm ve sonuçlar</div>
+</section>
+
+<!-- ============ 1. AMAÇ ============ -->
+<section class="sayfa">
+  <div class="bant"></div>
+  <div class="bolum-no">Bölüm 1</div>
+  <h1 class="bolum">Projenin amacı</h1>
+  <p class="giris">Herkesin yaşadığı bir soruya cevap veriyoruz: <b>“Evde şu malzemeler var, ne pişirebilirim?”</b></p>
+
+  <h2>Problem</h2>
+  <ul>
+    <li>Tarif siteleri <b>yemek adıyla</b> arama yapar; oysa kullanıcı çoğu zaman yemeği değil, <b>elindeki malzemeyi</b> bilir.</li>
+    <li>Basit bir kelime araması “tavuk” yazana yüzlerce tarif döker; hangisinin <b>en az eksikle</b> yapılabileceğini söylemez.</li>
+    <li>Kullanıcı “Elimde 2 domates, biraz kıyma var” gibi <b>serbest cümle</b> yazar; bunun anlaşılması gerekir.</li>
+  </ul>
+
+  <h2>Çözüm</h2>
+  <p>SofrAI, kullanıcının yazdığı metinden malzemeleri çıkarır, tarifleri <b>anlamca</b> ve <b>malzeme uyumuna</b> göre puanlar
+  ve en uygun 5 tarifi; eksik malzemeleri, süresi ve fotoğrafıyla birlikte gösterir.</p>
+
+  <div class="kart-izgara uc">
+    <div class="kart"><div class="sayi">1791</div><div class="sayi-alt">elle derlenmiş tarif</div></div>
+    <div class="kart"><div class="sayi">12</div><div class="sayi-alt">kategori (çorba, et, tatlı…)</div></div>
+    <div class="kart"><div class="sayi">81</div><div class="sayi-alt">ilin hepsinden yöresel tarif</div></div>
+  </div>
+
+  <h2>Kullanıcının gördüğü özellikler</h2>
+  <div class="kart-izgara">
+    <div class="kart"><h3>Serbest metin girişi</h3><p>“Dolabımda yumurta ve domates var” yazmak yeterli; malzemeler otomatik ayıklanır.</p></div>
+    <div class="kart"><h3>Eksik malzeme listesi</h3><p>Her tarifte neyin eksik olduğu, soğan gibi “evde olabilecek”lerden ayrı gösterilir.</p></div>
+    <div class="kart"><h3>Filtreler</h3><p>Yemek türü (kategori ya da “Yöresel”) ve en fazla hazırlık süresi seçilebilir.</p></div>
+    <div class="kart"><h3>Fotoğraflı kartlar</h3><p>Lisanslı Wikimedia Commons fotoğrafları, fotoğrafçı ve lisans bilgisiyle.</p></div>
+  </div>
+  <p class="kucuk">Tarifler Türk mutfağı ağırlıklıdır; 830 tarif Türk damak tadına uygun dünya mutfağıdır. Hiçbir tarifte domuz eti ve alkol yoktur.</p>
+
+  <div class="anlat"><span class="etiket">Anlatırken</span>
+    “Tarif sitelerinde yemeğin adını ararsınız. Biz tersini yaptık: siz elinizdekini söylüyorsunuz, sistem size
+    neyi pişirebileceğinizi ve neyin eksik olduğunu söylüyor.”
+  </div>
+  <div class="marka">SOFRAI</div><div class="no">2</div>
+</section>
+
+<!-- ============ 2. SİSTEM YAPISI ============ -->
+<section class="sayfa">
+  <div class="bant"></div>
+  <div class="bolum-no">Bölüm 2</div>
+  <h1 class="bolum">Sistemin yapısı</h1>
+  <p class="giris">Bir arama, kullanıcının cümlesinden ekrandaki 5 tarife kadar altı adımdan geçer.</p>
+
+  <div class="akis">
+    <div class="adim"><div class="n">1</div><div><div class="ad">Malzeme ayıklama</div><div class="ac">Cümleden malzeme adları çıkarılır (Gemini; yoksa sözlük).</div></div>
+      <div class="ornek">“Elimde kıyma ve patlıcan var” → kıyma, patlıcan</div></div>
+    <div class="ok">▼</div>
+    <div class="adim"><div class="n">2</div><div><div class="ad">Vektörleştirme</div><div class="ac">Malzemeler sayılardan oluşan bir vektöre çevrilir.</div></div>
+      <div class="ornek">Gemini embedding (3072 sayı) ya da TF-IDF</div></div>
+    <div class="ok">▼</div>
+    <div class="adim"><div class="n">3</div><div><div class="ad">Aday seçimi</div><div class="ac">En benzer 300 tarif seçilir, filtreler uygulanır.</div></div>
+      <div class="ornek">1791 tarif → ~300–600 aday</div></div>
+    <div class="ok">▼</div>
+    <div class="adim"><div class="n">4</div><div><div class="ad">Karma puanlama</div><div class="ac">Benzerlik, malzeme kapsaması ve eksik malzeme birlikte puanlanır.</div></div>
+      <div class="ornek">Karnıyarık: 0,82 · Musakka: 0,79 …</div></div>
+    <div class="ok">▼</div>
+    <div class="adim"><div class="n">5</div><div><div class="ad">Çeşitlendirme</div><div class="ac">Sonuçlar tek malzemeye yığılmasın diye sırayla seçilir.</div></div>
+      <div class="ornek">5 sonucun hepsi “brokoli” olmaz</div></div>
+    <div class="ok">▼</div>
+    <div class="adim"><div class="n">6</div><div><div class="ad">Arayüz</div><div class="ac">Kartlar: fotoğraf, süre, kullanılan ve eksik malzemeler, yapılış.</div></div>
+      <div class="ornek">Streamlit web arayüzü</div></div>
+  </div>
+
+  <h2>Kullanılan teknolojiler</h2>
+  <table>
+    <tr><th>Parça</th><th>Teknoloji</th><th>Görevi</th></tr>
+    <tr><td>Dil</td><td>Python</td><td>Tüm sistem</td></tr>
+    <tr><td>Arayüz</td><td>Streamlit</td><td>Web sayfası, filtreler, tarif kartları</td></tr>
+    <tr><td>Yapay zekâ</td><td>Google Gemini (ücretsiz kota)</td><td>Malzeme ayıklama, anlamsal arama, ilk sonucu seçme</td></tr>
+    <tr><td>Klasik arama</td><td>scikit-learn (TF-IDF)</td><td>İnternetsiz, hızlı yedek arama</td></tr>
+    <tr><td>Yerel model</td><td>sentence-transformers (MiniLM)</td><td>Bilgisayarda çalışan embedding (karşılaştırma için)</td></tr>
+    <tr><td>Test</td><td>pytest + kendi ölçüm betiklerimiz</td><td>Doğruluk ve başarı ölçümü</td></tr>
+  </table>
+
+  <div class="anlat"><span class="etiket">Anlatırken</span>
+    “Sistem internet olmadan da çalışır: Gemini'ye ulaşılamazsa malzemeler sözlükle ayıklanır, arama
+    bilgisayarda TF-IDF ile yapılır. Yani yapay zekâ bir zorunluluk değil, kaliteyi artıran bir katman.”
+  </div>
+  <div class="marka">SOFRAI</div><div class="no">3</div>
+</section>
+
+<!-- ============ 3. VERİ ============ -->
+<section class="sayfa">
+  <div class="bant"></div>
+  <div class="bolum-no">Bölüm 3</div>
+  <h1 class="bolum">Veri ve hazırlık</h1>
+  <p class="giris">Algoritmanın kalitesi verinin kalitesine bağlıdır. Tarifler elle derlendi ve aramadan önce bir kez işlenir.</p>
+
+  <div class="iki-sutun">
+    <div>
+      <h2>Tarif kaydı</h2>
+      <p>Her kategori ayrı bir JSON dosyasıdır. Her tarifin sabit bir kimliği vardır; fotoğraf bu kimlikle bağlanır.</p>
+<div class="ornek-kutu">{
+  "id": "et-001",
+  "title": "Karnıyarık",
+  "ingredients": [
+    "4 adet bostan patlıcan",
+    "250 gr kıyma", "1 adet kuru soğan" ],
+  "steps": [ "...", "..." ],
+  "total_min": 60, "servings": 4,
+  "tags": ["fırın"]
+}</div>
+    </div>
+    <div>
+      <h2>Ön işleme (bir kez çalışır)</h2>
+      <ul>
+        <li><b>Doğrulama:</b> eksik alan, tekrar eden kimlik kontrolü.</li>
+        <li><b>Malzeme sadeleştirme:</b> ölçü, miktar ve hazırlık kelimeleri atılır.</li>
+      </ul>
+<div class="ornek-kutu">"2 adet orta boy kuru soğan"  → kuru soğan
+"1 tatlı kaşığı pulbiber"     → pul biber
+"250 gr az yağlı kıyma"       → kıyma</div>
+      <ul>
+        <li><b>İndeks kurma:</b> TF-IDF matrisi, Gemini vektörleri ve malzeme sözlüğü diske kaydedilir.</li>
+        <li><b>Akıllı güncelleme:</b> yeni tarif eklenince yalnızca değişenler Gemini'ye gönderilir.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Malzeme eşleştirme kuralları</h2>
+  <p>Kullanıcının “tavuk” yazması ile tarifteki “tavuk göğüs” aynı malzeme sayılmalıdır, ama “domates” ile “domates salçası” sayılmamalıdır.
+  Bunun için kelime tabanlı bir eşleştirme kuralı yazdık:</p>
+  <table>
+    <tr><th>Kullanıcı</th><th>Tarifteki</th><th>Eşleşir mi?</th><th>Neden</th></tr>
+    <tr><td>tavuk</td><td>tavuk göğüs</td><td>Evet</td><td>Fazladan kelime yalnızca parçayı belirtiyor</td></tr>
+    <tr><td>soğan</td><td>kuru soğan</td><td>Evet</td><td>Aynı malzeme</td></tr>
+    <tr><td>limon</td><td>limon suyu</td><td>Evet</td><td>Limondan suyu çıkarılabilir</td></tr>
+    <tr><td>domates</td><td>domates salça</td><td>Hayır</td><td>Salça ayrı bir ürün</td></tr>
+    <tr><td>un</td><td>galeta un</td><td>Hayır</td><td>Biri diğerinin yerine kullanılamaz</td></tr>
+  </table>
+
+  <h2>Fotoğraflar</h2>
+  <p>1952 ücretsiz lisanslı Wikimedia Commons fotoğrafı arşivde tutulur. 1403 tarif kendi yemeğinin fotoğrafını,
+  388 tarif en yakın yemeğin fotoğrafını kullanır ve kartta “Temsili fotoğraf” yazar. Eşleşmeler ayrı bir kontrol ekranıyla gözle doğrulandı.</p>
+
+  <div class="marka">SOFRAI</div><div class="no">4</div>
+</section>
+
+<!-- ============ 4. ALGORİTMA — ARAMA ============ -->
+<section class="sayfa">
+  <div class="bant"></div>
+  <div class="bolum-no">Bölüm 4</div>
+  <h1 class="bolum">Algoritma: aramanın mantığı</h1>
+  <p class="giris">Bilgisayar kelimelerin anlamını doğrudan bilemez. Bu yüzden her tarifi ve her aramayı <b>sayılara (vektöre)</b> çeviriyoruz;
+  iki vektör ne kadar aynı yönü gösteriyorsa, o kadar benzer sayılır.</p>
+
+  <h2>Adım 1 — Malzemeleri anlamak</h2>
+  <p>Kullanıcının cümlesi Gemini'ye “bu cümledeki malzemeleri listele” diye gönderilir. Gemini yoksa, tariflerden otomatik üretilen
+  1900 kelimelik <b>malzeme sözlüğü</b> kullanılır; ekli kelimeler köklerine indirilir:</p>
+  <div class="ornek-kutu">"Dolabımda yumurtalarım ve domateslerim var"  →  yumurta, domates</div>
+
+  <h2>Adım 2 — Benzerlik: iki yöntem</h2>
+  <div class="kart-izgara">
+    <div class="kart"><h3>TF-IDF (kelime tabanlı)</h3>
+      <p>Her kelime, tarifte geçmesi (TF) ve <b>nadirliği</b> (IDF) oranında ağırlık alır. “Tuz” her tarifte geçtiği için az,
+      “enginar” nadir olduğu için çok değerlidir. Hızlıdır (~0,02 sn) ve internet istemez. Ama “kıyma” ile “kıymalı”nın
+      ilişkisini kendisi bilmez.</p></div>
+    <div class="kart"><h3>Embedding (anlam tabanlı)</h3>
+      <p>Gemini, her tarifi (“Karnıyarık. Malzemeler: patlıcan, kıyma…”) <b>3072 sayılık</b> bir vektöre çevirir. Anlamı yakın
+      metinlerin vektörleri birbirine yakın düşer. Tarif vektörleri bir kez hesaplanıp saklanır; aramada yalnızca kullanıcının
+      malzemeleri gönderilir (~0,4 sn).</p></div>
+  </div>
+  <p>Her iki yöntemde de benzerlik <b>kosinüs benzerliği</b> ile ölçülür: iki vektör arasındaki açının kosinüsü.
+  1'e yakınsa çok benzer, 0'a yakınsa ilgisizdir.</p>
+
+  <h2>Adım 3 — Hibrit aday seçimi</h2>
+  <p>Anlamsal arama bazen malzemesi <b>birebir tutan</b> tarifi kaçırır. Bu yüzden embedding'in en iyi 300 tarifi ile
+  TF-IDF'in en iyi 300 tarifi <b>birleştirilir</b> ve hepsi birlikte puanlanır. Kullanıcının hiçbir malzemesini kullanmayan tarif
+  baştan elenir. Kategori ve süre filtreleri bu aşamada uygulanır.</p>
+
+  <div class="anlat"><span class="etiket">Anlatırken</span>
+    “TF-IDF kelimelere bakar, embedding anlama bakar. Biri hızlı ve kesin, diğeri akıllı ama bazen fazla genel.
+    İkisinin adaylarını birleştirerek iki yöntemin de güçlü yanını kullanıyoruz.”
+  </div>
+  <div class="marka">SOFRAI</div><div class="no">5</div>
+</section>
+
+<!-- ============ 5. ALGORİTMA — SIRALAMA ============ -->
+<section class="sayfa">
+  <div class="bant"></div>
+  <div class="bolum-no">Bölüm 4 (devam)</div>
+  <h1 class="bolum">Algoritma: sıralamanın mantığı</h1>
+  <p class="giris">Benzer olmak yetmez: iyi bir öneri, elindekileri <b>çok kullanan</b> ve markete <b>az gitmeni</b> gerektiren tariftir.
+  Bu yüzden her aday üç ölçünün birleşimiyle puanlanır.</p>
+
+  <div class="formul">
+    skor = <span class="k">a</span> · benzerlik + <span class="k">b</span> · kapsama − <span class="k">c</span> · eksik oranı
+  </div>
+  <table>
+    <tr><th>Ölçü</th><th>Anlamı</th></tr>
+    <tr><td><b>Benzerlik</b></td><td>Arama yönteminin (TF-IDF ya da embedding) verdiği 0–1 arası puan.</td></tr>
+    <tr><td><b>Kapsama</b></td><td>Yazdığın malzemelerin ne kadarını tarif kullanıyor? <b>Nadirlikle ağırlıklıdır:</b> enginar (nadir) limondan (yaygın) çok puan getirir.</td></tr>
+    <tr><td><b>Eksik oranı</b></td><td>Tarifin malzemelerinden kaçı sende yok? Soğan, sarımsak, un, yumurta gibi “evde olabilecek”ler yalnızca 0,3 eksik sayılır; tuz, su, yağ hiç sayılmaz.</td></tr>
+    <tr><td><b>Ana malzeme cezası</b></td><td>Yazdıklarının en nadirini (ör. “lahana, pirinç, kıyma” → lahana) kullanmayan tarif ek ceza alır.</td></tr>
+  </table>
+  <p class="kucuk">a, b, c ağırlıkları her arama yöntemi için ayrı ayrı, test verisi üzerinde yüzlerce kombinasyon denenerek seçildi (Bölüm 5).</p>
+
+  <h2>Çeşitlendirme</h2>
+  <p>Puanı en yüksek 5 tarif seçilirse sonuçlar tek malzemeye yığılabilir. Bu yüzden sonuçlar <b>tek tek</b> seçilir:
+  listede henüz hiçbir tarifin kullanmadığı bir malzemeni kullanan tarif <b>bonus</b> alır.</p>
+  <div class="ornek-kutu">"brokoli, limon, enginar, havuç"
+  Çeşitlendirmesiz: 5 brokoli tarifi
+  Çeşitlendirmeli : 3 brokoli tarifi + 2 enginar tarifi  (kartta "enginarı da kullanıyor" yazar)</div>
+  <p><b>Önce Türk mutfağı:</b> yakın puanlılarda Türk tarifi öne geçer. Türk tarifleri birbirini tekrar ederse
+  (ör. üçüncü kabak mücveri) araya, malzemelere uyan bir <b>dünya mutfağı</b> tarifi girer.</p>
+
+  <h2>Son dokunuş: Gemini'nin seçimi</h2>
+  <p>Gemini yöntemi seçiliyken, puanı en yüksek 20 aday Gemini'ye gösterilir ve “bu malzemelerle en uygun yemek hangisi?” diye sorulur.
+  Gemini'nin seçtiği tarif listenin başına geçer. Testlerde bu, <b>ilk sonucun doğru olma oranını</b> belirgin artırdı.
+  Gemini cevap veremezse liste puan sırasıyla kalır; arama hiçbir zaman çökmez.</p>
+
+  <div class="anlat"><span class="etiket">Anlatırken</span>
+    “Formül sezgisel: elindekini çok kullanan tarif artı puan, markete gitmeni gerektiren tarif eksi puan alıyor.
+    Soğan eksik diye bir tarifi cezalandırmıyoruz, çünkü neredeyse herkesin evinde var.”
+  </div>
+  <div class="marka">SOFRAI</div><div class="no">6</div>
+</section>
+
+<!-- ============ 6. ÖLÇÜM ============ -->
+<section class="sayfa">
+  <div class="bant"></div>
+  <div class="bolum-no">Bölüm 5</div>
+  <h1 class="bolum">Sonuçları nasıl ölçtük?</h1>
+  <p class="giris">Sonuçları elle bakarak değil, <b>yazılımla ve tekrarlanabilir</b> şekilde ölçtük: her ölçüm tek komutla çalışır ve sonucunu bir rapor dosyasına yazar.</p>
+
+  <h2>1. Etiketli test seti — <code>python -m src.evaluate</code></h2>
+  <p>63 sorgu hazırladık ve her sorgu için <b>doğru kabul edilecek yemekleri elle</b> yazdık:</p>
+  <div class="ornek-kutu">"kıyma, patlıcan, domates, soğan"  →  karnıyarık, musakka, patlıcan kebabı, ...</div>
+  <p>Program her sorguyu sisteme sorar, gelen ilk 5 tarifin adını beklenen listeyle karşılaştırır ve ortalamaları hesaplar.</p>
+  <div class="kart-izgara">
+    <div class="kart"><h3>Ayar seti (25 sorgu)</h3><p>Ağırlıklar (a, b, c…) bu sorgulara bakılarak seçildi.</p></div>
+    <div class="kart"><h3>Ölçüm seti (38 sorgu)</h3><p>Ağırlık seçiminde <b>hiç kullanılmadı</b>. Sistemin görmediği sorgulardaki gerçek başarısını gösterir.</p></div>
+  </div>
+  <p class="kucuk">Bu ayrım makine öğrenmesindeki eğitim/test ayrımının aynısıdır: ayarı yaptığın soruyla sınav olursan not yüksek ama yanıltıcı çıkar.</p>
+
+  <h2>Ölçütler</h2>
+  <table>
+    <tr><th>Ölçüt</th><th>Ne ölçer?</th></tr>
+    <tr><td><b>İsabet@5</b></td><td>İlk 5 sonucun yüzde kaçı beklenen yemeklerden?</td></tr>
+    <tr><td><b>İlk sonuç doğru</b></td><td>1. sırada beklenen bir yemek var mı?</td></tr>
+    <tr><td><b>Malzeme kapsama@5</b></td><td>Yazılan malzemelerin kaçı ilk 5 sonuçta en az bir kez kullanılıyor?</td></tr>
+    <tr><td><b>Alınacak eksik</b></td><td>Bir tarif için markete gitmeyi gerektiren ortalama malzeme sayısı (düşük iyi).</td></tr>
+  </table>
+
+  <h2>2. Ağırlık ayarı — <code>python -m src.tune</code></h2>
+  <p>Her arama yöntemi için yaklaşık <b>320 ağırlık kombinasyonu</b> ayar setinde denendi; en isabetlisi seçilip ölçüm setinde doğrulandı.</p>
+
+  <h2>3. Tarif testi — <code>python -m src.tarif_testi</code></h2>
+  <p>1791 tarifin her biri, kendi 3 ve 5 temel malzemesiyle aranır; <b>tarifin kendisi ilk 5'te çıkıyor mu</b> diye bakılır.
+  Kullanıcı malzemeleri tarifteki sırayla yazmayacağı için malzemeler <b>karışık sırayla</b> yazılır.</p>
+
+  <h2>4. Birim testleri — <code>pytest</code></h2>
+  <p>58 otomatik test; malzeme temizleme kuralları, sözlükle ayıklama, veri kuralları (domuz/alkol yok, kimlikler benzersiz) ve öneri motorunu kontrol eder.</p>
+  <div class="marka">SOFRAI</div><div class="no">7</div>
+</section>
+
+<!-- ============ 7. SONUÇLAR ============ -->
+<section class="sayfa">
+  <div class="bant"></div>
+  <div class="bolum-no">Bölüm 6</div>
+  <h1 class="bolum">Sonuçlar</h1>
+  <p class="giris">Tüm ölçümler 1791 tarifle, mutfak önceliği kapalıyken alındı. Gerçek başarıyı, sistemin hiç görmediği <b>ölçüm seti</b> gösterir.</p>
+
+  <h2>Arama yöntemlerinin karşılaştırması (ölçüm seti, 38 sorgu)</h2>
+  <table>
+    <tr><th>Yöntem</th><th class="sag">İsabet@5</th><th class="sag">İlk sonuç doğru</th><th class="sag">Malzeme kapsama@5</th><th class="sag">Süre</th></tr>
+    <tr><td>TF-IDF</td><td class="sag">%47</td><td class="sag">%74</td><td class="sag">%100</td><td class="sag">~0,02 sn</td></tr>
+    <tr><td>Yerel MiniLM</td><td class="sag">%47</td><td class="sag">%74</td><td class="sag">%99</td><td class="sag">~0,05 sn</td></tr>
+    <tr class="vurgu"><td>Gemini embedding (varsayılan)</td><td class="sag">%56</td><td class="sag">%82</td><td class="sag">%100</td><td class="sag">~0,6 sn*</td></tr>
+  </table>
+  <p class="kucuk">* İlk sonucu Gemini'ye seçtirme açıkken ek bir istek gider; toplam süre birkaç saniyeye çıkabilir.</p>
+
+  <h2>Karma skorun etkisi: yalnızca benzerlik vs. tam sistem (İsabet@5)</h2>
+  <div class="cubuk"><span>TF-IDF · yalnız benzerlik</span><div class="yol"><div class="dolu acik" style="width:40%"></div></div><b>%40</b></div>
+  <div class="cubuk"><span>TF-IDF · tam sistem</span><div class="yol"><div class="dolu" style="width:47%"></div></div><b>%47</b></div>
+  <div class="cubuk"><span>MiniLM · yalnız benzerlik</span><div class="yol"><div class="dolu acik" style="width:11%"></div></div><b>%11</b></div>
+  <div class="cubuk"><span>MiniLM · tam sistem</span><div class="yol"><div class="dolu" style="width:47%"></div></div><b>%47</b></div>
+  <p>Kapsama, eksik cezası ve çeşitlendirme, basit benzerlik aramasına göre isabeti <b>TF-IDF'te 7, yerel modelde 36 puan</b> artırdı.
+  Gemini'nin anlamsal benzerliği ise tek başına da güçlü olduğu için onda benzerlik ağırlığı yüksek tutuldu.</p>
+
+  <h2>Tarif testi (1791 tarif, her tarif kendi malzemeleriyle)</h2>
+  <table>
+    <tr><th>Yöntem</th><th class="sag">İlk 5'te (3 malzeme)</th><th class="sag">İlk 5'te (5 malzeme)</th><th class="sag">1. öneri yazılanların hepsini kullanıyor</th></tr>
+    <tr><td>TF-IDF</td><td class="sag">%87</td><td class="sag">%97</td><td class="sag">%98</td></tr>
+    <tr><td>Yerel MiniLM</td><td class="sag">%81</td><td class="sag">%95</td><td class="sag">%90</td></tr>
+    <tr><td>Gemini embedding*</td><td class="sag">%79</td><td class="sag">%93</td><td class="sag">%82</td></tr>
+  </table>
+  <p class="kucuk">Bu testte TF-IDF önde: sorgu tarifin kendi malzemeleri olduğu için kelimesi birebir tutan tarif kazanır; Gemini aynı malzemeli,
+  anlamca benzer başka yemekleri de öne çıkarır. Son sütun 3 malzemeyle ölçüldü. * Kota nedeniyle 270 tarifle.</p>
+
+  <h2>Sözlükle malzeme ayıklama (Gemini olmadan)</h2>
+  <p>“Elimde X, Y ve Z var.” biçimindeki 1791 cümlede malzemelerin <b>%100'ü</b> doğru bulundu.</p>
+
+  <div class="anlat"><span class="etiket">Anlatırken</span>
+    “%56 düşük görünebilir ama test sıkı: yalnızca önceden yazdığımız yemek adlarını doğru sayıyoruz.
+    Kapsamanın %100 olması, yazdığınız her malzemenin önerilerde kullanıldığını gösteriyor.”
+  </div>
+  <div class="marka">SOFRAI</div><div class="no">8</div>
+</section>
+
+<!-- ============ 8. SINIRLAR + SORULAR ============ -->
+<section class="sayfa">
+  <div class="bant"></div>
+  <div class="bolum-no">Bölüm 7</div>
+  <h1 class="bolum">Sınırlar, gelecek ve olası sorular</h1>
+
+  <div class="iki-sutun">
+    <div>
+      <h2>Sınırlar</h2>
+      <ul>
+        <li>Test seti küçük (63 sorgu); sonuçlar kesin oran değil, yöntemleri <b>karşılaştırmak</b> içindir.</li>
+        <li>Doğru kabul edilen yemekler elle yazıldı; listede olmayan mantıklı öneriler yanlış sayılıyor.</li>
+        <li>Gemini'nin ücretsiz kotası günde 1000 embedding isteğiyle sınırlı.</li>
+        <li>388 tarifte aynı yemeğin fotoğrafı bulunamadı; temsili fotoğraf kullanılıyor.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Geliştirme fikirleri</h2>
+      <ul>
+        <li>Kullanıcı geri bildirimi (“bu öneri iyiydi”) ile sıralamayı öğrenmek.</li>
+        <li>Alerji ve diyet filtreleri (glutensiz, vegan).</li>
+        <li>Porsiyona göre malzeme miktarı hesaplama.</li>
+        <li>Daha büyük ve birden fazla kişinin etiketlediği test seti.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Sunumda gelebilecek sorular</h2>
+  <div class="soru"><b>Neden yalnızca ChatGPT/Gemini'ye “ne pişireyim” diye sormuyorsunuz?</b>
+    Dil modeli tarif uydurabilir ve elimizdeki tarif veritabanını bilmez. Biz önerileri yalnızca doğrulanmış 1791 tariften,
+    ölçülebilir bir puanla seçiyoruz; yapay zekâyı anlama ve sıralamaya yardım için kullanıyoruz.</div>
+  <div class="soru"><b>Embedding nedir, tek cümleyle?</b>
+    Bir metni, anlamını temsil eden bir sayı listesine çevirmektir; anlamca yakın metinlerin sayıları da birbirine yakın olur.</div>
+  <div class="soru"><b>Ağırlıkları neye göre seçtiniz?</b>
+    Ayar setinde yüzlerce kombinasyonu programla denedik, en isabetlisini seçtik ve hiç görmediği ölçüm setinde doğruladık.</div>
+  <div class="soru"><b>İnternet yoksa ne olur?</b>
+    Malzemeler sözlükle ayıklanır, arama TF-IDF ile bilgisayarda yapılır; arayüz bunu kullanıcıya not olarak yazar.</div>
+  <div class="soru"><b>Neden TF-IDF'i tamamen bırakmadınız?</b>
+    Hem internetsiz yedek olarak çalışıyor hem de embedding'in kaçırdığı, malzemesi birebir tutan tarifleri aday listesine ekliyor.</div>
+
+  <div class="anlat"><span class="etiket">Kapanış cümlesi</span>
+    “SofrAI, elinizdeki malzemeden yola çıkarak, en az eksikle yapabileceğiniz tarifleri ölçülebilir bir başarıyla öneren,
+    internet olmadan da çalışan bir sistem.”
+  </div>
+  <div class="marka">SOFRAI</div><div class="no">9</div>
+</section>
+
+</body>
+</html>

@@ -264,7 +264,9 @@
     "porsiyon": 6,
     "sure_dk": 30,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "amerikan"
     ],
     "malzemeler": [
       "Muhallebisi için:",
@@ -431,7 +433,9 @@
     "etiketler": [
       "vejetaryen",
       "fırın",
-      "misafir sofrası"
+      "misafir sofrası",
+      "dünya mutfağı",
+      "fransız"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -839,7 +843,9 @@
     "sure_dk": 65,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "dünya mutfağı",
+      "ispanyol"
     ],
     "malzemeler": [
       "600 gr beyaz peynir",
@@ -894,7 +900,9 @@
     "etiketler": [
       "vejetaryen",
       "fırın",
-      "misafir sofrası"
+      "misafir sofrası",
+      "dünya mutfağı",
+      "amerikan"
     ],
     "malzemeler": [
       "Tabanı için:",
@@ -1063,7 +1071,9 @@
     "sure_dk": 60,
     "etiketler": [
       "vejetaryen",
-      "misafir sofrası"
+      "misafir sofrası",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Kedidili bisküvi (1 paket, 16 adet)",

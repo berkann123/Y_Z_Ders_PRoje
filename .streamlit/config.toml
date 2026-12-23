@@ -1,31 +1,40 @@
-# SofrAI teması: kiremit kırmızısı zemin, krem yazı, koyu kahve butonlar.
-# Renkler okunabilirlik için ölçüldü (WCAG): krem yazı / zemin 5,5:1 · beyaz yazı / buton 15:1.
+# SofrAI teması: üst görseldeki sofraya uygun yumuşak kum zemin, koyu kahve yazı, bakır butonlar.
+# Renkler okunabilirlik için ölçüldü (WCAG): yazı / zemin 13,9:1 · beyaz yazı / buton 6,7:1.
 [theme]
-base = "dark"                          # koyu zemin: açık renk yazı ve uyumlu gölgeler
-backgroundColor = "#AA422B"            # sayfa zemini: kiremit kırmızısı
-secondaryBackgroundColor = "#8F3522"   # metin kutusu, seçim kutuları: koyu kiremit
-textColor = "#FFF4E4"                  # yazılar: krem
-primaryColor = "#3B1E13"               # "Tarif bul" butonu, kaydırıcı, skor çubuğu: koyu kahve
-linkColor = "#FFE9C4"                  # fotoğraf lisans bağlantıları: açık krem
-borderColor = "#D9826A"                # kart ve kutu kenarları: şeftali
-codeBackgroundColor = "#8F3522"        # "Algılanan malzemeler" etiketleri
-codeTextColor = "#FFE9C4"
+base = "light"                         # açık zemin: koyu renk yazı ve uyumlu gölgeler
+backgroundColor = "#F1E5D6"            # sayfa zemini: yumuşak kum
+secondaryBackgroundColor = "#E5D3BE"   # metin kutusu, seçim kutuları: koyu kum
+textColor = "#2A160C"                  # yazılar: çok koyu kahve
+primaryColor = "#8C4A2B"               # "Tarif bul" butonu, kaydırıcı, skor çubuğu: bakır
+linkColor = "#86421F"                  # fotoğraf lisans bağlantıları: koyu bakır
+borderColor = "#CBA988"                # kart ve kutu kenarları: açık bakır
+codeBackgroundColor = "#E5D3BE"        # "Algılanan malzemeler" etiketleri
+codeTextColor = "#6E3418"
 
-# Bilgi ve uyarı kutuları zemine uygun koyu tonlarda
-blueBackgroundColor = "#7E2F1E"
-blueTextColor = "#FFF4E4"
-yellowBackgroundColor = "#6E3A12"
-yellowTextColor = "#FFE08A"
+# Bilgi ve uyarı kutuları zemine uygun yumuşak tonlarda
+blueBackgroundColor = "#E6DACB"
+blueTextColor = "#4A2E1E"
+yellowBackgroundColor = "#F3DDB0"
+yellowTextColor = "#5E3D08"
 
 # "Nasıl çalışıyor?" tabloları
-dataframeHeaderBackgroundColor = "#8F3522"
-dataframeHeaderTextColor = "#FFF4E4"
-dataframeBorderColor = "#C9694F"
+dataframeHeaderBackgroundColor = "#DDC7AD"
+dataframeHeaderTextColor = "#2A160C"
+dataframeBorderColor = "#CBA988"
 
 # Yazı tipleri: başlıklar tırnaklı (Streamlit'le birlikte gelir, internet gerekmez)
 headingFont = "serif"
-headingFontSizes = ["4rem", "2.2rem", "1.6rem", "1.3rem", "1.1rem", "1rem"]
-headingFontWeights = [700, 600, 600, 600, 600, 600]
+headingFontSizes = ["4.25rem", "2.5rem", "1.75rem", "1.4rem", "1.2rem", "1.05rem"]
+headingFontWeights = [900, 800, 700, 700, 700, 700]
+baseFontSize = 18                      # sayfadaki bütün yazıların temel boyu (varsayılan 16)
+baseFontWeight = 500                   # gövde yazıları biraz daha kalın (varsayılan 400)
+
+# Sayfa en üste yaslı: açılış ekranı kaydırmadan tek ekrana sığar
+paddingTop = "0.5rem"
+paddingBottom = "0.25rem"
 
 baseRadius = "medium"
 buttonRadius = "full"                  # yuvarlak uçlu butonlar
+
+[client]
+toolbarMode = "minimal"                # sağ üstteki "Deploy" ve menü gizli: üstte boş şerit kalmaz

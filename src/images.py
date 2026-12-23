@@ -87,6 +87,8 @@ def credit_text(info: dict, representative: bool = False) -> str:
     lic = info.get("license", "")
     if lic:
         parts.append(f"[{lic}]({_url(info['license_url'])})" if info.get("license_url") else lic)
+    if info.get("degisiklik"):   # lisans, fotoğraf değiştirildiyse belirtilmesini ister (ör. "kırpıldı")
+        parts.append(info["degisiklik"])
     prefix = "Temsili fotoğraf (benzer yemek) · " if representative else ""
     return prefix + "Fotoğraf: " + " · ".join(parts)
 

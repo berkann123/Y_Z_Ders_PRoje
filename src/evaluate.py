@@ -30,7 +30,7 @@ from dataclasses import dataclass, field
 
 from . import config, llm
 from .ingredients import is_pantry, tr_lower
-from .recommender import MethodUnavailable, Recommender, Weights, default_weights
+from .recommender import MethodUnavailable, Recommender, Weights, search_only_weights
 
 TOP_K = 5
 
@@ -157,7 +157,7 @@ ABLATION: list[tuple[str, str, Weights]] = [
     ("+ nadirlik ağırlığı (IDF)", "embedding", Weights(div=0.0, idf=True, pantry=False)),
     ("+ yumuşak eksik cezası", "embedding", Weights(div=0.0, idf=True, pantry=True)),
     ("+ çeşitlilik", "embedding", FULL),
-    ("+ ayarlanmış ağırlıklar ve ana malzeme cezası", "embedding", default_weights("embedding")),
+    ("+ ayarlanmış ağırlıklar ve ana malzeme cezası", "embedding", search_only_weights("embedding")),
 ]
 
 
@@ -334,7 +334,7 @@ def main() -> None:
     configs = [(f"{label} · {mode}", method, weights)
                for label, method in methods
                for mode, weights in (("sadece benzerlik", SIM_ONLY), ("eski ağırlıklar", FULL),
-                                     ("tam sistem", default_weights(method)))]
+                                     ("tam sistem", search_only_weights(method)))]
     hold_summary, hold_details = evaluate(rec, configs, HOLDOUT_SET)
     _print("Arama yöntemleri · ölçüm seti", hold_summary)
     cmp_summary, cmp_details = evaluate(rec, configs, TEST_SET)

@@ -77,7 +77,9 @@
     "porsiyon": 8,
     "sure_dk": 50,
     "etiketler": [
-      "fırın"
+      "fırın",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1193,7 +1195,9 @@
     "sure_dk": 70,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "dünya mutfağı",
+      "fransız"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1588,7 +1592,9 @@
     "sure_dk": 70,
     "etiketler": [
       "vejetaryen",
-      "fırın"
+      "fırın",
+      "dünya mutfağı",
+      "amerikan"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1632,7 +1638,9 @@
     "etiketler": [
       "vejetaryen",
       "vegan",
-      "fırın"
+      "fırın",
+      "dünya mutfağı",
+      "alman"
     ],
     "malzemeler": [
       "Hamuru için:",

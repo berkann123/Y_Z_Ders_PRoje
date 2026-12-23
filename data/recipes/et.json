@@ -2267,6 +2267,10 @@
     "baslik": "Etli Fajita",
     "porsiyon": 4,
     "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika"
+    ],
     "malzemeler": [
       "600 gr jülyen doğranmış sinirsiz dana eti",
       "1 adet kırmızı Kaliforniya biberi",
@@ -2335,6 +2339,10 @@
     "baslik": "Beef Stroganoff",
     "porsiyon": 4,
     "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "rus"
+    ],
     "malzemeler": [
       "700 gr ince şerit doğranmış dana eti",
       "3 yemek kaşığı sıvı yağ",

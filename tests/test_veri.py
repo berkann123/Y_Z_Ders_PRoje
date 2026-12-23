@@ -5,13 +5,11 @@ import re
 import pytest
 
 from src import config
+from src.images import own_photo
+from src.tarif_ekle import YASAK   # parantez içi açıklamalar ve "şarap sirkesi" hariç
 
 FOTO_ESLESME = config.ROOT / "data" / "foto_eslesme.json"
 COMMONS = config.ROOT / "assets" / "images" / "commons"
-
-# Parantez içi açıklamalar ("üzüm suyu (mirin yerine)") ve sirke ("şarap sirkesi") hariç tutulur
-YASAK = re.compile(r"\b(domuz\w*|jambon\w*|bacon|pancetta|prosciutto|rakı\w*|votka\w*|viski\w*|"
-                   r"konyak\w*|bira|likör\w*|şarap(?!\s+sirke)\w*|mirin|sake)\b", re.IGNORECASE)
 
 
 @pytest.fixture(scope="module")
@@ -45,7 +43,9 @@ def test_malzemelerde_domuz_ve_alkol_yok(tarifler):
 
 
 def test_her_tarifin_fotografi_var(tarifler):
+    """Arşivden eşleşen ya da kendi yüklenen (assets/images/<id>.jpg) bir fotoğraf olmalı."""
     eslesme = json.loads(FOTO_ESLESME.read_text(encoding="utf-8"))
     eksik = [t["id"] for t in tarifler
-             if t["id"] not in eslesme or not (COMMONS / eslesme[t["id"]]["foto"]).exists()]
+             if not own_photo(t["id"])
+             and (t["id"] not in eslesme or not (COMMONS / eslesme[t["id"]]["foto"]).exists())]
     assert not eksik

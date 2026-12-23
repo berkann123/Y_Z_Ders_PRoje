@@ -110,7 +110,9 @@
     "porsiyon": 4,
     "sure_dk": 25,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "amerikan"
     ],
     "malzemeler": [
       "2 adet yumurta",
@@ -213,7 +215,9 @@
     "porsiyon": 2,
     "sure_dk": 20,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "belçika"
     ],
     "malzemeler": [
       "1 adet yumurta",
@@ -746,7 +750,9 @@
     "porsiyon": 3,
     "sure_dk": 40,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "isviçre"
     ],
     "malzemeler": [
       "3 adet patates (haşlanmış)",

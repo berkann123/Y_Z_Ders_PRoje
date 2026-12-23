@@ -16,12 +16,12 @@ Kullanıcı girdisi (TR)
   → ② Vektörleştirme     (Gemini embedding; yoksa TF-IDF; isteğe bağlı yerel embedding)  src/llm.py, src/preprocess.py
   → ③ Aday seçimi        (en benzer 300 tarif + filtreler)                    src/recommender.py
   → ④ Karma sıralama     (benzerlik + kapsama − eksik malzeme)               src/recommender.py
-  → ⑤ Çeşitlendirme      (sonuçlar tek malzemeye yığılmasın)                 src/recommender.py
+  → ⑤ Çeşitlendirme      (sonuçlar tek malzemeye yığılmasın; önce Türk mutfağı)  src/recommender.py
   → ⑥ Arayüz             (Streamlit)                                          app.py
 ```
 
 **Karma skor:** `skor = 0.4·benzerlik + 0.35·kapsama − 0.25·eksik_oranı`
-(ağırlıklar arayüzdeki "Gelişmiş ayarlar" bölümünden değiştirilebilir)
+(örnek ağırlıklar; her yöntemin testle seçilen kendi ağırlıkları `src/recommender.py` içindeki `METHOD_WEIGHTS`'tedir)
 
 - **Kapsama nadirlikle ağırlıklıdır (IDF):** Her malzeme `1 + log(N / içinde geçtiği tarif sayısı)`
   kadar değerlidir. Her tarifte geçen limon (~2,9) az, nadir enginar (~6,4) çok puan getirir.
@@ -33,6 +33,14 @@ Kullanıcı girdisi (TR)
   "brokoli, limon, enginar, havuç" aramasında ilk 5 sonuç hep brokoli tarifi olmaz; enginarlı bir
   tarif de öne çıkar ve kartta neden öne alındığı yazar. Tüm malzemeleri kullanan tarifler
   varsa sıralama değişmez.
+- **Önce Türk mutfağı, tekrarda dünya mutfağı:** Türk tariflerine küçük bir öncelik puanı eklenir, yakın
+  puanlılarda Türk tarifi öne geçer. Sıradaki Türk tarifinin listede en az iki çok benzeri varsa (ör. üçüncü
+  kabak mücveri) önüne ana malzemeni (yazdıklarının en nadiri) kullanan en iyi dünya mutfağı tarifi girer; kartta nedeni yazar. Malzemeler açıkça
+  dünya mutfağını gösteriyorsa (ör. soya sosu, zencefil) dünya tarifleri önde kalır. Uyan dünya tarifi yoksa
+  (ör. hamsi, mısır unu) liste Türk tarifleriyle sürer. Ölçümü: `reports/mutfak_kurali.md`.
+- **Malzeme yazılmazsa:** Uyarı gösterilir ve seçilen yemek türünden, ana malzemesi birbirinden farklı 5 tarif
+  önerilir (ör. Bakliyat ve Pilavlar → bulgur, pirinç, nohut, kuru fasulye, mercimek). "Başka 5 tarif" yeni
+  malzemelerle sürer, önce Türk mutfağı gelir. Gemini kullanılmaz (`src/ture_gore.py`).
 
 **Arama yöntemi:** Varsayılan yöntem **Gemini embedding**'dir (gemini-embedding-2). Embedding, bir
 metni anlamını temsil eden bir vektöre çevirir: her tarif ("Karnıyarık. Malzemeler: patlıcan,
@@ -41,12 +49,12 @@ vektöre çevrilir ve tariflerle kosinüs benzerliği hesaplanır. Kelimelerin a
 farklarında ve yakın anlamlarda işe yarar. Test setinde en isabetli yöntem olduğu için varsayılan
 yapıldı (bkz. Değerlendirme).
 
-"Gelişmiş ayarlar"dan diğer yöntemler de seçilebilir:
+Arayüz varsayılan yöntemi kullanır, Gemini'ye ulaşılamazsa TF-IDF'e geçer; yerel model yalnızca ölçümlerde kullanılır:
 
 | Yöntem | Nasıl çalışır | Nerede çalışır |
 |---|---|---|
 | Embedding – Gemini (varsayılan) | gemini-embedding-2, 3072 boyut | Google'da; her aramada bir istek (~0,4 sn), anahtar gerekir |
-| TF-IDF | Her kelime, tarifte geçmesi (TF) ve nadirliği (IDF) oranında ağırlık alır; "tuz" az, "enginar" çok sayılır | Bilgisayarda; en hızlısı (~0,05 sn) |
+| TF-IDF | Her kelime, tarifte geçmesi (TF) ve nadirliği (IDF) oranında ağırlık alır; "tuz" az, "enginar" çok sayılır. "Kuru fasulye" gibi adlar ikili terim olarak da aranır; ayrı malzemelerden ("maydanoz yumurta") ikili üretilmez, yazılış sırası fark etmez | Bilgisayarda; en hızlısı (~0,02 sn) |
 | Embedding – yerel | paraphrase-multilingual-MiniLM-L12-v2, 384 boyut | Bilgisayarda; ilk kullanımda ~20 sn yüklenir |
 
 Gemini anahtarı ya da Gemini indeksi yoksa varsayılan yöntem TF-IDF olur.
@@ -57,17 +65,21 @@ ulaşılamazsa (kota, bağlantı) arama TF-IDF ile yapılır ve arayüzde bu yaz
 
 **Başarı (tam sistem, İsabet@5 = ilk 5 sonucun kaçı beklenen yemeklerden):**
 
-| Yöntem | Ayar seti (25 sorgu, ağırlıklar burada seçildi) | Ölçüm seti (38 sorgu, hiç görülmedi) | Tarif testi Bulma@5 (1791 sorgu) |
-|---|---|---|---|
-| TF-IDF | %75 | %47 | %92 |
-| Yerel MiniLM | %77 | %47 | %81 |
-| Gemini embedding-2 | %90 \* | %55 \* | henüz ölçülmedi |
+| Yöntem | Ayar seti (25 sorgu, ağırlıklar burada seçildi) | Ölçüm seti (38 sorgu, hiç görülmedi) | Tarif testi Bulma@5, 3 malzeme | Tarif testi Bulma@5, 5 malzeme |
+|---|---|---|---|---|
+| TF-IDF | %75 | %47 | %87 | %97 |
+| Yerel MiniLM | %77 | %47 | %81 | %95 |
+| Gemini embedding-2 | %93 | %56 | %79 \* | %93 \* |
 
 Sistemin gerçek başarısını **ölçüm seti** gösterir: ağırlıklar ayar setine bakılarak seçildiği için
-oradaki sayı yüksek çıkar. Tarif testi her tarifi kendi malzemeleriyle arar; sorgu tarifin kendisinden
-geldiği için kolay bir testtir. TF-IDF ve MiniLM satırları 1791 tarifle ölçüldü.
-\* Gemini satırı **1000 tarifle** ölçüldü; 1791 tarifle ölçüm, Gemini'nin ücretsiz günlük kotası
-(günde 1000 embedding isteği) dolduğu için sonraya kaldı. Ayrıntılar: `reports/degerlendirme.md`.
+oradaki sayı yüksek çıkar. Tarif testi her tarifi kendi malzemeleriyle arar; malzemeler, gerçek
+kullanıcının yazacağı gibi **karışık sırayla** yazılır (24.12.2026). Aranan tarif yerine uygun başka bir tarif çıkması
+da ayrıca sayılır: 3 malzemede ilk öneri, yazılanların hepsini TF-IDF'te %98, Gemini'de %82 oranında kullanıyor.
+\* Gemini'nin tarif testi, ücretsiz kota bütün tariflere yetmediği için eşit aralıklarla seçilen 270 tarifle
+yapıldı. Bu testte TF-IDF önde: sorgu tarifin kendi
+malzemeleri olduğu için kelimesi birebir tutan tarif kazanır; Gemini ise aynı malzemeli, anlamca
+benzer başka yemekleri de öne çıkarır. Beklenen yemeklerle ölçülen etiketli setlerde Gemini en
+isabetli yöntemdir. Ayrıntılar: `reports/degerlendirme.md`, `reports/tarif_testi.md`.
 
 ## Tarifler
 
@@ -87,7 +99,7 @@ Hamur İşleri, Kahvaltılık, Salata ve Soğuk Mezeler, Tatlılar (kek, kurabiy
   birinden en az bir tarif vardır; sonradan eklenen il tariflerinin notunda il ve kaynak (çoğunlukla
   Türk Patent coğrafi işaret kaydı) yazar. "Yemek türü" listesinin son seçeneği **Yöresel**,
   bu tarifleri her kategoriden getirir; süre filtresi yine uygulanır.
-- **Dünya mutfağı:** 791 tarif Türk damak tadına uygun dünya yemeğidir (İtalyan, Fransız, Alman,
+- **Dünya mutfağı:** 830 tarif Türk damak tadına uygun dünya yemeğidir (İtalyan, Fransız, Alman,
   Amerikan, Meksika, Japon, Kore, Çin, Hint, Tayland, Vietnam, Endonezya, Filipin, Orta Doğu,
   Afrika, İskandinav, Latin Amerika…). Bu tarifler `dünya mutfağı` etiketi ve mutfağın adını taşır. Hepsi Türkçedir, domuz eti ve alkol içermez;
   özgün tarifteki jambon, domuz pastırması, şarap ya da mirin yerine dana pastırma, hindi füme,
@@ -99,7 +111,7 @@ Hamur İşleri, Kahvaltılık, Salata ve Soğuk Mezeler, Tatlılar (kek, kurabiy
 Bir tarifin fotoğrafı iki yerden gelir; ilk bulunan kullanılır (`src/images.py`):
 
 1. **Kendi fotoğrafın:** `assets/images/<id>.jpg` (ör. `et-001.jpg`; `.jpeg`, `.png`, `.webp` de olur).
-2. **Wikimedia Commons arşivi:** `assets/images/commons/` içinde 1810 ücretsiz lisanslı fotoğraf
+2. **Wikimedia Commons arşivi:** `assets/images/commons/` içinde 1952 ücretsiz lisanslı fotoğraf
    vardır (CC BY, CC BY-SA, CC0, kamu malı). Hangi tarifin hangi arşiv fotoğrafını kullandığı
    `data/foto_eslesme.json` dosyasındadır. Önce aynı yemeği gösteren fotoğraf eşleştirilir
    (ör. üç kuru fasulye tarifi → `kuru_fasulye.jpg`). Lisans gereği fotoğrafın altında fotoğrafçı
@@ -109,7 +121,7 @@ Bir tarifin fotoğrafı iki yerden gelir; ilk bulunan kullanılır (`src/images.
 malzemenin) fotoğrafı kullanılır, ör. "Tavuk Sote" → tavuk yahnisi fotoğrafı. Böyle eşleşmeler
 `data/foto_eslesme.json` içinde `"temsili": true` ile işaretlidir ve kartta fotoğrafın altında
 "Temsili fotoğraf (benzer yemek)" yazar. Yalnızca temsili kullanılan arşiv fotoğrafları
-`credits.json` içinde de `"temsili": true` taşır. Şu an 1320 tarif aynı yemeğin, 471 tarif temsili
+`credits.json` içinde de `"temsili": true` taşır. Şu an 1403 tarif aynı yemeğin, 388 tarif temsili
 fotoğrafı kullanıyor; kendi fotoğrafını yüklediğin tarifte temsili fotoğraf görünmez.
 
 **Fotoğraf kontrolü:** Tüm tarifleri fotoğraflarıyla görmek ve yanlış eşleşmeleri düzeltmek için:
@@ -143,7 +155,7 @@ anında kaydedilir. "Fotoğraf arşivi" görünümü her arşiv fotoğrafını v
    ```powershell
    .\.venv\Scripts\python.exe -m streamlit run app.py
    ```
-   Arayüzün renkleri ve yazı tipleri (kiremit kırmızısı tema) `.streamlit/config.toml` dosyasındadır.
+   Arayüzün renkleri ve yazı tipleri (yumuşak kum rengi zemin, bakır butonlar) `.streamlit/config.toml` dosyasındadır.
 
 ### Yardımcı komutlar
 
@@ -151,11 +163,13 @@ anında kaydedilir. "Fotoğraf arşivi" görünümü her arşiv fotoğrafını v
   (kendi sorguların için: `python -m src.check "kıyma, patlıcan" "mercimek, soğan"`)
 - Sistemi test setiyle değerlendir: `python -m src.evaluate` (sonuç: `reports/degerlendirme.md`)
 - Her tarifi kendi malzemeleriyle aratıp sistemin o tarifi bulup bulmadığını ölç: `python -m src.tarif_testi`
-  (1791 sorgu, Gemini kotası harcamaz; `--gemini` ile Gemini embedding de test edilir, ~20 toplu istek;
+  (1791 tarif, 3 ve 5 malzemeyle, karışık sırada; Gemini kotası harcamaz, ~2 dk; `--gemini` ile Gemini embedding de
+  270 tarifte test edilir: ilk seferde 6 toplu istek, sonra kayıtlı vektörler kullanılır;
   sonuç: `reports/tarif_testi.md`)
+- "Önce Türk mutfağı" kuralının etkisini ölç: `python -m src.mutfak_testi` (sonuç: `reports/mutfak_kurali.md`)
 - Sıralama ağırlıklarını ayar setinde yeniden seç: `python -m src.tune` (sonuç: `reports/agirlik_ayari.md`)
 - Hesabında kullanılabilen Gemini modellerini listele: `python -m src.llm`
-- Testleri çalıştır (Gemini gerekmez, ~3 sn): `pip install -r requirements-dev.txt` sonra
+- Testleri çalıştır (Gemini gerekmez, ~10 sn): `pip install -r requirements-dev.txt` sonra
   `python -m pytest`. Testler malzeme temizleme ve eşleştirme kurallarını, sözlükle ayıklamayı
   ("Elimde … var" cümlesinden "el" çıkmaması dahil), tarif verisinin kurallarını (benzersiz kimlik,
   her tarifin fotoğrafı, malzemelerde domuz eti ve alkol olmaması) ve öneri motorunu (filtreler,
@@ -175,13 +189,16 @@ eklenerek her birinin etkisi ayrı ölçülür. Ölçümler:
 - **Malzeme kapsama@5:** Yazılan malzemelerin kaçı ilk 5 sonucun en az birinde kullanılıyor.
 - **Alınacak eksik:** Bir sonuç için markete gitmeyi gerektiren ortalama malzeme sayısı.
 
+Bu ölçümler ve tarif testi, mutfak kuralı (önce Türk mutfağı) kapalıyken yapılır: aramanın kendi başarısını
+gösterir. Kuralın etkisi ayrıca `python -m src.mutfak_testi` ile ölçülür.
+
 Sonuçlar, tarifler toplandıkça `python -m src.evaluate` ile alınır ve `reports/degerlendirme.md`
 dosyasına yazılır. Test seti küçüktür ve ilgililik başlıktaki yemek adına göre otomatik belirlenir;
 sonuçlar kesin bir başarı oranı değil, sistem ayarlarını birbiriyle karşılaştırmak içindir.
 
 ## Notlar
 
-- Arama süresi TF-IDF ile ~0,05 sn, yerel embedding ile ~0,2 sn, Gemini embedding ile ~0,4 sn.
+- Arama süresi TF-IDF ile ~0,02 sn, yerel embedding ile ~0,05 sn, Gemini embedding ile ~0,4 sn.
   Uygulamanın ilk açılışı ~2 saniye; yerel embedding seçilirse model ilk kullanımda yüklenir (~20 sn).
 - Gemini'ye ulaşılamazsa uygulama çökmez: malzemeler sözlükle ayıklanır.
 - Tarif süreleri yalnızca aktif yapılış süresidir (doğrama ve pişirme); ıslatma, marine,

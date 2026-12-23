@@ -324,6 +324,10 @@
     "baslik": "Evde Sushi",
     "porsiyon": 3,
     "sure_dk": 45,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon"
+    ],
     "malzemeler": [
       "1 su bardağı pirinç",
       "Ilık su (pirinci ıslatmak için)",
@@ -379,6 +383,10 @@
     "baslik": "Fish and Chips Usulü Çıtır Mezgit",
     "porsiyon": 4,
     "sure_dk": 40,
+    "etiketler": [
+      "dünya mutfağı",
+      "ingiliz"
+    ],
     "malzemeler": [
       "1,2 kg mezgit balığı (fileto)",
       "130 gr un",
@@ -437,6 +445,10 @@
     "baslik": "Hollandaise Soslu Somon Fileto",
     "porsiyon": 5,
     "sure_dk": 50,
+    "etiketler": [
+      "dünya mutfağı",
+      "fransız"
+    ],
     "malzemeler": [
       "4-6 adet somon balığı (fileto)",
       "Yarım çay bardağı zeytinyağı",
@@ -718,6 +730,10 @@
     "baslik": "Tempura Karides",
     "porsiyon": 2,
     "sure_dk": 30,
+    "etiketler": [
+      "dünya mutfağı",
+      "japon"
+    ],
     "malzemeler": [
       "7-8 adet kuyruklu karides",
       "Su ve tuz (karidesleri bekletmek için)",

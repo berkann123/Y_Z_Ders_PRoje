@@ -8,7 +8,9 @@ import streamlit as st
 from src import config, llm
 from src.categories import emoji
 from src.images import photo_for
-from src.recommender import Filters, MethodUnavailable, Recommender, Weights, default_weights
+from src.ingredients import is_staple
+from src.recommender import Filters, MethodUnavailable, Recommender, default_weights
+from src.ture_gore import suggest
 
 #tarayıcı sekme ayarı; "centered": içerik sayfanın ortasında tek sütun
 st.set_page_config(page_title="SofrAI · Dolapta Ne Var?", page_icon="🍳", layout="centered")
@@ -22,23 +24,37 @@ REGIONAL = "Yöresel"
 SEARCH_K = 50
 
 #Fonksiyonun döndürdüğü nesneyi hafızada saklar. Fonksiyon ikinci kez çağrılınca yeniden çalışmaz, aynı nesneyi verir.
-@st.cache_resource(show_spinner="Tarif veritabanı yükleniyor...")
-def get_recommender() -> Recommender:
+#stamp: tarif veritabanının değişme zamanı; yeni tarif eklenip indeksler kurulunca motor yeniden yüklenir
+#kod: motorun kodunun kimliği; src/recommender.py değişince eski motor hafızada kalmaz, yenisi yüklenir
+#(adları "_" ile başlamamalı: Streamlit alt çizgili parametreleri önbellek anahtarına katmaz)
+@st.cache_resource(show_spinner="Tarif veritabanı yükleniyor...", max_entries=1)
+def get_recommender(stamp: float, kod: int) -> Recommender:
     return Recommender()
+
+
+def recipes_stamp() -> float:
+    return config.RECIPES_PATH.stat().st_mtime if config.RECIPES_PATH.exists() else 0.0
 
 #bu blok arama motoru oluşmaz ise çökmesini engeller
 try:
-    rec = get_recommender()
+    rec = get_recommender(recipes_stamp(), id(Recommender))
 except (FileNotFoundError, RuntimeError) as e:
     st.error(f"{e}  \nAyrıntılar için README dosyasına bak.")
     st.stop()
 
 
 #proje başlığı, alt başlık ve kısa açıklama: ortada, alt alta (anchor=False: başlıkta bağlantı simgesi çıkmaz)
-st.title("SOFRAI", anchor=False, text_alignment="center")
-st.header("_Dolapta Ne Var?_", anchor=False, text_alignment="center")
-st.markdown(f"Elindeki malzemeleri yaz, {len(rec.df):,} Türk ve dünya mutfağı tarifinden sana en uygun 5 tanesini bulalım."
-            .replace(",", "."), text_alignment="center")
+#üst görsel: bakır kaplarda Osmanlı sofrası (kaynak bilgisi: assets/arayuz/README.md)
+#boyutu orta sütun belirler (telefonda tam genişlik): st.image'a sayı verilirse Streamlit resmi yeniden sıkıştırır, kalite düşer
+tarif_sayisi = f"{len(rec.df):,}".replace(",", ".")   # 1791 -> 1.791
+with st.container(gap=None):   # aralarında ek boşluk yok: açılış ekranı kaydırmadan sığsın
+    with st.columns([1, 1.6, 1])[1]:
+        st.image(config.ROOT / "assets/arayuz/osmanli_sofrasi.jpg", width="stretch",
+                 alt="Bakır kapların önünde et yemekleri, mantı, dolma ve ekmekle dolu Osmanlı sofrası")
+    st.title("SOFRAI", anchor=False, text_alignment="center")
+    st.header("DOLAPTA NE VAR?", anchor=False, text_alignment="center")
+    st.markdown(f"**Elindeki malzemeleri yaz, {tarif_sayisi} Türk ve dünya mutfağı tarifinden sana en uygun 5 tanesini bulalım.**",
+                text_alignment="center")
 #Bu blok uygulamanın Gemini'ye bağlanıp bağlanamayacağını kontrol ediyor
 if not llm.available():
     st.info("Gemini anahtarı yok: malzemeler yerleşik sözlükle ayıklanacak.")
@@ -46,43 +62,11 @@ if not llm.available():
 #içine yazdığın herşey bekletilir butona bastığında sıralanır
 with st.form("query"):
     text = st.text_input("Malzemeler", placeholder="ör. kıyma, patlıcan, domates, soğan")
-    f1, f2 = st.columns(2)
+    f1, f2, f3 = st.columns([2, 2, 1], vertical_alignment="bottom")   # seçim kutuları ve buton yan yana
     group = f1.selectbox("Yemek türü", ["Hepsi", *rec.groups, REGIONAL],
                          help="Yöresel: bir şehre ya da bölgeye özgü tarifler (her kategoriden)")
     time_label = f2.selectbox("En fazla süre", list(TIME_OPTIONS))
-    # Form içinde olduğu için ayarlar "Tarif bul"a basılınca uygulanır
-    with st.expander("⚙️ Gelişmiş ayarlar"):
-        st.markdown("**Sıralama ağırlıkları**")
-        st.caption("Skor = benzerlik·w₁ + kapsama·w₂ − eksik_oranı·w₃  ·  "
-                   "Çeşitlilik (w₄): listede henüz kullanılmamış bir malzemeni kullanan tarife bonus  ·  "
-                   "Başlangıç değerleri varsayılan arama yönteminin test setinde seçilen ağırlıklarıdır")
-        # Kaydırıcılar varsayılan yöntemin ayarlanmış ağırlıklarıyla açılır (bkz. reports/agirlik_ayari.md)
-        varsayilan = default_weights(rec.default_method)
-        c1, c2, c3, c4 = st.columns(4)
-        w_sim = c1.slider("Benzerlik (w₁)", 0.0, 1.0, varsayilan.sim, 0.05,
-                          help="Tarif genel olarak malzemelerine ne kadar benziyor")
-        w_cov = c2.slider("Kapsama (w₂)", 0.0, 1.0, varsayilan.cov, 0.05,
-                          help="Yazdığın malzemelerin tarifte geçenleri. Nadir malzemeler "
-                               "(enginar) yaygın olanlardan (limon) daha çok puan getirir.")
-        w_miss = c3.slider("Eksik malzeme cezası (w₃)", 0.0, 1.0, varsayilan.miss, 0.05,
-                           help="Tarifte olup sende olmayan malzemelerin oranı. Soğan, sarımsak "
-                                "gibi evde genelde bulunanlar daha az ceza verir.")
-        w_div = c4.slider("Çeşitlilik (w₄)", 0.0, 1.0, varsayilan.div, 0.05,
-                          help="Sonuçların hep aynı malzemeye (ör. hep brokoli) yığılmasını önler. "
-                               "0 yaparsan sıralama yalnızca skora göre olur.")
-        methods = list(rec.methods)
-        method = st.radio("Arama yöntemi", methods,
-                          index=methods.index(rec.default_method),
-                          format_func=rec.methods.get, horizontal=True,
-                          help="Gemini embedding kelimelerin anlamına bakar ve test setinde en isabetli "
-                               "yöntem çıktı; her aramada Google'a bir istek gönderir (~0,4 sn). "
-                               "TF-IDF yazdığın kelimelerin birebir aynısını arar, en hızlısıdır. Yerel "
-                               "model bilgisayarında çalışır, ilk kullanımda ~20 sn yüklenir. "
-                               "Karşılaştırma: reports/degerlendirme.md")
-        gemini = f"Gemini bağlı ({config.GEMINI_MODEL})" if llm.available() else "Gemini bağlı değil"
-        st.caption(f"{gemini} · "
-                   + f"Veritabanı: {len(rec.df):,} tarif".replace(",", "."))
-    submitted = st.form_submit_button("Tarif bul", type="primary")
+    submitted = f3.form_submit_button("Tarif bul", type="primary", width="stretch")
 
 # Streamlit her buton tıklamasında sayfayı baştan çalıştırır. Arama sonucu hafızada
 # (session_state) tutulur; "başka 5 tarif" ya da "bunu gösterme" denince arama tekrarlanmaz,
@@ -95,6 +79,19 @@ if submitted:
     st.session_state.pop("sonuc", None)
     st.session_state.sayfa = 0
     st.session_state.gizli = set()
+
+#Kullanıcının seçtiği kategori ve süreyi aramanın anlayacağı filtreye çevirir
+filters = Filters(group=None if group in ("Hepsi", REGIONAL) else group,
+                  tag="yöresel" if group == REGIONAL else None,
+                  max_minutes=TIME_OPTIONS[time_label])
+
+#malzeme yazılmadıysa: uyarı + seçilen türden, ana malzemesi birbirinden farklı tarifler (Gemini kullanılmaz)
+if submitted and not text.strip():
+    ranked = suggest(rec, filters, top_k=SEARCH_K)
+    if not ranked:
+        st.warning("Malzeme yazmadın. Bu türde ve sürede tarif de bulunamadı; süreyi ya da yemek türünü genişlet.")
+        st.stop()
+    st.session_state.sonuc = {"extracted": None, "ranked": ranked, "group": group, "notes": []}
 
 if submitted and text.strip():
     notes = []    # arama sırasındaki bilgi notları; sayfa yenilense de gösterilir
@@ -115,30 +112,22 @@ if submitted and text.strip():
         st.warning("Metinde tanıdığım bir malzeme bulamadım. Virgülle ayırarak tekrar dener misin?")
         st.stop()
 
-    #Kullanıcının seçtiği kategori ve süreyi aramanın anlayacağı filtreye çevirir
-    filters = Filters(group=None if group in ("Hepsi", REGIONAL) else group,
-                      tag="yöresel" if group == REGIONAL else None,
-                      max_minutes=TIME_OPTIONS[time_label])
     #her adımın kaç saniye sürdüğünü ölçmek
     t0 = time.perf_counter()
+    # Arama yöntemi ve ağırlıklar testlerde seçilen en iyi değerlerdir (bkz. src/recommender.py)
+    method = rec.default_method
     with st.spinner("Tarifler aranıyor..."):
-        # Kaydırıcılara dokunulmadıysa her yöntem kendi ayarlanmış ağırlıklarını kullanır (None);
-        # dokunulduysa seçilen değerler; ana malzeme cezası ve Gemini sıralaması varsayılandan alınır
-        ayarlar = (w_sim, w_cov, w_miss, w_div)
-        dokunulmadi = ayarlar == (varsayilan.sim, varsayilan.cov, varsayilan.miss, varsayilan.div)
-        weights = None if dokunulmadi else Weights(*ayarlar, key=varsayilan.key,
-                                                   rerank=varsayilan.rerank)
         try:
-            ranked = rec.search(extracted["query"], method=method, weights=weights,
+            ranked = rec.search(extracted["query"], method=method,
                                 filters=filters, top_k=SEARCH_K)
         #gemini çalışmaz ise çökmesin TF-IDF ile arasın
         except MethodUnavailable as e:   # ör. Gemini kotası doldu: arama TF-IDF ile yapılır
             notes.append(f"ℹ️ {e} TF-IDF ile arandı.")
             method = "tfidf"
-            ranked = rec.search(extracted["query"], method=method, weights=weights,
+            ranked = rec.search(extracted["query"], method=method,
                                 filters=filters, top_k=SEARCH_K)
     # Gemini sıralaması istendi ama Gemini cevap vermediyse sonuçlar skora göre kalır
-    if (ranked and method.startswith("gemini") and (weights or default_weights(method)).rerank
+    if (ranked and method.startswith("gemini") and default_weights(method).rerank
             and "llm_rank" not in ranked[0]):
         notes.append("ℹ️ Gemini sıralaması şu an kullanılamadı; sonuçlar skora göre sıralandı.")
     timings["2-3. Vektörleştirme + benzerlik + sıralama"] = time.perf_counter() - t0
@@ -160,10 +149,16 @@ extracted, ranked = sonuc["extracted"], sonuc["ranked"]
 for note in sonuc["notes"]:
     st.caption(note, text_alignment="center")
 #ekrana yazı yazdırma
-st.markdown("**Algılanan malzemeler:** " + " ".join(f"`{m}`" for m in extracted["display"]),
-            text_alignment="center")
+if extracted:
+    st.markdown("**Algılanan malzemeler:** " + " ".join(f"`{m}`" for m in extracted["display"]),
+                text_alignment="center")
+else:   # malzemesiz öneri
+    nereden = "Her türden" if sonuc["group"] == "Hepsi" else f"**{sonuc['group']}** türünden"
+    st.warning(f"{nereden}, ana malzemesi birbirinden farklı tarifler gösteriliyor. "
+               "Elindeki malzemeleri yazarsan sana en uygun tarifleri bulurum.",
+               title="Malzeme yazmadın", icon=":material/warning:")
 #burada kullanıcının malzemeleri doğru yazılışlarına çeviriyor
-query_to_display = dict(zip(extracted["query"], extracted["display"]))
+query_to_display = dict(zip(extracted["query"], extracted["display"])) if extracted else {}
 
 #"Bunu gösterme" denen tarifler çıkarılır, kalanlar 5'erli gruplara bölünür
 aday = [r for r in ranked if r["id"] not in st.session_state.gizli]
@@ -187,7 +182,8 @@ def gizlenenleri_geri_getir() -> None:
 
 
 # ---------------------------------------------------------------- Kartlar
-def render_card(rank: int, r: dict, prev_score: float | None) -> None:
+def malzeme_uyumu(r: dict, prev_score: float | None) -> None:
+    """Aramadaki kartta: puan, elindekilerden kullanılan ve eksik malzemeler, öne alınma nedeni."""
     matched = [query_to_display.get(m, m) for m in r["matched_user"]]
     to_buy = [m for m in r["missing"] if m not in r["missing_pantry"]]
     missing_text = ", ".join(to_buy) or "yok"
@@ -195,6 +191,22 @@ def render_card(rank: int, r: dict, prev_score: float | None) -> None:
         missing_text += f"  ·  *evde olabilir:* {', '.join(r['missing_pantry'])}"
     elif not to_buy:
         missing_text = "yok (tuz, yağ gibi temel malzemeler hariç)"
+    st.progress(max(0.0, min(1.0, r["score"])), text=f"Uygunluk skoru: {r['score']:.2f}")
+    st.markdown(
+        f"✅ **Elindekilerden kullanılan:** {', '.join(matched) or '—'}  \n"
+        f"🛒 **Eksik:** {missing_text}"
+    )
+    # Türk tarifleri birbirini tekrar edince araya giren dünya mutfağı tarifi
+    if r.get("instead_of_repeat"):
+        st.markdown("🌍 Türk mutfağı tarifleri birbirine çok benzediği için **dünya mutfağından** önerildi.")
+    # Gemini'nin seçtiği ilk tarif çeşitlilik yüzünden öne alınmadı, not gösterilmez
+    elif (prev_score is not None and r["score"] < prev_score and r.get("new_ingredients")
+            and "llm_rank" not in r):
+        new = ", ".join(query_to_display.get(m, m) for m in r["new_ingredients"])
+        st.markdown(f"🔀 Önceki tariflerde olmayan **{new}** malzemeni kullandığı için öne alındı.")
+
+
+def render_card(rank: int, r: dict, prev_score: float | None) -> None:
     with st.container(border=True):
         img_col, txt_col = st.columns([1, 2])
         with img_col:
@@ -217,24 +229,20 @@ def render_card(rank: int, r: dict, prev_score: float | None) -> None:
             if r["servings"]:
                 meta.append(f"👥 {r['servings']} kişilik")
             meta += [f"#{t}" for t in r["tags"]]
-            st.caption("  ·  ".join(meta))
-            st.progress(max(0.0, min(1.0, r["score"])), text=f"Uygunluk skoru: {r['score']:.2f}")
-            st.markdown(
-                f"✅ **Elindekilerden kullanılan:** {', '.join(matched) or '—'}  \n"
-                f"🛒 **Eksik:** {missing_text}"
-            )
-            # Gemini'nin seçtiği ilk tarif çeşitlilik yüzünden öne alınmadı, not gösterilmez
-            if (prev_score is not None and r["score"] < prev_score and r.get("new_ingredients")
-                    and "llm_rank" not in r):
-                new = ", ".join(query_to_display.get(m, m) for m in r["new_ingredients"])
-                st.caption(f"🔀 Önceki tariflerde olmayan **{new}** malzemeni kullandığı için öne alındı.")
+            st.markdown("  ·  ".join(meta))
+            if extracted:
+                malzeme_uyumu(r, prev_score)
+            else:   # malzemesiz öneri: karşılaştırılacak malzeme yok
+                gereken = [m for m in r["core"] if not is_staple(m)] or r["core"]
+                st.markdown((f"⭐ **Ana malzeme:** {r['main']}  \n" if r["main"] else "")
+                            + f"🛒 **Gerekenler:** {', '.join(gereken)}")
             with st.expander("Malzemeler ve yapılışı"):
                 # "Hamuru için:" gibi bölüm başlıkları kalın yazılır
                 st.markdown("\n".join(f"\n**{x}**\n" if x.endswith(":") else f"- {x}"
                                       for x in r["ingredients"]))
                 st.markdown("\n".join(f"{i}. {s}" for i, s in enumerate(r["steps"], 1)))
                 if r["note"]:
-                    st.caption(f"📝 {r['note']}")
+                    st.markdown(f"📝 {r['note']}")
             # Tarif listeden çıkar, yerine sıradaki tarif gelir
             st.button("Bunu gösterme", icon=":material/thumb_down:", type="tertiary",
                       key=f"gizle_{r['id']}", on_click=gizle, args=(r["id"],))
@@ -242,13 +250,13 @@ def render_card(rank: int, r: dict, prev_score: float | None) -> None:
 
 #sıra numarası gruplar boyunca devam eder: 2. grupta 6, 7, 8...
 for rank, r in enumerate(top, start=bas + 1):
-    render_card(rank, r, max((x["score"] for x in aday[: rank - 1]), default=None))
+    render_card(rank, r, max((x["score"] for x in aday[: rank - 1]), default=None) if extracted else None)
 
 # ---------------------------------------------------------------- Başka seçenekler
 kalan = len(aday) - (bas + len(top))   # bu gruptan sonra gösterilecek tarif sayısı
 if top:
-    st.caption(f"{bas + 1}–{bas + len(top)}. tarifler gösteriliyor · bu aramada {len(aday)} uygun tarif var",
-               text_alignment="center")
+    st.markdown(f"{bas + 1}–{bas + len(top)}. tarifler gösteriliyor · bu aramada {len(aday)} uygun tarif var",
+                text_alignment="center")
 with st.container(horizontal=True, horizontal_alignment="center"):
     st.button("Önceki 5", icon=":material/arrow_back:", key="onceki",
               disabled=st.session_state.sayfa == 0, on_click=sayfa_degistir, args=(-1,))
@@ -262,6 +270,9 @@ if kalan == 0:
     st.info("Listenin sonuna geldin. Farklı sonuçlar için malzemeleri değiştirmeyi ya da "
             "süreyi, yemek türünü genişletmeyi dene.", title="Başka tarif kalmadı")
 
+if not extracted:   # malzemesiz öneride puanlama yok, panel gösterilmez
+    st.stop()
+
 # ---------------------------------------------------------------- Şeffaflık paneli
 with st.expander("🔍 Nasıl çalışıyor?"):
     reranked = bool(ranked) and "llm_rank" in ranked[0]
@@ -270,6 +281,8 @@ with st.expander("🔍 Nasıl çalışıyor?"):
         + (f"Gemini ilk sonucu seçer (en iyi {config.RERANK_N} aday arasından) → " if reranked else "")
         + "Arayüz"
     )
+    st.markdown("**Mutfak:** Önce Türk mutfağı önerilir; Türk tarifleri birbirini tekrar ederse araya "
+                "dünya mutfağından uygun bir tarif girer.")
     st.markdown(f"**Ayıklama kaynağı:** {extracted['source']}  \n"
                 f"**Aramaya giden sorgu:** `{', '.join(extracted['query'])}`  \n"
                 f"**Yöntem:** {rec.methods[sonuc['method']]}  \n"
@@ -281,6 +294,8 @@ with st.expander("🔍 Nasıl çalışıyor?"):
     st.dataframe(pd.DataFrame([{
         "Tarif": r["title"], "Tür": r["group"], "Benzerlik": round(r["similarity"], 3),
         "Kapsama": round(r["coverage"], 2), "Eksik oranı": round(r["missing_ratio"], 2),
-        "Skor": round(r["score"], 3), "Sıralama skoru (çeşitlilik dahil)": round(r["rank_score"], 3),
+        "Skor": round(r["score"], 3),
+        "Sıralama skoru (çeşitlilik ve mutfak dahil)": round(r["rank_score"], 3),
+        "Tekrar yerine": "🌍" if r.get("instead_of_repeat") else "",
         "Gemini seçti": "✓" if "llm_rank" in r else "",
     } for r in ranked]), hide_index=True)

@@ -323,6 +323,10 @@
     "baslik": "Tavuk Fajita",
     "porsiyon": 4,
     "sure_dk": 35,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika"
+    ],
     "malzemeler": [
       "Tavuk için:",
       "500 gr kemiksiz derisiz tavuk eti",
@@ -1187,7 +1191,9 @@
     "porsiyon": 4,
     "sure_dk": 70,
     "etiketler": [
-      "fırın"
+      "fırın",
+      "dünya mutfağı",
+      "meksika"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -1293,6 +1299,10 @@
     "baslik": "Tavuklu Nachos",
     "porsiyon": 3,
     "sure_dk": 60,
+    "etiketler": [
+      "dünya mutfağı",
+      "meksika"
+    ],
     "malzemeler": [
       "3 adet lavaş",
       "Sıvı yağ (kızartmak için)",
@@ -1526,7 +1536,9 @@
     "porsiyon": 5,
     "sure_dk": 40,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "dünya mutfağı",
+      "çin"
     ],
     "malzemeler": [
       "600 gr tavuk göğsü (lokmalık doğranmış)",

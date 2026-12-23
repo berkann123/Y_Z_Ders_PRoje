@@ -5,7 +5,9 @@
     "porsiyon": 2,
     "sure_dk": 25,
     "etiketler": [
-      "deniz ürünü"
+      "deniz ürünü",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "200 gr linguine makarna",
@@ -78,7 +80,9 @@
     "porsiyon": 2,
     "sure_dk": 25,
     "etiketler": [
-      "deniz ürünü"
+      "deniz ürünü",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "300 gr ahtapot kolu (marine)",
@@ -104,7 +108,9 @@
     "porsiyon": 2,
     "sure_dk": 35,
     "etiketler": [
-      "deniz ürünü"
+      "deniz ürünü",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Spagetti (mürekkep balıklı)",
@@ -136,7 +142,9 @@
     "sure_dk": 75,
     "etiketler": [
       "kırmızı et",
-      "fırın"
+      "fırın",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Lazanya (12 yaprak)",
@@ -399,7 +407,9 @@
     "porsiyon": 3,
     "sure_dk": 25,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "amerikan"
     ],
     "malzemeler": [
       "700 ml süt",
@@ -455,7 +465,9 @@
     "porsiyon": 3,
     "sure_dk": 40,
     "etiketler": [
-      "kırmızı et"
+      "kırmızı et",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Yarım paket spagetti",
@@ -488,7 +500,9 @@
     "porsiyon": 2,
     "sure_dk": 15,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Yarım paket makarna (penne)",
@@ -511,7 +525,9 @@
     "sure_dk": 75,
     "etiketler": [
       "tavuk",
-      "fırın"
+      "fırın",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Lazanya (9 yaprak)",
@@ -583,7 +599,9 @@
     "porsiyon": 4,
     "sure_dk": 30,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "1 paket erişte (yumurtalı, uzun)",
@@ -690,7 +708,9 @@
     "porsiyon": 3,
     "sure_dk": 25,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Yarım paket makarna (penne)",
@@ -812,7 +832,9 @@
     "porsiyon": 4,
     "sure_dk": 75,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -850,7 +872,9 @@
     "porsiyon": 5,
     "sure_dk": 75,
     "etiketler": [
-      "vejetaryen"
+      "vejetaryen",
+      "dünya mutfağı",
+      "italyan"
     ],
     "malzemeler": [
       "Hamuru için:",
@@ -957,7 +981,9 @@
     "porsiyon": 4,
     "sure_dk": 35,
     "etiketler": [
-      "tavuk"
+      "tavuk",
+      "dünya mutfağı",
+      "çin"
     ],
     "malzemeler": [
       "220 gr noodle (4 parça)",

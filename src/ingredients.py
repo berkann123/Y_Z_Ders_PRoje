@@ -279,6 +279,18 @@ def _extra_is_derived(base: set[str], extra: set[str]) -> bool:
     return not (derived == {"suyu"} and base & FRUITS_WITH_JUICE)
 
 
+def tfidf_terms(names: list[str]) -> list[str]:
+    """Malzeme listesinin TF-IDF terimleri: tek kelimeler ve aynı malzemenin içindeki ikililer.
+
+    ["kuru fasulye", "soğan"] -> kuru, fasulye, "kuru fasulye", soğan. Yan yana duran iki ayrı malzemeden
+    ("fasulye soğan") ikili üretilmez: anlamsızdır ve malzemelerin yazılış sırası skoru değiştirirdi."""
+    terms = []
+    for name in names:
+        words = [w for w in name.split() if len(w) > 1]
+        terms += words + [" ".join(pair) for pair in zip(words, words[1:])]
+    return terms
+
+
 def matches(user_ing: str, recipe_ing: str) -> bool:
     """'tavuk' ~ 'tavuk göğüs', 'soğan' ~ 'kuru soğan' gibi kelime alt kümesi eşleşmesi.
 

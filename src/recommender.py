@@ -11,9 +11,11 @@ Skor = w_sim * benzerlik + w_cov * kapsama - w_miss * eksik_oranı
 Ağırlıklar yönteme göre değişir (METHOD_WEIGHTS).
 Sıralama: skorlar hesaplandıktan sonra listede henüz kullanılmamış bir malzemeni
 kullanan tariflere w_div oranında bonus verilerek sonuçlar çeşitlendirilir.
+Mutfak: önce Türk mutfağı önerilir (tarife w_turk puan). Sıradaki Türk tarifi listedekilerin
+tekrarıysa araya, malzemelere uyan en iyi dünya mutfağı tarifi girer (bkz. _diversify).
 """
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import lru_cache
 
 import joblib
@@ -37,6 +39,18 @@ METHODS = {"tfidf": "TF-IDF (kelime tabanlı)", "embedding": "Embedding – yere
 DEFAULT_METHOD = "gemini"
 
 
+# Türk mutfağı dışından gelen tariflerin etiketi (bkz. data/recipes/README.md)
+WORLD_TAG = "dünya mutfağı"
+# Listede kendisine benzeyen bu kadar tarif varsa bir tarif "tekrar" sayılır
+REPEAT_LIMIT = 2
+# İki tarifin benzer sayıldığı kosinüs benzerliği: Gemini vektörleriyle ve (o yoksa) TF-IDF ile
+SIMILAR_GEMINI, SIMILAR_TFIDF = 0.86, 0.5
+
+
+def is_world(recipe: dict) -> bool:
+    return WORLD_TAG in recipe["tags"]
+
+
 class MethodUnavailable(RuntimeError):
     """Seçilen arama yöntemi şu an çalışmıyor (ör. Gemini'ye ulaşılamadı)."""
 
@@ -50,26 +64,36 @@ class Weights:
     key: float = 0.0    # ana malzemeni (yazdıklarının en nadiri) kullanmayan tarife ceza
     idf: bool = True     # kapsamada nadirlik ağırlığı (kapatılırsa her malzeme eşit sayılır)
     pantry: bool = True  # soğan, sarımsak gibi eksikler hafif sayılsın mı
+    turk: float = 0.0   # Türk mutfağı tarifine öncelik puanı
+    gap: float = 0.0    # tekrar eden Türk tarifinin önüne geçecek dünya tarifi en çok bu kadar düşük puanlı olabilir
     rerank: bool = False  # Gemini yönteminde ilk sonucu, en iyi adaylar arasından Gemini seçsin mi
 
 
 # Her yöntemin kendi ağırlıkları: test setinin ayar kısmında taranıp seçildi,
 # ayrı ölçüm setinde doğrulandı (bkz. python -m src.tune, reports/agirlik_ayari.md).
 # Listede olmayan yöntem Weights() varsayılanlarını kullanır.
+# turk ve gap: önce Türk mutfağı, tekrarda dünya mutfağı kuralı (ölçümü: reports/mutfak_kurali.md).
 METHOD_WEIGHTS: dict[str, Weights] = {
     # TF-IDF: 1000 tarif testi ve etiketli sorgular birlikte ayarlandı (src.tarif_testi);
     # görmediği yarılarda Bulma@5 %92,6 -> %94,2, İsabet@5 %46,8 -> %47,4, ilk sonuç %71 -> %76.
-    "tfidf": Weights(sim=0.32, cov=0.48, miss=0.2, div=0.3, key=0.16),
-    "embedding": Weights(sim=0.45, cov=0.25, miss=0.3, div=0.3, key=0.25),
+    # 24.12.2026: karışık sıralı sorgularla 66 ayar yeniden denendi; hiçbiri ölçüm yarısında bunu geçmedi.
+    "tfidf": Weights(sim=0.32, cov=0.48, miss=0.2, div=0.3, key=0.16, turk=0.05, gap=0.2),
+    "embedding": Weights(sim=0.45, cov=0.25, miss=0.3, div=0.3, key=0.25, turk=0.05, gap=0.2),
     # Gemini'nin benzerliği tek başına en isabetlisi: kapsama ve eksik cezası isabeti düşürdü.
     # İlk sonucu Gemini seçer (ilk sonuç doğruluğu %86 -> %92, 63 sorgu).
-    "gemini": Weights(sim=1.0, cov=0.0, miss=0.0, div=0.6, key=0.0, rerank=True),
+    "gemini": Weights(sim=1.0, cov=0.0, miss=0.0, div=0.6, key=0.0, turk=0.03, gap=0.06, rerank=True),
 }
 
 
 def default_weights(method: str) -> Weights:
     """Yöntemin varsayılan ağırlıkları ("gemini:<model>" da Gemini'ninkileri alır)."""
     return METHOD_WEIGHTS.get(method.split(":")[0], Weights())
+
+
+def search_only_weights(method: str) -> Weights:
+    """Mutfak kuralı kapalı ağırlıklar. İsabet testleri bunu kullanır: aramanın kendi başarısı ölçülür,
+    Türk mutfağını öne alma tercihi sonucu etkilemez."""
+    return replace(default_weights(method), turk=0.0, gap=0.0)
 
 
 @dataclass
@@ -98,10 +122,18 @@ class Recommender:
         self.df: pd.DataFrame = pd.read_pickle(config.RECIPES_PATH)
         tfidf = joblib.load(config.TFIDF_PATH)
         self.vectorizer, self.tfidf_matrix = tfidf["vectorizer"], tfidf["matrix"]
+        if getattr(self.vectorizer.analyzer, "__name__", "") != "tfidf_terms":
+            raise RuntimeError("TF-IDF indeksi eski sürümden; `python -m src.preprocess` ile yeniden kurun.")
         self.embeddings = np.load(config.EMB_PATH) if config.EMB_PATH.exists() else None
         if self.embeddings is not None and len(self.embeddings) != len(self.df):
             raise RuntimeError("Embedding indeksi tarif verisiyle uyuşmuyor; "
                                "`python -m src.preprocess --embeddings` ile yeniden kurun.")
+        # Tarifler bir kez okunup saklanır: her aramada tablodan satır satır okumak aramayı yavaşlatıyordu
+        self._recipes: list[dict] = [
+            {"row": i, **{k: r[k] for k in ("id", "title", "group", "tags", "note", "ingredients", "steps", "core")},
+             "total_min": None if pd.isna(r["total_min"]) else int(r["total_min"]),
+             "servings": None if pd.isna(r["servings"]) else int(r["servings"])}
+            for i, r in enumerate(self.df.to_dict("records"))]
         # Nadirlik ağırlığı için: malzeme adı -> içinde geçtiği tarifler
         self._recipes_by_name: dict[str, set[int]] = defaultdict(set)
         for i, core in enumerate(self.df["core"]):
@@ -161,6 +193,10 @@ class Recommender:
             self._idf_cache[ingredient] = float(np.log((len(self.df) + 1) / (len(recipes) + 1)))
         return self._idf_cache[ingredient]
 
+    def recipe(self, i: int) -> dict:
+        """i. satırdaki tarifin kartta gösterilen bilgileri (aramada ve malzemesiz öneride ortak)."""
+        return dict(self._recipes[i])
+
     # -- Vektörleştirme + benzerlik -------------------------------------------
     def _similarities(self, ingredients: list[str], method: str) -> np.ndarray:
         if model := self._gemini_model(method):
@@ -178,7 +214,7 @@ class Recommender:
                 self._embedder = SentenceTransformer(config.EMBED_MODEL)
             q = self._embedder.encode([embedding_text("", ingredients)], normalize_embeddings=True)
             return self.embeddings @ q[0]
-        q = self.vectorizer.transform([" ".join(ingredients)])
+        q = self.vectorizer.transform([ingredients])
         # TF-IDF vektörleri L2 normlu olduğu için nokta çarpım = kosinüs benzerliği
         return (self.tfidf_matrix @ q.T).toarray().ravel()
 
@@ -217,8 +253,7 @@ class Recommender:
 
         results = []
         for i in cand_idx:
-            row = self.df.iloc[i]
-            core = row["core"]
+            core = self._recipes[i]["core"]
             matched_user = [u for u in user if any(matches(u, r) for r in core)]
             if not matched_user:
                 continue  # malzemelerinden hiçbirini kullanmayan tarif önerilmez
@@ -234,21 +269,29 @@ class Recommender:
             # Eksik listesinde önce gerçekten alınması gerekenler, sonra evde olabilecekler
             missing.sort(key=_pantry)
             results.append({
-                "id": row["id"], "title": row["title"], "group": row["group"],
-                "tags": row["tags"], "note": row["note"], "ingredients": row["ingredients"],
-                "steps": row["steps"], "core": core,
-                "total_min": None if pd.isna(row["total_min"]) else int(row["total_min"]),
-                "servings": None if pd.isna(row["servings"]) else int(row["servings"]),
-                "similarity": float(sims[i]), "coverage": coverage,
+                **self.recipe(i), "similarity": float(sims[i]), "coverage": coverage,
                 "missing_ratio": miss_ratio, "matched_user": matched_user,
                 "missing": missing, "missing_pantry": [r for r in missing if _pantry(r)],
                 "score": score,
             })
         results.sort(key=lambda r: r["score"], reverse=True)
-        ranked = self._diversify(results, weight, w.div, top_k or len(results))
+        ranked = self._diversify(results, weight, w.div, top_k or len(results),
+                                 w.turk, w.gap, self._similar if w.gap else None)
         if w.rerank and self._gemini_model(method) and ranked:
-            ranked = self._llm_first(user, results[:config.RERANK_N], ranked)
+            head = results[:config.RERANK_N]
+            if w.turk and not is_world(ranked[0]):   # ilk sırayı Türk mutfağı hak ettiyse öyle kalsın
+                head = [r for r in head if not is_world(r)] or ranked[:1]
+            ranked = self._llm_first(user, head, ranked)
         return ranked
+
+    def _similar(self, rows: list[int]) -> np.ndarray:
+        """Tariflerin birbirine benzeyip benzemediği (evet/hayır tablosu). Kayıtlı tarif vektörleri
+        karşılaştırılır; internet ve Gemini isteği gerekmez."""
+        index = self.gemini_index(config.GEMINI_EMBED_MODEL)
+        if index is not None:
+            return index[rows] @ index[rows].T >= SIMILAR_GEMINI
+        m = self.tfidf_matrix[rows]
+        return (m @ m.T).toarray() >= SIMILAR_TFIDF
 
     @staticmethod
     def _llm_first(user: list[str], head: list[dict], ranked: list[dict]) -> list[dict]:
@@ -269,26 +312,49 @@ class Recommender:
         return [first] + rest[:len(ranked) - 1]
 
     @staticmethod
-    def _diversify(results: list[dict], weight: dict[str, float], bonus: float,
-                   k: int) -> list[dict]:
+    def _diversify(results: list[dict], weight: dict[str, float], bonus: float, k: int,
+                   turk: float = 0.0, gap: float = 0.0, similar=None) -> list[dict]:
         """Sonuçları sırayla seçer; listede henüz hiçbir tarifin kullanmadığı bir
         malzemeni kullanan tarife (malzemenin ağırlığı oranında) bonus verir.
         Örn. "brokoli, limon, enginar, havuç": ilk sıralar brokoliyle dolunca, enginarlı
-        bir tarif öne çıkar. Tüm malzemeleri kullanan tarifler varsa sıra değişmez."""
+        bir tarif öne çıkar. Tüm malzemeleri kullanan tarifler varsa sıra değişmez.
+
+        Türk tarifleri `turk` puanıyla öne geçer. Sıradaki Türk tarifinin listede en az REPEAT_LIMIT
+        benzeri varsa (ör. üçüncü kabak mücveri) önüne bir dünya tarifi girer; sonra yine Türk
+        tarifiyle sürer. Dünya tarifi yazılanların en nadirini kullanmalı ("pırasa, kıyma" -> pırasa) ve
+        puanı en çok `gap` kadar düşük olmalıdır; böylesi yoksa sıra değişmez."""
         total = sum(weight.values()) or 1.0
+        main_ing = max(weight, key=weight.get, default=None)
         pool = results[: max(k * 5, 50)]   # yalnızca en iyi adaylar arasında
+        table = similar([r["row"] for r in pool]) if similar and pool else None
+        for i, r in enumerate(pool):
+            r["_i"], r["_alike"] = i, 0     # tablodaki yeri ve listeye giren benzerlerinin sayısı
         covered: set[str] = set()
-        chosen = []
+        chosen: list[dict] = []
+
+        def value(r: dict) -> float:
+            v = r["score"] + (0.0 if is_world(r) else turk)
+            if chosen:   # ilk sonuçta malzeme bonusu yok
+                v += bonus * sum(weight[u] for u in r["matched_user"] if u not in covered) / total
+            return v
+
         while pool and len(chosen) < k:
-            def gain(r: dict) -> float:
-                if not chosen:   # ilk sonuç yalnızca skora göre seçilir
-                    return 0.0
-                return bonus * sum(weight[u] for u in r["matched_user"] if u not in covered) / total
-            j = max(range(len(pool)), key=lambda j: pool[j]["score"] + gain(pool[j]))
-            r = pool.pop(j)
-            r["rank_score"] = r["score"] + gain(r)
+            r = max(pool, key=value)
+            instead = False
+            if (r["_alike"] >= REPEAT_LIMIT and not is_world(r)
+                    and not chosen[-1]["instead_of_repeat"]):   # üst üste iki kez araya girmesin
+                world = [p for p in pool if is_world(p) and p["_alike"] < REPEAT_LIMIT
+                         and main_ing in p["matched_user"] and p["score"] >= r["score"] - gap]
+                if world:
+                    r, instead = max(world, key=value), True
+            pool.remove(r)
+            r["rank_score"] = value(r)
+            r["instead_of_repeat"] = instead   # arayüzde gösterilir
             # Önceki tariflerde olmayan, bu tarifle listeye giren malzemeler (arayüzde gösterilir)
             r["new_ingredients"] = [u for u in r["matched_user"] if u not in covered] if chosen else []
             covered.update(r["matched_user"])
             chosen.append(r)
+            if table is not None:
+                for p in pool:
+                    p["_alike"] += bool(table[r["_i"], p["_i"]])
         return chosen

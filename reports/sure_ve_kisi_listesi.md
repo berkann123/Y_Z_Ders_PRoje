@@ -20,7 +20,7 @@ Bir değer yanlış görünürse ilgili `data/recipes/<kategori>.json` dosyasın
 
 | Kod | Tarif | Süre | Kişi |
 |---|---|---:|---:|
-| corba-001 | Krem Gibi Sebzeli Tavuk Çorbası | 75 dk | 5 |
+| corba-001 | Kremalı Sebzeli Tavuk Çorbası | 75 dk | 5 |
 | corba-002 | Yayla Çorbası | 40 dk | 5 |
 | corba-003 | Ezogelin Çorbası | 35 dk | 5 |
 | corba-004 | Sütlü Domates Çorbası | 35 dk | 4 |

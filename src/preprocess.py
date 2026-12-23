@@ -26,7 +26,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 
 from . import config
 from .categories import CATEGORIES
-from .ingredients import COLORS, split_ingredient_line, tr_lower
+from .ingredients import COLORS, split_ingredient_line, tfidf_terms, tr_lower
 
 PROCESSED_FILES = (config.RECIPES_PATH, config.TFIDF_PATH, config.EMB_PATH, config.VOCAB_PATH)
 
@@ -118,7 +118,6 @@ def load_recipes() -> tuple[pd.DataFrame, list[str]]:
             })
     df = pd.DataFrame(rows, columns=["id", "title", "group", "ingredients", "steps", "core",
                                      "total_min", "servings", "tags", "note"])
-    df["ing_text"] = df["core"].map(" ".join)
     return df, warnings
 
 
@@ -140,8 +139,8 @@ def build_vocab(df: pd.DataFrame) -> None:
 
 
 def build_tfidf(df: pd.DataFrame) -> None:
-    vec = TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)
-    matrix = vec.fit_transform(df["ing_text"])
+    vec = TfidfVectorizer(analyzer=tfidf_terms, sublinear_tf=True)
+    matrix = vec.fit_transform(df["core"])
     joblib.dump({"vectorizer": vec, "matrix": matrix}, config.TFIDF_PATH)
     print(f"TF-IDF: {matrix.shape[0]} tarif x {matrix.shape[1]} terim")
 
